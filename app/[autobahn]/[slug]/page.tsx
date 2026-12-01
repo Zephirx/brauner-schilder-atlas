@@ -113,7 +113,7 @@ export default async function SchildSeite({ params }: Params) {
               <Fakt label="Autobahn"><Link href={autobahnPfad(s.autobahn)} className="inline-flex items-center gap-2 text-fg no-underline hover:underline"><AutobahnBadge name={s.autobahn} size="sm" /> {s.autobahn}</Link></Fakt>
               <Fakt label="Fahrtrichtung">{s.richtung ?? <span className="text-fg-3">noch nicht erfasst</span>}</Fakt>
               <Fakt label="Tafel bei">{s.tafeln.length ? s.tafeln.map((t, i) => <span key={i} className="block">km {kmFmt(t.km)}{t.richtung ? <span className="text-fg-3"> · {t.richtung}</span> : null}</span>) : <span className="text-fg-3">noch nicht erfasst</span>}</Fakt>
-              <Fakt label="Zwischen den Anschlussstellen">{s.anschlussstellen ?? <span className="text-fg-3">noch nicht erfasst</span>}</Fakt>
+              <Fakt label="Nächste Ausfahrt zum Ziel">{s.anschlussstellen ?? <span className="text-fg-3">noch nicht erfasst</span>}</Fakt>
               <Fakt label="Bundesland"><Link href={landPfad(s.bundesland)} className="text-fg">{s.bundesland}</Link></Fakt>
             </dl>
 

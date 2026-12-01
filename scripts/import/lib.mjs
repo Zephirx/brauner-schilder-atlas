@@ -11,13 +11,13 @@ export const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 /** fetch mit User-Agent, Wiederholung bei 429/5xx/Netzfehlern und kleiner Pause zwischen Aufrufen */
 let letzter = 0;
-export async function holen(url, { method = "GET", body, headers = {}, pause = 1000, versuche = 8, json = true } = {}) {
+export async function holen(url, { method = "GET", body, headers = {}, pause = 1000, versuche = 8, json = true, timeoutMs = 120000 } = {}) {
   for (let i = 1; i <= versuche; i++) {
     const warten = letzter + pause - Date.now();
     if (warten > 0) await sleep(warten);
     letzter = Date.now();
     try {
-      const res = await fetch(url, { method, body, headers: { "User-Agent": UA, "Api-User-Agent": UA, ...headers } });
+      const res = await fetch(url, { method, body, signal: AbortSignal.timeout(timeoutMs), headers: { "User-Agent": UA, "Api-User-Agent": UA, ...headers } });
       if (res.status === 429 || res.status >= 500) {
         const ra = Number(res.headers.get("retry-after"));
         const e = new Error(`HTTP ${res.status}`); e.retryAfter = Number.isFinite(ra) && ra > 0 ? ra * 1000 : 0; throw e;

@@ -16,7 +16,7 @@ export function tafelAbsatz(s) {
     const teile = t.map(tafelDe);
     satz.push(`An der ${s.autobahn} gibt es laut unserer Quelle ${ZAHL[t.length] ?? t.length} Tafeln für „${s.titel}“: ${teile.slice(0, -1).join(", ")} und ${teile.at(-1)}.`);
   }
-  if (s.anschlussstellen) satz.push(`Ausfahrt laut Kartendaten: ${s.anschlussstellen}.`);
+  if (s.anschlussstellen) satz.push(`Die nächstgelegene Ausfahrt zum Ziel ist laut OpenStreetMap ${s.anschlussstellen}.`);
   satz.push(`Von der Autobahn bis ${s.ort} sind es nach unserer Schätzung rund ${s.abstecher_km} Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen.`);
   satz.push(s.status === "verifiziert"
     ? "Die Angaben stammen aus einer öffentlichen Liste und wurden nicht vor Ort überprüft."
