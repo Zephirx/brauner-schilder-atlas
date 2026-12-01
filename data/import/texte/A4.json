@@ -158,5 +158,466 @@
     "besuchsdauer": "ein Tag",
     "eintritt": true,
     "beschreibung": "Der Panorama-Park Sauerland liegt bei Rinsecke, einem Ortsteil von Kirchhundem im Kreis Olpe, mitten im Rothaargebirge. Er wird als Wildpark mit Spiel- und Freizeiteinrichtungen betrieben und verbindet beides auf einem großen, hügeligen Gelände.\n\nIm Wildparkbereich leben heimische Tiere wie Rotwild, Damwild und Wildschweine in großen Gehegen, die man auf Wanderwegen erkundet. Daneben gibt es Fahrgeschäfte, eine Sommerrodelbahn, Spielplätze und Aussichtspunkte, von denen man weit über die Berge des Sauerlands blickt.\n\nDer Park richtet sich vor allem an Familien mit Kindern und eignet sich für einen ganzen Ausflugstag. Die Anfahrt von der A4 über Olpe dauert etwas, führt aber durch eine schöne Landschaft. Der Park ist saisonal geöffnet."
+  },
+  {
+    "kandidaten": [
+      "skatstadt-altenburg",
+      "residenzschloss-skatstadt-altenburg"
+    ],
+    "slug": "skatstadt-altenburg",
+    "titel": "Skatstadt Altenburg",
+    "kategorie": "stadt",
+    "ort": "Altenburg",
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": null,
+    "beschreibung": "Altenburg im Osten Thüringens war über Jahrhunderte Residenzstadt und ist heute vor allem als Skatstadt bekannt. Das Kartenspiel Skat wurde hier nach 1810 erfunden, und der Skatbrunnen in der Altstadt erinnert daran. In Altenburg sitzt zudem das Deutsche Skatgericht, das in Streitfragen über die Regeln entscheidet.\n\nHoch über der Stadt steht das Residenzschloss der Herzöge von Sachsen-Altenburg, auf das eine zweite Tafel hinweist. Es beherbergt die herzoglichen Gemächer aus mehreren Jahrhunderten und das Spielkartenmuseum. Die Schlosskirche besitzt eine berühmte Orgel von Heinrich Gottfried Trost, auf der schon Johann Sebastian Bach gespielt haben soll. Im Lindenau-Museum ist eine bedeutende Sammlung früher italienischer Malerei zu sehen.\n\nFür einen Abstecher sollte man zwei bis drei Stunden einplanen: ein Rundgang über Markt und Brühl, ein Besuch im Schloss und ein Blick auf die Roten Spitzen, die Türme eines früheren Klosters."
+  },
+  {
+    "kandidaten": [
+      "neue-landschaft-ronneburg"
+    ],
+    "titel": "Neue Landschaft Ronneburg",
+    "kategorie": "industrie",
+    "ort": "Ronneburg",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Rund um Ronneburg in Ostthüringen baute die sowjetisch-deutsche Aktiengesellschaft Wismut bis 1990 Uranerz ab. Zurück blieben Halden, Tagebaue und belastete Flächen. Nach umfangreicher Sanierung entstand auf einem Teil des Geländes ein Landschaftspark, die Neue Landschaft Ronneburg.\n\nDer Park ist 124 Hektar groß und war 2007 einer der beiden Ausstellungsbereiche der Bundesgartenschau Gera und Ronneburg. Wege führen über Wiesen und Hügel, durch das Gessental und über die Drachenschwanz genannte Brücke, eine geschwungene Holzkonstruktion. Ein Aussichtsturm bietet einen Blick über die sanierte Landschaft, in der von der Bergbauvergangenheit kaum noch etwas zu sehen ist.\n\nFür Reisende ist der Park ein ruhiger Ort für einen Spaziergang, der zugleich zeigt, wie sich eine stark belastete Region gewandelt hat. Ronneburg liegt nur wenige Minuten von der A4 entfernt."
+  },
+  {
+    "kandidaten": [
+      "burg-posterstein"
+    ],
+    "titel": "Burg Posterstein",
+    "kategorie": "burg",
+    "ort": "Posterstein",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Burg Posterstein steht auf einem Felsvorsprung über dem Tal der Sprotte im Altenburger Land. Sie ging aus einer kleinen Ministerialenburg des späten 12. Jahrhunderts hervor und wurde in der Renaissance überbaut. Mit Bergfried und Wohnbau wirkt sie bis heute wie eine kleine Burg aus dem Bilderbuch.\n\nSeit 1952 befindet sich in der Burg das Museum des Landkreises Altenburger Land. Es widmet sich der Regionalgeschichte und vor allem der Zeit um 1800, als die Herzogin von Kurland in der Region lebte und auf ihrem Gut in Löbichau einen bekannten Salon führte, in dem Dichter und Politiker verkehrten.\n\nUnterhalb der Burg steht eine kleine Kirche mit einer bemerkenswerten hölzernen Schnitzerei aus der Barockzeit. Für einen Abstecher eignet sich ein Besuch von Museum und Burgturm, von dem man über das Sprottetal blickt."
+  },
+  {
+    "kandidaten": [
+      "theater-gera"
+    ],
+    "titel": "Theater Gera",
+    "kategorie": "stadt",
+    "ort": "Gera",
+    "besuchsdauer": "ein Abend",
+    "eintritt": true,
+    "beschreibung": "Das Theater in Gera gehört zur Theater Altenburg Gera GmbH, einem Fünfspartentheater mit Oper, Schauspiel, Ballett, Puppentheater und Konzerten. Entstanden ist es 1995 aus der Fusion des Landestheaters Altenburg mit den Bühnen der Stadt Gera.\n\nDas Geraer Theatergebäude wurde 1902 eröffnet und ist ein prächtiger Jugendstilbau mit einem großen Saal und einem Konzertsaal unter einem Dach. Es gilt als eines der schönsten Theater in Thüringen. Regelmäßig finden Opern- und Ballettabende, Schauspiele und Sinfoniekonzerte statt.\n\nFür Reisende lohnt sich der Abstecher vor allem, wenn man abends eine Vorstellung besuchen möchte; dann empfiehlt es sich, die Fahrt in Gera zu unterbrechen. Tagsüber ist das Gebäude von außen sehenswert, und in der Nähe liegt der Hofwiesenpark.",
+    "bundesland": "Thüringen",
+    "koordinaten_ziel": {
+      "lat": 50.8835,
+      "lng": 12.0742
+    }
+  },
+  {
+    "kandidaten": [
+      "hofwiesenpark-gera"
+    ],
+    "titel": "Hofwiesenpark Gera",
+    "kategorie": "natur",
+    "ort": "Gera",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Der Hofwiesenpark ist eine große Parkanlage in Gera, die die westliche Innenstadt vom Stadtteil Untermhaus trennt. Benannt ist er nach seiner Lage am Berg mit dem ehemaligen Schloss Osterstein, zu dem die Hofwiesen einst gehörten.\n\nZur Bundesgartenschau 2007 wurde der Park umfassend neu gestaltet und war einer der beiden Hauptausstellungsbereiche. Seitdem gibt es weite Wiesen, Wasserflächen, Spielplätze und Wege entlang der Weißen Elster. Im Park liegen auch das Hofwiesenbad und das Stadion der Freundschaft.\n\nFür eine Pause von der A4 ist der Park ein guter Ort zum Spazierengehen. In Untermhaus steht das Geburtshaus des Malers Otto Dix, in dem ein Museum seine Werke zeigt. Gera erreicht man von der Autobahn aus in wenigen Minuten."
+  },
+  {
+    "kandidaten": [
+      "tierpark-gera"
+    ],
+    "titel": "Thüringer Waldzoo Gera",
+    "kategorie": "natur",
+    "ort": "Gera",
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": true,
+    "beschreibung": "Der Thüringer Waldzoo Gera wurde 1962 als kleines Heimattiergehege gegründet und ist heute der größte Waldzoo Ostthüringens. Er liegt mitten im Stadtwald, im Martinsgrund am Rand der Stadt.\n\nAuf gut 20 Hektar leben rund 600 Tiere aus etwa 60 Arten, überwiegend aus der nördlichen Halbkugel. Eine Besonderheit sind die tiefen Schluchten, die durch Erosion entstanden sind und das Gelände prägen. Die Wege führen bergauf und bergab durch den Wald.\n\nFür Familien ist der Waldzoo ein schönes Ziel für eine längere Pause. Gutes Schuhwerk ist wegen der Steigungen sinnvoll. Von der A4 aus erreicht man den Zoo über die Abfahrten bei Gera."
+  },
+  {
+    "kandidaten": [
+      "thueringer-holzland"
+    ],
+    "titel": "Thüringer Holzland",
+    "kategorie": "natur",
+    "ort": "Thüringer Holzland",
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Das Thüringer Holzland ist ein Hügelland zwischen Jena und Gera in 200 bis 400 Metern Höhe. Seine Böden sind sandig und wenig fruchtbar, weshalb sie im Mittelalter nicht gerodet wurden. So blieben ausgedehnte Wälder erhalten, die bis heute forstwirtschaftlich genutzt werden und der Region ihren Namen gaben.\n\nDas Holzland ist Namensgeber des Saale-Holzland-Kreises. Typisch sind Kiefern- und Fichtenwälder, Täler mit kleinen Bächen und Dörfer, in denen das Holzhandwerk eine lange Tradition hat. Das Mühltal bei Eisenberg ist mit seinen alten Mühlen ein beliebtes Wanderziel.\n\nFür einen Abstecher bieten sich eine Wanderung im Mühltal oder ein Besuch in Bad Klosterlausnitz an. Die A4 und die A9 kreuzen sich mitten im Holzland am Hermsdorfer Kreuz.",
+    "bundesland": "Thüringen"
+  },
+  {
+    "kandidaten": [
+      "zeiss-planetarium-jena"
+    ],
+    "titel": "Zeiss-Planetarium Jena",
+    "kategorie": "museum",
+    "ort": "Jena",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Das Zeiss-Planetarium in Jena ist das älteste noch betriebene Großraum-Projektionsplanetarium der Welt. Es wurde am 18. Juli 1926 eröffnet. Unter einer Kuppel werden Sterne und Planeten auf die weiße Innenseite projiziert, sodass Besucher einen Sternenhimmel erleben, als stünden sie unter freiem Himmel.\n\nDie Technik dafür wurde bei Carl Zeiss in Jena entwickelt, und das Planetarium gehört zu den Historischen Wahrzeichen der Ingenieurbaukunst in Deutschland. Heute zeigt es neben astronomischen Programmen auch Musik- und Lasershows, die die moderne Projektionstechnik nutzen. Im Jahr 2024 kamen über 170.000 Besucher.\n\nDas Planetarium liegt am Rand des Botanischen Gartens in der Innenstadt. Für einen Besuch sollte man eine Vorstellung vorab aussuchen und reservieren. In Jena lohnt außerdem ein Abstecher ins Optische Museum."
+  },
+  {
+    "kandidaten": [
+      "thueringer-klosswelt-heichelheim"
+    ],
+    "titel": "Thüringer Kloßwelt Heichelheim",
+    "kategorie": "museum",
+    "ort": "Am Ettersberg-Heichelheim",
+    "besuchsdauer": "1 Std.",
+    "eintritt": true,
+    "beschreibung": "Der Thüringer Kloß gehört für viele Menschen in Thüringen zum Sonntagsessen wie selbstverständlich dazu. In Heichelheim, einem kleinen Ort nördlich von Weimar, ist ihm ein eigenes Museum gewidmet: die Thüringer Kloßwelt.\n\nHeichelheim ist ein Zentrum der Kloßmasse-Herstellung, denn hier werden in großem Maßstab vorgefertigte Kloßteige produziert. Die Kloßwelt erzählt die Geschichte der Kartoffel und des Kloßes, erklärt die Herstellung und zeigt, wie eng das Gericht mit der Thüringer Esskultur verbunden ist. Wer mag, kann Klöße selbst formen oder im Restaurant probieren.\n\nHeichelheim gehört zur Landgemeinde Am Ettersberg im Weimarer Land und liegt nur wenige Minuten von der A4 entfernt. Für einen kurzen, genussvollen Halt ist die Kloßwelt eine originelle Wahl."
+  },
+  {
+    "kandidaten": [
+      "glockenstadt-apolda"
+    ],
+    "titel": "Glockenstadt Apolda",
+    "kategorie": "museum",
+    "ort": "Apolda",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "Apolda liegt im Städtedreieck mit Weimar und Jena und ist die Kreisstadt des Weimarer Landes. In der Stadt wurden über mehr als 250 Jahre Glocken gegossen, daher der Beiname Glockenstadt. Glocken aus Apolda läuten in Kirchen in ganz Deutschland und darüber hinaus.\n\nDas GlockenStadtMuseum erzählt die Geschichte des Glockengießens und zeigt Glocken aus vielen Epochen und Ländern. Daneben erinnert es an eine zweite Tradition der Stadt: die Strick- und Wirkwarenindustrie, für die Apolda im 19. und 20. Jahrhundert bekannt war. Auch die Hunderasse Dobermann hat hier ihren Ursprung, denn der Züchter Friedrich Louis Dobermann lebte in Apolda.\n\nFür einen Abstecher eignen sich ein Museumsbesuch und ein Bummel über den Markt. Apolda liegt nördlich der A4 und ist von der Autobahn aus schnell erreichbar."
+  },
+  {
+    "kandidaten": [
+      "weimar-unesco-weltkulturerbe"
+    ],
+    "titel": "Weimar",
+    "kategorie": "stadt",
+    "ort": "Weimar",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": true,
+    "beschreibung": "Weimar ist eine kleine Stadt mit großer Geschichte. Um 1800 lebten hier Goethe, Schiller, Herder und Wieland, und Weimar wurde zum Zentrum der deutschen Klassik. Die Stätten des Klassischen Weimar gehören seit 1998 zum UNESCO-Welterbe, ebenso die Bauhausstätten, denn 1919 wurde das Bauhaus in Weimar gegründet.\n\nZu den bekanntesten Orten gehören Goethes Wohnhaus am Frauenplan, Schillers Wohnhaus, die Herzogin Anna Amalia Bibliothek mit ihrem Rokokosaal, das Stadtschloss und der Park an der Ilm mit Goethes Gartenhaus. Vor dem Deutschen Nationaltheater, in dem 1919 die Nationalversammlung tagte, steht das Goethe-Schiller-Denkmal.\n\nZu Weimars Geschichte gehört auch das frühere Konzentrationslager Buchenwald auf dem Ettersberg, an das eine Gedenkstätte erinnert. Für einen Besuch der Innenstadt sollte man mindestens einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "autobahnkirche-gelmeroda"
+    ],
+    "titel": "Autobahnkirche Gelmeroda",
+    "kategorie": "kirche",
+    "ort": "Weimar-Gelmeroda",
+    "besuchsdauer": "30 Min.",
+    "eintritt": false,
+    "beschreibung": "Direkt an der A4 bei Weimar steht die Dorfkirche Gelmeroda, die heute als Autobahnkirche dient. Sie ist für Reisende geöffnet, die auf ihrer Fahrt einen Moment der Ruhe suchen.\n\nBerühmt ist die Kirche durch den Maler Lyonel Feininger. Der Bauhaus-Meister zeichnete und malte sie ab 1913 immer wieder, in kristallinen, kubistisch zerlegten Formen. Über ein Dutzend Gemälde und viele Zeichnungen zeigen den spitzen Kirchturm von Gelmeroda, der so zu einem Motiv der modernen Kunst wurde.\n\nIm Innenraum ist eine kleine Ausstellung zu Feininger und zur Geschichte der Kirche zu sehen. Ein Feininger-Radweg verbindet Gelmeroda mit weiteren Dörfern, die der Künstler gemalt hat. Für eine kurze Pause von der Autobahn ist die Kirche ein besonderer Ort."
+  },
+  {
+    "kandidaten": [
+      "schloss-ettersburg"
+    ],
+    "titel": "Schloss und Park Ettersburg",
+    "kategorie": "burg",
+    "ort": "Ettersburg",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": true,
+    "beschreibung": "Schloss Ettersburg liegt auf dem Ettersberg, einem lang gestreckten Höhenzug nördlich von Weimar. Es war Sommersitz der Weimarer Herzogsfamilie, und hier traf sich die Hofgesellschaft um Herzogin Anna Amalia mit Goethe und anderen Dichtern zu Theateraufführungen und Festen. Schiller vollendete hier seine Maria Stuart.\n\nSchloss und Park gehören seit 1998 als Teil des Klassischen Weimar zum UNESCO-Welterbe. Der Park wurde im 19. Jahrhundert von Fürst Hermann von Pückler-Muskau mitgestaltet und lädt mit Sichtachsen, Wiesen und altem Baumbestand zum Spazierengehen ein.\n\nHeute dient das Schloss als Veranstaltungs- und Tagungsort. Auf dem Ettersberg liegt auch die Gedenkstätte Buchenwald, die an das frühere Konzentrationslager erinnert. Für einen Abstecher bietet sich ein Spaziergang durch den Park an."
+  },
+  {
+    "kandidaten": [
+      "erfurter-dom"
+    ],
+    "titel": "Erfurter Dom",
+    "kategorie": "kirche",
+    "ort": "Erfurt",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Der Erfurter Dom St. Marien ist der wichtigste und älteste Kirchenbau der Thüringer Landeshauptstadt. Zusammen mit der benachbarten Severikirche thront er auf dem Domberg über dem weiten Domplatz – eines der bekanntesten Stadtbilder in Deutschland.\n\nIm Dom hängt die Gloriosa, die größte freischwingende mittelalterliche Glocke der Welt. Sie wurde 1497 gegossen und läutet nur zu besonderen Anlässen. Der hohe gotische Chor mit seinen Glasfenstern aus dem 14. und 15. Jahrhundert gehört zu den Höhepunkten mittelalterlicher Kunst in Deutschland. Seit 1994 ist der Dom wieder Kathedrale des Bistums Erfurt.\n\nÜber eine große Freitreppe gelangt man vom Domplatz hinauf. Im Sommer finden hier die DomStufen-Festspiele statt. Für einen Abstecher bietet sich ein Besuch des Doms mit einem Rundgang über den Domplatz an."
+  },
+  {
+    "kandidaten": [
+      "kraemerbruecke-erfurt"
+    ],
+    "titel": "Krämerbrücke Erfurt",
+    "kategorie": "stadt",
+    "ort": "Erfurt",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Die Krämerbrücke ist das älteste weltliche Bauwerk Erfurts und eines der bekanntesten Wahrzeichen der Stadt. Sie überspannt die Gera und ist auf beiden Seiten durchgehend mit Fachwerkhäusern bebaut – sie gilt als längste durchgehend mit Häusern bebaute Brücke Europas.\n\nDie steinerne Brücke stammt aus dem frühen 14. Jahrhundert, an ihrer Stelle gab es aber schon zuvor Holzbrücken. Seit Jahrhunderten wohnen Menschen in den Häusern auf der Brücke und betreiben Läden im Erdgeschoss. Heute findet man hier Kunsthandwerk, Feinkost, kleine Galerien und Cafés. Wer über die Brücke schlendert, merkt kaum, dass er über einen Fluss geht.\n\nAm besten sieht man die Brücke von unten, vom Ufer der Gera aus. Die Krämerbrücke verbindet den Benediktsplatz mit dem Wenigemarkt in der Altstadt, die man von hier aus gut zu Fuß erkunden kann."
+  },
+  {
+    "kandidaten": [
+      "freilichtmuseum-hohenfelden"
+    ],
+    "titel": "Thüringer Freilichtmuseum Hohenfelden",
+    "kategorie": "museum",
+    "ort": "Hohenfelden",
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": true,
+    "beschreibung": "Das Thüringer Freilichtmuseum Hohenfelden wurde 1979 gegründet und zeigt ländliche Bauten aus Mittelthüringen. Begründer und erster Leiter war der Siedlungsforscher Hartmut Wenzel.\n\nAuf dem Gelände stehen Bauernhäuser, Scheunen, ein Pfarrhaus, eine Schule und Handwerksbetriebe, die von ihren ursprünglichen Standorten hierher versetzt wurden. Sie zeigen, wie die Menschen in den Thüringer Dörfern über Jahrhunderte lebten und arbeiteten. Dazu gehören Gärten, Felder und Tiere sowie regelmäßige Aktionstage mit Vorführungen alter Handwerke.\n\nHohenfelden liegt südöstlich von Erfurt im Weimarer Land, nur wenige Minuten von der A4 entfernt. Gleich daneben liegt der Stausee Hohenfelden mit Badestrand und Therme, sodass sich der Museumsbesuch gut mit einer Pause am Wasser verbinden lässt."
+  },
+  {
+    "kandidaten": [
+      "erfurter-schatz-alte-synagoge"
+    ],
+    "titel": "Alte Synagoge und Erfurter Schatz",
+    "kategorie": "museum",
+    "ort": "Erfurt",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": true,
+    "beschreibung": "Die Alte Synagoge in Erfurt ist die älteste vollständig erhaltene Synagoge in Europa; ihre ältesten Teile stammen aus dem späten 11. Jahrhundert. Nach dem Pogrom von 1349 wurde sie umgebaut und jahrhundertelang als Lager, Gaststätte und Tanzsaal genutzt, wodurch sie unerkannt erhalten blieb.\n\nHeute ist sie ein Museum, das den Erfurter Schatz zeigt. Er wurde 1998 durch Zufall bei Bauarbeiten entdeckt: Münzen, Barren, Schmuck und Gefäße, die ein jüdischer Kaufmann während der Pestepidemie von 1349 versteckt hatte. In Umfang und Erhaltung gilt der Schatz als weltweit einzigartig. Zu den Höhepunkten gehört ein goldener jüdischer Hochzeitsring.\n\nSeit 2023 gehören die Alte Synagoge, die mittelalterliche Mikwe und das Steinerne Haus als Jüdisch-Mittelalterliches Erbe in Erfurt zum UNESCO-Welterbe. Die Synagoge liegt mitten in der Altstadt, nahe der Krämerbrücke."
+  },
+  {
+    "kandidaten": [
+      "stausee-hohenfelden"
+    ],
+    "titel": "Stausee Hohenfelden",
+    "kategorie": "natur",
+    "ort": "Hohenfelden",
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "beschreibung": "Der Stausee Hohenfelden liegt südöstlich von Erfurt im Weimarer Land. Er wurde von 1966 bis 1975 als Badesee zur Naherholung angelegt und ist rund 1150 Meter lang und 370 Meter breit. Die Wasserfläche beträgt gut 40 Hektar, die Tiefe bis zu sieben Meter.\n\nRund um den See gibt es einen Badestrand, einen Campingplatz, Bootsverleih und Wanderwege. Am Ufer liegt die Avenida-Therme mit Becken, Saunen und Blick auf den See. Für Familien aus Erfurt und Weimar ist der Stausee ein beliebtes Ausflugsziel.\n\nDirekt nebenan liegt das Thüringer Freilichtmuseum Hohenfelden. Für Reisende auf der A4, die eine Pause im Grünen einlegen möchten, ist der See nur wenige Minuten von der Autobahn entfernt. Im Sommer lohnt sich ein Bad.",
+    "bundesland": "Thüringen"
+  },
+  {
+    "kandidaten": [
+      "nationaler-geopark-thueringen-inselsberg-drei-gleichen"
+    ],
+    "titel": "UNESCO-Geopark Inselsberg – Drei Gleichen",
+    "kategorie": "natur",
+    "ort": "Thüringer Wald und Drei Gleichen",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Der Geopark Thüringen Inselsberg – Drei Gleichen umfasst rund 725 Quadratkilometer zwischen dem Thüringer Wald und dem südlichen Thüringer Becken. 2008 wurde er als Nationaler Geopark ausgezeichnet, 2021 von der UNESCO zum Global Geopark ernannt.\n\nIn dem Gebiet lassen sich mehrere Hundert Millionen Jahre Erdgeschichte ablesen: vulkanische Gesteine am Inselsberg, Sedimente des Rotliegenden und des Muschelkalks und berühmte Fossilienfundstellen wie das Bromacker bei Tambach-Dietharz, wo Spuren und Skelette früher Landwirbeltiere gefunden wurden. Namensgebend sind auch die Drei Gleichen, drei Burgen auf drei Bergen nahe der A4.\n\nFür einen Abstecher eignet sich ein Besuch der Burgen Gleichen, Mühlburg und Wachsenburg mit Blick über das Thüringer Becken oder eine Wanderung am Inselsberg. Informationszentren erklären die Geologie.",
+    "bundesland": "Thüringen",
+    "koordinaten_ziel": {
+      "lat": 50.8722,
+      "lng": 10.8547
+    }
+  },
+  {
+    "kandidaten": [
+      "bachstadt-arnstadt"
+    ],
+    "titel": "Bachstadt Arnstadt",
+    "kategorie": "stadt",
+    "ort": "Arnstadt",
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "beschreibung": "Arnstadt an der Gera, rund 20 Kilometer südlich von Erfurt, wurde im Jahr 704 erstmals urkundlich erwähnt. Damit hat sie den ältesten schriftlichen Beleg aller Thüringer Städte. Den Beinamen Bachstadt trägt sie, weil Johann Sebastian Bach hier von 1703 bis 1707 seine erste Stelle als Organist hatte.\n\nBach spielte in der Kirche, die heute seinen Namen trägt, die Bachkirche am Markt. Ein Denkmal auf dem Marktplatz zeigt den jungen Musiker. Zahlreiche Mitglieder der weitverzweigten Familie Bach lebten in Arnstadt, und auf dem Alten Friedhof sind einige von ihnen begraben.\n\nWeitere Sehenswürdigkeiten sind das Neue Palais mit der Puppenstadt Mon plaisir, einer barocken Sammlung von Puppenstuben mit Hunderten Figuren, und die Liebfrauenkirche. Für einen Abstecher sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "erfurt-schloss-molsdorf"
+    ],
+    "titel": "Erfurt und Schloss Molsdorf",
+    "kategorie": "stadt",
+    "ort": "Erfurt",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "beschreibung": "Erfurt ist die Landeshauptstadt Thüringens und mit rund 217.000 Einwohnern die größte Stadt des Landes. Die Altstadt gehört zu den am besten erhaltenen mittelalterlichen Stadtkernen Deutschlands, mit Dom und Severikirche, der Krämerbrücke, Bürgerhäusern und zahlreichen Kirchen. Hier studierte Martin Luther und trat ins Augustinerkloster ein.\n\nDie Tafel nennt außerdem Schloss Molsdorf, ein kleines Barockschloss im gleichnamigen Ortsteil im Südwesten der Stadt. Es wurde im 18. Jahrhundert für den Reichsgrafen Gustav Adolf von Gotter ausgebaut, der für seine prachtvollen Feste bekannt war. Heute zeigt es Räume mit Stuck und Malereien und ist von einem Landschaftspark umgeben.\n\nMolsdorf liegt nahe der A4 und eignet sich für einen kurzen Halt. Für die Erfurter Altstadt sollte man dagegen einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "technik-museum-tobiashammer-ohrdruf"
+    ],
+    "titel": "Technikmuseum Tobiashammer",
+    "kategorie": "industrie",
+    "ort": "Ohrdruf",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Der Tobiashammer in Ohrdruf ist eine große Schmiedehammeranlage, die mit Wasserkraft betrieben wird. Ihre Geschichte reicht bis 1482 zurück, und seit 1983 ist sie technisches Denkmal und Museum.\n\nHerzstück sind die schweren Hämmer, die von großen Wasserrädern angetrieben werden. Bei Vorführungen setzt sich die Anlage in Bewegung, und man erlebt, wie früher Eisen geschmiedet wurde – mit Lärm, Funken und der Kraft des Wassers. Daneben gibt es eine Ausstellung zur Geschichte der Metallverarbeitung und weiterer Gewerbe im Thüringer Wald.\n\nOhrdruf liegt am Nordrand des Thüringer Walds südlich von Gotha. Für Technikinteressierte und Familien ist der Tobiashammer ein anschaulicher Halt. Die Vorführzeiten sollte man vorab prüfen, denn die Hämmer laufen nicht ständig."
+  },
+  {
+    "kandidaten": [
+      "bach-stammort-wechmar"
+    ],
+    "titel": "Bach-Stammort Wechmar",
+    "kategorie": "museum",
+    "ort": "Drei Gleichen-Wechmar",
+    "besuchsdauer": "1 Std.",
+    "eintritt": true,
+    "beschreibung": "Wechmar, heute ein Ortsteil der Gemeinde Drei Gleichen im Landkreis Gotha, gilt als Stammort der Musikerfamilie Bach. Hier lebte im 16. Jahrhundert Veit Bach, ein Bäcker und Müller, der als ältester nachweisbarer Vorfahre von Johann Sebastian Bach gilt. Er soll in seiner Mühle zur Zither gespielt haben.\n\nIm Ort erinnert das Bach-Stammhaus an die Familie. Es zeigt in einer Ausstellung, wie aus den Wechmarer Bachs über Generationen eine weitverzweigte Musikerdynastie wurde, die in Thüringen zahlreiche Kantoren, Organisten und Stadtpfeifer stellte. Auch die Veit-Bach-Mühle ist erhalten.\n\nWechmar liegt nahe der A4 zwischen Gotha und Arnstadt, im Blickfeld der Drei Gleichen. Für Musikfreunde ist der Besuch ein schöner Auftakt zu einer Bach-Reise durch Thüringen."
+  },
+  {
+    "kandidaten": [
+      "schloss-friedenstein-gotha-barockes-ekhof-theater"
+    ],
+    "titel": "Schloss Friedenstein Gotha",
+    "kategorie": "burg",
+    "ort": "Gotha",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "beschreibung": "Schloss Friedenstein in Gotha war die Residenz der Herzöge von Sachsen-Gotha und später von Sachsen-Coburg und Gotha. Die frühbarocke Vierflügelanlage wurde ab 1643 errichtet und gehört zu den bedeutendsten Schlossneubauten des 17. Jahrhunderts in Deutschland.\n\nHeute beherbergt das Schloss mehrere Museen mit reichen Sammlungen: Kunst und Kunsthandwerk, eine ägyptische Sammlung, ein Münzkabinett und naturkundliche Ausstellungen. Die Tafel hebt das Ekhof-Theater hervor, eines der ältesten erhaltenen Barocktheater der Welt mit funktionsfähiger Bühnenmaschinerie. Bei Aufführungen im Sommer werden Kulissen noch wie vor 300 Jahren per Hand bewegt.\n\nUm das Schloss liegt ein großer Park mit Orangerie. Für Schloss und Museen sollte man einen halben Tag einplanen. Gotha liegt nur wenige Minuten nördlich der A4."
+  },
+  {
+    "kandidaten": [
+      "viba-nougat-welt-schmalkalden"
+    ],
+    "titel": "Viba Nougat-Welt Schmalkalden",
+    "kategorie": "industrie",
+    "ort": "Schmalkalden",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "In Schmalkalden am Südwestrand des Thüringer Waldes wird seit Jahrzehnten Nougat hergestellt. Die Firma Viba betreibt hier die Nougat-Welt, eine Erlebniswelt rund um Süßwaren mit gläserner Produktion, Ausstellung, Café und Werksverkauf.\n\nBesucher können zusehen, wie Nougat-Riegel und andere Süßigkeiten entstehen, und in Kursen selbst Pralinen oder Schokolade herstellen. Für Familien mit Kindern ist das ein süßer Programmpunkt auf einer langen Fahrt.\n\nSchmalkalden selbst ist eine Fachwerk- und Hochschulstadt mit langer Geschichte, die lange zu Hessen gehörte. 1531 wurde hier der Schmalkaldische Bund protestantischer Fürsten gegründet. Über der Altstadt steht Schloss Wilhelmsburg, ein bedeutendes Renaissanceschloss. Für einen Abstecher lässt sich die Nougat-Welt gut mit einem Bummel durch die Altstadt verbinden."
+  },
+  {
+    "kandidaten": [
+      "gotha-residenzstadt"
+    ],
+    "titel": "Residenzstadt Gotha",
+    "kategorie": "stadt",
+    "ort": "Gotha",
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": false,
+    "beschreibung": "Gotha war von 1640 bis 1825 Residenzstadt des Herzogtums Sachsen-Gotha-Altenburg und danach Haupt- und Residenzstadt von Sachsen-Coburg und Gotha. Mit rund 46.000 Einwohnern ist die Stadt heute die fünftgrößte Thüringens.\n\nGotha hat auch in der Wirtschafts- und Parteiengeschichte Spuren hinterlassen: 1820 gründete der Kaufmann Ernst-Wilhelm Arnoldi hier mit der Gothaer Versicherung das deutsche Versicherungswesen. 1875 schlossen sich im Gothaer Tivoli zwei Arbeiterparteien zur Sozialistischen Arbeiterpartei zusammen, aus der die SPD hervorging.\n\nÜber der Stadt thront Schloss Friedenstein mit seinen Museen. Vom Schlossberg führen die Wasserkunst-Kaskaden hinunter zum Hauptmarkt mit Rathaus und bunten Bürgerhäusern. Für einen Abstecher bietet sich ein Rundgang vom Schloss durch die Altstadt an."
+  },
+  {
+    "kandidaten": [
+      "marienglashoehle-friedrichroda"
+    ],
+    "titel": "Marienglashöhle Friedrichroda",
+    "kategorie": "natur",
+    "ort": "Friedrichroda",
+    "besuchsdauer": "1 Std.",
+    "eintritt": true,
+    "beschreibung": "Die Marienglashöhle liegt zwischen Friedrichroda und Bad Tabarz im Thüringer Wald. Sie ist überwiegend keine natürliche Höhle, sondern besteht aus Hohlräumen, die durch den Abbau von Gips und Kupfer entstanden sind. Deshalb wird sie auch als Schaubergwerk geführt.\n\nIhren Namen hat sie vom Marienglas, einer Form von Gipskristallen, die früher zum Schmuck von Marienbildern verwendet wurden. Höhepunkt der Führung ist eine Kristallgrotte, deren Wände mit großen, klaren Gipskristallen bedeckt sind – eine der größten ihrer Art in Europa. Außerdem führt der Weg an einem unterirdischen See vorbei.\n\nDie Höhle ist als geologisches Naturdenkmal geschützt. An der Bundesstraße liegt ein großer Parkplatz, und die Thüringerwaldbahn hält in der Nähe. Für die Führung sollte man etwa eine Stunde und eine Jacke einplanen."
+  },
+  {
+    "kandidaten": [
+      "naturpark-thueringer-wald"
+    ],
+    "titel": "Naturpark Thüringer Wald",
+    "kategorie": "natur",
+    "ort": "Thüringer Wald",
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Der Naturpark Thüringer Wald erstreckt sich rund um den Rennsteig zwischen Eisenach im Nordwesten und Sonneberg im Südosten. Er umfasst den Thüringer Wald, das Hohe Thüringer Schiefergebirge mit dem Schwarzatal und die Westflanke des Frankenwalds.\n\nDer Rennsteig, ein alter Grenzweg auf dem Kamm des Gebirges, ist einer der bekanntesten Wanderwege Deutschlands. Rund um ihn liegen dichte Fichten- und Buchenwälder, Bergwiesen, Talsperren und kleine Orte mit Glasbläsertradition. Zu den Talsperren gehören die Alte Gothaer Talsperre, die Ohra- und die Schmalwassertalsperre.\n\nFür einen Abstecher sollte man mindestens einen halben Tag einplanen, besser mehr. Von der A4 aus erreicht man den Thüringer Wald über Gotha, Waltershausen oder Eisenach. Beliebte Ziele sind der Inselsberg, Oberhof und Friedrichroda."
+  },
+  {
+    "kandidaten": [
+      "inselsberg-funpark"
+    ],
+    "titel": "Großer Inselsberg",
+    "kategorie": "natur",
+    "ort": "Brotterode-Trusetal/Tabarz",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "beschreibung": "Der Große Inselsberg ist mit gut 916 Metern einer der markantesten Berge des Thüringer Waldes und als Landmarke in einem weiten Umkreis zu sehen. Über seinen Gipfel verläuft der Rennsteig, und dort treffen sich die Landkreise Gotha und Schmalkalden-Meiningen.\n\nVom Gipfel hat man bei klarer Sicht einen weiten Rundblick bis zum Harz, zur Rhön und zum Thüringer Becken. Oben stehen Sendeanlagen, Aussichtspunkte und Gaststätten. Die Tafel nennt den Inselsberg Funpark: Am Berg gibt es eine Sommerrodelbahn, im Winter Skipisten, Rodelhänge und Langlaufloipen.\n\nDer Gipfel ist über eine Straße und auf mehreren Wanderwegen erreichbar. Für einen Abstecher sollte man einen halben Tag einplanen. Wer weniger Zeit hat, kann mit dem Auto bis in Gipfelnähe fahren und die Aussicht genießen."
+  },
+  {
+    "kandidaten": [
+      "wartburg",
+      "welterberegion-wartburg-hainich",
+      "unesco-welterbe-buchenwaelder-nationalpark-hainich"
+    ],
+    "slug": "nationalpark-hainich",
+    "titel": "Nationalpark Hainich und Welterberegion Wartburg-Hainich",
+    "kategorie": "natur",
+    "ort": "Nationalpark Hainich",
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "unesco": true,
+    "bundesland": "Thüringen",
+    "koordinaten_ziel": {
+      "lat": 51.0832,
+      "lng": 10.5067
+    },
+    "hinweis": "Zielpunkt beim Baumkronenpfad Hainich gesetzt; die Tafeln nennen die Welterberegion. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Mehrere Tafeln an der A4 werben für die Welterberegion Wartburg-Hainich. Gemeint sind zwei UNESCO-Welterbestätten in Westthüringen: die Wartburg bei Eisenach und die alten Buchenwälder im Nationalpark Hainich, die seit 2011 zum Weltnaturerbe der Alten Buchenwälder Europas gehören.\n\nDer Hainich ist eines der größten zusammenhängenden Laubwaldgebiete Deutschlands. Ein großer Teil des Nationalparks bleibt sich selbst überlassen, sodass sich hier ein Urwald entwickeln kann. Bekannt ist der Baumkronenpfad bei Thiemsburg, auf den eine der Tafeln ausdrücklich hinweist: Ein Steg führt in die Kronen alter Buchen, Eichen und Eschen, mit Aussichtsturm über dem Blätterdach.\n\nFür einen Abstecher sollte man mindestens einen halben Tag einplanen. Wildkatzen, Spechte und Fledermäuse leben im Hainich, doch auch ohne Tierbegegnung ist ein Spaziergang im alten Buchenwald eindrucksvoll."
+  },
+  {
+    "kandidaten": [
+      "solewelt-und-gradierwerk-bad-salzungen"
+    ],
+    "titel": "Bad Salzungen",
+    "kategorie": "stadt",
+    "ort": "Bad Salzungen",
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "beschreibung": "Bad Salzungen ist die Kreisstadt des Wartburgkreises und staatlich anerkannter Kurort mit der Bezeichnung Soleheilbad. Die Stadt wurde 775 erstmals urkundlich erwähnt; ihren Wohlstand verdankte sie über Jahrhunderte dem Salz, das aus Solequellen gewonnen wurde.\n\nWahrzeichen ist das Gradierwerk, eine lange Holzwand, über die Sole rieselt. Die salzhaltige Luft gilt als wohltuend für die Atemwege, und rund um das Gradierwerk kann man spazieren und tief durchatmen. Die Tafel nennt außerdem die SoleWelt, eine Therme mit Solebecken.\n\nMitten in der Stadt liegt der Burgsee, ein natürlicher See, an dessen Ufer ein Rundweg entlangführt. Für Reisende auf der A4 ist Bad Salzungen ein guter Ort für eine Pause: ein Spaziergang am Gradierwerk und um den See, vielleicht ergänzt durch einen Besuch in der Therme."
+  },
+  {
+    "kandidaten": [
+      "freizeitpark-mini-a-thuer-ruhla"
+    ],
+    "titel": "mini-a-thür Ruhla",
+    "kategorie": "natur",
+    "ort": "Ruhla",
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": true,
+    "beschreibung": "Der Freizeitpark mini-a-thür in Ruhla zeigt Thüringen im Kleinformat. Auf 19.000 Quadratmetern stehen mehr als 100 Modelle von Thüringer Sehenswürdigkeiten im Maßstab 1:25 – darunter Burgen, Schlösser, Kirchen und Rathäuser. Der Park wurde 1999 eröffnet und wird auch Klein-Thüringen genannt.\n\nDie Modelle sind im Sommer im Freigelände aufgestellt; im Winter werden sie in einer Halle gelagert. Bei einem Rundgang kann man so an einem Nachmittag die Wartburg, den Erfurter Dom oder die Dornburger Schlösser sehen. Dazu kommen Spielplätze und Fahrgeschäfte für Kinder.\n\nMit etwa 75.000 Besuchern im Jahr gehört der Park zu den beliebtesten Ausflugszielen im Wartburgkreis. Ruhla liegt im Thüringer Wald südlich von Eisenach; der Park ist saisonal geöffnet.",
+    "bundesland": "Thüringen"
+  },
+  {
+    "kandidaten": [
+      "altstadt-muehlhausen"
+    ],
+    "titel": "Altstadt Mühlhausen",
+    "kategorie": "stadt",
+    "ort": "Mühlhausen/Thüringen",
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": false,
+    "beschreibung": "Mühlhausen an der Unstrut war im Mittelalter eine der größten Städte Thüringens und eine freie Reichsstadt. Davon zeugt eine Altstadt mit einer fast vollständig erhaltenen Stadtmauer, auf deren Wehrgang man ein Stück entlanggehen kann, und mit vielen Kirchen – so vielen, dass Mühlhausen den Beinamen Stadt der Türme trägt.\n\nIm Bauernkrieg 1525 war die Stadt ein Zentrum der Aufständischen um den Prediger Thomas Müntzer. Daran erinnert das Bauernkriegsmuseum in der Kornmarktkirche. Johann Sebastian Bach war 1707 und 1708 Organist an der Kirche Divi Blasii. Die Marienkirche ist nach dem Erfurter Dom die zweitgrößte Kirche Thüringens.\n\nMühlhausen liegt ein gutes Stück nördlich der A4. Für einen Abstecher sollte man deshalb etwas Zeit einplanen, wird aber mit einer der schönsten Altstädte Thüringens belohnt."
+  },
+  {
+    "kandidaten": [
+      "japanischer-garten-und-rosengarten-bad-langensalza"
+    ],
+    "titel": "Gärten in Bad Langensalza",
+    "kategorie": "natur",
+    "ort": "Bad Langensalza",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Bad Langensalza im Unstrut-Hainich-Kreis nennt sich Stadt der Blumen und Gärten. Die Tafel nennt zwei davon: den Japanischen Garten und den Rosengarten.\n\nDer Japanische Garten heißt „Garten der Glückseligkeit“ und ist ein Wandelgarten in moderner Gestaltung, mit Teehaus, Wasserfall, Teichen, Steinsetzungen und sorgfältig geschnittenen Gehölzen. Er gilt als einer der größten japanischen Gärten in Deutschland. Der Rosengarten zeigt Hunderte Rosensorten und blüht vor allem im Juni prächtig.\n\nDaneben gibt es weitere Themengärten, eine gut erhaltene Altstadt mit Stadtmauer und Türmen sowie Kurbäder mit Schwefelquellen. Für eine Pause ist ein Spaziergang durch die Gärten ein Erlebnis; vom Nationalpark Hainich trennen Bad Langensalza nur wenige Kilometer."
+  },
+  {
+    "kandidaten": [
+      "bad-liebenstein-schloss-und-park-altenstein"
+    ],
+    "titel": "Bad Liebenstein und Schloss Altenstein",
+    "kategorie": "burg",
+    "ort": "Bad Liebenstein",
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "beschreibung": "Bad Liebenstein am Südwestrand des Thüringer Waldes ist das älteste Heilbad Thüringens. Der Ort war Sommerresidenz der Herzöge von Sachsen-Meiningen und in der DDR der größte Herzkurort des Landes. Kurpark, Kurhaus und Villen erinnern an die Zeit, als hier vornehme Gäste kurten.\n\nOberhalb des Ortes liegt Schloss Altenstein mit seinem großen Landschaftspark, auf den die Tafel hinweist. Der Park wurde unter Mitwirkung von Fürst Hermann von Pückler-Muskau gestaltet und gehört zu den schönsten Landschaftsgärten Thüringens, mit Felsen, Grotten, Aussichtspunkten und kleinen Bauten. Im Park erinnert ein Denkmal an Bonifatius, der hier der Legende nach gepredigt haben soll.\n\nIn der Nähe liegt die Altensteiner Höhle, eine Schauhöhle mit unterirdischem Bach. Für einen Abstecher sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "historische-werrabruecke-mit-liboriuskapelle-creuzburg"
+    ],
+    "titel": "Werrabrücke Creuzburg",
+    "kategorie": "industrie",
+    "ort": "Amt Creuzburg",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "In Creuzburg in Westthüringen überspannt eine steinerne Bogenbrücke die Werra. Sie wurde 1223 gebaut und ist die älteste erhaltene Natursteinbrücke in den östlichen Bundesländern. Mit 86 Metern Länge und mehreren Bögen trägt sie seit über 800 Jahren den Verkehr über den Fluss.\n\nAm Brückenkopf steht die kleine Liboriuskapelle aus dem 15. Jahrhundert. Ihr Innenraum ist mit spätgotischen Wandmalereien ausgeschmückt. Über dem Ort thront die Creuzburg, eine Burg, die wie die Wartburg auf die Landgrafen von Thüringen zurückgeht und heute ein Museum und eine Gaststätte beherbergt.\n\nFür einen kurzen Halt von der A4 aus bietet sich ein Spaziergang über die Brücke und hinauf zur Burg an. Von dort hat man einen schönen Blick über das Werratal."
+  },
+  {
+    "kandidaten": [
+      "grenzmuseum-schifflersgrund"
+    ],
+    "titel": "Grenzmuseum Schifflersgrund",
+    "kategorie": "museum",
+    "ort": "Asbach-Sickenberg",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Das Grenzmuseum Schifflersgrund liegt an der früheren innerdeutschen Grenze zwischen Hessen und Thüringen, in der Nähe von Bad Sooden-Allendorf und Heilbad Heiligenstadt. Es gehört zu den ältesten Gedenkstätten dieser Art und wurde schon bald nach der Wiedervereinigung eingerichtet.\n\nErhalten ist einer der längsten originalen Abschnitte des Eisernen Vorhangs in Deutschland und Europa. Zaun, Kolonnenweg, Wachtürme, Hundelaufanlagen und Sperrgräben vermitteln einen unmittelbaren Eindruck davon, wie die Grenze gesichert wurde. Eine Dauerausstellung erzählt von Flucht, Zwangsaussiedlung und dem Alltag an der Grenze. Ein Gedenkstein erinnert an einen Mann, der hier 1982 bei einem Fluchtversuch ums Leben kam.\n\nEin Rundwanderweg führt entlang der früheren Sperranlagen. Für den Besuch sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "schloss-und-wasserburg-friedewald"
+    ],
+    "titel": "Wasserburg Friedewald",
+    "kategorie": "burg",
+    "ort": "Friedewald",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "In Friedewald im Landkreis Hersfeld-Rotenburg stehen die Ruinen einer Wasserburg, auf die die Tafel hinweist. Die Burg entstand im 15. Jahrhundert unter den Landgrafen von Hessen und lag an der wichtigen Handelsstraße durch die Kurzen Hessen.\n\nDie Anlage war von Wassergräben umgeben und hatte mächtige Rundtürme an den Ecken. Im Siebenjährigen Krieg wurde sie 1762 zerstört. Erhalten sind große Teile der Außenmauern, Türme und der Wassergraben, die zusammen ein eindrucksvolles Bild ergeben. Neben der Ruine steht ein Schloss aus späterer Zeit, in dem heute ein Hotel untergebracht ist.\n\nFriedewald liegt direkt an der A4 nahe dem Kirchheimer Dreieck. Für eine Pause ist ein Spaziergang rund um die Ruine und den Graben eine angenehme Abwechslung, die kaum Zeit kostet."
+  },
+  {
+    "kandidaten": [
+      "erlebnis-bergwerk-merkers"
+    ],
+    "titel": "Erlebnisbergwerk Merkers",
+    "kategorie": "industrie",
+    "ort": "Krayenberggemeinde-Merkers",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "beschreibung": "Das Erlebnisbergwerk Merkers im Wartburgkreis führt Besucher tief unter die Erde in ein Kalibergwerk. Mit Fahrzeugen geht es durch ein weit verzweigtes Netz von Strecken in mehreren Hundert Metern Tiefe.\n\nUnterwegs sieht man den größten untertägigen Schaufelradbagger der Welt, eine riesige Kristallgrotte mit großen Salzkristallen und einen ehemaligen Bunker. Bekannt wurde Merkers auch durch ein Kapitel der Zeitgeschichte: Im April 1945 fanden amerikanische Soldaten hier die Goldreserven der Reichsbank und zahlreiche Kunstschätze, die gegen Kriegsende eingelagert worden waren. Daran erinnert eine Ausstellung im Bergwerk.\n\nFür die Einfahrt sollte man einen halben Tag einplanen und vorab reservieren. Für die Teilnahme gibt es eine Altersgrenze; unter Tage ist es warm und trocken.",
+    "bundesland": "Thüringen"
   }
 ]
