@@ -33489,5 +33489,1319 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-597",
+    "slug": "albaufstieg",
+    "titel": "Albaufstieg und Drackensteiner Hang",
+    "schildtext": "Albaufstieg · Schönste Autobahnstrecke Deutschlands",
+    "autobahn": "A8",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 151.3
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 165.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "industrie",
+    "ort": "Mühlhausen im Täle",
+    "koordinaten_schild": {
+      "lat": 48.54163,
+      "lng": 9.64833,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.5417,
+      "lng": 9.6483
+    },
+    "beschreibung": "Zwei Tafeln an der A8 weisen auf die Autobahn selbst hin: Der Albaufstieg mit dem Drackensteiner Hang gilt als schönste Autobahnstrecke Deutschlands. Auf 16 Kilometern führt die A8 hier vom Albvorland bei Kirchheim unter Teck hinauf auf die Schwäbische Alb und überwindet dabei rund 380 Höhenmeter, mit Steigungen bis über sechs Prozent.\n\nDas Besondere ist die Streckenführung: Die beiden Fahrtrichtungen verlaufen getrennt. Eine nutzt die kurvenreiche Trasse aus den 1930er-Jahren, die sich über Brücken am Drackensteiner Hang entlangwindet, die andere eine jüngere Trasse mit dem Lämmerbuckeltunnel. Diese Strecke steht teilweise unter Denkmalschutz und gilt als frühes Beispiel für eine landschaftsgerechte Autobahnplanung.\n\nWer anhalten möchte, findet in den Orten Gruibingen, Mühlhausen und Wiesensteig Ausgangspunkte für Wanderungen mit Blick auf die Autobahn und das Filstal.\n\nAn der A8 gibt es laut unserer Quelle zwei Tafeln für „Albaufstieg und Drackensteiner Hang“: bei Kilometer 151,3 in Fahrtrichtung Westen und bei Kilometer 165,5 in Fahrtrichtung Osten. Von der Autobahn bis Mühlhausen im Täle sind es nach unserer Schätzung rund 1 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 1,
+    "abstecher_min": 1,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Reliefpanorama_Schwaebische_Alb_%2B_Reichsautobahn.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Reliefpanorama_Schwaebische_Alb_%2B_Reichsautobahn.jpg",
+      "urheber": "Michael Zeno Diemer",
+      "lizenz": "Public domain",
+      "alt": "Foto: Albaufstieg (A 8) (Reliefpanorama Schwaebische Alb + Reichsautobahn)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Albaufstieg (A 8)",
+        "url": "https://de.wikipedia.org/wiki/Albaufstieg_(A_8)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-598",
+    "slug": "bad-ditzenbach-vinzenz-therme",
+    "titel": "Bad Ditzenbach – Vinzenz Therme",
+    "schildtext": "Bad Ditzenbach · Vinzenz Therme",
+    "autobahn": "A8",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 160
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 163.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "natur",
+    "ort": "Bad Ditzenbach",
+    "koordinaten_schild": {
+      "lat": 48.58151,
+      "lng": 9.66553,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.5858,
+      "lng": 9.6919
+    },
+    "beschreibung": "Bad Ditzenbach ist ein staatlich anerkanntes Heilbad im Landkreis Göppingen am Rand der Schwäbischen Alb. Der Ort liegt im oberen Filstal, nur wenige Kilometer von der A8 entfernt.\n\nDie Vinzenz Therme nutzt Mineral- und Thermalwasser aus Quellen im Ort. Es gibt Becken innen und außen, eine Saunalandschaft und Wellnessangebote. Das Wasser wird bei Herz-Kreislauf- und Gelenkbeschwerden eingesetzt. Benannt ist die Therme nach dem heiligen Vinzenz von Paul, denn Ordensschwestern gründeten hier einst den Kurbetrieb.\n\nFür Reisende, die eine längere Pause suchen, ist ein Bad in der Therme eine entspannende Unterbrechung der Fahrt über die Alb. Die Umgebung mit dem Filstal und den Albhängen lädt außerdem zu Spaziergängen ein.\n\nAn der A8 gibt es laut unserer Quelle zwei Tafeln für „Bad Ditzenbach – Vinzenz Therme“: bei Kilometer 160 in Fahrtrichtung Westen und bei Kilometer 163,8 in Fahrtrichtung Osten. Von der Autobahn bis Bad Ditzenbach sind es nach unserer Schätzung rund 4 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 4,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "2–4 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Bad_Ditzenbach_-_Brunnenhaus.JPG/1920px-Bad_Ditzenbach_-_Brunnenhaus.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bad_Ditzenbach_-_Brunnenhaus.JPG",
+      "urheber": "Franzfoto",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Bad Ditzenbach (Bad Ditzenbach   Brunnenhaus)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Bad Ditzenbach",
+        "url": "https://de.wikipedia.org/wiki/Bad_Ditzenbach"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-599",
+    "slug": "bad-boll",
+    "titel": "Bad Boll",
+    "schildtext": "Bad Boll · MineralTherme",
+    "autobahn": "A8",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 161.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "stadt",
+    "ort": "Bad Boll",
+    "koordinaten_schild": {
+      "lat": 48.6334,
+      "lng": 9.5519,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.645,
+      "lng": 9.6033
+    },
+    "beschreibung": "Bad Boll im Landkreis Göppingen liegt am Fuß der Schwäbischen Alb und trägt seit 2007 den Zusatz Bad. Bekannt ist der Ort für sein schwefelhaltiges Mineralwasser, das in der Mineraltherme genutzt wird.\n\nBad Boll hat eine besondere Geschichte: Im 19. Jahrhundert wirkten hier die Pfarrer Johann Christoph Blumhardt und sein Sohn Christoph Friedrich Blumhardt, deren Seelsorge Menschen aus ganz Europa anzog. Heute hat die Evangelische Akademie Bad Boll hier ihren Sitz, eine bekannte Tagungsstätte für gesellschaftliche Fragen.\n\nDie romanische Stiftskirche St. Cyriakus gehört zu den ältesten Kirchen der Region. Für einen Abstecher eignen sich ein Besuch der Therme, ein Spaziergang durch den Kurpark oder eine Wanderung auf den Albtrauf mit Blick über das Vorland.\n\nDie braune Tafel für „Bad Boll“ steht laut unserer Quelle an der A8 bei Kilometer 161,3 in Fahrtrichtung Westen. Von der Autobahn bis Bad Boll sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Bad-Boll-Stiftskirche-von-Sueden.jpg/1920px-Bad-Boll-Stiftskirche-von-Sueden.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bad-Boll-Stiftskirche-von-Sueden.jpg",
+      "urheber": "Geak",
+      "lizenz": "Public domain",
+      "alt": "Foto: Bad Boll (Bad Boll Stiftskirche von Sueden)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Bad Boll",
+        "url": "https://de.wikipedia.org/wiki/Bad_Boll"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-600",
+    "slug": "drei-kaiserberge-im-stauferland",
+    "titel": "Drei Kaiserberge im Stauferland",
+    "schildtext": "Stauferland · Drei-Kaiser-Berge",
+    "autobahn": "A8",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 163.5
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 169.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "natur",
+    "ort": "Göppingen/Schwäbisch Gmünd",
+    "koordinaten_schild": {
+      "lat": 48.58354,
+      "lng": 9.66356,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.7501,
+      "lng": 9.7784
+    },
+    "beschreibung": "Hohenstaufen, Rechberg und Stuifen sind drei Zeugenberge der Schwäbischen Alb zwischen Göppingen und Schwäbisch Gmünd. Zusammen heißen sie die Drei Kaiserberge und prägen weithin sichtbar die Landschaft. Die Gegend wird Stauferland genannt, denn auf dem Hohenstaufen stand die Stammburg der Staufer, eines der bedeutendsten Herrschergeschlechter des Mittelalters.\n\nVon der Burg Hohenstaufen sind nur noch Mauerreste erhalten, doch der Gipfel bietet einen weiten Rundblick. Auf dem Rechberg stehen eine Burgruine und eine barocke Wallfahrtskirche. Der Stuifen ist mit 757 Metern der höchste der drei. Seit 1971 sind die Berge Landschaftsschutzgebiet.\n\nFür einen Abstecher eignen sich Wanderungen auf einen der Gipfel; der Hohenstaufen ist von Parkplätzen aus in etwa einer halben Stunde zu erreichen. Im Dokumentationsraum am Hohenstaufen erfährt man mehr über die Staufer.\n\nAn der A8 gibt es laut unserer Quelle zwei Tafeln für „Drei Kaiserberge im Stauferland“: bei Kilometer 163,5 in Fahrtrichtung Westen und bei Kilometer 169,5 in Fahrtrichtung Osten. Von der Autobahn bis Göppingen/Schwäbisch Gmünd sind es nach unserer Schätzung rund 42 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 42,
+    "abstecher_min": 44,
+    "abstecher_index": 1,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Drei_Kaiserberge_vom_Messelstein.jpg/1920px-Drei_Kaiserberge_vom_Messelstein.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Drei_Kaiserberge_vom_Messelstein.jpg",
+      "urheber": "Jörg Braukmann",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Drei Kaiserberge (Drei Kaiserberge vom Messelstein)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Drei Kaiserberge",
+        "url": "https://de.wikipedia.org/wiki/Drei_Kaiserberge"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-601",
+    "slug": "freilichtmuseum-beuren",
+    "titel": "Freilichtmuseum Beuren",
+    "schildtext": "Freilichtmuseum Beuren",
+    "autobahn": "A8",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 172.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "museum",
+    "ort": "Beuren",
+    "koordinaten_schild": {
+      "lat": 48.6323,
+      "lng": 9.45002,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.5758,
+      "lng": 9.4142
+    },
+    "beschreibung": "Das Freilichtmuseum Beuren liegt am Fuß der Schwäbischen Alb bei Nürtingen und ist eines von sieben regionalen Freilichtmuseen in Baden-Württemberg. Es wurde 1995 eröffnet und gehört dem Landkreis Esslingen.\n\nAuf dem Gelände stehen 24 historische Gebäude aus dem Raum Mittlerer Neckar und Schwäbische Alb, die an ihren ursprünglichen Standorten abgebaut und hier wieder aufgebaut wurden: Bauernhäuser, Scheunen, ein Backhaus, eine Schmiede und ein Rathaus. Die Häuser zeigen, wie die Menschen in der Region vom 16. bis ins 20. Jahrhundert lebten. Dazu gibt es Gärten, Streuobstwiesen und alte Haustierrassen.\n\nAn Aktionstagen werden alte Handwerke vorgeführt. Für Familien ist das Museum ein abwechslungsreiches Ziel. Für den Besuch sollte man einen halben Tag einplanen; das Museum ist von Frühjahr bis Herbst geöffnet.\n\nDie braune Tafel für „Freilichtmuseum Beuren“ steht laut unserer Quelle an der A8 bei Kilometer 172,3 in Fahrtrichtung Westen. Von der Autobahn bis Beuren sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 10,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Beuren-freilichtmuseum-99-neckardorfH1a.jpg/1920px-Beuren-freilichtmuseum-99-neckardorfH1a.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Beuren-freilichtmuseum-99-neckardorfH1a.jpg",
+      "urheber": "Helge Klaus Rieder",
+      "lizenz": "CC0",
+      "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt": "Foto: Freilichtmuseum Beuren (Beuren freilichtmuseum 99 neckardorfH1a)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Freilichtmuseum Beuren",
+        "url": "https://de.wikipedia.org/wiki/Freilichtmuseum_Beuren"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-602",
+    "slug": "limburg-bei-weilheim-an-der-teck",
+    "titel": "Limburg bei Weilheim an der Teck",
+    "schildtext": "Die Limburg",
+    "autobahn": "A8",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 173
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "natur",
+    "ort": "Weilheim an der Teck",
+    "koordinaten_schild": {
+      "lat": 48.62975,
+      "lng": 9.52642,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.6042,
+      "lng": 9.5364
+    },
+    "beschreibung": "Die Limburg ist der Hausberg von Weilheim an der Teck im Landkreis Esslingen. Der kegelförmige Berg ragt fast 200 Meter über das Umland auf und ist knapp 600 Meter hoch. Er ist ein erloschener Vulkanschlot aus der Zeit des Schwäbischen Vulkans.\n\nAuf dem Gipfel befinden sich die Reste einer Burg aus dem 12. Jahrhundert, die den Zähringern gehörte. Die Hänge sind abwechslungsreich: oben Magerrasen mit seltenen Pflanzen, darunter Buschwald, Streuobstwiesen und Weinberge. Vom Gipfel hat man einen weiten Blick über das Albvorland bis nach Esslingen und auf den Albtrauf.\n\nDer Aufstieg dauert von Weilheim aus etwa eine halbe Stunde. Für Reisende auf der A8 ist die Limburg ein lohnendes Ziel für eine kurze Wanderung. Die Burg Teck liegt ganz in der Nähe.\n\nDie braune Tafel für „Limburg bei Weilheim an der Teck“ steht laut unserer Quelle an der A8 bei Kilometer 173 in Fahrtrichtung Osten. Von der Autobahn bis Weilheim an der Teck sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Limburg_aus_richtung_Neidlingen_Hepsisau.jpg/1920px-Limburg_aus_richtung_Neidlingen_Hepsisau.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Limburg_aus_richtung_Neidlingen_Hepsisau.jpg",
+      "urheber": "J gross",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Limburg (Weilheim an der Teck) (Limburg aus richtung Neidlingen Hepsisau)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Limburg (Weilheim an der Teck)",
+        "url": "https://de.wikipedia.org/wiki/Limburg_(Weilheim_an_der_Teck)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-603",
+    "slug": "nuertingen-und-stadtkirche-st-laurentius",
+    "titel": "Nürtingen und Stadtkirche St. Laurentius",
+    "schildtext": "Nürtingen · Stadtkirche St. Laurentius",
+    "autobahn": "A8",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 178
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "kirche",
+    "ort": "Nürtingen",
+    "koordinaten_schild": {
+      "lat": 48.65823,
+      "lng": 9.37981,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.6267,
+      "lng": 9.3353
+    },
+    "beschreibung": "Nürtingen liegt am Neckar etwa 30 Kilometer südöstlich von Stuttgart und ist die viertgrößte Stadt des Landkreises Esslingen. Die Tafel weist auf die Stadtkirche St. Laurentius hin, die das Stadtbild prägt.\n\nDie spätgotische Kirche steht auf einer Anhöhe über der Altstadt und ist mit ihrem hohen Turm weithin sichtbar. Im Inneren sind ein Netzgewölbe und Kunstwerke aus mehreren Jahrhunderten zu sehen. Nürtingen ist zudem mit dem Dichter Friedrich Hölderlin verbunden, der hier aufwuchs und die Lateinschule besuchte.\n\nDie Altstadt mit Fachwerkhäusern, dem Rathaus und dem Neckarufer lädt zu einem Spaziergang ein. Für Reisende auf der A8 ist Nürtingen ein kurzer Abstecher ins Neckartal. Wer Zeit hat, verbindet ihn mit dem Freilichtmuseum Beuren.\n\nDie braune Tafel für „Nürtingen und Stadtkirche St. Laurentius“ steht laut unserer Quelle an der A8 bei Kilometer 178 in Fahrtrichtung Westen. Von der Autobahn bis Nürtingen sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 11,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/N%C3%BCrtingen_Neckarfront_2012.jpg/1920px-N%C3%BCrtingen_Neckarfront_2012.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:N%C3%BCrtingen_Neckarfront_2012.jpg",
+      "urheber": "Helmlechner",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Nürtingen (Nürtingen Neckarfront 2012)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Nürtingen",
+        "url": "https://de.wikipedia.org/wiki/N%C3%BCrtingen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-604",
+    "slug": "kirchheim-unter-teck",
+    "titel": "Kirchheim unter Teck",
+    "schildtext": "Kirchheim unter Teck",
+    "autobahn": "A8",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 179
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "stadt",
+    "ort": "Kirchheim unter Teck",
+    "koordinaten_schild": {
+      "lat": 48.63752,
+      "lng": 9.43747,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.648,
+      "lng": 9.4507
+    },
+    "beschreibung": "Kirchheim unter Teck liegt etwa 25 Kilometer südöstlich von Stuttgart am Fuß der Schwäbischen Alb und ist die drittgrößte Stadt im Landkreis Esslingen. Über der Stadt erhebt sich die Teck mit ihrer Burg.\n\nDie Altstadt ist geprägt von Fachwerkhäusern, darunter das prächtige Rathaus aus dem 18. Jahrhundert. Das Schloss, ein Renaissancebau der württembergischen Herzöge, beherbergt ein Museum. Nach einem großen Stadtbrand 1690 wurde Kirchheim mit einheitlichen Fachwerkfassaden wieder aufgebaut.\n\nFür eine Pause von der A8 eignet sich ein Bummel über den Marktplatz und durch die Gassen. Die Stadt liegt direkt an der Autobahn vor dem Albaufstieg. Wer mehr Zeit hat, fährt hinauf zur Burg Teck oder zur Limburg bei Weilheim.\n\nDie braune Tafel für „Kirchheim unter Teck“ steht laut unserer Quelle an der A8 bei Kilometer 179 in Fahrtrichtung Osten. Von der Autobahn bis Kirchheim unter Teck sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Kirchheim unter Teck",
+        "url": "https://de.wikipedia.org/wiki/Kirchheim_unter_Teck"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-605",
+    "slug": "esslingen-am-neckar",
+    "titel": "Esslingen am Neckar",
+    "schildtext": "Esslingen am Neckar",
+    "autobahn": "A8",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 179.1
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 194.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "stadt",
+    "ort": "Esslingen am Neckar",
+    "koordinaten_schild": {
+      "lat": 48.69347,
+      "lng": 9.29635,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.7406,
+      "lng": 9.3108
+    },
+    "beschreibung": "Esslingen am Neckar ist mit gut 95.000 Einwohnern die zehntgrößte Stadt Baden-Württembergs und hat eine der am besten erhaltenen mittelalterlichen Altstädte im Südwesten. Die Stadt war über Jahrhunderte eine freie Reichsstadt.\n\nAm Marktplatz stehen die Stadtkirche St. Dionys mit ihren zwei durch eine Brücke verbundenen Türmen und das Alte Rathaus mit seiner Renaissancefassade und einer astronomischen Uhr. Das Kielmeyerhaus und andere Fachwerkhäuser gehören zu den ältesten in Deutschland. Über der Stadt erstreckt sich die Burg, eine Befestigungsanlage mit Weinbergen am Hang.\n\nBekannt ist Esslingen auch für seinen Mittelalter- und Weihnachtsmarkt sowie für die Sektkellerei Kessler, die älteste Sektkellerei Deutschlands. Für einen Abstecher sollte man zwei bis drei Stunden einplanen.\n\nAn der A8 gibt es laut unserer Quelle zwei Tafeln für „Esslingen am Neckar“: bei Kilometer 179,1 in Fahrtrichtung Westen und bei Kilometer 194,5 in Fahrtrichtung Osten. Von der Autobahn bis Esslingen am Neckar sind es nach unserer Schätzung rund 10 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 10,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/6b/050514-Esslingen.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:050514-Esslingen.jpg",
+      "urheber": "Fotografiert von User:Martinroell",
+      "lizenz": "CC BY 2.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt": "Foto: Esslingen am Neckar (050514 Esslingen)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Esslingen am Neckar",
+        "url": "https://de.wikipedia.org/wiki/Esslingen_am_Neckar"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-606",
+    "slug": "biosphaerengebiet-schwaebische-alb",
+    "titel": "Biosphärengebiet Schwäbische Alb",
+    "schildtext": "Biosphärengebiet Schwäbische Alb",
+    "autobahn": "A8",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 186.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "natur",
+    "ort": "Mittlere Schwäbische Alb",
+    "koordinaten_schild": {
+      "lat": 48.53606,
+      "lng": 9.65198,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.4494,
+      "lng": 9.5038
+    },
+    "beschreibung": "Das Biosphärengebiet Schwäbische Alb umfasst gut 120.000 Hektar der Mittleren Schwäbischen Alb und ihres Vorlands. Es wurde 2008 vom Land Baden-Württemberg eingerichtet und ist seit 2009 von der UNESCO als Biosphärenreservat anerkannt.\n\nKern des Gebiets ist der ehemalige Truppenübungsplatz Münsingen, der über ein Jahrhundert militärisch genutzt wurde und dadurch weitgehend unberührt blieb. Typisch für die Region sind Wacholderheiden mit Schafherden, Buchenwälder am Albtrauf, Höhlen, Burgruinen und Streuobstwiesen. Hier leben seltene Arten wie der Rotmilan und viele Orchideen.\n\nFür einen Abstecher eignen sich Wanderungen auf dem Albsteig, ein Besuch im Biosphärenzentrum in Münsingen oder eine Fahrt zum Alten Lager. Die A8 streift das Biosphärengebiet am Albaufstieg.\n\nDie braune Tafel für „Biosphärengebiet Schwäbische Alb“ steht laut unserer Quelle an der A8 bei Kilometer 186,8 in Fahrtrichtung Osten. Von der Autobahn bis Mittlere Schwäbische Alb sind es nach unserer Schätzung rund 34 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 34,
+    "abstecher_min": 40,
+    "abstecher_index": 2,
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Neidlinger_Tal_im_Biosph%C3%A4rengebiet_Schw%C3%A4bische_Alb.jpg/1920px-Neidlinger_Tal_im_Biosph%C3%A4rengebiet_Schw%C3%A4bische_Alb.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Neidlinger_Tal_im_Biosph%C3%A4rengebiet_Schw%C3%A4bische_Alb.jpg",
+      "urheber": "Blizzard",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Biosphärengebiet Schwäbische Alb (Neidlinger Tal im Biosphärengebiet Schwäbische Alb)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Biosphärengebiet Schwäbische Alb",
+        "url": "https://de.wikipedia.org/wiki/Biosph%C3%A4rengebiet_Schw%C3%A4bische_Alb"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-607",
+    "slug": "stuttgart-schlossplatz",
+    "titel": "Stuttgart – Schlossplatz",
+    "schildtext": "Stuttgart · Schlossplatz",
+    "autobahn": "A8",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 194.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "stadt",
+    "ort": "Stuttgart",
+    "koordinaten_schild": {
+      "lat": 48.70652,
+      "lng": 9.16162,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.7784,
+      "lng": 9.18
+    },
+    "beschreibung": "Stuttgart ist die Landeshauptstadt Baden-Württembergs und mit gut 600.000 Einwohnern die größte Stadt des Landes. Der Schlossplatz bildet ihr Herz: ein großer Platz mit Rasenflächen, Brunnen und der Jubiläumssäule, umgeben vom Neuen Schloss, dem Königsbau und dem Kunstmuseum.\n\nDas Neue Schloss, eine barocke Dreiflügelanlage, war Residenz der württembergischen Könige und wird heute von Landesministerien genutzt. Daneben stehen das Alte Schloss mit dem Landesmuseum Württemberg und die Stiftskirche. Vom Schlossplatz führt die Königstraße als Einkaufsmeile durch die Innenstadt.\n\nIm Sommer sitzen hier viele Menschen auf dem Rasen, im Winter findet ringsum der Weihnachtsmarkt statt. Für einen Abstecher sollte man einen halben Tag einplanen. Am einfachsten parkt man außerhalb und fährt mit der Stadtbahn in die Innenstadt.\n\nDie braune Tafel für „Stuttgart – Schlossplatz“ steht laut unserer Quelle an der A8 bei Kilometer 194,8 in Fahrtrichtung Westen. Von der Autobahn bis Stuttgart sind es nach unserer Schätzung rund 10 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 10,
+    "abstecher_min": 13,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Neues_Schloss_Schlossplatzspringbrunnen_Jubil%C3%A4umss%C3%A4ule_Schlossplatz_Stuttgart_2015_01.jpg/1920px-Neues_Schloss_Schlossplatzspringbrunnen_Jubil%C3%A4umss%C3%A4ule_Schlossplatz_Stuttgart_2015_01.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Neues_Schloss_Schlossplatzspringbrunnen_Jubil%C3%A4umss%C3%A4ule_Schlossplatz_Stuttgart_2015_01.jpg",
+      "urheber": "Julian Herzog ( Website )",
+      "lizenz": "CC BY 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt": "Foto: Stuttgart (Neues Schloss Schlossplatzspringbrunnen Jubiläumssäule Schlossplatz Stuttgart 2015 01)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Stuttgart",
+        "url": "https://de.wikipedia.org/wiki/Stuttgart"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Zielpunkt von Hand gesetzt, da der verlinkte Artikel die ganze Stadt betrifft. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-608",
+    "slug": "mercedes-benz-museum-und-porsche-museum",
+    "titel": "Mercedes-Benz-Museum und Porsche-Museum",
+    "schildtext": "Stuttgart · Mercedes-Benz-Museum · Porsche-Museum",
+    "autobahn": "A8",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 190.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "museum",
+    "ort": "Stuttgart",
+    "koordinaten_schild": {
+      "lat": 48.69752,
+      "lng": 9.2464,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.788,
+      "lng": 9.2336
+    },
+    "beschreibung": "Stuttgart gilt als Wiege des Automobils. Gottlieb Daimler und Carl Benz entwickelten hier und in der Region die ersten Autos, und bis heute haben Mercedes-Benz und Porsche in Stuttgart ihren Sitz. Beide Hersteller zeigen ihre Geschichte in eigenen Museen, auf die die Tafel hinweist.\n\nDas Mercedes-Benz-Museum in Bad Cannstatt ist in einem spektakulären Bau untergebracht, dessen Rundgang einer Doppelhelix folgt. Auf neun Ebenen erzählt es über 130 Jahre Automobilgeschichte mit rund 160 Fahrzeugen, vom ersten Benz-Patent-Motorwagen bis zu Rennwagen und Zukunftsstudien.\n\nDas Porsche-Museum in Zuffenhausen ist ein weiß schimmernder Bau, der scheinbar über dem Boden schwebt. Es zeigt rund 80 Fahrzeuge aus der Geschichte der Marke, vom 356 bis zu den Rennwagen von Le Mans. Für eines der Museen sollte man zwei bis drei Stunden einplanen.\n\nDie braune Tafel für „Mercedes-Benz-Museum und Porsche-Museum“ steht laut unserer Quelle an der A8 bei Kilometer 190,5 in Fahrtrichtung Westen. Von der Autobahn bis Stuttgart sind es nach unserer Schätzung rund 21 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 21,
+    "abstecher_min": 25,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Neues_Schloss_Schlossplatzspringbrunnen_Jubil%C3%A4umss%C3%A4ule_Schlossplatz_Stuttgart_2015_01.jpg/1920px-Neues_Schloss_Schlossplatzspringbrunnen_Jubil%C3%A4umss%C3%A4ule_Schlossplatz_Stuttgart_2015_01.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Neues_Schloss_Schlossplatzspringbrunnen_Jubil%C3%A4umss%C3%A4ule_Schlossplatz_Stuttgart_2015_01.jpg",
+      "urheber": "Julian Herzog ( Website )",
+      "lizenz": "CC BY 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt": "Foto: Stuttgart (Neues Schloss Schlossplatzspringbrunnen Jubiläumssäule Schlossplatz Stuttgart 2015 01)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Stuttgart",
+        "url": "https://de.wikipedia.org/wiki/Stuttgart"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Zielpunkt am Mercedes-Benz-Museum gesetzt; das Porsche-Museum liegt in Stuttgart-Zuffenhausen. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-609",
+    "slug": "stuttgarter-mineralbaeder",
+    "titel": "Stuttgarter Mineralbäder",
+    "schildtext": "Stuttgart · Mineralbäder",
+    "autobahn": "A8",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 191
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "natur",
+    "ort": "Stuttgart-Bad Cannstatt",
+    "koordinaten_schild": {
+      "lat": 48.70515,
+      "lng": 9.1698,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.7935,
+      "lng": 9.214
+    },
+    "beschreibung": "Stuttgart besitzt eines der größten Mineralwasservorkommen Westeuropas. Täglich sprudeln Millionen Liter Mineralwasser aus Quellen in Bad Cannstatt und Berg, und nur Budapest hat in Europa mehr. Die Tafel weist auf die Mineralbäder hin, in denen man dieses Wasser erleben kann.\n\nDie bekanntesten Bäder sind das Mineralbad Leuze und das Mineralbad Cannstatt, beide in Bad Cannstatt am Neckar. Sie haben Innen- und Außenbecken mit natürlich kohlensäurehaltigem Mineralwasser, das als heilsam gilt. Das Mineralbad Berg ist ein traditionsreiches Bad mit nostalgischem Charme.\n\nBad Cannstatt ist zugleich Schauplatz des Cannstatter Wasens, eines der größten Volksfeste der Welt, und Standort der Wilhelma. Für Reisende ist ein Bad im Mineralwasser eine entspannende Pause; Badesachen sollte man griffbereit haben.\n\nDie braune Tafel für „Stuttgarter Mineralbäder“ steht laut unserer Quelle an der A8 bei Kilometer 191 in Fahrtrichtung Westen. Von der Autobahn bis Stuttgart-Bad Cannstatt sind es nach unserer Schätzung rund 14 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 14,
+    "abstecher_min": 19,
+    "abstecher_index": 3,
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Neues_Schloss_Schlossplatzspringbrunnen_Jubil%C3%A4umss%C3%A4ule_Schlossplatz_Stuttgart_2015_01.jpg/1920px-Neues_Schloss_Schlossplatzspringbrunnen_Jubil%C3%A4umss%C3%A4ule_Schlossplatz_Stuttgart_2015_01.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Neues_Schloss_Schlossplatzspringbrunnen_Jubil%C3%A4umss%C3%A4ule_Schlossplatz_Stuttgart_2015_01.jpg",
+      "urheber": "Julian Herzog ( Website )",
+      "lizenz": "CC BY 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt": "Foto: Stuttgart (Neues Schloss Schlossplatzspringbrunnen Jubiläumssäule Schlossplatz Stuttgart 2015 01)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Stuttgart",
+        "url": "https://de.wikipedia.org/wiki/Stuttgart"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Zielpunkt am Mineralbad in Bad Cannstatt gesetzt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-610",
+    "slug": "wilhelma-stuttgart",
+    "titel": "Wilhelma Stuttgart",
+    "schildtext": "Stuttgart · Wilhelma",
+    "autobahn": "A8",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 209.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "natur",
+    "ort": "Stuttgart-Bad Cannstatt",
+    "koordinaten_schild": {
+      "lat": 48.70523,
+      "lng": 9.16938,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.8045,
+      "lng": 9.207
+    },
+    "beschreibung": "Die Wilhelma in Stuttgart-Bad Cannstatt ist ein zoologisch-botanischer Garten – und der einzige große seiner Art in Deutschland. König Wilhelm I. von Württemberg ließ hier im 19. Jahrhundert eine Anlage im maurischen Stil bauen, mit Gewächshäusern, Pavillons und Gärten. Daraus entstand nach dem Zweiten Weltkrieg der heutige Zoo.\n\nHeute leben in der Wilhelma rund 11.000 Tiere aus etwa 1200 Arten, dazu kommen rund 8500 Pflanzenarten. Zu den Höhepunkten gehören das Menschenaffenhaus, das Amazonienhaus, das Aquarium und die historischen Gewächshäuser mit Kakteen, Orchideen und Seerosen. Der Maurische Garten mit seinem Seerosenteich ist besonders im Sommer eindrucksvoll.\n\nFür einen Besuch sollte man mindestens einen halben Tag einplanen. Die Wilhelma liegt am Neckar und ist mit der Stadtbahn gut erreichbar.\n\nDie braune Tafel für „Wilhelma Stuttgart“ steht laut unserer Quelle an der A8 bei Kilometer 209,3 in Fahrtrichtung Osten. Von der Autobahn bis Stuttgart-Bad Cannstatt sind es nach unserer Schätzung rund 14 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 14,
+    "abstecher_min": 20,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Neues_Schloss_Schlossplatzspringbrunnen_Jubil%C3%A4umss%C3%A4ule_Schlossplatz_Stuttgart_2015_01.jpg/1920px-Neues_Schloss_Schlossplatzspringbrunnen_Jubil%C3%A4umss%C3%A4ule_Schlossplatz_Stuttgart_2015_01.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Neues_Schloss_Schlossplatzspringbrunnen_Jubil%C3%A4umss%C3%A4ule_Schlossplatz_Stuttgart_2015_01.jpg",
+      "urheber": "Julian Herzog ( Website )",
+      "lizenz": "CC BY 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt": "Foto: Stuttgart (Neues Schloss Schlossplatzspringbrunnen Jubiläumssäule Schlossplatz Stuttgart 2015 01)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Stuttgart",
+        "url": "https://de.wikipedia.org/wiki/Stuttgart"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Zielpunkt an der Wilhelma gesetzt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-611",
+    "slug": "siebenmuehlental",
+    "titel": "Siebenmühlental",
+    "schildtext": "Siebenmühlental",
+    "autobahn": "A8",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 203.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "natur",
+    "ort": "Leinfelden-Echterdingen",
+    "koordinaten_schild": {
+      "lat": 48.69735,
+      "lng": 9.1884,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.6606,
+      "lng": 9.1488
+    },
+    "beschreibung": "Das Siebenmühlental liegt südlich von Stuttgart zwischen Leinfelden-Echterdingen, Filderstadt, Steinenbronn und Waldenbuch. Durch das Tal fließt der Reichenbach, an dem früher zahlreiche Mühlen standen, daher der Name. Seit 2010 ist das Tal Naturschutzgebiet.\n\nMehrere der alten Mühlen sind erhalten und heute Wohnhäuser, Gaststätten oder Ausflugslokale. Entlang des Bachs führt ein Rad- und Wanderweg auf einer früheren Bahntrasse durch das Tal, vorbei an Wiesen, Wald und den Mühlen. Das Tal ist ein beliebtes Naherholungsgebiet für die Menschen aus Stuttgart und von den Fildern.\n\nFür Reisende auf der A8, die nahe dem Flughafen Stuttgart vorbeiführt, ist das Siebenmühlental eine Gelegenheit für einen ruhigen Spaziergang im Grünen. In Waldenbuch am Ende des Tals liegt die Ritter-Sport-Schokoladenfabrik mit Museum.\n\nDie braune Tafel für „Siebenmühlental“ steht laut unserer Quelle an der A8 bei Kilometer 203,3 in Fahrtrichtung Osten. Von der Autobahn bis Leinfelden-Echterdingen sind es nach unserer Schätzung rund 14 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 14,
+    "abstecher_min": 23,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Siebenm%C3%BChlental_mit_Radfahrweg.jpg/1920px-Siebenm%C3%BChlental_mit_Radfahrweg.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Siebenm%C3%BChlental_mit_Radfahrweg.jpg",
+      "urheber": "Blizzard",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Siebenmühlental (Naturschutzgebiet) (Siebenmühlental mit Radfahrweg)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Siebenmühlental (Naturschutzgebiet)",
+        "url": "https://de.wikipedia.org/wiki/Siebenm%C3%BChlental_(Naturschutzgebiet)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-612",
+    "slug": "keplerstadt-weil-der-stadt",
+    "titel": "Keplerstadt Weil der Stadt",
+    "schildtext": "Keplerstadt Weil der Stadt",
+    "autobahn": "A8",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 214.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "stadt",
+    "ort": "Weil der Stadt",
+    "koordinaten_schild": {
+      "lat": 48.80353,
+      "lng": 8.93486,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.7508,
+      "lng": 8.8706
+    },
+    "beschreibung": "Weil der Stadt im Landkreis Böblingen ist eine frühere freie Reichsstadt mit rund 19.000 Einwohnern. Seit 2022 trägt sie den Zusatz Keplerstadt, denn hier wurde 1571 der Astronom Johannes Kepler geboren, der die Gesetze der Planetenbewegung entdeckte.\n\nSein Geburtshaus am Marktplatz ist heute ein Museum, das an sein Leben und Werk erinnert. Auf dem Marktplatz steht außerdem ein Denkmal für Kepler. Die Altstadt ist von einer Stadtmauer mit zahlreichen Türmen umgeben, die zu den am besten erhaltenen in Württemberg gehört. Die spätgotische Stadtkirche St. Peter und Paul prägt das Stadtbild.\n\nFür einen Abstecher eignen sich ein Rundgang entlang der Stadtmauer und ein Besuch im Kepler-Museum. Weil der Stadt liegt am Rand des Schwarzwalds, etwas abseits der A8.\n\nDie braune Tafel für „Keplerstadt Weil der Stadt“ steht laut unserer Quelle an der A8 bei Kilometer 214,5 in Fahrtrichtung Westen. Von der Autobahn bis Weil der Stadt sind es nach unserer Schätzung rund 12 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 12,
+    "abstecher_min": 15,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Luftbildarchiv_Erich_Merkler_-_Weil_der_Stadt_-_1983_-_N_1-96_T_1_Nr._507.jpg/1920px-Luftbildarchiv_Erich_Merkler_-_Weil_der_Stadt_-_1983_-_N_1-96_T_1_Nr._507.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Luftbildarchiv_Erich_Merkler_-_Weil_der_Stadt_-_1983_-_N_1-96_T_1_Nr._507.jpg",
+      "urheber": "Erich Merkler",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Weil der Stadt (Luftbildarchiv Erich Merkler   Weil der Stadt   1983   N 1 96 T 1 Nr. 507)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Weil der Stadt",
+        "url": "https://de.wikipedia.org/wiki/Weil_der_Stadt"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-613",
+    "slug": "pomeranzengarten-leonberg",
+    "titel": "Pomeranzengarten Leonberg",
+    "schildtext": "Pomeranzengarten Leonberg",
+    "autobahn": "A8",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 219.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "natur",
+    "ort": "Leonberg",
+    "koordinaten_schild": {
+      "lat": 48.78342,
+      "lng": 9.00486,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.801,
+      "lng": 9.0122
+    },
+    "beschreibung": "Der Pomeranzengarten in Leonberg ist einer der wenigen erhaltenen Gärten der Renaissance in Deutschland. Er wurde im frühen 17. Jahrhundert unter Herzogin Sibylla von Württemberg am Leonberger Schloss angelegt, nach Plänen des Baumeisters Heinrich Schickhardt.\n\nDer Garten ist in Terrassen gegliedert, mit streng geometrischen Beeten, Brunnen und Kübelpflanzen. Seinen Namen hat er von den Pomeranzen, Bitterorangen, die hier in Kübeln gezogen wurden. Im 20. Jahrhundert wurde er nach historischen Plänen rekonstruiert und ist heute frei zugänglich.\n\nDie Altstadt von Leonberg mit Marktplatz und Fachwerkhäusern liegt gleich daneben. Für eine kurze Pause von der A8, die am Leonberger Dreieck vorbeiführt, ist ein Spaziergang durch Garten und Altstadt eine angenehme Abwechslung.\n\nDie braune Tafel für „Pomeranzengarten Leonberg“ steht laut unserer Quelle an der A8 bei Kilometer 219,4 in Fahrtrichtung Osten. Von der Autobahn bis Leonberg sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/33/Leonberg_-_Altstadt_-_Pomeranzengarten_-_Blick_auf_Osth%C3%A4lfte.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Leonberg_-_Altstadt_-_Pomeranzengarten_-_Blick_auf_Osth%C3%A4lfte.jpg",
+      "urheber": "Roman Eisele",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Pomeranzengarten (Leonberg) (Leonberg   Altstadt   Pomeranzengarten   Blick auf Osthälfte)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Pomeranzengarten (Leonberg)",
+        "url": "https://de.wikipedia.org/wiki/Pomeranzengarten_(Leonberg)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-614",
+    "slug": "schleglerschloss-heimsheim",
+    "titel": "Schleglerschloss Heimsheim",
+    "schildtext": "Schleglerschloss Heimsheim",
+    "autobahn": "A8",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 231.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "burg",
+    "ort": "Heimsheim",
+    "koordinaten_schild": {
+      "lat": 48.82655,
+      "lng": 8.8776,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.8062,
+      "lng": 8.862
+    },
+    "beschreibung": "Das Schleglerschloss, auch Steinhaus oder Schleglerkasten genannt, steht in der Ortsmitte von Heimsheim im Enzkreis. Es ist ein mittelalterlicher Wohnturm aus Stein, der heute dem Land Baden-Württemberg gehört und von der Stadt genutzt wird.\n\nSeinen Namen hat das Gebäude von den Schleglern, einem Ritterbund, der sich im 14. Jahrhundert gegen den Grafen von Württemberg stellte. Der Graf belagerte die Ritter 1395 in Heimsheim und nahm mehrere von ihnen gefangen. Die Geschichte ist eine der bekanntesten Episoden aus der Zeit der Ritterbünde in Südwestdeutschland.\n\nHeute wird das Schloss als Vereins- und Bürgerhaus genutzt. Für Reisende ist es ein kurzer Halt in einem ruhigen Städtchen nahe der A8, bei dem man ein Stück mittelalterlicher Geschichte entdecken kann.\n\nDie braune Tafel für „Schleglerschloss Heimsheim“ steht laut unserer Quelle an der A8 bei Kilometer 231,4 in Fahrtrichtung Osten. Von der Autobahn bis Heimsheim sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 4,
+    "abstecher_index": 4,
+    "besuchsdauer": "30 Min.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/87/Heimsheim_Schleglerschloss_20090918.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Heimsheim_Schleglerschloss_20090918.jpg",
+      "urheber": "Rudolf Stricker",
+      "lizenz": "Attribution",
+      "alt": "Foto: Schleglerschloss (Heimsheim Schleglerschloss 20090918)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Schleglerschloss",
+        "url": "https://de.wikipedia.org/wiki/Schleglerschloss"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-615",
+    "slug": "kloster-maulbronn",
+    "titel": "Kloster Maulbronn",
+    "schildtext": "Weltkulturerbe Kloster Maulbronn",
+    "autobahn": "A8",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 240.9
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 245.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "kirche",
+    "ort": "Maulbronn",
+    "koordinaten_schild": {
+      "lat": 48.87924,
+      "lng": 8.78826,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.0011,
+      "lng": 8.8129
+    },
+    "beschreibung": "Das Kloster Maulbronn gilt als die am besten erhaltene mittelalterliche Klosteranlage nördlich der Alpen. Die frühere Zisterzienserabtei wurde 1147 gegründet und liegt im Kraichgau zwischen Schwarzwald und Odenwald. Seit 1993 gehört sie zum UNESCO-Welterbe.\n\nDie Anlage ist vollständig von einer Mauer umgeben und umfasst Kirche, Kreuzgang, Brunnenhaus, Klausur und Wirtschaftsgebäude. Besonders schön ist das Brunnenhaus mit seinem dreischaligen Brunnen im Kreuzgang. Die Vorhalle der Kirche wird Paradies genannt. Nach der Reformation wurde das Kloster eine evangelische Klosterschule; Johannes Kepler und Hermann Hesse waren hier Schüler.\n\nRund um das Kloster liegen Seen, die die Mönche einst für die Fischzucht anlegten. Für die Besichtigung sollte man etwa zwei Stunden einplanen. Maulbronn liegt nördlich der A8 bei Pforzheim.\n\nAn der A8 gibt es laut unserer Quelle zwei Tafeln für „Kloster Maulbronn“: bei Kilometer 240,9 in Fahrtrichtung Westen und bei Kilometer 245,5 in Fahrtrichtung Osten. Von der Autobahn bis Maulbronn sind es nach unserer Schätzung rund 22 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 22,
+    "abstecher_min": 22,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": true,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Kloster_Maulbronn_2009.jpg/1920px-Kloster_Maulbronn_2009.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Kloster_Maulbronn_2009.jpg",
+      "urheber": "Elke Wetzig ( Elya )",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Kloster Maulbronn (Kloster Maulbronn 2009)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Kloster Maulbronn",
+        "url": "https://de.wikipedia.org/wiki/Kloster_Maulbronn"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-616",
+    "slug": "schloss-neuenbuerg",
+    "titel": "Schloss Neuenbürg",
+    "schildtext": "Schloss Neuenbürg",
+    "autobahn": "A8",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 245.7
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 256.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "burg",
+    "ort": "Neuenbürg",
+    "koordinaten_schild": {
+      "lat": 48.9102,
+      "lng": 8.62762,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.8469,
+      "lng": 8.5917
+    },
+    "beschreibung": "Schloss Neuenbürg liegt in der Region Nordschwarzwald zwischen Karlsruhe und Stuttgart, auf einem Umlaufberg hoch über der Enz und der Stadt Neuenbürg. Die Anlage geht auf eine mittelalterliche Burg zurück und wurde im 16. Jahrhundert zu einem Schloss der württembergischen Herzöge ausgebaut.\n\nHeute zeigt das Schloss ein Museum mit einer ungewöhnlichen Ausstellung: Sie folgt Wilhelm Hauffs Märchen „Das kalte Herz“, das im Schwarzwald spielt. In inszenierten Räumen erleben Besucher die Geschichte vom Köhler Peter Munk, dem Glasmännlein und dem Holländer-Michel, verbunden mit der Geschichte des Schwarzwalds und der Flößerei.\n\nRund um das Schloss gibt es einen Schlossgarten und Wege mit Blick ins Enztal. Für den Besuch sollte man ein bis zwei Stunden einplanen. Neuenbürg liegt südlich von Pforzheim.\n\nAn der A8 gibt es laut unserer Quelle zwei Tafeln für „Schloss Neuenbürg“: bei Kilometer 245,7 in Fahrtrichtung Westen und bei Kilometer 256,3 in Fahrtrichtung Osten. Von der Autobahn bis Neuenbürg sind es nach unserer Schätzung rund 14 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 14,
+    "abstecher_min": 17,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Neuenb%C3%BCrg_-_Schloss_%28Ilgenberg%29_01_ies.jpg/1920px-Neuenb%C3%BCrg_-_Schloss_%28Ilgenberg%29_01_ies.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Neuenb%C3%BCrg_-_Schloss_(Ilgenberg)_01_ies.jpg",
+      "urheber": "Frank Vincentz",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Schloss Neuenbürg (Enzkreis) (Neuenbürg   Schloss (Ilgenberg) 01 ies)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Schloss Neuenbürg (Enzkreis)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Neuenb%C3%BCrg_(Enzkreis)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-617",
+    "slug": "goldstadt-pforzheim-reuchlinhaus",
+    "titel": "Goldstadt Pforzheim – Reuchlinhaus",
+    "schildtext": "Reuchlinhaus · Goldstadt Pforzheim",
+    "autobahn": "A8",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 252.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "museum",
+    "ort": "Pforzheim",
+    "koordinaten_schild": {
+      "lat": 48.90902,
+      "lng": 8.64763,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.886,
+      "lng": 8.6976
+    },
+    "beschreibung": "Pforzheim nennt sich Goldstadt, denn seit dem 18. Jahrhundert ist die Stadt ein Zentrum der Schmuck- und Uhrenindustrie. Das Reuchlinhaus im Stadtgarten ist ein Kulturzentrum, in dem das Schmuckmuseum Pforzheim untergebracht ist.\n\nDas Gebäude wurde 1957 bis 1959 nach Plänen von Manfred Lehmbruck gebaut und war der erste Museumsbau der Nachkriegszeit in Deutschland. Seine moderne Architektur mit einem Foyer und einer frei schwingenden Treppe erhielt internationale Anerkennung. Das Schmuckmuseum zeigt Schmuck aus fünf Jahrtausenden, von der Antike bis zur Gegenwart, und gilt als eines der bedeutendsten seiner Art weltweit.\n\nBenannt ist das Haus nach dem Humanisten Johannes Reuchlin, der in Pforzheim geboren wurde. Für einen Abstecher sollte man etwa zwei Stunden einplanen; Pforzheim liegt direkt an der A8.\n\nDie braune Tafel für „Goldstadt Pforzheim – Reuchlinhaus“ steht laut unserer Quelle an der A8 bei Kilometer 252,2 in Fahrtrichtung Osten. Von der Autobahn bis Pforzheim sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 9,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Reuchlinhaus.JPG/1920px-Reuchlinhaus.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Reuchlinhaus.JPG",
+      "urheber": "Georg Waßmuth",
+      "lizenz": "CC BY-SA 2.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "alt": "Foto: Reuchlinhaus (Reuchlinhaus)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Reuchlinhaus",
+        "url": "https://de.wikipedia.org/wiki/Reuchlinhaus"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-618",
+    "slug": "klosterruine-frauenalb",
+    "titel": "Klosterruine Frauenalb",
+    "schildtext": "Klosterruine Frauenalb",
+    "autobahn": "A8",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 255.1
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 263.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "kirche",
+    "ort": "Marxzell-Frauenalb",
+    "koordinaten_schild": {
+      "lat": 48.93849,
+      "lng": 8.51642,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.834,
+      "lng": 8.441
+    },
+    "beschreibung": "Frauenalb liegt im oberen Albtal im Nordschwarzwald, nördlich von Bad Herrenalb. Mittelpunkt des kleinen Ortes ist die Ruine eines Klosters, das kurz vor 1185 von den Grafen von Eberstein als Konvent für adelige Benediktinerinnen gegründet wurde.\n\nDie heutige Ruine stammt von einem barocken Neubau des 18. Jahrhunderts. Nach der Säkularisation wurde das Kloster aufgehoben und brannte später aus. Erhalten sind die Fassade der Kirche mit ihren zwei Türmen und Teile der Konventsgebäude, die eindrucksvoll im Tal stehen. Im Sommer finden in der Ruine Konzerte und Theater statt.\n\nFrauenalb liegt an der Albtalbahn, und durch das Tal führen Wanderwege, etwa zur Klosterruine Herrenalb. Für einen kurzen Abstecher von der A8 bei Karlsruhe eignet sich ein Spaziergang zur Ruine.\n\nAn der A8 gibt es laut unserer Quelle zwei Tafeln für „Klosterruine Frauenalb“: bei Kilometer 255,1 in Fahrtrichtung Westen und bei Kilometer 263,9 in Fahrtrichtung Osten. Von der Autobahn bis Marxzell-Frauenalb sind es nach unserer Schätzung rund 18 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 18,
+    "abstecher_min": 21,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Frauenalb_kloster_sued.jpg/1920px-Frauenalb_kloster_sued.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Frauenalb_kloster_sued.jpg",
+      "urheber": "2micha",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Frauenalb (Frauenalb kloster sued)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Frauenalb",
+        "url": "https://de.wikipedia.org/wiki/Frauenalb"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-619",
+    "slug": "naturpark-schwarzwald-mitte-nord",
+    "titel": "Naturpark Schwarzwald Mitte/Nord",
+    "schildtext": "Naturpark Schwarzwald Mitte/Nord",
+    "autobahn": "A8",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 260.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "natur",
+    "ort": "Nordschwarzwald",
+    "koordinaten_schild": {
+      "lat": 48.94109,
+      "lng": 8.50839,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.5615,
+      "lng": 8.2219
+    },
+    "beschreibung": "Der Naturpark Schwarzwald Mitte/Nord ist einer der größten Naturparks in Deutschland. Zusammen mit dem südlich anschließenden Naturpark Südschwarzwald umfasst er fast den gesamten Schwarzwald und angrenzende Gebiete. Er reicht von Pforzheim und Karlsruhe im Norden bis etwa auf die Höhe von Freiburg.\n\nDie Landschaft ist geprägt von dichten Nadel- und Mischwäldern, tiefen Tälern, Mooren, Karseen und Höhen mit weiten Aussichten. Zum Naturpark gehören bekannte Ziele wie der Mummelsee an der Schwarzwaldhochstraße, die Hornisgrinde und die Kurorte Baden-Baden und Bad Wildbad. Im Herzen liegt der Nationalpark Schwarzwald.\n\nFür einen Abstecher sollte man einen ganzen Tag einplanen, etwa für eine Fahrt auf der Schwarzwaldhochstraße oder eine Wanderung auf dem Westweg. Von der A8 bei Karlsruhe oder Pforzheim aus erreicht man den Nordschwarzwald schnell.\n\nDie braune Tafel für „Naturpark Schwarzwald Mitte/Nord“ steht laut unserer Quelle an der A8 bei Kilometer 260,4 in Fahrtrichtung Osten. Von der Autobahn bis Nordschwarzwald sind es nach unserer Schätzung rund 80 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 80,
+    "abstecher_min": 57,
+    "abstecher_index": 1,
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Forbachtal-Schwarzwald-IMGP3165.jpg/1920px-Forbachtal-Schwarzwald-IMGP3165.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Forbachtal-Schwarzwald-IMGP3165.jpg",
+      "urheber": "Rainer Lück 1RL.de",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Naturpark Schwarzwald Mitte/Nord (Forbachtal Schwarzwald IMGP3165)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Naturpark Schwarzwald Mitte/Nord",
+        "url": "https://de.wikipedia.org/wiki/Naturpark_Schwarzwald_Mitte%2FNord"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-620",
+    "slug": "faecherstadt-karlsruhe",
+    "titel": "Fächerstadt Karlsruhe",
+    "schildtext": "Fächerstadt Karlsruhe",
+    "autobahn": "A8",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 261.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "stadt",
+    "ort": "Karlsruhe",
+    "koordinaten_schild": {
+      "lat": 48.98022,
+      "lng": 8.43667,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.014,
+      "lng": 8.4043
+    },
+    "beschreibung": "Karlsruhe ist mit gut 300.000 Einwohnern die drittgrößte Stadt Baden-Württembergs. Gegründet wurde sie 1715 von Markgraf Karl Wilhelm von Baden-Durlach – auf dem Reißbrett. Vom Schlossturm aus laufen die Straßen strahlenförmig wie die Streben eines Fächers in alle Richtungen, daher der Name Fächerstadt.\n\nMittelpunkt ist das Karlsruher Schloss mit dem Badischen Landesmuseum und dem großen Schlossgarten. In der Stadt haben das Bundesverfassungsgericht und der Bundesgerichtshof ihren Sitz, weshalb Karlsruhe auch Residenz des Rechts genannt wird. Bekannt ist zudem das ZKM, das Zentrum für Kunst und Medien.\n\nFür einen Abstecher eignen sich ein Spaziergang vom Marktplatz mit der Pyramide zum Schloss und eine Runde durch den Schlossgarten. Vom Schlossturm aus sieht man die Fächerform am besten.\n\nDie braune Tafel für „Fächerstadt Karlsruhe“ steht laut unserer Quelle an der A8 bei Kilometer 261,3 in Fahrtrichtung Westen. Von der Autobahn bis Karlsruhe sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Karlsruhe_asv2022-10_img07_Schloss_Karlsruhe.jpg/1920px-Karlsruhe_asv2022-10_img07_Schloss_Karlsruhe.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Karlsruhe_asv2022-10_img07_Schloss_Karlsruhe.jpg",
+      "urheber": "A.Savin",
+      "lizenz": "FAL",
+      "lizenz_url": "https://artlibre.org/licence/lal/en",
+      "alt": "Foto: Karlsruhe (Karlsruhe asv2022 10 img07 Schloss Karlsruhe)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Karlsruhe",
+        "url": "https://de.wikipedia.org/wiki/Karlsruhe"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
   }
 ]
