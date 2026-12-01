@@ -15,7 +15,7 @@ const Koordinate = z.object({
 });
 
 export const SchildSchema = z.object({
-  id: z.string().regex(/^bsa-\d{3}$/),
+  id: z.string().regex(/^bsa-\d{3,}$/),
   slug: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, "nur a–z, 0–9 und Bindestriche"),
   titel: z.string().min(2),
   schildtext: z.string().min(2),

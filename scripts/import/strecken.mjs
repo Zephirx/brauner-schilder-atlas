@@ -1,0 +1,59 @@
+// Ermittelt den Streckenverlauf einer Autobahn als Linienzug (OSRM-Route über Wegpunkte auf der Autobahn).
+// Dient dazu, die ungefähre Tafelposition (nächster Autobahnpunkt zum Ziel) und die Abstecher-Strecke zu schätzen.
+// Routendaten: OSRM-Demo-Server, Daten © OpenStreetMap-Mitwirkende (ODbL).
+import { holen, lesen, schreiben, distKm } from "./lib.mjs";
+
+/** Wegpunkte [lat, lng] je Autobahnabschnitt – so gewählt, dass die schnellste Route der Autobahn folgt */
+export const WEGPUNKTE = {
+  A7: [[[54.805, 9.330], [53.55, 9.92], [51.53, 9.88], [50.55, 9.70], [49.30, 10.30], [47.565, 10.66]]],
+  A9: [[[52.33, 13.03], [51.35, 12.20], [50.30, 11.85], [49.40, 11.25], [48.19, 11.62]]],
+  A4: [
+    [[50.785, 6.010], [50.89, 6.55], [50.96, 7.10], [50.98, 7.60], [50.995, 7.97]],
+    [[50.86, 9.58], [50.98, 10.05], [50.97, 10.70], [50.94, 11.40], [50.88, 12.10], [50.86, 12.75], [51.06, 13.65], [51.15, 14.40], [51.14, 14.98]],
+  ],
+};
+
+export async function strecke(autobahn) {
+  const pfad = `data/import/cache/strecken/${autobahn}.json`;
+  const vorhanden = lesen(pfad, null);
+  if (vorhanden) return vorhanden;
+  const abschnitte = [];
+  for (const wp of WEGPUNKTE[autobahn] ?? []) {
+    const coords = wp.map(([lat, lng]) => `${lng},${lat}`).join(";");
+    const r = await holen(`https://router.project-osrm.org/route/v1/driving/${coords}?overview=false&steps=true&geometries=geojson`, { pause: 1500 });
+    // nur Routenschritte übernehmen, deren Straßennummer die Autobahn enthält (z. B. „A 7“, „A 7;E 45“)
+    const nr = autobahn.slice(1);
+    const re = new RegExp(`(^|[;, ])A ?${nr}($|[;, ])`);
+    const punkte = [];
+    for (const leg of r.routes[0].legs) for (const st of leg.steps) {
+      if (!re.test(st.ref ?? "")) continue;
+      for (const [lng, lat] of st.geometry.coordinates) punkte.push([Math.round(lat * 1e5) / 1e5, Math.round(lng * 1e5) / 1e5]);
+    }
+    abschnitte.push(punkte);
+  }
+  const daten = { autobahn, quelle: "OSRM-Demo-Server, Daten © OpenStreetMap-Mitwirkende (ODbL)", abschnitte };
+  schreiben(pfad, daten);
+  return daten;
+}
+
+/** nächster Punkt des Linienzugs (auf den Stützpunkten) zu p */
+export function naechsterPunkt(str, p) {
+  let best = null;
+  for (const a of str.abschnitte) for (const [lat, lng] of a) {
+    const d = distKm(p, { lat, lng });
+    if (!best || d < best.d) best = { d, lat, lng };
+  }
+  return best;
+}
+
+if (import.meta.url === `file://${process.argv[1]}`) {
+  const schilder = lesen("data/schilder.json");
+  for (const ab of process.argv.slice(2)) {
+    const s = await strecke(ab);
+    console.log(`✓ ${ab}: ${s.abschnitte.map((a) => a.length).join(" + ")} Stützpunkte`);
+    for (const x of schilder.filter((x) => x.autobahn === ab)) {
+      const n = naechsterPunkt(s, x.koordinaten_schild);
+      console.log(`  ${x.titel.padEnd(45)} Tafelpunkt ${n.d.toFixed(1)} km neben der Route, Ziel ${naechsterPunkt(s, x.koordinaten_ziel).d.toFixed(1)} km`);
+    }
+  }
+}
