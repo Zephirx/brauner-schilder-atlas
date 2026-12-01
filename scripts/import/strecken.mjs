@@ -5,6 +5,7 @@ import { holen, lesen, schreiben, distKm } from "./lib.mjs";
 
 /** Wegpunkte [lat, lng] je Autobahnabschnitt – so gewählt, dass die schnellste Route der Autobahn folgt */
 export const WEGPUNKTE = {
+  A3: [[[51.87, 6.17], [51.53, 6.86], [50.95, 7.06], [50.40, 7.60], [50.05, 8.60], [49.77, 9.95], [49.45, 11.10], [49.03, 12.10], [48.42, 13.43]]],
   A1: [
     [[54.37, 11.00], [53.86, 10.66], [53.56, 10.10], [53.07, 8.80], [52.28, 8.05], [51.97, 7.63], [51.37, 7.47], [50.93, 6.92], [50.47, 6.67]],
     [[50.21, 6.82], [49.75, 6.66], [49.27, 6.99]],

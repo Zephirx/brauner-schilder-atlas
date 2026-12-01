@@ -28099,5 +28099,1690 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-501",
+    "slug": "textilwerk-bocholt",
+    "titel": "TextilWerk Bocholt",
+    "schildtext": "Industriekultur · Textilmuseum Bocholt",
+    "autobahn": "A3",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Südosten",
+        "km": 15.2
+      },
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 40.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "industrie",
+    "ort": "Bocholt",
+    "koordinaten_schild": {
+      "lat": 51.76953,
+      "lng": 6.53983,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.835,
+      "lng": 6.6281
+    },
+    "beschreibung": "Bocholt im Westmünsterland war über Generationen eine Stadt der Textilindustrie. Das TextilWerk Bocholt, eines der acht Industriemuseen des Landschaftsverbands Westfalen-Lippe, erzählt diese Geschichte. Es besteht aus zwei Standorten rechts und links der Bocholter Aa.\n\nDie Weberei ist eine nachgebaute Textilfabrik aus der Zeit um 1900, in der historische Webstühle laufen und Stoffe herstellen, die man im Museumsladen kaufen kann. Gegenüber liegt die Spinnerei, ein echtes früheres Fabrikgebäude, in dem die Geschichte des Spinnens und die Arbeit in den Textilfabriken gezeigt werden. Dabei geht es um Technik ebenso wie um soziale Fragen: Arbeitszeiten, Kinderarbeit und das Leben der Arbeiterfamilien.\n\nBocholt liegt nahe der niederländischen Grenze, ein gutes Stück von der A3 entfernt. Für technik- und geschichtsinteressierte Reisende lohnt sich der Abstecher; man sollte etwa zwei Stunden einplanen.\n\nAn der A3 gibt es laut unserer Quelle zwei Tafeln für „TextilWerk Bocholt“: bei Kilometer 15,2 in Fahrtrichtung Südosten und bei Kilometer 40,5 in Fahrtrichtung Nordwesten. Von der Autobahn bis Bocholt sind es nach unserer Schätzung rund 18 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 18,
+    "abstecher_min": 16,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/2025-04-22_LWL-Museum_Textilwerk_Weberei_85.jpg/1920px-2025-04-22_LWL-Museum_Textilwerk_Weberei_85.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:2025-04-22_LWL-Museum_Textilwerk_Weberei_85.jpg",
+      "urheber": "Ziko van Dijk",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: LWL-Museum Textilwerk (2025 04 22 LWL Museum Textilwerk Weberei 85)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: LWL-Museum Textilwerk",
+        "url": "https://de.wikipedia.org/wiki/LWL-Museum_Textilwerk"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-502",
+    "slug": "wasserburg-anholt-und-schloss-moyland",
+    "titel": "Wasserburg Anholt und Schloss Moyland",
+    "schildtext": "Wasserburg Anholt · Schloss Moyland",
+    "autobahn": "A3",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Südosten",
+        "km": 19
+      },
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 25.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "burg",
+    "ort": "Isselburg-Anholt",
+    "koordinaten_schild": {
+      "lat": 51.82162,
+      "lng": 6.41983,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.8447,
+      "lng": 6.4273
+    },
+    "beschreibung": "Die Tafel nennt zwei Wasserschlösser am Niederrhein. Die Burg Anholt im gleichnamigen Stadtteil von Isselburg ist eines der größten Wasserschlösser des Münsterlandes. Ihre Ursprünge liegen in einem Wehrbau des 12. Jahrhunderts, der den Besitz des Bistums Utrecht sicherte. Die Gräften werden von der Issel gespeist.\n\nDie Burg ist bis heute im Besitz der Fürsten zu Salm-Salm und beherbergt ein Museum mit einer bedeutenden Gemäldesammlung, darunter Werke niederländischer Meister. Um die Burg liegen ein barocker Garten und ein Landschaftspark, die sogenannte Anholter Schweiz, mit einem kleinen Biotopwildpark.\n\nSchloss Moyland bei Bedburg-Hau, das zweite Ziel der Tafel, liegt weiter westlich und ist ein neugotisches Wasserschloss mit einem Museum für moderne Kunst, darunter eine große Sammlung von Werken von Joseph Beuys. Beide Schlösser lohnen einen Abstecher vom Niederrhein.\n\nAn der A3 gibt es laut unserer Quelle zwei Tafeln für „Wasserburg Anholt und Schloss Moyland“: bei Kilometer 19 in Fahrtrichtung Südosten und bei Kilometer 25,6 in Fahrtrichtung Nordwesten. Von der Autobahn bis Isselburg-Anholt sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Aerial_image_of_Burg_Anholt_%28view_from_the_west%29.jpg/1920px-Aerial_image_of_Burg_Anholt_%28view_from_the_west%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Burg_Anholt_(view_from_the_west).jpg",
+      "urheber": "Carsten Steger",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Burg Anholt (Aerial image of Burg Anholt (view from the west))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Burg Anholt",
+        "url": "https://de.wikipedia.org/wiki/Burg_Anholt"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-503",
+    "slug": "michaelsberg-siegburg",
+    "titel": "Michaelsberg Siegburg",
+    "schildtext": "Abtei Michaelsberg",
+    "autobahn": "A3",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Südosten",
+        "km": 20.7
+      },
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 30.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "kirche",
+    "ort": "Siegburg",
+    "koordinaten_schild": {
+      "lat": 50.8015,
+      "lng": 7.22605,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.7957,
+      "lng": 7.2109
+    },
+    "beschreibung": "Hoch über der Stadt Siegburg, etwa 40 Meter über der Innenstadt, liegt der Michaelsberg mit der früheren Benediktinerabtei. Sie wurde 1064 vom Kölner Erzbischof Anno II. gegründet und bestand bis zur Säkularisation 1803. Danach dienten die Gebäude unter anderem als Heilanstalt.\n\n1914 zogen niederländische Benediktiner ein und belebten das Kloster neu; die Abtei Michaelsberg bestand bis 2011. Heute nutzt das Erzbistum Köln die Anlage als Katholisch-Soziales Institut für Tagungen und Bildung. Die Abteikirche birgt den Annoschrein, einen kostbaren romanischen Reliquienschrein für den heiligen Anno.\n\nVom Michaelsberg hat man einen weiten Blick über Siegburg, das Siegtal und bis zum Siebengebirge. Der Aufstieg aus der Innenstadt ist kurz, und für die Pause von der A3 genügt etwa eine Stunde.\n\nAn der A3 gibt es laut unserer Quelle zwei Tafeln für „Michaelsberg Siegburg“: bei Kilometer 20,7 in Fahrtrichtung Südosten und bei Kilometer 30,7 in Fahrtrichtung Nordwesten. Von der Autobahn bis Siegburg sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 10,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/69/Abtei_michaelsberg-2005_12_25.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Abtei_michaelsberg-2005_12_25.jpg",
+      "urheber": "Daniel Tibi ( Dti ) | daniel-tibi.de",
+      "lizenz": "Public domain",
+      "alt": "Foto: Abtei St. Michael (Siegburg) (Abtei michaelsberg 2005 12 25)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Abtei St. Michael (Siegburg)",
+        "url": "https://de.wikipedia.org/wiki/Abtei_St._Michael_(Siegburg)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-504",
+    "slug": "drachenfels",
+    "titel": "Drachenfels",
+    "schildtext": "Drachenfels",
+    "autobahn": "A3",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Südosten",
+        "km": 31.5
+      },
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 41.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "burg",
+    "ort": "Königswinter",
+    "koordinaten_schild": {
+      "lat": 50.69012,
+      "lng": 7.27067,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.6653,
+      "lng": 7.2097
+    },
+    "beschreibung": "Der Drachenfels im Siebengebirge liegt am Rhein zwischen Königswinter und Bad Honnef. Mit 321 Metern ragt sein Gipfel rund 270 Meter über den Fluss. Durch seine markante Lage, die Burgruine auf dem Gipfel und seine Rolle in der Rheinromantik wurde er im 19. Jahrhundert weit bekannt. Lord Byron besang ihn in einem Gedicht.\n\nDer Berg ist vulkanischen Ursprungs. Auf dem Gipfel stehen die Reste einer mittelalterlichen Burg und ein Plateau mit Aussichtsterrasse, von der man weit über das Rheintal, Bonn und die Kölner Bucht blickt. Auf halber Höhe liegt Schloss Drachenburg, ein prächtiges Schloss aus dem späten 19. Jahrhundert, das besichtigt werden kann.\n\nHinauf geht es zu Fuß, auf dem Rücken eines Esels oder mit der Drachenfelsbahn, der ältesten Zahnradbahn Deutschlands. Für den Ausflug sollte man zwei bis drei Stunden einplanen.\n\nAn der A3 gibt es laut unserer Quelle zwei Tafeln für „Drachenfels“: bei Kilometer 31,5 in Fahrtrichtung Südosten und bei Kilometer 41,7 in Fahrtrichtung Nordwesten. Von der Autobahn bis Königswinter sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 14,
+    "abstecher_index": 4,
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/20130816_Drachenfels.jpg/1920px-20130816_Drachenfels.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:20130816_Drachenfels.jpg",
+      "urheber": "Dmitry Tonkonog and Ksenia Fedosova",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Drachenfels (Siebengebirge) (20130816 Drachenfels)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Drachenfels (Siebengebirge)",
+        "url": "https://de.wikipedia.org/wiki/Drachenfels_(Siebengebirge)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-505",
+    "slug": "naturpark-hohe-mark",
+    "titel": "Naturpark Hohe Mark",
+    "schildtext": "Naturpark Hohe Mark · Westmünsterland",
+    "autobahn": "A3",
+    "richtung": "Richtung Südosten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Südosten",
+        "km": 42.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "natur",
+    "ort": "Hohe Mark",
+    "koordinaten_schild": {
+      "lat": 51.66207,
+      "lng": 6.72488,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.7377,
+      "lng": 6.9174
+    },
+    "beschreibung": "Der Naturpark Hohe Mark wurde 1963 gegründet und gehört mit knapp 2000 Quadratkilometern zu den größten Naturparks in Nordrhein-Westfalen. Er liegt zwischen dem nördlichen Ruhrgebiet, dem Westmünsterland und dem Niederrhein.\n\nDie Landschaft ist abwechslungsreich: ausgedehnte Wälder wie die Haard und die Hohe Mark, Heiden, Moore, Bachtäler und die Stauseen von Haltern. Dazwischen liegen Dörfer, Bauernhöfe und Wasserburgen. Für die Menschen im Ruhrgebiet ist der Naturpark ein wichtiges Naherholungsgebiet zum Wandern, Radfahren und Baden.\n\nFür einen Abstecher bietet sich eine Radtour auf den gut ausgebauten Wegen oder ein Besuch am Halterner Stausee mit Sandstrand an. In Haltern liegt außerdem das LWL-Römermuseum, das an das römische Lager erinnert, das hier vor rund 2000 Jahren bestand.\n\nDie braune Tafel für „Naturpark Hohe Mark“ steht laut unserer Quelle an der A3 bei Kilometer 42,5 in Fahrtrichtung Südosten. Von der Autobahn bis Hohe Mark sind es nach unserer Schätzung rund 23 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 23,
+    "abstecher_min": 41,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Haltern_am_See%2C_Hohe_Mark%2C_Naturschutzgebiet_%22Hohemarkenbusch%22_--_2021_--_6546.jpg/1920px-Haltern_am_See%2C_Hohe_Mark%2C_Naturschutzgebiet_%22Hohemarkenbusch%22_--_2021_--_6546.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Haltern_am_See,_Hohe_Mark,_Naturschutzgebiet_%22Hohemarkenbusch%22_--_2021_--_6546.jpg",
+      "urheber": "Dietmar Rabich",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Naturpark Hohe Mark (Haltern am See, Hohe Mark, Naturschutzgebiet \"Hohemarkenbusch\"   2021   6546)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Naturpark Hohe Mark",
+        "url": "https://de.wikipedia.org/wiki/Naturpark_Hohe_Mark"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-506",
+    "slug": "westerwald",
+    "titel": "Westerwald",
+    "schildtext": "Westerwald",
+    "autobahn": "A3",
+    "richtung": "Richtung Südosten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Südosten",
+        "km": 42.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "natur",
+    "ort": "Westerwald",
+    "koordinaten_schild": {
+      "lat": 50.4523,
+      "lng": 7.89831,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.6611,
+      "lng": 8.1015
+    },
+    "beschreibung": "Der Westerwald ist ein Mittelgebirge im rechtsrheinischen Teil des Rheinischen Schiefergebirges. Er erstreckt sich über Rheinland-Pfalz, Hessen und Nordrhein-Westfalen zwischen Dill, Lahn, Rhein und Sieg. Höchster Punkt ist die Fuchskaute mit gut 657 Metern. Die A3 führt über eine lange Strecke mitten durch ihn hindurch.\n\nDie Landschaft ist von Hochflächen, Wäldern, Bachtälern und Seen geprägt. Bekannt ist der Westerwald für seinen Ton und das daraus hergestellte Steinzeug, das typische graublaue Westerwälder Geschirr; das Kannenbäckerland rund um Höhr-Grenzhausen ist bis heute ein Zentrum der Keramik. Dazu kommen Basalt und Schiefer, die lange abgebaut wurden.\n\nFür einen Abstecher eignen sich Wanderungen auf dem Westerwaldsteig, ein Besuch an der Westerwälder Seenplatte oder ein Bummel durch Städtchen wie Hachenburg und Montabaur.\n\nDie braune Tafel für „Westerwald“ steht laut unserer Quelle an der A3 bei Kilometer 42,7 in Fahrtrichtung Südosten. Von der Autobahn bis Westerwald sind es nach unserer Schätzung rund 45 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 45,
+    "abstecher_min": 49,
+    "abstecher_index": 1,
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Westerwald",
+        "url": "https://de.wikipedia.org/wiki/Westerwald"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-507",
+    "slug": "lvr-niederrheinmuseum-wesel",
+    "titel": "LVR-Niederrheinmuseum Wesel",
+    "schildtext": "Niederrheinmuseum Wesel",
+    "autobahn": "A3",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Südosten",
+        "km": 46.5
+      },
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 50
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "museum",
+    "ort": "Wesel",
+    "koordinaten_schild": {
+      "lat": 51.69055,
+      "lng": 6.67602,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.6513,
+      "lng": 6.6144
+    },
+    "beschreibung": "Das LVR-Niederrheinmuseum in Wesel ist ein deutsch-niederländisches Regionalmuseum, das sich der Geschichte, Kultur und dem Brauchtum des Niederrheins widmet. Seit Sommer 2025 richtet es sich mit einem neuen Konzept vor allem an Familien und Kinder und legt einen Schwerpunkt auf inklusive Vermittlung.\n\nDas Museum liegt in der früheren Zitadelle Wesel, einer preußischen Festungsanlage. In Zusammenarbeit mit dem Geopark Ruhrgebiet zeigt es außerdem eine Ausstellung zur Erdgeschichte der Region. Wesel war lange eine bedeutende Hansestadt und Festungsstadt am Zusammenfluss von Rhein und Lippe.\n\nIn der Stadt lohnen der Willibrordi-Dom und das Berliner Tor, ein barockes Festungstor, einen Blick. Für Familien auf der Fahrt am Niederrhein ist das Museum ein lebendiger Halt. Wesel liegt einige Kilometer westlich der A3.\n\nAn der A3 gibt es laut unserer Quelle zwei Tafeln für „LVR-Niederrheinmuseum Wesel“: bei Kilometer 46,5 in Fahrtrichtung Südosten und bei Kilometer 50 in Fahrtrichtung Nordwesten. Von der Autobahn bis Wesel sind es nach unserer Schätzung rund 13 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 13,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Au%C3%9Fenansicht_des_LVR-Niederrheinmuseums_Wesel.jpg/1920px-Au%C3%9Fenansicht_des_LVR-Niederrheinmuseums_Wesel.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Au%C3%9Fenansicht_des_LVR-Niederrheinmuseums_Wesel.jpg",
+      "urheber": "Wikischreiberin16",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: LVR-Niederrheinmuseum Wesel (Außenansicht des LVR Niederrheinmuseums Wesel)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: LVR-Niederrheinmuseum Wesel",
+        "url": "https://de.wikipedia.org/wiki/LVR-Niederrheinmuseum_Wesel"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-508",
+    "slug": "zoo-neuwied",
+    "titel": "Zoo Neuwied",
+    "schildtext": "ZOO NEUWIED",
+    "autobahn": "A3",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Südosten",
+        "km": 53.8
+      },
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 62.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "natur",
+    "ort": "Neuwied",
+    "koordinaten_schild": {
+      "lat": 50.56697,
+      "lng": 7.52063,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.4531,
+      "lng": 7.5625
+    },
+    "beschreibung": "Der Zoo Neuwied liegt am Rand der Stadt Neuwied östlich des Stadtteils Heimbach-Weis, am Rand des Naturparks Rhein-Westerwald. Er ist einer der größten Zoos in Rheinland-Pfalz und zieht jedes Jahr Hunderttausende Besucher an.\n\nDie Gehege liegen in einem bewaldeten, hügeligen Gelände. Zu sehen sind Tiere aus allen Kontinenten, darunter Menschenaffen, Raubkatzen, Huftiere, Vögel und Reptilien. Ein Schwerpunkt liegt auf der Beteiligung an Erhaltungszuchtprogrammen für bedrohte Arten. Für Kinder gibt es Spielplätze und einen Streichelzoo.\n\nFür den Besuch sollte man einen halben Tag einplanen, die Wege sind teils hügelig. Neuwied liegt am Rhein gegenüber von Koblenz; der Zoo ist von der A3 aus in etwa einer Viertelstunde erreichbar.\n\nAn der A3 gibt es laut unserer Quelle zwei Tafeln für „Zoo Neuwied“: bei Kilometer 53,8 in Fahrtrichtung Südosten und bei Kilometer 62,5 in Fahrtrichtung Nordwesten. Von der Autobahn bis Neuwied sind es nach unserer Schätzung rund 20 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 20,
+    "abstecher_min": 24,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Zoo-neuwied-allee.jpg/1920px-Zoo-neuwied-allee.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Zoo-neuwied-allee.jpg",
+      "urheber": "A.Savin",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Zoo Neuwied (Zoo neuwied allee)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Zoo Neuwied",
+        "url": "https://de.wikipedia.org/wiki/Zoo_Neuwied"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-509",
+    "slug": "foerderturm-grube-georg",
+    "titel": "Förderturm Grube Georg",
+    "schildtext": "Förderturm Grube Georg · Industriedenkmal Willroth",
+    "autobahn": "A3",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Südosten",
+        "km": 55.5
+      },
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 61
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "industrie",
+    "ort": "Willroth",
+    "koordinaten_schild": {
+      "lat": 50.56697,
+      "lng": 7.52063,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.5672,
+      "lng": 7.5222
+    },
+    "beschreibung": "Direkt neben der A3 bei Willroth im Westerwald ragt ein stählernes Fördergerüst in den Himmel. Es gehörte zur Grube Georg, einem Eisenerzbergwerk, und ist heute ein Industriedenkmal, das von der Autobahn aus weithin sichtbar ist.\n\nDer Westerwald war über Jahrhunderte eine Bergbauregion. Neben Ton, Basalt und Schiefer wurden hier auch Eisenerze abgebaut, die in den Hütten des Sieger- und Westerwalds verarbeitet wurden. Die Grube Georg gehörte zu den wichtigen Erzgruben der Gegend, bis der Bergbau im 20. Jahrhundert unrentabel wurde.\n\nFür Reisende ist der Förderturm vor allem ein Wahrzeichen am Weg. Wer anhält, kann das Denkmal aus der Nähe betrachten und sich auf Informationstafeln über die Geschichte des Bergbaus im Westerwald informieren. Ein kurzer Halt genügt.\n\nAn der A3 gibt es laut unserer Quelle zwei Tafeln für „Förderturm Grube Georg“: bei Kilometer 55,5 in Fahrtrichtung Südosten und bei Kilometer 61 in Fahrtrichtung Nordwesten. Von der Autobahn bis Willroth sind es nach unserer Schätzung rund 2 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 2,
+    "abstecher_min": 2,
+    "abstecher_index": 4,
+    "besuchsdauer": "30 Min.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Grube-Georg-021.JPG/1920px-Grube-Georg-021.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Grube-Georg-021.JPG",
+      "urheber": "Wolkenkratzer",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Grube Georg (Grube Georg 021)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Grube Georg",
+        "url": "https://de.wikipedia.org/wiki/Grube_Georg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-510",
+    "slug": "dierdorf",
+    "titel": "Dierdorf",
+    "schildtext": "Dierdorf · Ehemalige Wiedische Residenz",
+    "autobahn": "A3",
+    "richtung": "Richtung Nordwesten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 67.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "stadt",
+    "ort": "Dierdorf",
+    "koordinaten_schild": {
+      "lat": 50.56697,
+      "lng": 7.52063,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.5489,
+      "lng": 7.6594
+    },
+    "beschreibung": "Dierdorf ist eine kleine Stadt im Landkreis Neuwied im Westerwald und liegt direkt an der A3. Die Tafel erinnert daran, dass Dierdorf früher eine Residenz des Hauses Wied war: Die Grafen und späteren Fürsten von Wied-Runkel hatten hier ihren Sitz.\n\nVon dem einstigen Schloss ist nur wenig erhalten, doch im Stadtbild erinnern der Schlosspark und einige Gebäude an die Zeit als Residenzstadt. Die evangelische Kirche und die Häuser rund um den Marktplatz geben dem Ort einen kleinstädtischen Charakter.\n\nFür Reisende ist Dierdorf vor allem ein ruhiger Halt nahe der Autobahn. Ein kurzer Spaziergang durch den Schlosspark und den Ortskern bietet Abwechslung von der Fahrt. Die Westerwälder Seenplatte liegt nur wenige Kilometer östlich.\n\nDie braune Tafel für „Dierdorf“ steht laut unserer Quelle an der A3 bei Kilometer 67,2 in Fahrtrichtung Nordwesten. Von der Autobahn bis Dierdorf sind es nach unserer Schätzung rund 13 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 13,
+    "abstecher_min": 10,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Dierdorf_007.jpg/1920px-Dierdorf_007.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Dierdorf_007.jpg",
+      "urheber": "Wolkenkratzer",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Dierdorf (Dierdorf 007)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Dierdorf",
+        "url": "https://de.wikipedia.org/wiki/Dierdorf"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-511",
+    "slug": "zoo-duisburg",
+    "titel": "Zoo Duisburg",
+    "schildtext": "Zoo Duisburg",
+    "autobahn": "A3",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Südosten",
+        "km": 74.2
+      },
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 81
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "natur",
+    "ort": "Duisburg",
+    "koordinaten_schild": {
+      "lat": 51.43529,
+      "lng": 6.80852,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.4353,
+      "lng": 6.8053
+    },
+    "beschreibung": "Der Zoo Duisburg wurde 1934 von Bürgern der Stadt gegründet. Bekannt ist er vor allem für zwei Dinge: sein Delfinarium und die erste dauerhafte Haltung von Koalas in Deutschland, die lange Zeit die einzige war.\n\nDaneben hält der Zoo zahlreiche Tiere, die man in anderen Zoos selten sieht, etwa Riesenotter aus Südamerika, Fossas aus Madagaskar, Nebelparder aus Asien und Wombats aus Australien. Der Zoo liegt im Duisburger Stadtwald und wird von der A3 in zwei Teile geteilt, die durch eine Brücke verbunden sind.\n\nFür einen Besuch sollte man mindestens einen halben Tag einplanen. Der Zoo liegt direkt an der Autobahn, die Anfahrt ist kurz. Für Familien ist er eines der lohnendsten Ziele im westlichen Ruhrgebiet.\n\nAn der A3 gibt es laut unserer Quelle zwei Tafeln für „Zoo Duisburg“: bei Kilometer 74,2 in Fahrtrichtung Südosten und bei Kilometer 81 in Fahrtrichtung Nordwesten. Von der Autobahn bis Duisburg sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 9,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Netzgiraffen_-_Reticulated_giraffe_-_Giraffa_camelopardalis_reticulata.jpg/1920px-Netzgiraffen_-_Reticulated_giraffe_-_Giraffa_camelopardalis_reticulata.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Netzgiraffen_-_Reticulated_giraffe_-_Giraffa_camelopardalis_reticulata.jpg",
+      "urheber": "Raimond Spekking",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Zoo Duisburg (Netzgiraffen   Reticulated giraffe   Giraffa camelopardalis reticulata)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Zoo Duisburg",
+        "url": "https://de.wikipedia.org/wiki/Zoo_Duisburg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-512",
+    "slug": "bad-ems",
+    "titel": "Bad Ems",
+    "schildtext": "Thermen Bad Ems",
+    "autobahn": "A3",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Südosten",
+        "km": 83
+      },
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 90.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "stadt",
+    "ort": "Bad Ems",
+    "koordinaten_schild": {
+      "lat": 50.44805,
+      "lng": 7.78453,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.3381,
+      "lng": 7.7106
+    },
+    "beschreibung": "Bad Ems an der unteren Lahn ist eine der bedeutenden Kurstädte Europas – und gehört seit 2021 als Teil der Great Spa Towns of Europe zum UNESCO-Welterbe. Im 19. Jahrhundert kamen Kaiser, Zaren und Künstler zur Kur, darunter Kaiser Wilhelm I., der hier fast jeden Sommer verbrachte.\n\nBerühmt wurde die Stadt durch die Emser Depesche: 1870 schickte Wilhelm I. von hier ein Telegramm an Bismarck, dessen verschärfte Veröffentlichung zum Auslöser des Deutsch-Französischen Krieges wurde. Das Kurviertel mit Kurhaus, Kursaal, Spielbank und den Bäderbauten entlang der Lahn ist bis heute prachtvoll erhalten.\n\nDie Tafel nennt die Thermen: In der Emser Therme kann man im Thermalwasser mit Blick auf den Fluss baden. Für einen Abstecher bieten sich ein Spaziergang an der Lahn und durch die Kuranlagen an.\n\nAn der A3 gibt es laut unserer Quelle zwei Tafeln für „Bad Ems“: bei Kilometer 83 in Fahrtrichtung Südosten und bei Kilometer 90,6 in Fahrtrichtung Nordwesten. Von der Autobahn bis Bad Ems sind es nach unserer Schätzung rund 25 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 25,
+    "abstecher_min": 21,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "unesco": true,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Lahnblick_bei_bad_ems_ds_wv_06_2008.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Lahnblick_bei_bad_ems_ds_wv_06_2008.jpg",
+      "urheber": "Dirk Schmidt (Celsius auf Wikivoyage)",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Bad Ems (Lahnblick bei bad ems ds wv 06 2008)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Bad Ems",
+        "url": "https://de.wikipedia.org/wiki/Bad_Ems"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-513",
+    "slug": "schloss-montabaur",
+    "titel": "Schloss Montabaur",
+    "schildtext": "Schloss Montabaur",
+    "autobahn": "A3",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Südosten",
+        "km": 83.6
+      },
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 91.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "burg",
+    "ort": "Montabaur",
+    "koordinaten_schild": {
+      "lat": 50.44614,
+      "lng": 7.82726,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.4386,
+      "lng": 7.8264
+    },
+    "beschreibung": "Das barocke Schloss Montabaur ist das Wahrzeichen der Stadt im Westerwald. Es steht weithin sichtbar auf dem Schlossberg mitten in der Stadt, auf rund 320 Metern Höhe, und fällt durch seine gelb gestrichene Fassade auf. Von der A3 aus ist es gut zu sehen.\n\nAn der Stelle des Schlosses stand ursprünglich eine Burg der Trierer Erzbischöfe, die das Gebiet verwalteten. Im 17. und 18. Jahrhundert wurde sie zu einem Schloss umgebaut. Heute dient es als Tagungs- und Schulungszentrum der Akademie Deutscher Genossenschaften und ist daher nur eingeschränkt zugänglich.\n\nUnterhalb des Schlosses liegt die Altstadt von Montabaur mit Fachwerkhäusern rund um den Großen Markt. Für eine Pause von der Autobahn eignet sich ein Bummel durch die Gassen und ein Spaziergang hinauf zum Schlossberg mit Blick über den Westerwald.\n\nAn der A3 gibt es laut unserer Quelle zwei Tafeln für „Schloss Montabaur“: bei Kilometer 83,6 in Fahrtrichtung Südosten und bei Kilometer 91,4 in Fahrtrichtung Nordwesten. Von der Autobahn bis Montabaur sind es nach unserer Schätzung rund 2 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 2,
+    "abstecher_min": 4,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Schloss_montabaur1.jpg/1920px-Schloss_montabaur1.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schloss_montabaur1.jpg",
+      "urheber": "Janpol",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Schloss Montabaur (Schloss montabaur1)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Schloss Montabaur",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Montabaur"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-514",
+    "slug": "schloss-oranienstein-diez",
+    "titel": "Schloss Oranienstein Diez",
+    "schildtext": "Schloss Oranienstein Diez",
+    "autobahn": "A3",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Südosten",
+        "km": 94
+      },
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 101.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "burg",
+    "ort": "Diez",
+    "koordinaten_schild": {
+      "lat": 50.404,
+      "lng": 8.01577,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.3839,
+      "lng": 8.0111
+    },
+    "beschreibung": "Schloss Oranienstein in Diez an der Lahn wurde von 1672 bis 1681 auf den Ruinen eines früheren Benediktinerinnenklosters gebaut. Bis 1815 gehörte es den Grafen und Fürsten von Nassau-Dietz, von denen das niederländische Königshaus abstammt. Es ist eines von vier Schlössern in Deutschland, die nach dem Haus Oranien benannt sind.\n\nHeute wird das Schloss von der Bundeswehr genutzt. Ein Museum im Schloss erzählt die Geschichte des Hauses Nassau-Oranien und zeigt Räume mit barocker Ausstattung; besichtigen kann man es bei Führungen. Die Verbindung zu den Niederlanden ist bis heute lebendig, und Mitglieder des niederländischen Königshauses haben Oranienstein besucht.\n\nIn der Altstadt von Diez steht außerdem das Grafenschloss auf einem Felsen über der Lahn. Für einen Abstecher sollte man die Führungszeiten im Schloss vorab prüfen.\n\nAn der A3 gibt es laut unserer Quelle zwei Tafeln für „Schloss Oranienstein Diez“: bei Kilometer 94 in Fahrtrichtung Südosten und bei Kilometer 101,7 in Fahrtrichtung Nordwesten. Von der Autobahn bis Diez sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 22,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Aerial_image_of_the_Schloss_Oranienstein_%28view_from_the_south%29.jpg/1920px-Aerial_image_of_the_Schloss_Oranienstein_%28view_from_the_south%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Schloss_Oranienstein_(view_from_the_south).jpg",
+      "urheber": "Carsten Steger",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Schloss Oranienstein (Aerial image of the Schloss Oranienstein (view from the south))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Schloss Oranienstein",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Oranienstein"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-515",
+    "slug": "neanderthal-museum",
+    "titel": "Neanderthal Museum",
+    "schildtext": "Neanderthal · Fundstelle und Museum",
+    "autobahn": "A3",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Südosten",
+        "km": 98.5
+      },
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 105.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "museum",
+    "ort": "Mettmann",
+    "koordinaten_schild": {
+      "lat": 51.22359,
+      "lng": 6.91807,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.2261,
+      "lng": 6.9511
+    },
+    "beschreibung": "Das Neandertal ist ein Talabschnitt der Düssel zwischen Erkrath und Mettmann, etwa zehn Kilometer östlich von Düsseldorf. Hier fanden Arbeiter 1856 in einer Höhle Knochen eines Urmenschen. Der Fund wurde weltberühmt und gab einer ganzen Menschenart ihren Namen: dem Neandertaler.\n\nDie ursprüngliche Schlucht wurde im 19. Jahrhundert durch den Abbau von Kalkstein weitgehend zerstört, die Fundstelle ist aber markiert. Später fanden Archäologen an der Stelle weitere Knochenstücke, die zum ersten Fund passten. Das Neanderthal Museum erzählt die Geschichte der Menschheit von den Anfängen bis heute und zeigt lebensechte Rekonstruktionen von Neandertalern.\n\nRund um das Museum gibt es einen Erlebnispfad zur Fundstelle und ein Wildgehege mit Tieren aus der Eiszeit, etwa Wisenten und Wildpferden. Für Museum und Tal sollte man etwa zwei Stunden einplanen.\n\nAn der A3 gibt es laut unserer Quelle zwei Tafeln für „Neanderthal Museum“: bei Kilometer 98,5 in Fahrtrichtung Südosten und bei Kilometer 105,4 in Fahrtrichtung Nordwesten. Von der Autobahn bis Mettmann sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 11,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Neanderthal_Valley_3.jpg/1920px-Neanderthal_Valley_3.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Neanderthal_Valley_3.jpg",
+      "urheber": "Cordula",
+      "lizenz": "CC BY-SA 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt": "Foto: Neandertal (Neanderthal Valley 3)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Neandertal",
+        "url": "https://de.wikipedia.org/wiki/Neandertal"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-516",
+    "slug": "basilika-st-margareta-gerresheim",
+    "titel": "Basilika St. Margareta Gerresheim",
+    "schildtext": "Basilika St. Margareta",
+    "autobahn": "A3",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Südosten",
+        "km": 98.8
+      },
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 106.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "kirche",
+    "ort": "Düsseldorf-Gerresheim",
+    "koordinaten_schild": {
+      "lat": 51.23801,
+      "lng": 6.90994,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.2371,
+      "lng": 6.863
+    },
+    "beschreibung": "Die Basilika St. Margareta in Düsseldorf-Gerresheim war bis 1803 die Kirche eines Frauenstifts, das schon im 9. Jahrhundert entstand. Es gehörte zu den ältesten Kanonissenstiften im Erzbistum Köln.\n\nDie heutige Kirche ist ein spätromanischer Bau aus dem 13. Jahrhundert und eines der wichtigsten mittelalterlichen Bauwerke Düsseldorfs. Bekannt ist vor allem das Gerresheimer Kreuz, ein großes hölzernes Kruzifix aus dem 10. Jahrhundert, das zu den ältesten erhaltenen Großkreuzen nördlich der Alpen gehört. Der Kirchenschatz enthält weitere wertvolle Stücke.\n\nGerresheim liegt im Osten von Düsseldorf. Für einen kurzen Halt lohnt sich ein Blick in die Basilika und ein Spaziergang über den Gerricusplatz. Die A3 verläuft nur wenige Kilometer östlich.\n\nAn der A3 gibt es laut unserer Quelle zwei Tafeln für „Basilika St. Margareta Gerresheim“: bei Kilometer 98,8 in Fahrtrichtung Südosten und bei Kilometer 106,3 in Fahrtrichtung Nordwesten. Von der Autobahn bis Düsseldorf-Gerresheim sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 13,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/D%C3%BCsseldorf_St_Margaretha_v_S.jpg/1920px-D%C3%BCsseldorf_St_Margaretha_v_S.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf_St_Margaretha_v_S.jpg",
+      "urheber": "Beckstet",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Basilika St. Margareta (Düsseldorf St Margaretha v S)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Basilika St. Margareta",
+        "url": "https://de.wikipedia.org/wiki/Basilika_St._Margareta"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-517",
+    "slug": "burgenstadt-runkel",
+    "titel": "Burgenstadt Runkel",
+    "schildtext": "Burgenstadt Runkel an der Lahn",
+    "autobahn": "A3",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Südosten",
+        "km": 100.1
+      },
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 117.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "burg",
+    "ort": "Runkel",
+    "koordinaten_schild": {
+      "lat": 50.36829,
+      "lng": 8.11608,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.4053,
+      "lng": 8.155
+    },
+    "beschreibung": "Runkel im Landkreis Limburg-Weilburg ist ein kleines Städtchen an der Lahn mit einem besonderen Bild: Auf einem Felsen über dem Fluss steht die Burg Runkel, und gegenüber, auf der anderen Lahnseite, die Burg Schadeck. Die beiden Burgen entstanden in Konkurrenz zueinander, nachdem sich die Herren von Runkel zerstritten hatten.\n\nDie Burg Runkel ist teils Ruine, teils bewohnt, und kann besichtigt werden; ein Museum erzählt ihre Geschichte. Unten verbindet eine alte Steinbrücke aus dem 15. Jahrhundert die beiden Ufer. Fachwerkhäuser säumen die steilen Gassen des Ortes.\n\nFür einen Abstecher eignen sich ein Spaziergang über die Brücke und ein Besuch der Burg. Die Lahn ist hier bei Kanufahrern beliebt, und der Lahnradweg führt durch den Ort. Limburg liegt nur wenige Kilometer entfernt.\n\nAn der A3 gibt es laut unserer Quelle zwei Tafeln für „Burgenstadt Runkel“: bei Kilometer 100,1 in Fahrtrichtung Südosten und bei Kilometer 117,5 in Fahrtrichtung Nordwesten. Von der Autobahn bis Runkel sind es nach unserer Schätzung rund 12 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 12,
+    "abstecher_min": 11,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Aerial_fg064_DSC_1256_Runkel.JPG/1920px-Aerial_fg064_DSC_1256_Runkel.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Aerial_fg064_DSC_1256_Runkel.JPG",
+      "urheber": "Fritz Geller-Grimm",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Runkel (Aerial fg064 DSC 1256 Runkel)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Runkel",
+        "url": "https://de.wikipedia.org/wiki/Runkel"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-518",
+    "slug": "limburger-dom",
+    "titel": "Limburger Dom",
+    "schildtext": "Limburger Dom",
+    "autobahn": "A3",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Südosten",
+        "km": 101.7
+      },
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 113.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "kirche",
+    "ort": "Limburg an der Lahn",
+    "koordinaten_schild": {
+      "lat": 50.39195,
+      "lng": 8.07835,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.3889,
+      "lng": 8.0667
+    },
+    "beschreibung": "Der Limburger Dom thront auf einem Kalkfelsen über der Lahn und der Altstadt von Limburg. Er ist St. Georg geweiht und seit 1827 Kathedrale des Bistums Limburg. Mit seinen sieben Türmen hat er mehr Türme als jede andere Kirche in Deutschland.\n\nDer Dom entstand im 13. Jahrhundert und verbindet Elemente der Romanik und der frühen Gotik. Seine farbig gefasste Fassade in Rot, Weiß und Schwarz macht ihn unverwechselbar; er war früher auf dem 1000-DM-Schein abgebildet. Innen sind Wandmalereien aus der Bauzeit erhalten.\n\nDie Altstadt von Limburg zu Füßen des Doms hat zahlreiche Fachwerkhäuser, einige zählen zu den ältesten in Deutschland. Die alte Lahnbrücke bietet einen schönen Blick auf Dom und Burg. Limburg liegt direkt an der A3, der Abstecher ist kurz.\n\nAn der A3 gibt es laut unserer Quelle zwei Tafeln für „Limburger Dom“: bei Kilometer 101,7 in Fahrtrichtung Südosten und bei Kilometer 113,1 in Fahrtrichtung Nordwesten. Von der Autobahn bis Limburg an der Lahn sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 4,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Limburger_Dom_Bild_4.jpg/1920px-Limburger_Dom_Bild_4.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Limburger_Dom_Bild_4.jpg",
+      "urheber": "Phantom3Pix",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Limburger Dom (Limburger Dom Bild 4)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Limburger Dom",
+        "url": "https://de.wikipedia.org/wiki/Limburger_Dom"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-519",
+    "slug": "st-lubentius-dietkirchen",
+    "titel": "St. Lubentius Dietkirchen",
+    "schildtext": "St. Lubentius Dietkirchen",
+    "autobahn": "A3",
+    "richtung": "Richtung Nordwesten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 113.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "kirche",
+    "ort": "Limburg-Dietkirchen",
+    "koordinaten_schild": {
+      "lat": 50.39591,
+      "lng": 8.07582,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.403,
+      "lng": 8.0964
+    },
+    "beschreibung": "Die frühere Stiftskirche St. Lubentius steht im Limburger Stadtteil Dietkirchen auf einem Felsen am Westufer der Lahn. Bis ins 13. Jahrhundert war sie die bedeutendste Kirche des Lahngaus. Das Stift ging auf das 9. Jahrhundert zurück und erlosch erst mit der Säkularisation.\n\nDie romanische Kirche mit ihren zwei Türmen wirkt wie eine kleinere Schwester des Limburger Doms. In ihr werden die Gebeine des heiligen Lubentius aufbewahrt, eines Missionars an Lahn und Mosel aus dem 4. Jahrhundert. Heute ist sie katholische Pfarrkirche.\n\nVon der Kirche aus hat man einen schönen Blick über das Lahntal. Für einen kurzen Halt ist Dietkirchen eine ruhige Alternative zum belebten Limburg. Die A3 überquert ganz in der Nähe die Lahn.\n\nDie braune Tafel für „St. Lubentius Dietkirchen“ steht laut unserer Quelle an der A3 bei Kilometer 113,5 in Fahrtrichtung Nordwesten. Von der Autobahn bis Limburg-Dietkirchen sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 9,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Limburg_an_der_Lahn-Dietkirchen-St_Lubentius_von_Osten-20120715.jpg/1920px-Limburg_an_der_Lahn-Dietkirchen-St_Lubentius_von_Osten-20120715.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Limburg_an_der_Lahn-Dietkirchen-St_Lubentius_von_Osten-20120715.jpg",
+      "urheber": "Mylius",
+      "lizenz": "GFDL 1.2",
+      "lizenz_url": "https://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "alt": "Foto: St. Lubentius (Dietkirchen) (Limburg an der Lahn Dietkirchen St Lubentius von Osten 20120715)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: St. Lubentius (Dietkirchen)",
+        "url": "https://de.wikipedia.org/wiki/St._Lubentius_(Dietkirchen)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-520",
+    "slug": "gesenkschmiede-hendrichs-solingen",
+    "titel": "Gesenkschmiede Hendrichs Solingen",
+    "schildtext": "Industriekultur · Industriemuseum Solingen",
+    "autobahn": "A3",
+    "richtung": "Richtung Südosten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Südosten",
+        "km": 114.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "industrie",
+    "ort": "Solingen-Merscheid",
+    "koordinaten_schild": {
+      "lat": 51.15426,
+      "lng": 6.96523,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.1711,
+      "lng": 7.0383
+    },
+    "beschreibung": "In der Gesenkschmiede Hendrichs in Solingen wurden von 1886 bis 1986 Scheren-Rohlinge geschmiedet und weiterverarbeitet. Heute ist sie ein Standort des LVR-Industriemuseums und zeigt einen originalen Betrieb, in dem die Zeit stehen geblieben scheint.\n\nBei Vorführungen laufen die schweren Fallhämmer, und man erlebt den Lärm, die Hitze und die harte Arbeit in einer Schmiede. Die Ausstellung erklärt, wie in Solingen über Jahrhunderte Klingen, Messer und Scheren hergestellt wurden, die als Solinger Qualität weltweit bekannt sind. Dazu gehören Arbeitsplätze, Büros und die Wohnung der Fabrikantenfamilie.\n\nDie Gesenkschmiede ist Ankerpunkt der Europäischen Route der Industriekultur. Für Technik- und Geschichtsinteressierte ist sie ein eindrucksvoller Halt; man sollte die Vorführzeiten vorab prüfen.\n\nDie braune Tafel für „Gesenkschmiede Hendrichs Solingen“ steht laut unserer Quelle an der A3 bei Kilometer 114,8 in Fahrtrichtung Südosten. Von der Autobahn bis Solingen-Merscheid sind es nach unserer Schätzung rund 12 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 12,
+    "abstecher_min": 15,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Solingen_-_Gesenkschmiede_Hendrichs_03_ies.jpg/1920px-Solingen_-_Gesenkschmiede_Hendrichs_03_ies.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Solingen_-_Gesenkschmiede_Hendrichs_03_ies.jpg",
+      "urheber": "Frank Vincentz",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: LVR-Industriemuseum Solingen – Gesenkschmiede Hendrichs (Solingen   Gesenkschmiede Hendrichs 03 ies)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: LVR-Industriemuseum Solingen – Gesenkschmiede Hendrichs",
+        "url": "https://de.wikipedia.org/wiki/LVR-Industriemuseum_Solingen_%E2%80%93_Gesenkschmiede_Hendrichs"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-521",
+    "slug": "selterswassermuseum-niederselters",
+    "titel": "Selterswassermuseum Niederselters",
+    "schildtext": "Mineralbrunnen Niederselters · Selterswassermuseum",
+    "autobahn": "A3",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Südosten",
+        "km": 119.8
+      },
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 126.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "museum",
+    "ort": "Selters (Taunus)-Niederselters",
+    "koordinaten_schild": {
+      "lat": 50.32622,
+      "lng": 8.21531,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.3356,
+      "lng": 8.2261
+    },
+    "beschreibung": "Niederselters im Taunus hat einem Getränk seinen Namen gegeben: dem Selterswasser. Ab dem 17. Jahrhundert wurde das Wasser aus den ergiebigen Mineralquellen des Ortes in Steinzeugkrüge gefüllt und in die ganze Welt exportiert. Selters wurde so zum Gattungsbegriff für Mineralwasser mit Kohlensäure.\n\nEin Museum im Ort erzählt die Geschichte des Brunnens und des Handels mit dem Wasser. Zu sehen sind alte Krüge aus dem Westerwald, Abfüllgeräte und Dokumente. Die Quellen werden bis heute genutzt.\n\nNiederselters liegt im Goldenen Grund, einer fruchtbaren Senke im Taunus, nur wenige Minuten von der A3 entfernt. Für eine kurze, erfrischende Pause ist der Ort gut geeignet.\n\nAn der A3 gibt es laut unserer Quelle zwei Tafeln für „Selterswassermuseum Niederselters“: bei Kilometer 119,8 in Fahrtrichtung Südosten und bei Kilometer 126,6 in Fahrtrichtung Nordwesten. Von der Autobahn bis Selters (Taunus)-Niederselters sind es nach unserer Schätzung rund 11 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 11,
+    "abstecher_min": 11,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Niederselters",
+        "url": "https://de.wikipedia.org/wiki/Niederselters"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-522",
+    "slug": "kneippheilbad-bad-camberg",
+    "titel": "Kneippheilbad Bad Camberg",
+    "schildtext": "Historische Altstadt · Kneippheilbad Bad Camberg",
+    "autobahn": "A3",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Südosten",
+        "km": 120.7
+      },
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 125.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "stadt",
+    "ort": "Bad Camberg",
+    "koordinaten_schild": {
+      "lat": 50.29364,
+      "lng": 8.23929,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.3,
+      "lng": 8.2667
+    },
+    "beschreibung": "Bad Camberg liegt im Hintertaunus, etwa 30 Kilometer nördlich von Wiesbaden und 20 Kilometer südlich von Limburg. Mit über 14.000 Einwohnern ist es die zweitgrößte Stadt im Süden des Landkreises Limburg-Weilburg. Sie ist das älteste Kneippheilbad Hessens.\n\nDie historische Altstadt ist von Fachwerkhäusern, Resten der Stadtbefestigung mit dem Obertorturm und dem barocken Amthof geprägt. Im Kurpark gibt es Kneippanlagen, in denen man Wassertreten kann, und Wege zum Spazierengehen. Bad Camberg ist der Mittelpunkt des Goldenen Grunds.\n\nDie A3 führt direkt an der Stadt vorbei, und es gibt eine eigene Ausfahrt. Für eine Pause eignet sich ein Bummel durch die Altstadt oder ein kurzer Kneippgang im Kurpark – eine erfrischende Abwechslung auf der langen Fahrt.\n\nAn der A3 gibt es laut unserer Quelle zwei Tafeln für „Kneippheilbad Bad Camberg“: bei Kilometer 120,7 in Fahrtrichtung Südosten und bei Kilometer 125,7 in Fahrtrichtung Nordwesten. Von der Autobahn bis Bad Camberg sind es nach unserer Schätzung rund 4 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 4,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Bad_Camberg%2C_Freiherr_von_Sch%C3%BCtz-Schule%2C_Altbau.jpg/1920px-Bad_Camberg%2C_Freiherr_von_Sch%C3%BCtz-Schule%2C_Altbau.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bad_Camberg,_Freiherr_von_Sch%C3%BCtz-Schule,_Altbau.jpg",
+      "urheber": "Karsten Ratzke",
+      "lizenz": "CC0",
+      "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt": "Foto: Bad Camberg (Bad Camberg, Freiherr von Schütz Schule, Altbau)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Bad Camberg",
+        "url": "https://de.wikipedia.org/wiki/Bad_Camberg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-523",
+    "slug": "lahn-marmor-museum-villmar",
+    "titel": "Lahn-Marmor-Museum Villmar",
+    "schildtext": "Lahn-Marmor-Museum Villmar",
+    "autobahn": "A3",
+    "richtung": "Richtung Nordwesten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 126.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "museum",
+    "ort": "Villmar",
+    "koordinaten_schild": {
+      "lat": 50.35597,
+      "lng": 8.15505,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.396,
+      "lng": 8.1866
+    },
+    "beschreibung": "Im Tal der Lahn wurde über Jahrhunderte ein besonderer Stein abgebaut: der Lahnmarmor. Genau genommen ist er kein echter Marmor, sondern ein Kalkstein, der sich vor rund 380 Millionen Jahren in einem tropischen Meer aus Riffen bildete. Poliert zeigt er wunderschöne Muster aus versteinerten Korallen und Schwämmen.\n\nDas Lahn-Marmor-Museum in Villmar widmet sich der Entstehung des Gesteins, der Geschichte des Abbaus in den Steinbrüchen der Umgebung und seiner Verwendung als Werkstein. Lahnmarmor wurde für Kirchen, Schlösser und öffentliche Gebäude in vielen Ländern verwendet, etwa im Empire State Building in New York. Das neue Museumsgebäude wurde 2016 eröffnet.\n\nAm Ortsrand liegt der Unica-Bruch, ein Geotop, in dem man die Gesteinsschichten aus der Nähe sehen kann. Für Museum und Steinbruch sollte man etwa eine Stunde einplanen.\n\nDie braune Tafel für „Lahn-Marmor-Museum Villmar“ steht laut unserer Quelle an der A3 bei Kilometer 126,1 in Fahrtrichtung Nordwesten. Von der Autobahn bis Villmar sind es nach unserer Schätzung rund 17 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 17,
+    "abstecher_min": 16,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Lahn-Marmor-Museum_Villmar.jpg/1920px-Lahn-Marmor-Museum_Villmar.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Lahn-Marmor-Museum_Villmar.jpg",
+      "urheber": "Christof Ellger",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Lahn-Marmor-Museum (Lahn Marmor Museum Villmar)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Lahn-Marmor-Museum",
+        "url": "https://de.wikipedia.org/wiki/Lahn-Marmor-Museum"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-524",
+    "slug": "taunus-wunderland",
+    "titel": "Taunus Wunderland",
+    "schildtext": "Taunus Wunderland",
+    "autobahn": "A3",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Südosten",
+        "km": 130.9
+      },
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 137.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "natur",
+    "ort": "Schlangenbad",
+    "koordinaten_schild": {
+      "lat": 50.18047,
+      "lng": 8.26917,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.1149,
+      "lng": 8.1103
+    },
+    "beschreibung": "Das Taunus Wunderland ist ein Freizeitpark bei Schlangenbad, nicht weit von Wiesbaden. Er richtet sich vor allem an Familien mit jüngeren Kindern und liegt eingebettet in die bewaldete Landschaft des Taunus.\n\nZum Park gehören Fahrgeschäfte, eine kleine Achterbahn, Wasserbahnen, Spielplätze, Tiergehege und Shows. Die Attraktionen sind meist kindgerecht und weniger spektakulär als in den großen Freizeitparks, dafür ist der Park überschaubar und weniger hektisch.\n\nFür Familien auf der Fahrt durch Hessen kann das Taunus Wunderland ein Ziel für einen Ausflugstag sein. Der Park ist saisonal geöffnet; Öffnungszeiten sollte man vorab prüfen. Schlangenbad ist zudem ein Kurort mit Thermalbad.\n\nAn der A3 gibt es laut unserer Quelle zwei Tafeln für „Taunus Wunderland“: bei Kilometer 130,9 in Fahrtrichtung Südosten und bei Kilometer 137,5 in Fahrtrichtung Nordwesten. Von der Autobahn bis Schlangenbad sind es nach unserer Schätzung rund 20 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 20,
+    "abstecher_min": 25,
+    "abstecher_index": 3,
+    "besuchsdauer": "ein Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/00/Eingang_Taunus_Wunderland_2019.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Eingang_Taunus_Wunderland_2019.jpg",
+      "urheber": "TWL Muckel",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Taunus Wunderland (Eingang Taunus Wunderland 2019)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Taunus Wunderland",
+        "url": "https://de.wikipedia.org/wiki/Taunus_Wunderland"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-525",
+    "slug": "naturpark-rhein-taunus",
+    "titel": "Naturpark Rhein-Taunus",
+    "schildtext": "Naturpark Rhein-Taunus",
+    "autobahn": "A3",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Südosten",
+        "km": 131.2
+      },
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 137.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "natur",
+    "ort": "Rheingau und Taunus",
+    "koordinaten_schild": {
+      "lat": 50.17984,
+      "lng": 8.26983,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.13,
+      "lng": 8.16
+    },
+    "beschreibung": "Der Naturpark Rhein-Taunus umfasst gut 800 Quadratkilometer im hessischen Taunus und im Rheingau, nordwestlich von Wiesbaden. Er reicht von den Weinbergen am Rhein bis auf die Höhen des Taunus.\n\nDie Landschaft ist von großen Wäldern, Bachtälern und Höhenzügen geprägt, am Südrand von Weinbergen mit Blick auf den Rhein. Durch den Naturpark führen der Rheinsteig und der Limes, die römische Grenze, deren Reste als Wall im Wald erkennbar sind. Kurorte wie Schlangenbad und Bad Schwalbach liegen in den Tälern.\n\nFür einen Abstecher eignen sich Wanderungen im Taunus oder eine Fahrt in den Rheingau mit seinen Weinorten wie Eltville und Rüdesheim. Das Kloster Eberbach, bekannt aus dem Film „Der Name der Rose“, liegt am Rand des Naturparks.\n\nAn der A3 gibt es laut unserer Quelle zwei Tafeln für „Naturpark Rhein-Taunus“: bei Kilometer 131,2 in Fahrtrichtung Südosten und bei Kilometer 137,2 in Fahrtrichtung Nordwesten. Von der Autobahn bis Rheingau und Taunus sind es nach unserer Schätzung rund 17 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 17,
+    "abstecher_min": 28,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/MK30440_Elsterbach.jpg/1920px-MK30440_Elsterbach.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:MK30440_Elsterbach.jpg",
+      "urheber": "Martin Kraft",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Naturpark Rhein-Taunus (MK30440 Elsterbach)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Naturpark Rhein-Taunus",
+        "url": "https://de.wikipedia.org/wiki/Naturpark_Rhein-Taunus"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-526",
+    "slug": "idstein",
+    "titel": "Idstein",
+    "schildtext": "Idstein · Nassauische Residenz",
+    "autobahn": "A3",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Südosten",
+        "km": 132
+      },
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 136
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "stadt",
+    "ort": "Idstein",
+    "koordinaten_schild": {
+      "lat": 50.22126,
+      "lng": 8.251,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.2206,
+      "lng": 8.2692
+    },
+    "beschreibung": "Idstein im Rheingau-Taunus-Kreis war Residenz der Grafen und Fürsten von Nassau-Idstein. Davon zeugen das Schloss, der Hexenturm, ein Rest der alten Burg, und die Unionskirche mit einer prachtvollen barocken Ausmalung. Seit 2016 trägt Idstein zudem den Zusatz Hochschulstadt, wegen der Hochschule Fresenius, die hier ihren Hauptsitz hat.\n\nDie Altstadt gehört zu den schönsten Fachwerkensembles in Hessen. Rund um den König-Adolf-Platz stehen farbig gefasste Fachwerkhäuser, darunter das Killingerhaus mit seiner reich geschnitzten Fassade. Der Hexenturm ist das Wahrzeichen der Stadt.\n\nIdstein liegt direkt an der A3 nördlich von Wiesbaden. Für eine Pause von der Autobahn ist ein Bummel durch die Altstadt ideal. Wer Zeit hat, schaut in die Unionskirche, deren Innenraum zu den eindrucksvollsten in Hessen gehört.\n\nAn der A3 gibt es laut unserer Quelle zwei Tafeln für „Idstein“: bei Kilometer 132 in Fahrtrichtung Südosten und bei Kilometer 136 in Fahrtrichtung Nordwesten. Von der Autobahn bis Idstein sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Idstein_-_Rathaus.jpg/1920px-Idstein_-_Rathaus.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Idstein_-_Rathaus.jpg",
+      "urheber": "Oliver Abels ( SBT )",
+      "lizenz": "CC BY 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by/2.5",
+      "alt": "Foto: Idstein (Idstein   Rathaus)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Idstein",
+        "url": "https://de.wikipedia.org/wiki/Idstein"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-527",
+    "slug": "museum-morsbroich",
+    "titel": "Museum Morsbroich",
+    "schildtext": "Museum Morsbroich",
+    "autobahn": "A3",
+    "richtung": "Richtung Nordwesten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 132.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "museum",
+    "ort": "Leverkusen",
+    "koordinaten_schild": {
+      "lat": 51.03463,
+      "lng": 7.0091,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.0361,
+      "lng": 7.0333
+    },
+    "beschreibung": "Das Museum Morsbroich in Leverkusen eröffnete im Januar 1951 als erstes Museum für moderne Kunst in der Bundesrepublik nach dem Zweiten Weltkrieg. Träger ist die Stadt Leverkusen.\n\nUntergebracht ist es in Schloss Morsbroich, einem barocken Wasserschloss, das früher zum Deutschen Orden gehörte. In den Räumen des Schlosses zeigt das Museum zeitgenössische Kunst, mit einer Sammlung von Werken seit 1945 und wechselnden Ausstellungen. Der Kontrast zwischen barocker Architektur und moderner Kunst macht den Reiz des Hauses aus.\n\nUm das Schloss liegt ein Park mit Skulpturen. Für Kunstinteressierte ist das Museum ein lohnender Halt nahe der A3 und der A1. Wer Zeit hat, kann den Besuch mit einem Spaziergang durch den Schlosspark verbinden.\n\nDie braune Tafel für „Museum Morsbroich“ steht laut unserer Quelle an der A3 bei Kilometer 132,5 in Fahrtrichtung Nordwesten. Von der Autobahn bis Leverkusen sind es nach unserer Schätzung rund 4 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 4,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Museum_Morsbroich%2C_Leverkusen.jpg/1920px-Museum_Morsbroich%2C_Leverkusen.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Museum_Morsbroich,_Leverkusen.jpg",
+      "urheber": "Jeppe Hein (Foto und gezeigtes Werk)",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Museum Morsbroich (Museum Morsbroich, Leverkusen)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Museum Morsbroich",
+        "url": "https://de.wikipedia.org/wiki/Museum_Morsbroich"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-528",
+    "slug": "wiesbaden",
+    "titel": "Wiesbaden",
+    "schildtext": "Wiesbaden",
+    "autobahn": "A3",
+    "richtung": "Richtung Südosten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Südosten",
+        "km": 141.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "stadt",
+    "ort": "Wiesbaden",
+    "koordinaten_schild": {
+      "lat": 50.10326,
+      "lng": 8.34849,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.0825,
+      "lng": 8.24
+    },
+    "beschreibung": "Wiesbaden ist die Landeshauptstadt Hessens und mit 15 Thermal- und Mineralquellen eines der ältesten Kurbäder Europas. Schon die Römer nutzten die heißen Quellen. Im 19. Jahrhundert wurde Wiesbaden zur Weltkurstadt, in der Adelige und Wohlhabende aus ganz Europa kurten. Seit 2021 gehört die Stadt zum UNESCO-Welterbe der bedeutenden Kurstädte Europas.\n\nAus dieser Zeit stammen das prächtige Kurhaus mit der Spielbank, die Kolonnaden, das Hessische Staatstheater und zahlreiche Villen. Am Kochbrunnen sprudelt heißes Thermalwasser aus dem Boden, das man probieren kann. Auf den Neroberg führt eine Standseilbahn, die mit Wasserballast betrieben wird.\n\nFür einen Abstecher sollte man einen halben Tag einplanen, für einen Spaziergang vom Kurhaus durch die Wilhelmstraße und die Altstadt. Die Kaiser-Friedrich-Therme bietet ein Bad im Thermalwasser.\n\nDie braune Tafel für „Wiesbaden“ steht laut unserer Quelle an der A3 bei Kilometer 141,7 in Fahrtrichtung Südosten. Von der Autobahn bis Wiesbaden sind es nach unserer Schätzung rund 17 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 17,
+    "abstecher_min": 19,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": true,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/MK29818_Wiesbaden.jpg/1920px-MK29818_Wiesbaden.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:MK29818_Wiesbaden.jpg",
+      "urheber": "Martin Kraft",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Wiesbaden (MK29818 Wiesbaden)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Wiesbaden",
+        "url": "https://de.wikipedia.org/wiki/Wiesbaden"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-529",
+    "slug": "burgstadt-eppstein",
+    "titel": "Burgstadt Eppstein",
+    "schildtext": "Burgstadt Eppstein",
+    "autobahn": "A3",
+    "richtung": "Richtung Nordwesten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 146.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "burg",
+    "ort": "Eppstein",
+    "koordinaten_schild": {
+      "lat": 50.12801,
+      "lng": 8.3392,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.1404,
+      "lng": 8.3931
+    },
+    "beschreibung": "Hoch über der Stadt Eppstein im Taunus thront die Ruine der Burg Eppstein auf einem Felssporn. Die Anlage reicht ins 10. Jahrhundert zurück und war die Hauptresidenz der Herren von Eppstein, die sich nach ihrer Stammburg benannten. Im Mittelalter stellte die Familie mehrere Erzbischöfe von Mainz.\n\nDie Burg ist eine typische Spornburg, die durch einen Halsgraben vom Bergrücken getrennt ist. Erhalten sind der Bergfried, Mauern und Teile der Wohngebäude. Ein Museum in der Burg erzählt ihre Geschichte. Vom Bergfried aus hat man einen schönen Blick auf das Städtchen und die Täler des Taunus.\n\nUnter der Burg liegt der kleine Ort mit Fachwerkhäusern. Im Sommer finden auf der Burg Konzerte und Theater statt. Eppstein liegt direkt an der A3 zwischen Wiesbaden und Frankfurt, der Abstecher ist kurz.\n\nDie braune Tafel für „Burgstadt Eppstein“ steht laut unserer Quelle an der A3 bei Kilometer 146,5 in Fahrtrichtung Nordwesten. Von der Autobahn bis Eppstein sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 9,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Burg_Eppstein-JR-F-8-B-28a-2002-06-02.jpg/1920px-Burg_Eppstein-JR-F-8-B-28a-2002-06-02.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Burg_Eppstein-JR-F-8-B-28a-2002-06-02.jpg",
+      "urheber": "Johannes Robalotoff",
+      "lizenz": "CC BY-SA 2.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "alt": "Foto: Burg Eppstein (Burg Eppstein JR F 8 B 28a 2002 06 02)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Burg Eppstein",
+        "url": "https://de.wikipedia.org/wiki/Burg_Eppstein"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-530",
+    "slug": "westerwaelder-seenplatte",
+    "titel": "Westerwälder Seenplatte",
+    "schildtext": "Westerwälder Seenplatte",
+    "autobahn": "A3",
+    "richtung": "Richtung Südosten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Südosten",
+        "km": 62.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "natur",
+    "ort": "Dreifelden",
+    "koordinaten_schild": {
+      "lat": 50.4546,
+      "lng": 7.86653,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.5809,
+      "lng": 7.8387
+    },
+    "beschreibung": "Die Westerwälder Seenplatte besteht aus sieben Stauseen im Städteviereck Hachenburg, Westerburg, Montabaur und Dierdorf. Wegen ihrer geringen Tiefe werden die meisten von ihnen eher als Weiher bezeichnet. Der größte ist der Dreifelder Weiher.\n\nDie Seen wurden schon im 17. und 18. Jahrhundert für die Fischzucht angelegt. Heute sind sie wichtige Lebensräume für Wasservögel, Amphibien und Libellen. Seit 2019 gehören die sieben Weiher mit ihren Uferwäldern, zusammen 228 Hektar, der NABU-Stiftung Nationales Naturerbe, die sie als Naturschutzgebiet bewahrt.\n\nRundwege führen um die Seen, und an einigen gibt es Badestellen. Besonders der Rundweg um den Dreifelder Weiher ist beliebt. Für einen Abstecher sollte man zwei bis drei Stunden einplanen und die Ruhe der Landschaft genießen.\n\nDie braune Tafel für „Westerwälder Seenplatte“ steht laut unserer Quelle an der A3 bei Kilometer 62,5 in Fahrtrichtung Südosten. Von der Autobahn bis Dreifelden sind es nach unserer Schätzung rund 21 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 21,
+    "abstecher_min": 16,
+    "abstecher_index": 2,
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Seenplatte.png",
+      "seite": "https://commons.wikimedia.org/wiki/File:Seenplatte.png",
+      "urheber": "OpenStreetMap contributors",
+      "lizenz": "CC BY-SA 2.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt": "Foto: Westerwälder Seen (Seenplatte)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Westerwälder Seen",
+        "url": "https://de.wikipedia.org/wiki/Westerw%C3%A4lder_Seen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
   }
 ]
