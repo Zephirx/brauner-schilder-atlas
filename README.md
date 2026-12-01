@@ -80,6 +80,27 @@ Kategorien: `burg`, `kirche`, `natur`, `stadt`, `industrie`, `museum`.
 Urheber und Lizenz werden automatisch unter dem Bild angezeigt. Ohne Bild erscheint ein eigener Farbverlauf mit Kategorie-Icon.
 Ein Hero-Foto für die Startseite kann in `lib/site.ts` (`heroBild`) eingetragen werden – bis dahin zeigt die Seite die eigene Illustration.
 
+## Datenimport (Wikipedia, Wikidata, Commons, OSM)
+
+Die Skripte unter `scripts/import/` laufen mit Node ≥ 22; hinter einem HTTPS-Proxy mit `NODE_USE_ENV_PROXY=1` starten. Sie fragen langsam ab (Pausen, Wiederholung bei HTTP 429) und senden einen eigenen User-Agent.
+
+| Schritt | Skript | Ergebnis |
+|---|---|---|
+| 1. Wikipedia-Listen „Unterrichtungstafeln an den Autobahnen A 1xx … A 9xx“ lesen | `wikipedia.mjs` | `data/import/wikipedia.json` (jede Tafel mit Seite + Revision) |
+| 2. OSM: Tafeln `traffic_sign~DE:386.3` und Anschlussstellen | `osm.mjs [--endpoint URL]` | `data/import/osm.json` |
+| 3. Zusammenführen, mit `schilder.json` abgleichen, Artikel/Wikidata/Bild ergänzen | `zusammenfuehren.mjs` | `data/import/kandidaten.json`, `data/import/abgleich.json` |
+| 4. Abgleich übernehmen (Tafeln, Quellen, Schlussabsatz) | `abgleich-anwenden.mjs [--trocken]` | `data/schilder.json` |
+| 5. Commons-Fotos mit Urheber und Lizenz | `bilder.mjs [--neu]` | Feld `bild` |
+| 6. Redaktionelle Texte übernehmen | `uebernehmen.mjs A7 A9 …` | neue Einträge aus `data/import/texte/<A>.json` |
+
+- **Kandidaten** sind Ziele aus den Listen, die noch nicht in `schilder.json` stehen. Sie werden erst übernommen, wenn in `data/import/texte/<Autobahn>.json` ein eigener Text (Titel, Kategorie, Ort, Beschreibung ohne Tafelabsatz) vorliegt; alles andere berechnet `uebernehmen.mjs`. Neue Einträge sind immer „ungeprüft“.
+- **Tafelabsatz:** Der letzte Absatz jeder Beschreibung (Kilometer, Fahrtrichtung, Abstecher) wird aus den Daten erzeugt (`texte.mjs`), damit Text und Daten übereinstimmen.
+- **Tafelposition und Abstecher** sind geschätzt: nächster Punkt des Autobahnverlaufs (OSRM-Route, `strecken.mjs`) zum Ziel bzw. Fahrstrecke von dort.
+- **Bilder** nur von Commons mit maschinenlesbarem Urheber und freier Lizenz (CC0, PD, CC BY, CC BY-SA, FAL, GFDL); keine Wappen, Logos, Karten. Einzelentscheidungen stehen in `bilder.mjs` (`ARTIKEL`, `DATEI`).
+- `data/import/cache/` hält API-Antworten vor; zum Neuladen den jeweiligen Cache löschen.
+
+**Lizenzen der Quellen:** Tafeldaten aus der deutschsprachigen Wikipedia (CC BY-SA 4.0, Autoren laut Versionsgeschichte; jeder Eintrag verlinkt die Listenversion), Wikidata (CC0), Fotos laut Angabe am Bild, Routen/Kartendaten © OpenStreetMap-Mitwirkende (ODbL). Der Footer nennt alle Quellen. Die Beschreibungstexte sind eigene Texte und keine Übernahmen aus Wikipedia.
+
 ## Deployment auf Vercel
 
 1. Projekt in ein GitHub-Repository pushen.
@@ -110,5 +131,5 @@ Ein Hero-Foto für die Startseite kann in `lib/site.ts` (`heroBild`) eingetragen
 
 - Impressum & Datenschutz ausfüllen (`app/impressum`, `app/datenschutz`).
 - Werbung/Affiliate: echte Codes in `components/Werbung.tsx`, Consent-Banner ergänzen.
-- „ungeprüfte“ Einträge vor Ort oder über die Wikipedia-Listen nachprüfen, Anschlussstellen ergänzen.
+- „ungeprüfte“ Einträge vor Ort prüfen; Anschlussstellen über `osm.mjs` + `zusammenfuehren.mjs` ergänzen, sobald Overpass erreichbar ist.
 - Keine amtlichen Schildergrafiken oder Piktogramme übernehmen.

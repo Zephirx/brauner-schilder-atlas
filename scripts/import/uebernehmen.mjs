@@ -65,7 +65,7 @@ for (const ab of process.argv.slice(2)) {
     const liste = ks[i];
     if (!liste.length) continue;
     const k = liste[0];
-    const slug = t.slug ?? k.slug;
+    const slug = t.slug ?? slugify(t.titel);
     if (!KATEGORIEN.includes(t.kategorie)) { fehler.push(`${ab}/${slug}: Kategorie „${t.kategorie}“`); continue; }
     const ziel = t.koordinaten_ziel ?? k.koordinaten_ziel;
     if (!ziel) { fehler.push(`${ab}/${slug}: keine Zielkoordinate`); continue; }
