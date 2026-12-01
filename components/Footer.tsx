@@ -47,8 +47,9 @@ export function Footer() {
         </div>
       </div>
       <div className="mx-auto flex max-w-7xl flex-wrap justify-between gap-2 border-t border-creme/10 px-4 py-6 text-xs text-creme/50 sm:px-6 lg:px-8">
-        <span>Kartendaten © OpenStreetMap-Mitwirkende · Kartenstil OpenFreeMap</span>
-        <span>Texte: eigene Beschreibungen · Fotos nur mit freier Lizenz</span>
+        <span>Kartendaten © <a href="https://www.openstreetmap.org/copyright" className="text-creme/60" rel="noopener">OpenStreetMap-Mitwirkende</a> (ODbL) · Kartenstil OpenFreeMap</span>
+        <span>Tafelstandorte nach den <a href="https://de.wikipedia.org/wiki/Liste_der_Listen_der_Unterrichtungstafeln_in_Deutschland" className="text-creme/60" rel="noopener">Wikipedia-Listen der Unterrichtungstafeln</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de" className="text-creme/60" rel="noopener license">CC BY-SA 4.0</a>) · Wikidata (CC0)</span>
+        <span>Texte: eigene Beschreibungen · Fotos von Wikimedia Commons mit freier Lizenz, Urheber am Bild</span>
       </div>
     </footer>
   );
