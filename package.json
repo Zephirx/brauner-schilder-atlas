@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "prebuild": "node scripts/copy-maplibre-worker.mjs && node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/validate-data.mts",
+    "prebuild": "node scripts/copy-maplibre-worker.mjs && node scripts/ads-txt.mjs && node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/validate-data.mts",
     "build": "next build",
     "start": "npx serve@14 out",
     "validate": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/validate-data.mts",

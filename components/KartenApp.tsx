@@ -96,7 +96,11 @@ export function KartenApp({ items, autobahnen }: Props) {
     if (!kartenRef.current) return;
     let weg = false;
     let map: MLMap | undefined;
-    erstelleKarte(kartenRef.current, { dunkel, padding: 40 }).then(({ ml, map: mm }) => {
+    // Karte erst starten, wenn der Browser nach dem ersten Rendern Luft hat – Liste und Filter sind sofort bedienbar
+    const container = kartenRef.current;
+    const ric = window.requestIdleCallback ?? ((cb: () => void) => window.setTimeout(cb, 300));
+    const cic = window.cancelIdleCallback ?? window.clearTimeout;
+    const idleId = ric(() => erstelleKarte(container, { dunkel, padding: 40 }).then(({ ml, map: mm }) => {
       if (weg) { mm.remove(); return; }
       map = mm; mapRef.current = mm; mlRef.current = ml;
       mm.addControl(new ml.NavigationControl({ showCompass: false }), "top-right");
@@ -141,8 +145,8 @@ export function KartenApp({ items, autobahnen }: Props) {
         const q = new URLSearchParams(window.location.search).get("schild");
         if (q && items.some((s) => s.id === q)) setTimeout(() => waehleRef.current(q), 300);
       });
-    });
-    return () => { weg = true; map?.remove(); mapRef.current = null; setBereit(false); };
+    }), { timeout: 1500 });
+    return () => { weg = true; cic(idleId); map?.remove(); mapRef.current = null; setBereit(false); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [dunkel]);
 

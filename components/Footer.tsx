@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Logo } from "./Logo";
+import { ConsentLink } from "./Consent";
 import { autobahnen } from "@/lib/data";
 
 export function Footer() {
@@ -41,6 +42,7 @@ export function Footer() {
             {[["/schild-melden/", "Schild melden"], ["/impressum/", "Impressum"], ["/datenschutz/", "Datenschutz"]].map(([h, l]) => (
               <li key={h}><Link href={h} className="text-creme/80 no-underline hover:text-creme">{l}</Link></li>
             ))}
+            <li><ConsentLink className="text-left text-creme/80 hover:text-creme" /></li>
           </ul>
         </div>
       </div>

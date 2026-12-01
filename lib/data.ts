@@ -72,6 +72,8 @@ export function schildDesTagesIndex(datum: Date, anzahl: number) {
 /** Schlanker Datensatz für Client-Komponenten (Suche, Karte, Roadtrip, Quiz) */
 export type SchildKurz = {
   id: string; pfad: string; titel: string; schildtext: string; autobahn: string; richtung: string | null;
+  /** Fahrtrichtungen der einzelnen Tafeln, z. B. ["Süden", "Norden"] – leer, wenn unbekannt */
+  richtungen: string[];
   km: number | null; bundesland: string; ort: string; kategorie: Kategorie; status: Schild["status"]; unesco: boolean;
   schild: [number, number]; ziel: [number, number]; abstecherKm: number; abstecherMin: number; anriss: string;
 };
@@ -79,6 +81,7 @@ export type SchildKurz = {
 export function kurzListe(liste: Schild[] = SCHILDER): SchildKurz[] {
   return liste.map((s) => ({
     id: s.id, pfad: schildPfad(s), titel: s.titel, schildtext: s.schildtext, autobahn: s.autobahn, richtung: s.richtung,
+    richtungen: s.tafeln.map((t) => t.richtung?.replace(/^Richtung\s+/, "")).filter((r): r is string => Boolean(r)),
     km: s.tafeln[0]?.km ?? null, bundesland: s.bundesland, ort: s.ort, kategorie: s.kategorie, status: s.status, unesco: s.unesco,
     schild: [s.koordinaten_schild.lng, s.koordinaten_schild.lat], ziel: [s.koordinaten_ziel.lng, s.koordinaten_ziel.lat],
     abstecherKm: s.abstecher_km, abstecherMin: s.abstecher_min, anriss: anriss(s.beschreibung, 150),

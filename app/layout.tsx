@@ -5,6 +5,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { JsonLd } from "@/components/JsonLd";
 import { MotionProvider } from "@/components/Motion";
+import { ConsentBanner } from "@/components/Consent";
 import { THEME_SCRIPT } from "@/components/Theme";
 import { SITE } from "@/lib/site";
 
@@ -46,6 +47,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <Header />
           <main id="inhalt">{children}</main>
           <Footer />
+          <ConsentBanner />
         </MotionProvider>
         <JsonLd data={{ "@context": "https://schema.org", "@type": "WebSite", name: SITE.name, url: SITE.url, inLanguage: "de-DE" }} />
       </body>

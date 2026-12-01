@@ -4,14 +4,14 @@ import Link from "next/link";
 import { AnimatePresence, m } from "framer-motion";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import type { SchildKurz } from "@/lib/data";
-import { projiziereAufLinie, type LngLat } from "@/lib/geo";
+import { himmelsrichtungGrad, projiziereAufLinie, routenKurs, winkelDiff, type LngLat } from "@/lib/geo";
 import { AutobahnBadge } from "./AutobahnBadge";
 import { IconAuto, IconPfeil, IconPin, IconRoute, KategorieIcon } from "./Icons";
 import { UngeprueftBadge } from "./StatusBadge";
 
 type Ort = { name: string; lng: number; lat: number };
-type Treffer = SchildKurz & { minuten: number; entlangKm: number; abstandKm: number };
-type Ergebnis = { gesamtKm: number; minuten: number; linie: LngLat[]; treffer: Treffer[]; refs: string[]; vereinfacht: boolean };
+type Treffer = SchildKurz & { minuten: number; entlangKm: number; abstandKm: number; richtungBekannt: boolean };
+type Ergebnis = { gesamtKm: number; minuten: number; linie: LngLat[]; treffer: Treffer[]; gegenrichtung: Treffer[]; refs: string[]; vereinfacht: boolean; ausCache: boolean };
 
 /** Bekannte Startpunkte – funktionieren auch ohne Geocoding-Dienst */
 const STAEDTE: Ort[] = [
@@ -102,43 +102,84 @@ function OrtFeld({ label, wert, onWahl, platzhalter }: { label: string; wert: Or
   );
 }
 
+/* ───── Routen-Cache im Browser: schont den öffentlichen OSRM-Server ───── */
+const CACHE_KEY = "bsa-routen";
+type CacheEintrag = { k: string; linie: LngLat[]; dauerMin: number; refs: string[]; t: number };
+const cacheSchluessel = (a: Ort, b: Ort) => [a.lat, a.lng, b.lat, b.lng].map((n) => n.toFixed(3)).join(",");
+function cacheLesen(k: string): CacheEintrag | null {
+  try {
+    const liste: CacheEintrag[] = JSON.parse(localStorage.getItem(CACHE_KEY) || "[]");
+    const e = liste.find((x) => x.k === k);
+    return e && Date.now() - e.t < 30 * 86400000 ? e : null;
+  } catch { return null; }
+}
+function cacheSchreiben(e: CacheEintrag) {
+  try {
+    const liste: CacheEintrag[] = JSON.parse(localStorage.getItem(CACHE_KEY) || "[]").filter((x: CacheEintrag) => x.k !== e.k);
+    // Linie verdichten: höchstens ~1500 Punkte, 5 Nachkommastellen (~1 m)
+    const step = Math.max(1, Math.ceil(e.linie.length / 1500));
+    const linie = e.linie.filter((_, i) => i % step === 0 || i === e.linie.length - 1).map(([x, y]) => [+x.toFixed(5), +y.toFixed(5)] as LngLat);
+    localStorage.setItem(CACHE_KEY, JSON.stringify([{ ...e, linie }, ...liste].slice(0, 10)));
+  } catch { /* Speicher voll oder gesperrt – egal */ }
+}
+
+/** Passt die Fahrtrichtung der Route an dieser Stelle zur Richtung einer Tafel? (±80° Toleranz) */
+function richtungPasst(richtungen: string[], routenGrad: number) {
+  const grade = richtungen.map(himmelsrichtungGrad).filter((g): g is number => g !== null);
+  if (grade.length === 0) return null; // unbekannt
+  return grade.some((g) => winkelDiff(g, routenGrad) <= 80);
+}
+
 async function berechneRoute(start: Ort, ziel: Ort, schilder: SchildKurz[]): Promise<Ergebnis> {
-  let linie: LngLat[];
-  let dauerMin: number;
+  let linie: LngLat[] = [];
+  let dauerMin = 0;
   let refs: string[] = [];
   let vereinfacht = false;
-  try {
-    const url = `https://router.project-osrm.org/route/v1/driving/${start.lng},${start.lat};${ziel.lng},${ziel.lat}?overview=full&geometries=geojson&steps=true`;
-    const r = await fetch(url);
-    if (!r.ok) throw new Error("OSRM " + r.status);
-    const j = await r.json();
-    const route = j.routes?.[0];
-    if (!route) throw new Error("keine Route");
-    linie = route.geometry.coordinates;
-    dauerMin = route.duration / 60;
-    for (const leg of route.legs ?? []) for (const st of leg.steps ?? []) {
-      if (st.ref) for (const ref of String(st.ref).split(/[;,]/)) { const t = ref.trim().replace(/\s+/g, ""); if (/^A\d+$/.test(t)) refs.push(t); }
+  const k = cacheSchluessel(start, ziel);
+  const c = cacheLesen(k);
+  const ausCache = Boolean(c);
+  if (c) {
+    ({ linie, dauerMin, refs } = c);
+  } else {
+    try {
+      const url = `https://router.project-osrm.org/route/v1/driving/${start.lng},${start.lat};${ziel.lng},${ziel.lat}?overview=full&geometries=geojson&steps=true`;
+      const r = await fetch(url);
+      if (!r.ok) throw new Error("OSRM " + r.status);
+      const j = await r.json();
+      const route = j.routes?.[0];
+      if (!route) throw new Error("keine Route");
+      linie = route.geometry.coordinates;
+      dauerMin = route.duration / 60;
+      for (const leg of route.legs ?? []) for (const st of leg.steps ?? []) {
+        if (st.ref) for (const ref of String(st.ref).split(/[;,]/)) { const t = ref.trim().replace(/\s+/g, ""); if (/^A\d+$/.test(t)) refs.push(t); }
+      }
+      refs = [...new Set(refs)];
+      cacheSchreiben({ k, linie, dauerMin, refs, t: Date.now() });
+    } catch {
+      // Fallback: Luftlinie, ~100 km/h Reiseschnitt, breiterer Korridor
+      vereinfacht = true;
+      linie = Array.from({ length: 50 }, (_, i) => [start.lng + ((ziel.lng - start.lng) * i) / 49, start.lat + ((ziel.lat - start.lat) * i) / 49] as LngLat);
+      const { gesamtKm } = projiziereAufLinie({ lat: ziel.lat, lng: ziel.lng }, linie);
+      dauerMin = (gesamtKm * 1.25) / 100 * 60;
     }
-    refs = [...new Set(refs)];
-  } catch {
-    // Fallback: Luftlinie, ~100 km/h Reiseschnitt, breiterer Korridor
-    vereinfacht = true;
-    linie = Array.from({ length: 50 }, (_, i) => [start.lng + ((ziel.lng - start.lng) * i) / 49, start.lat + ((ziel.lat - start.lat) * i) / 49] as LngLat);
-    const { gesamtKm } = projiziereAufLinie({ lat: ziel.lat, lng: ziel.lng }, linie);
-    dauerMin = (gesamtKm * 1.25) / 100 * 60;
   }
   const treffer: Treffer[] = [];
+  const gegenrichtung: Treffer[] = [];
   let gesamtKm = 0;
   for (const s of schilder) {
     const p = projiziereAufLinie({ lng: s.schild[0], lat: s.schild[1] }, linie);
     gesamtKm = p.gesamtKm;
     const grenze = vereinfacht ? 15 : refs.includes(s.autobahn) ? KORRIDOR_GLEICHE_AUTOBAHN_KM : KORRIDOR_KM;
-    if (p.abstandKm <= grenze) treffer.push({ ...s, entlangKm: p.entlangKm, abstandKm: p.abstandKm, minuten: (p.entlangKm / p.gesamtKm) * dauerMin });
+    if (p.abstandKm > grenze) continue;
+    const passt = vereinfacht ? null : richtungPasst(s.richtungen, routenKurs(linie, p.segment));
+    const t: Treffer = { ...s, entlangKm: p.entlangKm, abstandKm: p.abstandKm, minuten: (p.entlangKm / p.gesamtKm) * dauerMin, richtungBekannt: passt !== null };
+    if (passt === false) gegenrichtung.push(t); else treffer.push(t);
   }
+  gegenrichtung.sort((a, b) => a.entlangKm - b.entlangKm);
   treffer.sort((a, b) => a.entlangKm - b.entlangKm);
   // Doppelte Tafeln am selben Ziel (z. B. zwei Richtungen) zusammenfassen
   const eindeutig = treffer.filter((t, i) => treffer.findIndex((x) => x.titel === t.titel) === i);
-  return { gesamtKm: Math.round(gesamtKm), minuten: dauerMin, linie, treffer: eindeutig, refs, vereinfacht };
+  return { gesamtKm: Math.round(gesamtKm), minuten: dauerMin, linie, treffer: eindeutig, gegenrichtung, refs, vereinfacht, ausCache };
 }
 
 /** Mini-Routengrafik: Linie mit Schild-Punkten, als eigenes SVG (keine Kartenkacheln nötig) */
@@ -237,9 +278,10 @@ export function Roadtrip({ schilder }: { schilder: SchildKurz[] }) {
                     <div className="mt-4 flex flex-wrap gap-1.5">{erg.refs.slice(0, 12).map((r) => <AutobahnBadge key={r} name={r} size="sm" />)}</div>
                   )}
                   <p className="mt-4 text-[11px] leading-relaxed text-fg-3">
+                    {erg.ausCache && "Route aus deinem Browser-Zwischenspeicher. "}
                     {erg.vereinfacht
                       ? "Vereinfachte Berechnung (Luftlinie), weil der Routendienst nicht erreichbar war. Zeiten sind grobe Schätzungen."
-                      : `Route: OSRM-Demo-Server, Daten © OpenStreetMap. Schilder im Korridor von ${KORRIDOR_KM} km bzw. bis ${KORRIDOR_GLEICHE_AUTOBAHN_KM} km an genutzten Autobahnen, weil Schildpositionen ungefähr sind. Fahrtrichtung der Tafeln wird noch nicht berücksichtigt.`}
+                      : `Route: OSRM-Demo-Server, Daten © OpenStreetMap. Schilder im Korridor von ${KORRIDOR_KM} km bzw. bis ${KORRIDOR_GLEICHE_AUTOBAHN_KM} km an genutzten Autobahnen, weil Schildpositionen ungefähr sind. Tafeln, die laut Quelle nur auf der Gegenfahrbahn stehen, werden ausgeblendet.`}
                   </p>
                 </div>
               </div>
@@ -269,6 +311,7 @@ export function Roadtrip({ schilder }: { schilder: SchildKurz[] }) {
                       <p className="mt-1 line-clamp-2 text-sm text-fg-2">{t.anriss}</p>
                       <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-fg-3">
                         <span>{t.ort}</span><span>~{t.abstecherKm} km Abstecher</span>
+                        {!t.richtungBekannt && !erg.vereinfacht && <span title="Für diese Tafel ist keine Fahrtrichtung erfasst – sie steht evtl. nur auf der Gegenseite">Richtung unbekannt</span>}
                         {t.status === "ungeprüft" && <UngeprueftBadge />}
                         <span className="ml-auto inline-flex items-center gap-1 font-medium text-fg transition group-hover:translate-x-1">Ansehen <IconPfeil size={14} /></span>
                       </div>
@@ -280,6 +323,17 @@ export function Roadtrip({ schilder }: { schilder: SchildKurz[] }) {
                   <div><p className="kicker">Ankunft nach ca. {minutenText(erg.minuten)}</p><p className="serif text-xl font-semibold">{ziel.name.split(",")[0]}</p></div>
                 </li>
               </ol>
+              {erg.gegenrichtung.length > 0 && (
+                <details className="rounded-2xl border border-dashed border-line px-5 py-4 text-sm text-fg-2 lg:col-start-2">
+                  <summary className="cursor-pointer font-medium text-fg">{erg.gegenrichtung.length} {erg.gegenrichtung.length === 1 ? "Tafel steht" : "Tafeln stehen"} nur auf der Gegenfahrbahn</summary>
+                  <ul className="mt-3 space-y-1.5">
+                    {erg.gegenrichtung.map((t) => (
+                      <li key={t.id}><Link href={t.pfad} className="text-fg-2 underline decoration-line hover:text-fg">{t.titel}</Link> <span className="text-fg-3">· {t.autobahn}, {t.richtungen.map((r) => "Richtung " + r).join(" / ")}</span></li>
+                    ))}
+                  </ul>
+                  <p className="mt-2 text-xs text-fg-3">Auf der Rückfahrt siehst du sie – die Ziele erreichst du natürlich trotzdem.</p>
+                </details>
+              )}
             </m.div>
           )}
         </AnimatePresence>

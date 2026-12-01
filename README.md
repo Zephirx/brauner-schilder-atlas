@@ -84,7 +84,12 @@ Ein Hero-Foto für die Startseite kann in `lib/site.ts` (`heroBild`) eingetragen
 
 1. Projekt in ein GitHub-Repository pushen.
 2. vercel.com → **Add New → Project** → Repository importieren (Framework „Next.js“ wird erkannt, Einstellungen so lassen).
-3. **Environment Variables**: `NEXT_PUBLIC_SITE_URL` = deine Domain, optional `NEXT_PUBLIC_FORM_ENDPOINT`.
+3. **Environment Variables** (alle optional, Seite läuft auch ohne):
+   - `NEXT_PUBLIC_KONTAKT_EMAIL` – öffentliche E-Mail fürs Impressum (**Pflichtangabe**)
+   - `NEXT_PUBLIC_SITE_URL` – erst nötig mit eigener Domain; sonst wird automatisch die `*.vercel.app`-Adresse verwendet
+   - `NEXT_PUBLIC_FORM_ENDPOINT` – Formspree-Adresse für „Schild melden“
+   - `NEXT_PUBLIC_ADSENSE_CLIENT` + `NEXT_PUBLIC_ADSENSE_SLOT` – Werbung (aktiviert Einwilligungsbanner und `ads.txt`)
+   - `NEXT_PUBLIC_BOOKING_AID` – Booking.com-Partner-ID für „Übernachten in der Nähe“
 4. **Deploy**. Danach unter *Settings → Domains* die Domain verbinden und `NEXT_PUBLIC_SITE_URL` ggf. anpassen + neu deployen.
 5. In der Google Search Console `https://deine-domain.de/sitemap.xml` einreichen.
 
@@ -94,6 +99,12 @@ Ein Hero-Foto für die Startseite kann in `lib/site.ts` (`heroBild`) eingetragen
 
 - Kartenstil & Kacheln: OpenFreeMap (`tiles.openfreemap.org`), Daten © OpenStreetMap
 - Roadtrip: Ortssuche Photon (`photon.komoot.io`), Route OSRM-Demo (`router.project-osrm.org`) – der Demo-Server ist für geringe Last gedacht; bei Wachstum eigenen OSRM/Valhalla-Server oder einen Anbieter nutzen.
+
+## Datenschutz-Bausteine
+
+- Einwilligungsbanner (`components/Consent.tsx`) erscheint nur, wenn AdSense konfiguriert ist; ohne Zustimmung wird nichts von Google geladen.
+- Roadtrip-Routen werden im Browser zwischengespeichert (max. 10, 30 Tage) und schonen so den OSRM-Server.
+- Eingereichte Fotos vor Veröffentlichung von EXIF-/GPS-Daten befreien (so steht es in der Datenschutzerklärung).
 
 ## Vor dem Livegang
 
