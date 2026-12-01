@@ -1,19 +1,21 @@
 export const SITE = {
   name: "Brauner-Schilder-Atlas",
-  shortName: "Schilder-Atlas",
+  kurz: "Schilder-Atlas",
+  claim: "Was steht auf dem braunen Schild?",
   description:
-    "Verzeichnis der touristischen Unterrichtungstafeln (braune Schilder) an deutschen Autobahnen – mit Karte, Suche und Abstecher-Tipps.",
+    "Der Atlas der touristischen Unterrichtungstafeln an deutschen Autobahnen: Suche, Karte, Roadtrip-Planer und ehrliche Abstecher-Tipps.",
   url: (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").replace(/\/$/, ""),
-  locale: "de_DE",
-  /**
-   * Platzhalter-Einträge werden mit `noindex` ausgeliefert und nicht in die
-   * sitemap.xml aufgenommen, damit Suchmaschinen keine Demo-Daten indexieren.
-   * Sobald echte, geprüfte Einträge vorliegen, werden diese automatisch indexiert.
-   */
-  indexPlaceholders: false,
   formEndpoint: process.env.NEXT_PUBLIC_FORM_ENDPOINT || "",
+  /**
+   * Optionales Hero-Foto. Nur Bilder mit freier Lizenz (z. B. Wikimedia Commons)
+   * und mit sichtbarer Urheberangabe. Solange `null`, wird die eigene Illustration gezeigt.
+   */
+  heroBild: null as null | { src: string; urheber: string; lizenz: string; seite: string },
+  /** Kartenstile von OpenFreeMap (frei, ohne API-Schlüssel) */
+  kartenStil: {
+    hell: "https://tiles.openfreemap.org/styles/positron",
+    dunkel: "https://tiles.openfreemap.org/styles/dark",
+  },
 };
 
-export function absUrl(path: string) {
-  return `${SITE.url}${path.startsWith("/") ? path : `/${path}`}`;
-}
+export const absUrl = (path: string) => `${SITE.url}${path.startsWith("/") ? path : `/${path}`}`;

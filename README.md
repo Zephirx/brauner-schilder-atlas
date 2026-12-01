@@ -1,90 +1,103 @@
-# Brauner-Schilder-Atlas (Arbeitstitel)
+# Brauner-Schilder-Atlas
 
 Verzeichnis der touristischen Unterrichtungstafeln („braune Schilder“) an deutschen Autobahnen.
-Next.js 16 (App Router) · TypeScript · Tailwind CSS 4 · Leaflet/OpenStreetMap · vollständig statisch (`output: "export"`).
+**Next.js 16 · TypeScript · Tailwind CSS 4 · Framer Motion · MapLibre GL (OpenFreeMap) · Fuse.js · zod** – vollständig statisch (`output: "export"`).
 
-> ⚠️ Alle 20 mitgelieferten Einträge sind **Platzhalter** (`"placeholder": true`) und beschreiben keine realen Orte.
-> Platzhalter-Seiten tragen `noindex` und fehlen in der `sitemap.xml`.
-
-## Lokal starten
+## Schnellstart
 
 ```bash
 npm install
-npm run dev          # http://localhost:3000
-npm run build        # prüft Daten + erzeugt statische Seite in ./out
-npm start            # ./out lokal ausliefern
+npm run dev        # http://localhost:3000
+npm run validate   # Daten prüfen (zod) – Details: npm run validate -- --alle
+npm run build      # prüft Daten, kopiert MapLibre-Worker, erzeugt ./out
+npm start          # ./out lokal ausliefern
 ```
 
 ## Struktur
 
 | Pfad | Inhalt |
 |---|---|
-| `data/schilder.json` | **alle Schilder** (einzige Datenquelle) |
-| `public/fotos/` | eigene Fotos (anlegen bei Bedarf) |
-| `lib/schilder.ts` | Datentyp + Abfragen |
-| `lib/site.ts` | Name, URL, Indexierung von Platzhaltern |
-| `app/schild/[slug]` | Detailseite pro Schild (SEO, schema.org `TouristAttraction`) |
-| `app/autobahn/[autobahn]`, `app/bundesland/[land]` | Übersichtsseiten |
-| `app/karte` | Gesamtkarte (`/karte/?schild=<slug>` fokussiert ein Schild) |
-| `app/schild-melden` | Meldeformular mit Foto-Upload |
-| `components/Werbung.tsx` | `AdSlot` + `AffiliateBox` (Platzhalter) |
-| `scripts/validate-data.mjs` | Datenprüfung, läuft automatisch vor jedem Build |
+| `data/schilder.json` | **alle Schilder** – einzige Datenquelle |
+| `lib/schema.ts` | zod-Schema (wird beim Build *und* von `npm run validate` genutzt) |
+| `lib/data.ts` | Abfragen, URLs, Nachbarn auf der Strecke, Schild des Tages |
+| `lib/site.ts` | Name, URL, Kartenstil, optionales Hero-Foto |
+| `app/page.tsx` | Startseite (Hero, Zähler, Roadtrip, Schild des Tages, Karussells, Karten-Teaser, Autobahnen, Quiz) |
+| `app/[autobahn]/[slug]/` | Detailseite + dynamisches OG-Bild (`/a7/haithabu-und-danewerk/`) |
+| `app/[autobahn]/` | Streckenverlauf je Autobahn (`/a7/`) |
+| `app/karte/` | Vollbildkarte mit Clustering, Filtern, Liste/Bottom Sheet |
+| `components/Roadtrip.tsx` | Roadtrip-Planer (Photon-Ortssuche, OSRM-Route, Korridor-Abgleich) |
+| `components/Icons.tsx` | eigene Linien-Icons je Kategorie |
+| `components/Werbung.tsx` | Werbe- und Affiliate-Platzhalter |
 
 ## Neues Schild hinzufügen
 
-1. In `data/schilder.json` einen Eintrag ergänzen:
+1. Eintrag in `data/schilder.json` ergänzen (Vorlage unten). Pflicht: mindestens **eine Quelle**, Beschreibung **150–300 Wörter in eigenen Worten**.
+2. Unsichere Angaben → `"status": "ungeprüft"` und kurz in `"hinweis"` erklären. Unbekanntes bleibt `null` – nichts raten.
+3. `npm run validate` – meldet fehlende Felder, doppelte Slugs, falsche Koordinaten, zu kurze Texte.
+4. Commit & Push → Vercel baut automatisch. Autobahn-/Länderseiten, Karte, Suche, Roadtrip, Quiz und Sitemap aktualisieren sich von selbst.
 
 ```json
 {
-  "id": "bsa-21",
-  "slug": "a7-name-der-sehenswuerdigkeit",
-  "placeholder": false,
-  "title": "Name der Sehenswürdigkeit",
-  "schildText": "Text genau wie auf dem Schild",
+  "id": "bsa-079",
+  "slug": "name-der-sehenswuerdigkeit",
+  "titel": "Name der Sehenswürdigkeit",
+  "schildtext": "Text genau wie auf der Tafel",
   "autobahn": "A7",
-  "richtung": "Fahrtrichtung Kassel",
-  "abschnitt": "zwischen AS … und AS …",
+  "richtung": "Richtung Süden",
+  "tafeln": [{ "richtung": "Richtung Süden", "km": 123.4 }],
+  "anschlussstellen": "AS Beispiel-Nord – AS Beispiel-Süd",
   "bundesland": "Niedersachsen",
-  "ort": "Ort",
-  "kategorie": "Natur",
-  "beschreibung": "Eigene, geprüfte Beschreibung in eigenen Worten.",
-  "koordinaten": { "lat": 52.0, "lng": 9.9, "genau": true },
-  "abstecher": { "bewertung": 4, "umwegMinuten": 15, "fazit": "Eigenes Fazit." },
-  "foto": { "src": "/fotos/a7-name.jpg", "alt": "Braunes Schild an der A7 …", "urheber": "Dein Name", "lizenz": "eigenes Foto" },
-  "quellen": [{ "titel": "Offizielle Website", "url": "https://…" }],
-  "zuletztGeprueft": "2026-12-01"
+  "kategorie": "burg",
+  "ort": "Beispielstadt",
+  "koordinaten_schild": { "lat": 52.1, "lng": 9.9, "genauigkeit": "ungefähr" },
+  "koordinaten_ziel": { "lat": 52.15, "lng": 9.94 },
+  "beschreibung": "Eigener Text … (150–300 Wörter, Absätze mit Leerzeile trennen)",
+  "abstecher_km": 6, "abstecher_min": 7, "abstecher_index": 4,
+  "besuchsdauer": "1–2 Std.", "eintritt": true, "unesco": false,
+  "bild": null,
+  "quellen": [{ "titel": "Wikipedia: Liste der Unterrichtungstafeln …", "url": "https://de.wikipedia.org/wiki/…" }],
+  "status": "ungeprüft",
+  "hinweis": "Fahrtrichtung noch nicht vor Ort geprüft."
 }
 ```
 
-2. Foto (falls vorhanden) nach `public/fotos/` legen, ca. 1600 px breit, JPG/WebP. **Nur eigene Fotos oder mit geklärten Rechten**; sonst `"foto": null`.
-3. `npm run validate-data` (prüft Pflichtfelder, doppelte Slugs, Bundesland, Koordinaten, Fotodatei).
-4. Committen und pushen. Vercel baut automatisch neu.
+Kategorien: `burg`, `kirche`, `natur`, `stadt`, `industrie`, `museum`.
+`abstecher_index` (1–5) ist eine **berechnete** Einschätzung (Entfernung + Welterbe), keine Besuchsbewertung.
 
-Autobahn- und Bundeslandseiten, Karte, Suche und Sitemap entstehen automatisch aus den Daten.
-Platzhalter entfernst du, indem du die `bsa-01` … `bsa-20`-Einträge löschst.
+### Bilder (nur Wikimedia Commons, freie Lizenz)
 
-## Formular „Schild melden“
+```json
+"bild": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/…/1600px-Datei.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Datei.jpg",
+  "urheber": "Name laut Commons",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "alt": "Beschreibung des Bildinhalts"
+}
+```
 
-Die Seite ist statisch, deshalb gehen Meldungen an einen externen Formular-Dienst, der `multipart/form-data` mit Dateien annimmt
-(z. B. Formspree, Getform, Basin oder ein eigener Endpunkt). URL als `NEXT_PUBLIC_FORM_ENDPOINT` setzen.
-Ohne Endpunkt läuft das Formular im **Demo-Modus** und sendet nichts.
+Urheber und Lizenz werden automatisch unter dem Bild angezeigt. Ohne Bild erscheint ein eigener Farbverlauf mit Kategorie-Icon.
+Ein Hero-Foto für die Startseite kann in `lib/site.ts` (`heroBild`) eingetragen werden – bis dahin zeigt die Seite die eigene Illustration.
 
 ## Deployment auf Vercel
 
 1. Projekt in ein GitHub-Repository pushen.
-2. Auf vercel.com → **Add New → Project** → Repository importieren. Framework „Next.js“ wird erkannt; Einstellungen unverändert lassen.
-3. Unter **Environment Variables** setzen:
-   - `NEXT_PUBLIC_SITE_URL` = `https://deine-domain.de` (wichtig für Sitemap, Canonical, strukturierte Daten)
-   - `NEXT_PUBLIC_FORM_ENDPOINT` = URL des Formular-Dienstes (optional)
-4. **Deploy**. Danach unter **Settings → Domains** die eigene Domain verbinden.
+2. vercel.com → **Add New → Project** → Repository importieren (Framework „Next.js“ wird erkannt, Einstellungen so lassen).
+3. **Environment Variables**: `NEXT_PUBLIC_SITE_URL` = deine Domain, optional `NEXT_PUBLIC_FORM_ENDPOINT`.
+4. **Deploy**. Danach unter *Settings → Domains* die Domain verbinden und `NEXT_PUBLIC_SITE_URL` ggf. anpassen + neu deployen.
 5. In der Google Search Console `https://deine-domain.de/sitemap.xml` einreichen.
 
-Wegen `output: "export"` läuft `./out` auch auf jedem anderen statischen Hoster (Netlify, Cloudflare Pages, eigener Webserver).
+`vercel.json` setzt den Content-Type der OG-Bilder auf `image/png`. Da der Export statisch ist, läuft `./out` auch auf Netlify, Cloudflare Pages oder jedem Webserver.
+
+## Externe Dienste (im Browser der Besucher)
+
+- Kartenstil & Kacheln: OpenFreeMap (`tiles.openfreemap.org`), Daten © OpenStreetMap
+- Roadtrip: Ortssuche Photon (`photon.komoot.io`), Route OSRM-Demo (`router.project-osrm.org`) – der Demo-Server ist für geringe Last gedacht; bei Wachstum eigenen OSRM/Valhalla-Server oder einen Anbieter nutzen.
 
 ## Vor dem Livegang
 
-- Impressum und Datenschutzerklärung ausfüllen (`app/impressum`, `app/datenschutz`).
-- Werbung/Affiliate: echte Codes in `components/Werbung.tsx`, Cookie-Consent einbauen, Links als Werbung kennzeichnen.
-- Kartenkacheln: `tile.openstreetmap.org` ist für geringe Last gedacht ([Tile Usage Policy](https://operations.osmfoundation.org/policies/tiles/)).
-  Bei mehr Traffic auf einen Kachel-Anbieter wechseln (URL in `components/Karte.tsx`).
+- Impressum & Datenschutz ausfüllen (`app/impressum`, `app/datenschutz`).
+- Werbung/Affiliate: echte Codes in `components/Werbung.tsx`, Consent-Banner ergänzen.
+- „ungeprüfte“ Einträge vor Ort oder über die Wikipedia-Listen nachprüfen, Anschlussstellen ergänzen.
 - Keine amtlichen Schildergrafiken oder Piktogramme übernehmen.

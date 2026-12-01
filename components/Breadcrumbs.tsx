@@ -2,26 +2,25 @@ import Link from "next/link";
 import { absUrl } from "@/lib/site";
 import { JsonLd } from "./JsonLd";
 
-export type Crumb = { name: string; href: string };
-
-export function Breadcrumbs({ items }: { items: Crumb[] }) {
-  const all = [{ name: "Start", href: "/" }, ...items];
+export function Breadcrumbs({ items, hell = false }: { items: { name: string; href: string }[]; hell?: boolean }) {
+  const alle = [{ name: "Start", href: "/" }, ...items];
   return (
     <>
-      <nav aria-label="Brotkrumen" className="mb-4 text-sm text-stone-500">
-        <ol className="flex flex-wrap gap-1">
-          {all.map((c, i) => (
-            <li key={c.href} className="flex items-center gap-1">
-              {i > 0 && <span aria-hidden>›</span>}
-              {i < all.length - 1 ? <Link href={c.href}>{c.name}</Link> : <span aria-current="page" className="text-stone-700">{c.name}</span>}
+      <nav aria-label="Brotkrumen" className={`text-[13px] ${hell ? "text-white/75" : "text-fg-3"}`}>
+        <ol className="flex flex-wrap items-center gap-1.5">
+          {alle.map((c, i) => (
+            <li key={c.href} className="flex items-center gap-1.5">
+              {i > 0 && <span aria-hidden className="opacity-50">/</span>}
+              {i < alle.length - 1
+                ? <Link href={c.href} className={`no-underline hover:underline ${hell ? "text-white/85" : "text-fg-2"}`}>{c.name}</Link>
+                : <span aria-current="page" className="line-clamp-1">{c.name}</span>}
             </li>
           ))}
         </ol>
       </nav>
       <JsonLd data={{
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        itemListElement: all.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.name, item: absUrl(c.href) })),
+        "@context": "https://schema.org", "@type": "BreadcrumbList",
+        itemListElement: alle.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.name, item: absUrl(c.href) })),
       }} />
     </>
   );
