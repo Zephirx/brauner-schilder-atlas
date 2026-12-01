@@ -3,11 +3,12 @@
 import Link from "next/link";
 import { useState } from "react";
 import { BUNDESLAENDER } from "@/lib/schema";
+import { SITE } from "@/lib/site";
 import { IconKamera, IconHaken, IconInfo } from "./Icons";
 
 const MAX_MB = 8;
 const TYPEN = ["image/jpeg", "image/png", "image/webp", "image/heic"];
-type Status = { art: "idle" } | { art: "sendet" } | { art: "ok" } | { art: "demo"; vorschau: string } | { art: "fehler"; text: string };
+type Status = { art: "idle" } | { art: "sendet" } | { art: "ok"; ohneFoto?: boolean } | { art: "demo"; vorschau: string } | { art: "fehler"; text: string };
 
 export function MeldeFormular({ endpoint }: { endpoint: string }) {
   const [status, setStatus] = useState<Status>({ art: "idle" });
@@ -35,8 +36,19 @@ export function MeldeFormular({ endpoint }: { endpoint: string }) {
       return;
     }
     setStatus({ art: "sendet" });
+    const senden = (daten: FormData) => fetch(endpoint, { method: "POST", body: daten, headers: { Accept: "application/json" } });
     try {
-      const r = await fetch(endpoint, { method: "POST", body: fd, headers: { Accept: "application/json" } });
+      const datei = fd.get("foto");
+      const hatFoto = datei instanceof File && datei.size > 0;
+      if (!hatFoto) fd.delete("foto");
+      let r = await senden(fd);
+      // Manche Formular-Tarife nehmen keine Dateien an → ohne Foto erneut senden
+      if (!r.ok && hatFoto) {
+        fd.delete("foto");
+        fd.set("foto_hinweis", "Foto konnte nicht übertragen werden – Absender wurde gebeten, es per E-Mail zu schicken.");
+        r = await senden(fd);
+        if (r.ok) { setStatus({ art: "ok", ohneFoto: true }); return; }
+      }
       if (!r.ok) throw new Error(`HTTP ${r.status}`);
       setStatus({ art: "ok" });
     } catch (err) {
@@ -51,7 +63,13 @@ export function MeldeFormular({ endpoint }: { endpoint: string }) {
     <div role="status" className="karte p-10 text-center">
       <span className="mx-auto grid h-16 w-16 place-items-center rounded-full bg-gold/20 text-gold-fg"><IconHaken size={30} strich={2} /></span>
       <p className="display mt-6 text-5xl">Danke!</p>
-      <p className="mt-3 text-fg-2">Wir prüfen Angaben und Foto, bevor der Eintrag erscheint.</p>
+      <p className="mt-3 text-fg-2">Wir prüfen die Angaben, bevor der Eintrag erscheint.</p>
+      {status.ohneFoto && SITE.betreiber.email && (
+        <p className="mx-auto mt-4 max-w-md rounded-2xl bg-bg-2 p-4 text-sm text-fg-2">
+          Dein Foto konnte leider nicht mitgeschickt werden. Magst du es per E-Mail an{" "}
+          <a href={`mailto:${SITE.betreiber.email}?subject=${encodeURIComponent("Foto für den Schilder-Atlas")}`} className="text-gold-fg underline">{SITE.betreiber.email}</a> senden?
+        </p>
+      )}
     </div>
   );
 

@@ -10,15 +10,15 @@ export const SITE = {
     (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "") ||
     "http://localhost:3000"
   ).replace(/\/$/, ""),
-  formEndpoint: process.env.NEXT_PUBLIC_FORM_ENDPOINT || "",
+  formEndpoint: process.env.NEXT_PUBLIC_FORM_ENDPOINT || "https://formspree.io/f/xvkaezla",
   /** Angaben für Impressum und Datenschutz (Verantwortlicher) */
   betreiber: {
     name: "Pascal Ebersbach",
     strasse: "Panoramaweg 14",
     ort: "77955 Ettenheim",
     land: "Deutschland",
-    /** TODO: öffentliche Kontakt-E-Mail eintragen (Pflichtangabe nach § 5 DDG) */
-    email: process.env.NEXT_PUBLIC_KONTAKT_EMAIL || "",
+    /** Öffentliche Kontakt-E-Mail (Pflichtangabe nach § 5 DDG) – per NEXT_PUBLIC_KONTAKT_EMAIL überschreibbar */
+    email: process.env.NEXT_PUBLIC_KONTAKT_EMAIL || "ebersbach.pascal@gmail.com",
   },
   /** Werbung: Google-AdSense-Publisher-ID (ca-pub-…). Leer = nur Platzhalter, kein Banner. */
   adsenseClient: process.env.NEXT_PUBLIC_ADSENSE_CLIENT || "",
