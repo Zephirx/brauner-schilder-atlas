@@ -36,7 +36,14 @@
     "besuchsdauer": "2–3 Std.",
     "eintritt": true,
     "unesco": true,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Arch%C3%A4ologisches_Bodendenkmal_Haithabu_in_der_Gemeinde_Busdorf_im_Kreis_Schleswig-Flensburg_in_Schleswig-Holstein_B1.JPG/1920px-Arch%C3%A4ologisches_Bodendenkmal_Haithabu_in_der_Gemeinde_Busdorf_im_Kreis_Schleswig-Flensburg_in_Schleswig-Holstein_B1.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Arch%C3%A4ologisches_Bodendenkmal_Haithabu_in_der_Gemeinde_Busdorf_im_Kreis_Schleswig-Flensburg_in_Schleswig-Holstein_B1.JPG",
+      "urheber": "Matthias Böhm",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Haithabu und Danewerk (Archäologisches Bodendenkmal Haithabu in der Gemeinde Busdorf im Kreis Schleswig Flensburg in Schleswig Holstein B1)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
@@ -87,7 +94,14 @@
     "besuchsdauer": "halber Tag",
     "eintritt": false,
     "unesco": true,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Holstentor_in_L%C3%BCbeck_Frontseite_-_Zuschnitt.jpg/1920px-Holstentor_in_L%C3%BCbeck_Frontseite_-_Zuschnitt.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Holstentor_in_L%C3%BCbeck_Frontseite_-_Zuschnitt.jpg",
+      "urheber": "Christian Wolf ( www.c-w-design.de )",
+      "lizenz": "CC BY-SA 3.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "alt": "Foto: Hansestadt Lübeck (Holstentor in Lübeck Frontseite   Zuschnitt)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
@@ -138,7 +152,14 @@
     "besuchsdauer": "1–2 Std.",
     "eintritt": true,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Schloss_Ahrensburg_von_S%C3%BCdosten.JPG/1920px-Schloss_Ahrensburg_von_S%C3%BCdosten.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schloss_Ahrensburg_von_S%C3%BCdosten.JPG",
+      "urheber": "PodracerHH",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Schloss Ahrensburg (Schloss Ahrensburg von Südosten)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
@@ -185,7 +206,14 @@
     "besuchsdauer": "1–2 Std.",
     "eintritt": null,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Main_building_at_Hamburg_Obsrevatory_01.jpg/1920px-Main_building_at_Hamburg_Obsrevatory_01.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Main_building_at_Hamburg_Obsrevatory_01.jpg",
+      "urheber": "Sebastian Koppehel",
+      "lizenz": "CC BY 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt": "Foto: Bergedorfer Schloss und Hamburger Sternwarte (Main building at Hamburg Obsrevatory 01)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
@@ -236,7 +264,14 @@
     "besuchsdauer": "2–3 Std.",
     "eintritt": false,
     "unesco": true,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Bremen_%2827823097069%29.jpg/1920px-Bremen_%2827823097069%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bremen_(27823097069).jpg",
+      "urheber": "Aleksandr Zykov from Russia",
+      "lizenz": "CC BY-SA 2.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt": "Foto: Bremer Rathaus und Roland (Bremen (27823097069))"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
@@ -291,7 +326,14 @@
     "besuchsdauer": "2–4 Std.",
     "eintritt": true,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Universum_Bremen085.jpg/1920px-Universum_Bremen085.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Universum_Bremen085.jpg",
+      "urheber": "User:Matthias Süßen",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Universum Bremen (Universum Bremen085)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
@@ -338,7 +380,14 @@
     "besuchsdauer": "1–2 Std.",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Luftbild_Bunker_Valentin.jpg/1920px-Luftbild_Bunker_Valentin.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Luftbild_Bunker_Valentin.jpg",
+      "urheber": "Olliku",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Denkort Bunker Valentin (Luftbild Bunker Valentin)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
@@ -385,7 +434,13 @@
     "besuchsdauer": "halber Tag",
     "eintritt": null,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/99/Haus_im_Schluh.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Haus_im_Schluh.jpg",
+      "urheber": "Alinea",
+      "lizenz": "Public domain",
+      "alt": "Foto: Künstlerort Worpswede (Haus im Schluh)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
@@ -487,7 +542,14 @@
     "besuchsdauer": "halber Tag",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/Totengrund_seitlich_Seitenlicht.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Totengrund_seitlich_Seitenlicht.jpg",
+      "urheber": "Axel Hindemith",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Lüneburger Heide (Totengrund seitlich Seitenlicht)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
@@ -542,7 +604,14 @@
     "besuchsdauer": "2 Std.",
     "eintritt": false,
     "unesco": true,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/St_Mary%27s_Cathedral_and_St_Michael%27s_Church_at_Hildesheim.jpg/1920px-St_Mary%27s_Cathedral_and_St_Michael%27s_Church_at_Hildesheim.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:St_Mary%27s_Cathedral_and_St_Michael%27s_Church_at_Hildesheim.jpg",
+      "urheber": "Collage by Lokal_Profil St. Mary's: Roland Struwe St Michael's: Heinz-Josef Lücking",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: St. Michaelis und Dom in Hildesheim (St Mary's Cathedral and St Michael's Church at Hildesheim)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
@@ -589,7 +658,14 @@
     "besuchsdauer": "halber Tag",
     "eintritt": true,
     "unesco": true,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Goslar_asv2022-06_img29_Rathaus.jpg/1920px-Goslar_asv2022-06_img29_Rathaus.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Goslar_asv2022-06_img29_Rathaus.jpg",
+      "urheber": "A.Savin",
+      "lizenz": "FAL",
+      "lizenz_url": "https://artlibre.org/licence/lal/en",
+      "alt": "Foto: Goslar und Rammelsberg (Goslar asv2022 06 img29 Rathaus)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
@@ -640,7 +716,14 @@
     "besuchsdauer": "1–2 Std.",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Kaiser_Wilhelm_PW.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Kaiser_Wilhelm_PW.jpg",
+      "urheber": "Dschazz",
+      "lizenz": "CC BY-SA 2.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "alt": "Foto: Kaiser-Wilhelm-Denkmal Porta Westfalica (Kaiser Wilhelm PW)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
@@ -691,7 +774,14 @@
     "besuchsdauer": "1–2 Std.",
     "eintritt": false,
     "unesco": true,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Aachen_Germany_Imperial-Cathedral-01.jpg/1920px-Aachen_Germany_Imperial-Cathedral-01.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Aachen_Germany_Imperial-Cathedral-01.jpg",
+      "urheber": "CEphoto, Uwe Aranas",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Aachener Dom (Aachen Germany Imperial Cathedral 01)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
@@ -742,7 +832,14 @@
     "besuchsdauer": "1–2 Std.",
     "eintritt": false,
     "unesco": true,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/K%C3%B6lner_Dom_von_Osten.jpg/1920px-K%C3%B6lner_Dom_von_Osten.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_von_Osten.jpg",
+      "urheber": "Thomas Wolf , www.foto-tw.de",
+      "lizenz": "CC BY-SA 3.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "alt": "Foto: Kölner Dom (Kölner Dom von Osten)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
@@ -789,7 +886,14 @@
     "besuchsdauer": "1 Std.",
     "eintritt": true,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/M%C3%BCnster%2C_Historisches_Rathaus_--_2014_--_0284.jpg/1920px-M%C3%BCnster%2C_Historisches_Rathaus_--_2014_--_0284.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Historisches_Rathaus_--_2014_--_0284.jpg",
+      "urheber": "Dietmar Rabich",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Rathaus des Westfälischen Friedens (Münster, Historisches Rathaus   2014   0284)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
@@ -840,7 +944,14 @@
     "besuchsdauer": "halber Tag",
     "eintritt": null,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Kassel%2C_festival_documentaire_15.jpg/1920px-Kassel%2C_festival_documentaire_15.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Kassel,_festival_documentaire_15.jpg",
+      "urheber": "KAG1LP2MDIAKITE",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: documenta-Stadt Kassel (Kassel, festival documentaire 15)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
@@ -891,7 +1002,14 @@
     "besuchsdauer": "halber Tag",
     "eintritt": false,
     "unesco": true,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/00_3152_Landschaftsbild_im_Bergpark_Wilhelmsh%C3%B6he_-_Kassel.jpg/1920px-00_3152_Landschaftsbild_im_Bergpark_Wilhelmsh%C3%B6he_-_Kassel.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:00_3152_Landschaftsbild_im_Bergpark_Wilhelmsh%C3%B6he_-_Kassel.jpg",
+      "urheber": "W. Bulach",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Bergpark Wilhelmshöhe (00 3152 Landschaftsbild im Bergpark Wilhelmshöhe   Kassel)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
@@ -938,7 +1056,14 @@
     "besuchsdauer": "2–3 Std.",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Kathedrale_Fulda-6385.jpg/1920px-Kathedrale_Fulda-6385.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Kathedrale_Fulda-6385.jpg",
+      "urheber": "Raimond Spekking",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Barockstadt Fulda (Kathedrale Fulda 6385)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
@@ -985,7 +1110,14 @@
     "besuchsdauer": "1–2 Std.",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Bad_Nauheim_Aerial_fg017.jpg/1920px-Bad_Nauheim_Aerial_fg017.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bad_Nauheim_Aerial_fg017.jpg",
+      "urheber": "Fritz Geller-Grimm",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Bad Nauheim (Bad Nauheim Aerial fg017)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
@@ -1036,7 +1168,14 @@
     "besuchsdauer": "1–2 Std.",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Wormser_Dom_Westchor.jpg/1920px-Wormser_Dom_Westchor.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Wormser_Dom_Westchor.jpg",
+      "urheber": "Helmlechner",
+      "lizenz": "CC0",
+      "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt": "Foto: Dom zu Worms (Wormser Dom Westchor)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
@@ -1087,7 +1226,14 @@
     "besuchsdauer": "1–2 Std.",
     "eintritt": false,
     "unesco": true,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Aerial_image_of_the_Speyer_Cathedral_%28view_from_the_southwest%29_%28cropped%29.jpg/1920px-Aerial_image_of_the_Speyer_Cathedral_%28view_from_the_southwest%29_%28cropped%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Speyer_Cathedral_(view_from_the_southwest)_(cropped).jpg",
+      "urheber": "Carsten Steger",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Dom zu Speyer (Aerial image of the Speyer Cathedral (view from the southwest) (cropped))"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
@@ -1138,7 +1284,14 @@
     "besuchsdauer": "1–2 Std.",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Cathedral_%28Mainz%29_2.jpg/1920px-Cathedral_%28Mainz%29_2.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Cathedral_(Mainz)_2.jpg",
+      "urheber": "Michiel1972",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Dom zu Mainz (Cathedral (Mainz) 2)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
@@ -1189,7 +1342,14 @@
     "besuchsdauer": "1–2 Std.",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/NI-Kaiserpfalz.JPG/1920px-NI-Kaiserpfalz.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:NI-Kaiserpfalz.JPG",
+      "urheber": "Braveheart09",
+      "lizenz": "CC0",
+      "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt": "Foto: Kaiserpfalz Ingelheim (NI Kaiserpfalz)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
@@ -1240,7 +1400,14 @@
     "besuchsdauer": "halber Tag",
     "eintritt": false,
     "unesco": true,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Loreley_2025.jpg/1920px-Loreley_2025.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Loreley_2025.jpg",
+      "urheber": "Jörg Braukmann",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Tal der Loreley (Loreley 2025)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
@@ -1291,7 +1458,14 @@
     "besuchsdauer": "2 Std.",
     "eintritt": false,
     "unesco": true,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Koblenz_im_Buga-Jahr_2011_-_Deutsches_Eck_01.jpg/1920px-Koblenz_im_Buga-Jahr_2011_-_Deutsches_Eck_01.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Koblenz_im_Buga-Jahr_2011_-_Deutsches_Eck_01.jpg",
+      "urheber": "Holger Weinandt",
+      "lizenz": "CC BY-SA 3.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "alt": "Foto: Deutsches Eck (Koblenz im Buga Jahr 2011   Deutsches Eck 01)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
@@ -1342,7 +1516,14 @@
     "besuchsdauer": "halber Tag",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Schindhard.JPG/1920px-Schindhard.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schindhard.JPG",
+      "urheber": "FirefighterDahn",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Naturpark Pfälzerwald (Schindhard)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
@@ -1389,7 +1570,14 @@
     "besuchsdauer": "1 Std.",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Ludwigskirche.jpg/1920px-Ludwigskirche.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Ludwigskirche.jpg",
+      "urheber": "Wolfgang Staudt",
+      "lizenz": "CC BY 2.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt": "Foto: Ludwigskirche Saarbrücken (Ludwigskirche)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
@@ -1440,7 +1628,14 @@
     "besuchsdauer": "3–4 Std.",
     "eintritt": true,
     "unesco": true,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Aerial_image_of_the_V%C3%B6lklingen_Ironworks_%28view_from_the_south%29.jpg/1920px-Aerial_image_of_the_V%C3%B6lklingen_Ironworks_%28view_from_the_south%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_V%C3%B6lklingen_Ironworks_(view_from_the_south).jpg",
+      "urheber": "Carsten Steger",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Weltkulturerbe Völklinger Hütte (Aerial image of the Völklingen Ironworks (view from the south))"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
@@ -1487,7 +1682,14 @@
     "besuchsdauer": "2–3 Std.",
     "eintritt": null,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Burg_Teck_Vorderansicht.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Burg_Teck_Vorderansicht.jpg",
+      "urheber": "Merkur-kun",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Burg Teck (Burg Teck Vorderansicht)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
@@ -1542,7 +1744,14 @@
     "besuchsdauer": "1–2 Std.",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/86/Landappbw_526530_1820_Ulmer_M%C3%BCnster_Luftaufnahme_Ulmer_M%C3%BCnster_%28cropped%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Landappbw_526530_1820_Ulmer_M%C3%BCnster_Luftaufnahme_Ulmer_M%C3%BCnster_(cropped).jpg",
+      "urheber": "Armin Appel",
+      "lizenz": "CC0",
+      "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt": "Foto: Ulmer Münster (Landappbw 526530 1820 Ulmer Münster Luftaufnahme Ulmer Münster (cropped))"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
@@ -1597,7 +1806,14 @@
     "besuchsdauer": "2–3 Std.",
     "eintritt": true,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Heidelberg-Schlo%C3%9F.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Heidelberg-Schlo%C3%9F.JPG",
+      "urheber": "Pumuckel42 (Reinhard Wolf) at de:Wikipedia",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Heidelberger Schloss (Heidelberg Schloß)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
@@ -1648,7 +1864,14 @@
     "besuchsdauer": "1–2 Std.",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Ladenburg_Jupitergigantensaeule.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Ladenburg_Jupitergigantensaeule.jpg",
+      "urheber": "Klaus Graf",
+      "lizenz": "CC BY 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by/2.5",
+      "alt": "Foto: Römerstadt Ladenburg (Ladenburg Jupitergigantensaeule)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
@@ -1699,7 +1922,14 @@
     "besuchsdauer": "1–2 Std.",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Freiburg_M%C3%BCnster3_05_03_06.JPG/1920px-Freiburg_M%C3%BCnster3_05_03_06.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Freiburg_M%C3%BCnster3_05_03_06.JPG",
+      "urheber": "KarlNapf",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Freiburger Münster (Freiburg Münster3 05 03 06)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
@@ -1746,7 +1976,14 @@
     "besuchsdauer": "2 Std.",
     "eintritt": true,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Augustinermuseum_Freiburg_-_DSC06509.JPG/1920px-Augustinermuseum_Freiburg_-_DSC06509.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Augustinermuseum_Freiburg_-_DSC06509.JPG",
+      "urheber": "Daderot",
+      "lizenz": "CC0",
+      "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt": "Foto: Augustinermuseum Freiburg (Augustinermuseum Freiburg   DSC06509)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
@@ -1793,7 +2030,14 @@
     "besuchsdauer": "halber Tag",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Dachsberg_%28S%C3%BCdschwarzwald%29_Naturschutzgebiet_R%C3%BCttewies-Scheibenrain_Bild_8.jpg/1920px-Dachsberg_%28S%C3%BCdschwarzwald%29_Naturschutzgebiet_R%C3%BCttewies-Scheibenrain_Bild_8.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Dachsberg_(S%C3%BCdschwarzwald)_Naturschutzgebiet_R%C3%BCttewies-Scheibenrain_Bild_8.jpg",
+      "urheber": "PantaRhei",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Biosphärengebiet Schwarzwald (Dachsberg (Südschwarzwald) Naturschutzgebiet Rüttewies Scheibenrain Bild 8)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
@@ -1844,7 +2088,13 @@
     "besuchsdauer": "halber Tag",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Rothenburg_BW_4.JPG/1920px-Rothenburg_BW_4.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Rothenburg_BW_4.JPG",
+      "urheber": "Berthold Werner",
+      "lizenz": "Public domain",
+      "alt": "Foto: Rothenburg ob der Tauber (Rothenburg BW 4)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
@@ -1891,7 +2141,14 @@
     "besuchsdauer": "2 Std.",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/F%C3%BCssen_-.JPG/1920px-F%C3%BCssen_-.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:F%C3%BCssen_-.JPG",
+      "urheber": "Wolkenkratzer",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Historische Altstadt Füssen (Füssen)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
@@ -1942,7 +2199,14 @@
     "besuchsdauer": "2–3 Std.",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Kreuzberg_%28Rh%C3%B6n%29%2C_S%C3%BCdwestansicht.jpg/1920px-Kreuzberg_%28Rh%C3%B6n%29%2C_S%C3%BCdwestansicht.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Kreuzberg_(Rh%C3%B6n),_S%C3%BCdwestansicht.jpg",
+      "urheber": "Jörg Braukmann",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Kreuzberg in der Rhön (Kreuzberg (Rhön), Südwestansicht)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
@@ -1989,7 +2253,14 @@
     "besuchsdauer": "2 Std.",
     "eintritt": true,
     "unesco": true,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Wuerzburger_Residenz_vom_Hofgarten.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Wuerzburger_Residenz_vom_Hofgarten.jpg",
+      "urheber": "Wolfram Esser",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Residenz Würzburg (Wuerzburger Residenz vom Hofgarten)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
@@ -2040,7 +2311,14 @@
     "besuchsdauer": "halber Tag",
     "eintritt": false,
     "unesco": true,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/29/Regensburg_08_2006_2.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Regensburg_08_2006_2.jpg",
+      "urheber": "Grizurgbg",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Welterbe Regensburg (Regensburg 08 2006 2)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
@@ -2091,7 +2369,14 @@
     "besuchsdauer": "1–2 Std.",
     "eintritt": true,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Walhalla-Memorial_01.jpg/1920px-Walhalla-Memorial_01.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Walhalla-Memorial_01.jpg",
+      "urheber": "SimonWaldherr",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Walhalla (Walhalla Memorial 01)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
@@ -2142,7 +2427,14 @@
     "besuchsdauer": "halber Tag",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Aerial_image_of_the_Chiemsee_%28view_from_the_southwest%29.jpg/1920px-Aerial_image_of_the_Chiemsee_%28view_from_the_southwest%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Chiemsee_(view_from_the_southwest).jpg",
+      "urheber": "Carsten Steger",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Chiemsee – Chiemgau (Aerial image of the Chiemsee (view from the southwest))"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
@@ -2193,7 +2485,14 @@
     "besuchsdauer": "halber Tag",
     "eintritt": true,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Aerial_image_of_the_New_Palace_Herrenchiemsee.jpg/1920px-Aerial_image_of_the_New_Palace_Herrenchiemsee.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_New_Palace_Herrenchiemsee.jpg",
+      "urheber": "Carsten Steger",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Schloss Herrenchiemsee (Aerial image of the New Palace Herrenchiemsee)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
@@ -2240,7 +2539,14 @@
     "besuchsdauer": "halber Tag",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Schneeberg_%28Fichtelgebirge%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schneeberg_(Fichtelgebirge).jpg",
+      "urheber": "Adrian Michael",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Naturpark Fichtelgebirge (Schneeberg (Fichtelgebirge))"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
@@ -2291,7 +2597,14 @@
     "besuchsdauer": "halber Tag",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Arnsberger_Leite_04.jpg/1920px-Arnsberger_Leite_04.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Arnsberger_Leite_04.jpg",
+      "urheber": "Derzno",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Naturpark Altmühltal (Arnsberger Leite 04)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
@@ -2342,7 +2655,14 @@
     "besuchsdauer": "1–2 Std.",
     "eintritt": true,
     "unesco": true,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Markgr%C3%A4fliches_Opernhaus_Front_2019-07-29.jpg/1920px-Markgr%C3%A4fliches_Opernhaus_Front_2019-07-29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Markgr%C3%A4fliches_Opernhaus_Front_2019-07-29.jpg",
+      "urheber": "Chianti",
+      "lizenz": "FAL",
+      "lizenz_url": "https://artlibre.org/licence/lal/en",
+      "alt": "Foto: Markgräfliches Opernhaus Bayreuth (Markgräfliches Opernhaus Front 2019 07 29)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
@@ -2393,7 +2713,14 @@
     "besuchsdauer": "2–3 Std.",
     "eintritt": null,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Luisenburg_Festspiele.jpg/1920px-Luisenburg_Festspiele.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Luisenburg_Festspiele.jpg",
+      "urheber": "Junge Luisenburg",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Festspielstadt Wunsiedel (Luisenburg Festspiele)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
@@ -2444,7 +2771,14 @@
     "besuchsdauer": "2 Std.",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Landsberg_Lechschnellen_3.JPG/1920px-Landsberg_Lechschnellen_3.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Landsberg_Lechschnellen_3.JPG",
+      "urheber": "Zairon",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Landsberg am Lech (Landsberg Lechschnellen 3)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
@@ -2495,7 +2829,14 @@
     "besuchsdauer": "1–2 Std.",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Aerial_image_of_St._Ottilien_Archabbey_%28view_from_the_southeast%29.jpg/1920px-Aerial_image_of_St._Ottilien_Archabbey_%28view_from_the_southeast%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_St._Ottilien_Archabbey_(view_from_the_southeast).jpg",
+      "urheber": "Carsten Steger",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Erzabtei St. Ottilien (Aerial image of St. Ottilien Archabbey (view from the southeast))"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
@@ -2546,7 +2887,14 @@
     "besuchsdauer": "1–2 Std.",
     "eintritt": true,
     "unesco": true,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Naumburger_Dom.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Naumburger_Dom.JPG",
+      "urheber": "Wst in der Wikipedia auf Deutsch",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Naumburger Dom (Naumburger Dom)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
@@ -2648,7 +2996,14 @@
     "besuchsdauer": "2 Std.",
     "eintritt": true,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Sangerhausen_Rosarium.JPG/1920px-Sangerhausen_Rosarium.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Sangerhausen_Rosarium.JPG",
+      "urheber": "Corradox",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Europa-Rosarium Sangerhausen (Sangerhausen Rosarium)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
@@ -2703,7 +3058,14 @@
     "besuchsdauer": "2 Std.",
     "eintritt": true,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Arche_Nebra_2015-05-11.jpg/1920px-Arche_Nebra_2015-05-11.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Arche_Nebra_2015-05-11.jpg",
+      "urheber": "Michael Köhler",
+      "lizenz": "CC BY 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt": "Foto: Arche Nebra (Arche Nebra 2015 05 11)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
@@ -2750,7 +3112,14 @@
     "besuchsdauer": "1–2 Std.",
     "eintritt": true,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Merseburger_Dom.jpg/1920px-Merseburger_Dom.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Merseburger_Dom.jpg",
+      "urheber": "Original uploaded by Hejkal",
+      "lizenz": "CC BY-SA 2.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "alt": "Foto: Dom und Schloss Merseburg (Merseburger Dom)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
@@ -2801,7 +3170,14 @@
     "besuchsdauer": "halber Tag",
     "eintritt": null,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Naturpark_Kyffh%C3%A4user_2020-06-01.jpg/1920px-Naturpark_Kyffh%C3%A4user_2020-06-01.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Naturpark_Kyffh%C3%A4user_2020-06-01.jpg",
+      "urheber": "Z thomas",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Naturpark Kyffhäuser (Naturpark Kyffhäuser 2020 06 01)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
@@ -2852,7 +3228,14 @@
     "besuchsdauer": "2–3 Std.",
     "eintritt": true,
     "unesco": true,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Thuringia_Eisenach_asv2020-07_img23_Wartburg_Castle.jpg/1920px-Thuringia_Eisenach_asv2020-07_img23_Wartburg_Castle.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Thuringia_Eisenach_asv2020-07_img23_Wartburg_Castle.jpg",
+      "urheber": "A.Savin",
+      "lizenz": "FAL",
+      "lizenz_url": "https://artlibre.org/licence/lal/en",
+      "alt": "Foto: Wartburg (Thuringia Eisenach asv2020 07 img23 Wartburg Castle)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
@@ -2903,7 +3286,14 @@
     "besuchsdauer": "1–2 Std.",
     "eintritt": true,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Thuringia_Eisenach_asv2020-07_img20_Bach_Museum.jpg/1920px-Thuringia_Eisenach_asv2020-07_img20_Bach_Museum.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Thuringia_Eisenach_asv2020-07_img20_Bach_Museum.jpg",
+      "urheber": "A.Savin",
+      "lizenz": "FAL",
+      "lizenz_url": "https://artlibre.org/licence/lal/en",
+      "alt": "Foto: Bachhaus Eisenach (Thuringia Eisenach asv2020 07 img20 Bach Museum)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
@@ -2954,7 +3344,14 @@
     "besuchsdauer": "2 Std.",
     "eintritt": true,
     "unesco": true,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/030430-goethehaus.jpg/1920px-030430-goethehaus.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:030430-goethehaus.jpg",
+      "urheber": "Owron",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Goethehaus Weimar (030430 goethehaus)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
@@ -3005,7 +3402,14 @@
     "besuchsdauer": "1–2 Std.",
     "eintritt": true,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Flug_Dortmund%E2%80%93Timi%C8%99oara_07_Hohenstein-Ernstthal._Oberlungwitz.jpg/1920px-Flug_Dortmund%E2%80%93Timi%C8%99oara_07_Hohenstein-Ernstthal._Oberlungwitz.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Flug_Dortmund%E2%80%93Timi%C8%99oara_07_Hohenstein-Ernstthal._Oberlungwitz.jpg",
+      "urheber": "Dan Mihai Pitea",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Karl-May-Geburtsstadt Hohenstein-Ernstthal (Flug Dortmund–Timișoara 07 Hohenstein Ernstthal. Oberlungwitz)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
@@ -3052,7 +3456,14 @@
     "besuchsdauer": "halber Tag",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Altstadtbr%C3%BCcke_und_Peterskirche_in_G%C3%B6rlitz.jpg/1920px-Altstadtbr%C3%BCcke_und_Peterskirche_in_G%C3%B6rlitz.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Altstadtbr%C3%BCcke_und_Peterskirche_in_G%C3%B6rlitz.jpg",
+      "urheber": "Schläsinger",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Europastadt Görlitz Zgorzelec (Altstadtbrücke und Peterskirche in Görlitz)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
@@ -3107,7 +3518,14 @@
     "besuchsdauer": "halber Tag",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Basteibr%C3%BCcke_morgens_%28Zuschnitt%29.jpg/1920px-Basteibr%C3%BCcke_morgens_%28Zuschnitt%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Basteibr%C3%BCcke_morgens_(Zuschnitt).jpg",
+      "urheber": "Thomas Wolf , www.foto-tw.de",
+      "lizenz": "CC BY-SA 3.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "alt": "Foto: Nationalpark Sächsische Schweiz (Basteibrücke morgens (Zuschnitt))"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
@@ -3158,7 +3576,14 @@
     "besuchsdauer": "2 Std.",
     "eintritt": true,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Pillnitz-Wasseransicht.jpg/1920px-Pillnitz-Wasseransicht.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Pillnitz-Wasseransicht.jpg",
+      "urheber": "User:Kolossos",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Schloss Pillnitz (Pillnitz Wasseransicht)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
@@ -3205,7 +3630,14 @@
     "besuchsdauer": "2 Std.",
     "eintritt": true,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Schloss_Moritzburg-003.jpg/1920px-Schloss_Moritzburg-003.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schloss_Moritzburg-003.jpg",
+      "urheber": "Tilman2007",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Schloss Moritzburg (Schloss Moritzburg 003)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
@@ -3252,7 +3684,14 @@
     "besuchsdauer": "halber Tag",
     "eintritt": null,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Mei%C3%9Fen_002.jpg/1920px-Mei%C3%9Fen_002.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Mei%C3%9Fen_002.jpg",
+      "urheber": "Wolkenkratzer",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Meißen (Meißen 002)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
@@ -3299,7 +3738,13 @@
     "besuchsdauer": "1 Std.",
     "eintritt": null,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/92/Festspielhaus_Hellerau_1913.png",
+      "seite": "https://commons.wikimedia.org/wiki/File:Festspielhaus_Hellerau_1913.png",
+      "urheber": "Unknown author",
+      "lizenz": "Public domain",
+      "alt": "Foto: Festspielhaus Hellerau (Festspielhaus Hellerau 1913)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
@@ -3350,7 +3795,14 @@
     "besuchsdauer": "1–2 Std.",
     "eintritt": true,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1f/17-05-23-Fotoflug_Barnim-a_RR70818.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:17-05-23-Fotoflug_Barnim-a_RR70818.jpg",
+      "urheber": "Ralf Roletschek",
+      "lizenz": "GFDL 1.2",
+      "lizenz_url": "https://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "alt": "Foto: Schiffshebewerk Niederfinow (17 05 23 Fotoflug Barnim a RR70818)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
@@ -3397,7 +3849,14 @@
     "besuchsdauer": "1–2 Std.",
     "eintritt": true,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/2009-09-08-chorin-04.jpg/1920px-2009-09-08-chorin-04.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:2009-09-08-chorin-04.jpg",
+      "urheber": "Ralf Roletschek",
+      "lizenz": "GFDL 1.2",
+      "lizenz_url": "https://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "alt": "Foto: Kloster Chorin (2009 09 08 chorin 04)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
@@ -3448,7 +3907,14 @@
     "besuchsdauer": "1 Std.",
     "eintritt": true,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Paretz_Schloss_Front.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Paretz_Schloss_Front.jpg",
+      "urheber": "Manfred Brueckels",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Schloss Paretz (Paretz Schloss Front)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
@@ -3495,7 +3961,14 @@
     "besuchsdauer": "2–4 Std.",
     "eintritt": true,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Galopprennbahn_Hoppegarten_Haupttrib%C3%BCne.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Galopprennbahn_Hoppegarten_Haupttrib%C3%BCne.jpg",
+      "urheber": "Maria Krüger",
+      "lizenz": "CC BY-SA 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt": "Foto: Rennbahn Hoppegarten (Galopprennbahn Hoppegarten Haupttribüne)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
@@ -3546,7 +4019,14 @@
     "besuchsdauer": "halber Tag",
     "eintritt": null,
     "unesco": true,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/2018-08-10_DE_Potsdam%2C_Havel%2C_Potsdamer_Stadtschloss%2C_Charlottenhof_05609390_%2849952695592%29.jpg/1920px-2018-08-10_DE_Potsdam%2C_Havel%2C_Potsdamer_Stadtschloss%2C_Charlottenhof_05609390_%2849952695592%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:2018-08-10_DE_Potsdam,_Havel,_Potsdamer_Stadtschloss,_Charlottenhof_05609390_(49952695592).jpg",
+      "urheber": "Paul Korecky",
+      "lizenz": "CC BY-SA 2.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt": "Foto: Potsdam – Schlösser und Gärten (2018 08 10 DE Potsdam, Havel, Potsdamer Stadtschloss, Charlottenhof 05609390 (49952695592))"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
@@ -3593,7 +4073,14 @@
     "besuchsdauer": "halber Tag",
     "eintritt": true,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Potsdam_Filmpark_Babelsberg_09-2017_img1.jpg/1920px-Potsdam_Filmpark_Babelsberg_09-2017_img1.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Potsdam_Filmpark_Babelsberg_09-2017_img1.jpg",
+      "urheber": "A.Savin",
+      "lizenz": "FAL",
+      "lizenz_url": "https://artlibre.org/licence/lal/en",
+      "alt": "Foto: Filmpark Babelsberg (Potsdam Filmpark Babelsberg 09 2017 img1)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
@@ -3695,7 +4182,14 @@
     "besuchsdauer": "2–3 Std.",
     "eintritt": true,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Erholungspark_Marzahn_2009.jpg/1920px-Erholungspark_Marzahn_2009.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Erholungspark_Marzahn_2009.jpg",
+      "urheber": "Karl-Heinz Meurer",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Gärten der Welt (Erholungspark Marzahn 2009)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
@@ -3746,7 +4240,14 @@
     "besuchsdauer": "2–3 Std.",
     "eintritt": false,
     "unesco": true,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Wismar_Rathaus_2010-01-26_081.jpg/1920px-Wismar_Rathaus_2010-01-26_081.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Wismar_Rathaus_2010-01-26_081.jpg",
+      "urheber": "Niteshift",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Hansestadt Wismar (Wismar Rathaus 2010 01 26 081)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
@@ -3797,7 +4298,14 @@
     "besuchsdauer": "halber Tag",
     "eintritt": false,
     "unesco": true,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/20-07-06-Stralsund-Innenstadt-RalfR-100-0613.jpg/1920px-20-07-06-Stralsund-Innenstadt-RalfR-100-0613.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:20-07-06-Stralsund-Innenstadt-RalfR-100-0613.jpg",
+      "urheber": "Ralf Roletschek",
+      "lizenz": "CC BY-SA 1.0 fi",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/1.0/fi/deed.en",
+      "alt": "Foto: Hansestadt Stralsund (20 07 06 Stralsund Innenstadt RalfR 100 0613)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
@@ -3848,7 +4356,14 @@
     "besuchsdauer": "halber Tag",
     "eintritt": false,
     "unesco": true,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/20180611.M%C3%BCritz-Nationalpark.Blick_von_der_M%C3%BCritz_zum_Nationalpark.-083.jpg/1920px-20180611.M%C3%BCritz-Nationalpark.Blick_von_der_M%C3%BCritz_zum_Nationalpark.-083.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:20180611.M%C3%BCritz-Nationalpark.Blick_von_der_M%C3%BCritz_zum_Nationalpark.-083.jpg",
+      "urheber": "Bybbisch94, Christian Gebhardt",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Müritz-Nationalpark (20180611.Müritz Nationalpark.Blick von der Müritz zum Nationalpark. 083)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
@@ -3895,7 +4410,14 @@
     "besuchsdauer": "1–2 Std.",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Stadtkern_von_R%C3%B6bel_M%C3%BCritz.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Stadtkern_von_R%C3%B6bel_M%C3%BCritz.jpg",
+      "urheber": "Sumwiki in der Wikipedia auf Deutsch",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Röbel/Müritz (Stadtkern von Röbel Müritz)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
