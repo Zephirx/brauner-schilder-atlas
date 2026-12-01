@@ -1,0 +1,362 @@
+[
+  {
+    "kandidaten": [
+      "barockschloss-mannheim"
+    ],
+    "titel": "Barockschloss Mannheim",
+    "kategorie": "burg",
+    "ort": "Mannheim",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Das Barockschloss Mannheim war die Residenz der Kurfürsten von der Pfalz und gehört zu den größten Barockschlössern Europas. Kurfürst Karl Philipp ließ es ab 1720 bauen, nachdem er seine Residenz von Heidelberg nach Mannheim verlegt hatte. Die Hauptfassade ist über 400 Meter lang.\n\nIm Zweiten Weltkrieg wurde das Schloss weitgehend zerstört und danach wieder aufgebaut. Heute nutzt die Universität Mannheim den größten Teil der Gebäude. Im Mittelbau sind die Prunkräume rekonstruiert und als Museum zugänglich: das Treppenhaus, der Rittersaal und das Kaiserliche Quartier, ausgestattet mit Möbeln, Gemälden und Porzellan aus der Zeit der Kurfürsten.\n\nDas Schloss liegt am Rand der Mannheimer Innenstadt, die in einem regelmäßigen Raster aus Quadraten angelegt ist. Für den Besuch sollte man etwa zwei Stunden einplanen; die A6 führt am Mannheimer Kreuz vorbei."
+  },
+  {
+    "kandidaten": [
+      "schlossgarten-schwetzingen"
+    ],
+    "titel": "Schloss und Schlossgarten Schwetzingen",
+    "kategorie": "natur",
+    "ort": "Schwetzingen",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "beschreibung": "Schloss Schwetzingen war die Sommerresidenz der Kurfürsten von der Pfalz. Unter Kurfürst Karl Theodor wurde es ab 1752 ausgebaut, und der Baumeister Nicolas de Pigage schuf einen der schönsten Schlossgärten Europas. Die Tafel weist vor allem auf diesen Garten hin.\n\nDer Garten verbindet einen streng geometrischen französischen Teil mit einem englischen Landschaftsgarten. Überall gibt es Überraschungen: eine Moschee im türkischen Stil, ein römisches Wasserkastell, ein Badhaus, Tempel und Brunnen. Besonders bekannt ist die Perspektive am Ende eines Laubengangs, die einen Blick in eine scheinbar endlose Landschaft vortäuscht. Im Schloss liegt ein Rokokotheater, in dem die Schwetzinger Festspiele stattfinden.\n\nIm Frühjahr ist Schwetzingen außerdem für seinen Spargel bekannt. Für Schloss und Garten sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "leiningerland"
+    ],
+    "titel": "Leiningerland",
+    "kategorie": "natur",
+    "ort": "Grünstadt",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Das Leiningerland ist eine historische Landschaft in der Pfalz, benannt nach den Grafen von Leiningen, dem einst bedeutendsten Adelsgeschlecht der Gegend. Es liegt im Nordosten der Pfalz rund um Grünstadt, zwischen der Rheinebene und dem Pfälzerwald.\n\nDie Landschaft ist abwechslungsreich: im Osten Weinberge am Rand der Deutschen Weinstraße, im Westen bewaldete Hügel. Auf vielen Anhöhen stehen Burgruinen der Leininger, etwa Burg Altleiningen und Burg Neuleiningen, deren Mauern noch gut erhalten sind. Dazwischen liegen Winzerdörfer mit Fachwerkhäusern.\n\nSeit 2018 heißt auch eine Verbandsgemeinde Leiningerland. Für einen Abstecher eignen sich eine Wanderung auf dem Leiningerland-Wanderweg, ein Besuch einer der Burgen oder eine Weinprobe in einem der Dörfer. Die A6 führt mitten durch die Region.",
+    "koordinaten_ziel": {
+      "lat": 49.563,
+      "lng": 8.168
+    },
+    "bundesland": "Rheinland-Pfalz"
+  },
+  {
+    "kandidaten": [
+      "deutsche-weinstrasse"
+    ],
+    "titel": "Deutsche Weinstraße",
+    "kategorie": "natur",
+    "ort": "Pfalz",
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Die Deutsche Weinstraße ist eine der ältesten Ferienstraßen Deutschlands. Sie wurde 1935 eingerichtet und führt auf rund 85 Kilometern durch das Weinanbaugebiet Pfalz, das zweitgrößte in Deutschland, von Bockenheim im Norden bis Schweigen-Rechtenbach an der französischen Grenze.\n\nEntlang der Straße liegen Winzerdörfer mit Fachwerkhäusern, Weingütern und Straußwirtschaften. Am Rand des Pfälzerwalds thronen Burgen wie das Hambacher Schloss, Wiege der deutschen Demokratie, und die Rietburg. Im Frühjahr blühen Mandelbäume, im Herbst wird gelesen und gefeiert, etwa beim Wurstmarkt in Bad Dürkheim.\n\nFür einen Abstecher sollte man einen ganzen Tag einplanen, etwa für eine Fahrt durch die Orte Deidesheim, Neustadt und St. Martin, oder eine Wanderung durch die Weinberge mit Blick in die Rheinebene.",
+    "koordinaten_ziel": {
+      "lat": 49.35,
+      "lng": 8.14
+    },
+    "bundesland": "Rheinland-Pfalz"
+  },
+  {
+    "kandidaten": [
+      "weinland-kraichgau"
+    ],
+    "titel": "Weinland Kraichgau",
+    "kategorie": "natur",
+    "ort": "Kraichgau",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Der Kraichgau ist eine Hügellandschaft im Nordwesten Baden-Württembergs zwischen Odenwald, Schwarzwald und Rheinebene. Wegen seiner vielen sanften Hügel nennt man ihn auch das Land der tausend Hügel. Die A6 durchquert ihn zwischen Heidelberg und Heilbronn.\n\nDie fruchtbaren Lössböden machen den Kraichgau zu einer Landschaft aus Feldern, Obstwiesen und Weinbergen. Die Tafel spricht vom Weinland: An den Hängen werden vor allem Riesling, Schwarzriesling und Burgunderrebsorten angebaut. Zwischen den Hügeln liegen Fachwerkstädtchen wie Eppingen und Bretten, Burgen wie Steinsberg und Ravensburg sowie Wasserschlösser.\n\nFür einen Abstecher eignen sich eine Radtour durch die Hügel, eine Weinprobe oder ein Bummel durch eines der Städtchen. Die Landschaft ist ruhig und eignet sich gut für eine Pause."
+  },
+  {
+    "kandidaten": [
+      "kloster-rosenthal"
+    ],
+    "titel": "Kloster Rosenthal",
+    "kategorie": "kirche",
+    "ort": "Kerzenheim-Rosenthal",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Kloster Rosenthal liegt im Rodenbachtal in der Nordpfalz. Es war eine Abtei der Zisterzienserinnen, die der Muttergottes geweiht war und im 13. Jahrhundert gegründet wurde. Nach der Reformation wurde das Kloster aufgelöst und verfiel.\n\nHeute ist Rosenthal eine idyllisch gelegene Klosterruine mit einem Weiher und einer Gaststätte, um die herum ein kleiner Ort entstanden ist. Erhalten sind Teile der Klosterkirche mit ihren gotischen Fenstern und Mauern. Die Ruine ist frei zugänglich und lädt zu einem Spaziergang ein.\n\nFür Reisende auf der A6 ist Rosenthal ein ruhiger Ort für eine Pause abseits des Verkehrs. Die Umgebung mit Wäldern und Wiesen gehört zum Rand des Pfälzerwalds, und Wanderwege führen durch das Tal."
+  },
+  {
+    "kandidaten": [
+      "malsch-wallfahrtskapelle"
+    ],
+    "titel": "Wallfahrtskapelle Letzenberg bei Malsch",
+    "kategorie": "kirche",
+    "ort": "Malsch (Rhein-Neckar-Kreis)",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Malsch ist eine Gemeinde im Rhein-Neckar-Kreis am Rand des Kraichgaus, südlich von Heidelberg. Über dem Ort erhebt sich der Letzenberg mit einer Wallfahrtskapelle, auf die die Tafel hinweist.\n\nDie Kapelle ist der Muttergottes geweiht und bis heute Ziel von Wallfahrten. Ein Kreuzweg führt durch die Weinberge hinauf. Vom Letzenberg hat man einen weiten Blick über die Rheinebene bis zum Pfälzerwald und an klaren Tagen bis zum Odenwald.\n\nMalsch ist ein Weinort, und an den Hängen rund um den Letzenberg wachsen Reben. Für Reisende auf der A6 ist der Aufstieg zur Kapelle eine schöne Gelegenheit, sich nach der Fahrt zu bewegen und die Aussicht zu genießen."
+  },
+  {
+    "kandidaten": [
+      "fachwerkstadt-eppingen"
+    ],
+    "titel": "Fachwerkstadt Eppingen",
+    "kategorie": "stadt",
+    "ort": "Eppingen",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Eppingen im Kraichgau liegt etwa 22 Kilometer westlich von Heilbronn und hat eine der schönsten Fachwerk-Altstädte in Baden-Württemberg. Viele Häuser stammen aus dem 15. bis 18. Jahrhundert und sind mit kunstvoll geschnitzten Balken verziert.\n\nZu den bekanntesten Gebäuden gehören die Alte Universität, ein Fachwerkbau, in den die Heidelberger Universität während einer Pestepidemie ausweichen konnte, und das Baumannsche Haus mit seiner reich geschmückten Fassade. Der Pfeifferturm ist ein Rest der Stadtbefestigung. Ein ausgeschilderter Rundgang führt zu den wichtigsten Häusern.\n\nFür eine Pause von der A6 bietet sich ein Bummel durch die Altstadt an. Wer mehr Zeit hat, besucht die Burg Steinsberg oder das Technik-Museum Sinsheim, die beide in der Nähe liegen."
+  },
+  {
+    "kandidaten": [
+      "japanischer-garten-kaiserslautern"
+    ],
+    "titel": "Japanischer Garten Kaiserslautern",
+    "kategorie": "natur",
+    "ort": "Kaiserslautern",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Der Japanische Garten in Kaiserslautern gehört zu den größten japanischen Gärten in Europa. Er wurde im Jahr 2000 eröffnet und liegt mitten in der Stadt.\n\nDer Garten ist nach japanischen Vorbildern gestaltet, mit Teichen, Wasserfällen, Steinsetzungen, Brücken, einem Teehaus und sorgfältig geschnittenen Bäumen und Sträuchern. Verschiedene Bereiche stellen unterschiedliche Gartenstile Japans dar, vom Teegarten bis zum Trockengarten. Regelmäßig finden Veranstaltungen wie Taiko-Konzerte und traditionelle japanische Feste statt, etwa zur Kirschblüte.\n\nDer Garten ist ein Ort der Ruhe, ideal für eine Pause auf einer langen Fahrt. Kaiserslautern liegt direkt an der A6. Wer mehr Zeit hat, kann den Besuch mit einem Spaziergang durch die Stadt oder einem Abstecher in den Pfälzerwald verbinden."
+  },
+  {
+    "kandidaten": [
+      "burg-steinsberg-im-kraichgau"
+    ],
+    "titel": "Burg Steinsberg",
+    "kategorie": "burg",
+    "ort": "Sinsheim-Weiler",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "Die Burg Steinsberg steht auf einem Vulkankegel über dem Ort Weiler, einem Stadtteil von Sinsheim im Kraichgau. Weil sie weithin sichtbar ist, nennt man sie auch Kompass des Kraichgaus.\n\nDie mittelalterliche Höhenburg ist teilweise restauriert. Ihr achteckiger Bergfried ist ein besonderes Merkmal und gilt als einer der schönsten Burgtürme aus der Stauferzeit. Von oben hat man einen weiten Blick über die Hügel des Kraichgaus bis zum Odenwald und zum Schwarzwald. In der Burg gibt es eine Gaststätte.\n\nDer Aufstieg vom Parkplatz ist kurz. Für Reisende auf der A6 ist Steinsberg ein lohnender Halt mit Aussicht, nur wenige Kilometer vom Technik-Museum Sinsheim entfernt."
+  },
+  {
+    "kandidaten": [
+      "museum-sinsheim"
+    ],
+    "titel": "Technik Museum Sinsheim",
+    "kategorie": "museum",
+    "ort": "Sinsheim",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "beschreibung": "Das Technik Museum Sinsheim liegt direkt an der A6 und ist schon von der Autobahn aus zu erkennen: Auf dem Dach stehen die beiden Überschall-Passagierflugzeuge Concorde und Tupolew Tu-144 – das einzige Museum der Welt, das beide zeigt.\n\nDas Museum wurde 1981 eröffnet. In den Hallen stehen Hunderte Oldtimer, Rennwagen, Motorräder, Lokomotiven, Flugzeuge und Militärfahrzeuge. Besonders beliebt ist es, über Treppen in die Flugzeuge auf dem Dach zu steigen und durch die Kabinen zu gehen. Ein IMAX-Kino ergänzt das Angebot.\n\nFür Technikfans und Familien ist das Museum ein Höhepunkt auf der Fahrt. Man sollte mindestens einen halben Tag einplanen, um alles zu sehen. Zum selben Betreiber gehört das Technik Museum Speyer."
+  },
+  {
+    "kandidaten": [
+      "bad-rappenau-soleheilbad"
+    ],
+    "titel": "Soleheilbad Bad Rappenau",
+    "kategorie": "stadt",
+    "ort": "Bad Rappenau",
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "beschreibung": "Bad Rappenau liegt im Kraichgau rund 14 Kilometer nordwestlich von Heilbronn. Seit dem 19. Jahrhundert wird hier Sole gefördert, und die Stadt ist ein bekanntes Soleheilbad.\n\nMittelpunkt des Kurbetriebs ist die RappSoDie, ein Sole- und Saunabad mit Becken innen und außen. Im Kurpark steht ein Gradierwerk, an dem man salzhaltige Luft einatmen kann. Daneben gibt es das Wasserschloss Bad Rappenau, ein Renaissancebau, der heute als Veranstaltungsort dient.\n\nBad Rappenau liegt nur wenige Minuten von der A6 entfernt. Für Reisende, die eine längere Pause einlegen möchten, bieten sich ein Bad in der Sole oder ein Spaziergang durch den Kurpark an. Bad Wimpfen mit seiner Stauferpfalz liegt ganz in der Nähe."
+  },
+  {
+    "kandidaten": [
+      "stauferpfalz-bad-wimpfen"
+    ],
+    "titel": "Stauferpfalz Bad Wimpfen",
+    "kategorie": "burg",
+    "ort": "Bad Wimpfen",
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "beschreibung": "Die Kaiserpfalz in Bad Wimpfen ist mit 215 Metern Länge die größte erhaltene Pfalzanlage der Staufer in Deutschland. Sie liegt auf einem Bergsporn hoch über dem Neckar. Kaiser wie Friedrich Barbarossa und sein Enkel Friedrich II. hielten sich hier auf.\n\nErhalten sind der Blaue Turm, das Wahrzeichen der Stadt, der Rote Turm, die Arkaden des Palas mit ihren romanischen Säulen, die Pfalzkapelle und das Steinhaus, eines der größten romanischen Wohnhäuser Deutschlands. Die Altstadt mit Fachwerkhäusern ist um die Pfalz gewachsen und lädt zu einem Bummel ein.\n\nVom Blauen Turm hat man einen weiten Blick über das Neckartal. Bad Wimpfen ist außerdem ein Solekurort. Für einen Abstecher von der A6 sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "experimenta-heilbronn-das-science-center"
+    ],
+    "titel": "experimenta Heilbronn",
+    "kategorie": "museum",
+    "ort": "Heilbronn",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "beschreibung": "Die experimenta in Heilbronn ist eines der größten Science Center in Deutschland. Sie soll Naturwissenschaft und Technik für Menschen aller Altersgruppen begreifbar machen – nicht durch Hinsehen, sondern durch Ausprobieren.\n\nUntergebracht ist sie in einem früheren Lagerhaus und einem markanten Neubau auf der Kraneninsel im Neckar, der 2019 eröffnet wurde. In mehreren Themenwelten gibt es Hunderte Mitmachstationen zu Physik, Chemie, Biologie, Technik und Wahrnehmung. Dazu kommen Labore, ein Science Dome mit Shows und eine Sternwarte auf dem Dach.\n\nFür Familien mit Kindern ist die experimenta ein Ziel, bei dem man leicht einen halben Tag verbringt. Heilbronn liegt am Weinsberger Kreuz, wo sich A6 und A81 treffen. Die Altstadt mit der Kilianskirche liegt ganz in der Nähe."
+  },
+  {
+    "kandidaten": [
+      "burg-nanstein"
+    ],
+    "titel": "Burg Nanstein",
+    "kategorie": "burg",
+    "ort": "Landstuhl",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Die Ruine der Burg Nanstein liegt hoch über der Stadt Landstuhl in der Westpfalz. Die mittelalterliche Burg stammt aus dem 12. Jahrhundert und wurde später zu einer Festung ausgebaut.\n\nBekannt ist sie durch Franz von Sickingen, einen rebellischen Reichsritter, dem sie im 16. Jahrhundert gehörte. Er stellte sich mit anderen Rittern gegen die Fürsten und unterstützte die Reformation. 1523 wurde die Burg belagert und mit neuen Geschützen beschossen; Sickingen wurde dabei tödlich verwundet. Sein Ende gilt als Wendepunkt, an dem das Rittertum gegen moderne Feuerwaffen nicht mehr bestehen konnte.\n\nDie Ruine ist begehbar, mit in den Fels gehauenen Räumen und Mauerresten. Vom Burgberg hat man einen weiten Blick über das Landstuhler Bruch. Landstuhl liegt direkt an der A6."
+  },
+  {
+    "kandidaten": [
+      "weinsberg-burg-weibertreu"
+    ],
+    "titel": "Weinsberg und Burg Weibertreu",
+    "kategorie": "burg",
+    "ort": "Weinsberg",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "Weinsberg liegt fünf Kilometer östlich von Heilbronn im Weinsberger Tal. Über der Stadt erhebt sich die Ruine der Burg Weibertreu, die mit einer berühmten Legende verbunden ist.\n\n1140 belagerte König Konrad III. die Burg. Als sie fiel, erlaubte er den Frauen, freien Abzug zu nehmen und mitzunehmen, was sie tragen konnten. Die Frauen trugen daraufhin ihre Männer auf dem Rücken aus der Burg – und der König hielt Wort. Seitdem heißt die Burg Weibertreu.\n\nDie Ruine ist frei zugänglich, und vom Burgberg blickt man über Weinberge und die Stadt. Weinsberg ist zudem Sitz einer der ältesten Weinbauschulen Deutschlands. Im Ort steht das Kernerhaus, in dem der Dichter Justinus Kerner lebte. Die A6 und die A81 treffen sich direkt bei Weinsberg."
+  },
+  {
+    "kandidaten": [
+      "kilianskirche-heilbronn-am-neckar"
+    ],
+    "titel": "Kilianskirche Heilbronn",
+    "kategorie": "kirche",
+    "ort": "Heilbronn",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Die Kilianskirche ist das Wahrzeichen von Heilbronn. Die gotische Hallenkirche aus Heilbronner Sandstein geht mindestens auf das 11. Jahrhundert zurück und steht mitten in der Innenstadt.\n\nBerühmt ist vor allem der Westturm, der im frühen 16. Jahrhundert von Hans Schweiner errichtet wurde. Er gilt als eines der ersten bedeutenden Bauwerke der Renaissance nördlich der Alpen und ist mit fantasievollen Figuren und Ornamenten geschmückt. Auf seiner Spitze steht der Männle, eine Figur eines Landsknechts. Im Inneren ist der spätgotische Hochaltar von Hans Seyfer ein Meisterwerk der Schnitzkunst.\n\nDie Kirche wurde im Zweiten Weltkrieg schwer beschädigt und wieder aufgebaut. Für einen kurzen Halt in Heilbronn ist ein Besuch der Kilianskirche und des benachbarten Marktplatzes mit dem Rathaus lohnend."
+  },
+  {
+    "kandidaten": [
+      "kz-gedenkstaette-salzbergwerk-bad-friedrichshall"
+    ],
+    "titel": "KZ-Gedenkstätte Kochendorf",
+    "kategorie": "museum",
+    "ort": "Bad Friedrichshall-Kochendorf",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "In Kochendorf, einem Ortsteil von Bad Friedrichshall, bestand ab September 1944 ein Außenlager des Konzentrationslagers Natzweiler-Struthof mit dem Tarnnamen Eisbär. Weit über tausend Häftlinge mussten hier im Salzbergwerk Zwangsarbeit leisten.\n\nIm Bergwerk sollten unter der Erde Rüstungsbetriebe eingerichtet werden, geschützt vor Luftangriffen. Die Häftlinge arbeiteten unter unmenschlichen Bedingungen, viele starben. Ende März 1945, als alliierte Truppen näher rückten, wurden die Gefangenen auf Todesmärsche getrieben.\n\nDie KZ-Gedenkstätte erinnert an die Opfer und an das Unrecht, das hier geschah. Eine Ausstellung informiert über das Lager, die Häftlinge und die Rüstungsproduktion. Ein Besuch ist kein Ausflug im üblichen Sinn, sondern eine Gelegenheit zum Innehalten. Bad Friedrichshall liegt nahe der A6."
+  },
+  {
+    "kandidaten": [
+      "homburg-schlossberghoehlen-grottes-du-schlossberg"
+    ],
+    "titel": "Schlossberghöhlen Homburg",
+    "kategorie": "natur",
+    "ort": "Homburg",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Unter dem Schlossberg in Homburg im Saarland liegen die größten Buntsandsteinhöhlen Europas. Sie sind nicht natürlich entstanden, sondern wurden von Menschen gegraben: Über Jahrhunderte wurde hier Sand abgebaut, unter anderem für die Glasherstellung, und die Gänge dienten später auch als Festungsanlage und Schutzraum.\n\nBei Führungen geht es durch ein Labyrinth aus Gängen und Hallen auf mehreren Ebenen. Besonders eindrucksvoll sind die Farben des Sandsteins, die von Weiß über Gelb bis zu leuchtendem Rot reichen. Im Inneren ist es das ganze Jahr kühl, eine Jacke ist daher sinnvoll.\n\nAuf dem Schlossberg selbst stehen die Reste der Hohenburg und einer Festung, von denen man einen weiten Blick über Homburg hat. Die zweisprachige Tafel verweist auf die Nähe zu Frankreich. Für die Führung sollte man etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "stiftskirche-oehringen"
+    ],
+    "titel": "Stiftskirche Öhringen",
+    "kategorie": "kirche",
+    "ort": "Öhringen",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Die evangelische Stiftskirche St. Peter und Paul in Öhringen im Hohenlohekreis ist eine der bedeutendsten spätgotischen Kirchen in Württembergisch Franken. Sie war die Kirche eines Chorherrenstifts und Grablege des Hauses Hohenlohe.\n\nIm Inneren sind zahlreiche Grabmäler der Grafen und Fürsten von Hohenlohe zu sehen, darunter kunstvolle Renaissancegrabmäler. Der Margarethenaltar im Chor ist ein Meisterwerk der spätgotischen Schnitzkunst. Unter dem Chor liegt eine Krypta mit weiteren Grabstätten.\n\nÖhringen hat außerdem ein Schloss der Fürsten von Hohenlohe-Öhringen mit einem großen Hofgarten, der 2016 Teil der Landesgartenschau war. Die Altstadt mit Marktplatz und Fachwerkhäusern lädt zu einem Bummel ein. Öhringen liegt nur wenige Minuten von der A6 entfernt."
+  },
+  {
+    "kandidaten": [
+      "barockstadt-blieskastel-ville-baroque"
+    ],
+    "titel": "Barockstadt Blieskastel",
+    "kategorie": "stadt",
+    "ort": "Blieskastel",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Blieskastel im Saarpfalz-Kreis liegt etwa 15 Kilometer südwestlich von Homburg im Bliestal. Die Stadt ist im Saarland einzigartig: Ihre Altstadt wurde im 18. Jahrhundert unter den Grafen von der Leyen fast vollständig im Barockstil gestaltet.\n\nZu den sehenswerten Bauten gehören die Schlosskirche, das Rathaus, der Paradeplatz mit dem Napoleonsbrunnen und zahlreiche Bürgerhäuser mit barocken Fassaden. Über der Stadt steht die Heilig-Kreuz-Kapelle, eine Wallfahrtsstätte. Ein bekanntes Naturdenkmal ist der Gollenstein, ein fast sieben Meter hoher Menhir aus der Jungsteinzeit am Stadtrand.\n\nBlieskastel liegt im UNESCO-Biosphärenreservat Bliesgau. Für einen Abstecher eignet sich ein Bummel durch die barocke Altstadt, ergänzt durch einen Spaziergang zum Gollenstein. Die zweisprachige Tafel verweist auf die Nähe zu Frankreich."
+  },
+  {
+    "kandidaten": [
+      "schloss-neuenstein"
+    ],
+    "slug": "schloss-neuenstein-hohenlohe",
+    "titel": "Schloss Neuenstein",
+    "kategorie": "burg",
+    "ort": "Neuenstein (Hohenlohe)",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Schloss Neuenstein steht mitten in der Stadt Neuenstein im Hohenlohekreis. Es wurde als Sitz der Linie Hohenlohe-Neuenstein gebaut und ist ein typisches Wasserschloss der Renaissance mit Türmen, Giebeln und einem Graben.\n\nHeute beherbergt das Schloss ein Museum mit Sammlungen des Hauses Hohenlohe. Höhepunkt ist der Kaisersaal, ein großer Festsaal. Bemerkenswert ist auch die Schlossküche aus dem 15. Jahrhundert, eine der ältesten erhaltenen Großküchen in Deutschland, die noch vollständig eingerichtet ist. Dazu kommen eine Waffensammlung, eine Kunstkammer und Möbel aus mehreren Jahrhunderten.\n\nIm Schloss befindet sich außerdem das Hohenlohe-Zentralarchiv. Für den Besuch, der meist mit einer Führung verbunden ist, sollte man ein bis zwei Stunden einplanen. Neuenstein liegt direkt an der A6."
+  },
+  {
+    "kandidaten": [
+      "forchtenberg-geburtsstadt-von-sophie-scholl"
+    ],
+    "titel": "Forchtenberg",
+    "kategorie": "stadt",
+    "ort": "Forchtenberg",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Forchtenberg ist eine kleine Stadt im Hohenlohekreis am Zusammenfluss von Kocher und Kupfer. Die Tafel nennt sie die Geburtsstadt von Sophie Scholl: 1921 wurde die spätere Widerstandskämpferin hier geboren, als ihr Vater Robert Scholl Bürgermeister des Ortes war.\n\nSophie Scholl war Mitglied der Weißen Rose, einer Widerstandsgruppe von Studenten in München. Gemeinsam mit ihrem Bruder Hans verteilte sie Flugblätter gegen das NS-Regime und wurde 1943 hingerichtet. In Forchtenberg erinnern eine Gedenktafel am Rathaus, eine Skulptur und ein Rundweg an sie und ihre Familie.\n\nDie Altstadt mit Resten der Stadtmauer und einer Burgruine liegt malerisch über dem Kochertal. Für Reisende ist Forchtenberg ein Ort zum Innehalten und zugleich ein hübsches Städtchen in Hohenlohe."
+  },
+  {
+    "kandidaten": [
+      "naturpark-schwaebisch-fraenkischer-wald-welterbe-limes"
+    ],
+    "titel": "Naturpark Schwäbisch-Fränkischer Wald",
+    "kategorie": "natur",
+    "ort": "Schwäbisch-Fränkischer Wald",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": true,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Der Naturpark Schwäbisch-Fränkischer Wald wurde 1979 gegründet und liegt im Nordosten Baden-Württembergs zwischen Stuttgart, Heilbronn und Schwäbisch Hall. Er umfasst Waldgebiete wie die Löwensteiner, Waldenburger und Limpurger Berge sowie den Schurwald und den Welzheimer Wald.\n\nDie Landschaft ist von Wäldern, tief eingeschnittenen Tälern, Bächen, Klingen und Seen geprägt. Mitten durch den Naturpark verlief der Obergermanisch-Raetische Limes, die frühere Grenze des Römischen Reichs, die seit 2005 zum UNESCO-Welterbe gehört; darauf weist die Tafel hin. Reste von Wachtürmen und Kastellen sind an mehreren Stellen zu sehen, etwa in Welzheim und Mainhardt.\n\nFür einen Abstecher eignen sich Wanderungen, etwa auf dem Limes-Wanderweg, oder ein Besuch an einem der zahlreichen Seen der Region."
+  },
+  {
+    "kandidaten": [
+      "waldenburger-berge",
+      "waldenburger-berge-schloss-waldenburg"
+    ],
+    "slug": "waldenburger-berge",
+    "titel": "Waldenburger Berge und Schloss Waldenburg",
+    "kategorie": "natur",
+    "ort": "Waldenburg (Württemberg)",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Die Waldenburger Berge sind ein bewaldeter Höhenzug in den Landkreisen Schwäbisch Hall und Hohenlohe, bis zu gut 520 Meter hoch. Sie gehören zum Naturpark Schwäbisch-Fränkischer Wald. Die A6 führt in einem großen Bogen um sie herum.\n\nAuf einem Bergsporn liegt das Städtchen Waldenburg mit seinem Schloss, das eine der Tafeln nennt. Das Schloss der Fürsten zu Hohenlohe-Waldenburg wurde nach schweren Zerstörungen im Zweiten Weltkrieg wieder aufgebaut. Von seinem Standort hat man einen der weitesten Blicke über die Hohenloher Ebene, weshalb Waldenburg auch Balkon Hohenlohes genannt wird.\n\nDie zweite Tafel weist außerdem auf die Sammlung Würth hin, deren Häuser in Künzelsau und Schwäbisch Hall liegen. Für einen Abstecher eignen sich ein Spaziergang durch Waldenburg und eine Wanderung in den Wäldern."
+  },
+  {
+    "kandidaten": [
+      "schwaebisch-hall"
+    ],
+    "titel": "Schwäbisch Hall",
+    "kategorie": "stadt",
+    "ort": "Schwäbisch Hall",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "beschreibung": "Schwäbisch Hall am Kocher verdankt seinen Reichtum dem Salz. Schon die Kelten gewannen hier Sole, und im Mittelalter wurde die Stadt durch den Salzhandel reich. Auch der Heller, eine Münze, hat seinen Namen von Hall, denn er wurde hier geprägt.\n\nDie Altstadt ist eine der schönsten in Süddeutschland. Mittelpunkt ist der Marktplatz mit der Michaelskirche, zu der eine große Freitreppe hinaufführt. Auf dieser Treppe finden im Sommer die Freilichtspiele statt. Ringsum stehen Fachwerkhäuser und das barocke Rathaus. Über den Kocher führen überdachte Holzbrücken.\n\nIn der Kunsthalle Würth und der Johanniterkirche zeigt die Sammlung Würth Kunst von der Renaissance bis zur Gegenwart. Am Rand der Stadt liegt die Comburg, eine mächtige Klosterburg. Für einen Abstecher sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "hohenloher-freilandmuseum"
+    ],
+    "titel": "Hohenloher Freilandmuseum",
+    "kategorie": "museum",
+    "ort": "Schwäbisch Hall-Wackershofen",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "beschreibung": "Das Hohenloher Freilandmuseum liegt im Weiler Wackershofen, der zu Schwäbisch Hall gehört. Es wurde 1983 eröffnet und ist eines von sieben regionalen Freilichtmuseen in Baden-Württemberg.\n\nAuf dem Gelände stehen alte Gebäude aus dem Nordosten Baden-Württembergs, vor allem aus Hohenlohe und dem Raum Schwäbisch Hall. Bauernhöfe, ein Gasthaus, eine Schule, eine Mühle und Handwerkerhäuser wurden an ihren Ursprungsorten abgebaut und hier wieder errichtet. Sie zeigen das ländliche Leben vom 16. bis ins 20. Jahrhundert.\n\nAuf den Feldern und Weiden werden alte Nutzpflanzen angebaut und alte Haustierrassen gehalten, darunter das Schwäbisch-Hällische Landschwein. An Aktionstagen werden Handwerk und Landwirtschaft vorgeführt. Für Familien ist das Museum ein lohnendes Ziel für einen halben Tag."
+  },
+  {
+    "kandidaten": [
+      "sammlung-wuerth-kuenzelsau-schwaebisch-hall"
+    ],
+    "titel": "Sammlung Würth Künzelsau",
+    "kategorie": "museum",
+    "ort": "Künzelsau",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Künzelsau ist die Kreisstadt des Hohenlohekreises im Kochertal. Die Stadt ist Sitz der Würth-Gruppe, eines der weltweit größten Händler für Befestigungs- und Montagetechnik. Der Unternehmer Reinhold Würth hat über Jahrzehnte eine der bedeutendsten privaten Kunstsammlungen Europas aufgebaut.\n\nIm Museum Würth in Künzelsau, im Verwaltungsgebäude des Unternehmens, werden wechselnde Ausstellungen aus dieser Sammlung gezeigt, mit Werken von der Klassischen Moderne bis zur Gegenwart. Weitere Häuser der Sammlung liegen in Schwäbisch Hall, die Kunsthalle Würth und die Johanniterkirche mit Werken alter Meister. Der Eintritt ist in der Regel frei.\n\nKünzelsau selbst hat eine kleine Altstadt am Kocher. Für Kunstinteressierte ist das Museum Würth ein lohnender Abstecher, für den man ein bis zwei Stunden einplanen sollte."
+  },
+  {
+    "kandidaten": [
+      "schloss-langenburg"
+    ],
+    "titel": "Schloss Langenburg",
+    "kategorie": "burg",
+    "ort": "Langenburg",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Schloss Langenburg liegt auf einer Bergzunge hoch über dem Jagsttal im Landkreis Schwäbisch Hall. Es ist die Residenz der Fürsten zu Hohenlohe-Langenburg, die es bis heute bewohnen.\n\nDie Anlage entstand aus einer mittelalterlichen Burg und wurde in der Renaissance und im Barock ausgebaut. Bei Führungen sieht man Prunkräume, die Schlosskapelle und einen schönen Renaissance-Innenhof. Im früheren Marstall ist das Deutsche Automuseum untergebracht, das historische Automobile zeigt.\n\nDas Städtchen Langenburg mit nur einer Hauptstraße liegt auf dem schmalen Bergrücken vor dem Schloss. Im Sommer finden hier Veranstaltungen statt, etwa Gartentage und Konzerte. Vom Schlossgarten aus hat man einen weiten Blick ins Jagsttal. Für den Besuch sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "kunst-und-natur-kirchberg-jagst"
+    ],
+    "titel": "Kirchberg an der Jagst",
+    "kategorie": "stadt",
+    "ort": "Kirchberg an der Jagst",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Kirchberg an der Jagst ist eine Landstadt im Landkreis Schwäbisch Hall, die auf einem Bergsporn über dem Jagsttal liegt. Die Tafel nennt Kunst und Natur – und beides findet sich hier auf engem Raum.\n\nDas Schloss Kirchberg war Residenz einer Linie der Fürsten von Hohenlohe und prägt mit seinem Hofgarten das Stadtbild. Im Ort finden regelmäßig Ausstellungen und Konzerte statt, und das Stadtbild mit Bürgerhäusern und Stadtmauerresten ist gut erhalten. Der Hofgarten bietet einen Blick ins Tal.\n\nRund um Kirchberg liegt das Jagsttal mit Wiesen, Wäldern und dem Fluss, der hier in Schleifen durch die Landschaft zieht. Wanderwege und der Jagsttal-Radweg laden zu Ausflügen ein. Für einen kurzen Halt nahe der A6 ist Kirchberg ein ruhiges Ziel."
+  },
+  {
+    "kandidaten": [
+      "hohenloher-ebene"
+    ],
+    "titel": "Hohenloher Ebene",
+    "kategorie": "natur",
+    "ort": "Hohenlohe",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Die Hohenloher Ebene ist eine Hochebene in den Landkreisen Hohenlohe, Heilbronn und Schwäbisch Hall sowie im Westen des Landkreises Ansbach. Der Begriff ist nicht genau abgegrenzt; meist versteht man darunter die offene, landwirtschaftlich genutzte Landschaft zwischen den Tälern von Kocher, Jagst und Tauber.\n\nDie Ebene ist von Feldern, kleinen Wäldern und Dörfern geprägt. Darin eingeschnitten sind die tiefen, gewundenen Täler der Flüsse, an deren Rändern Burgen und Schlösser der Hohenloher Fürsten stehen. Die Region ist bekannt für ihre Landwirtschaft, etwa das Schwäbisch-Hällische Landschwein und das Boeuf de Hohenlohe.\n\nFür einen Abstecher eignen sich Radtouren auf den flachen Wegen der Ebene, kombiniert mit einem Abstecher in eines der Täler. Die A6 durchquert die Hohenloher Ebene auf langer Strecke."
+  }
+]

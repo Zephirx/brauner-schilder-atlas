@@ -37112,5 +37112,1750 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-663",
+    "slug": "barockschloss-mannheim",
+    "titel": "Barockschloss Mannheim",
+    "schildtext": "Barockschloss Mannheim",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 560.5
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 563.8
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 565.5
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 570
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "burg",
+    "ort": "Mannheim",
+    "koordinaten_schild": {
+      "lat": 49.47128,
+      "lng": 8.54154,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.4829,
+      "lng": 8.4618
+    },
+    "beschreibung": "Das Barockschloss Mannheim war die Residenz der Kurfürsten von der Pfalz und gehört zu den größten Barockschlössern Europas. Kurfürst Karl Philipp ließ es ab 1720 bauen, nachdem er seine Residenz von Heidelberg nach Mannheim verlegt hatte. Die Hauptfassade ist über 400 Meter lang.\n\nIm Zweiten Weltkrieg wurde das Schloss weitgehend zerstört und danach wieder aufgebaut. Heute nutzt die Universität Mannheim den größten Teil der Gebäude. Im Mittelbau sind die Prunkräume rekonstruiert und als Museum zugänglich: das Treppenhaus, der Rittersaal und das Kaiserliche Quartier, ausgestattet mit Möbeln, Gemälden und Porzellan aus der Zeit der Kurfürsten.\n\nDas Schloss liegt am Rand der Mannheimer Innenstadt, die in einem regelmäßigen Raster aus Quadraten angelegt ist. Für den Besuch sollte man etwa zwei Stunden einplanen; die A6 führt am Mannheimer Kreuz vorbei.\n\nAn der A6 gibt es laut unserer Quelle vier Tafeln für „Barockschloss Mannheim“: bei Kilometer 560,5 in Fahrtrichtung Westen, bei Kilometer 563,8 in Fahrtrichtung Osten, bei Kilometer 565,5 in Fahrtrichtung Osten und bei Kilometer 570 in Fahrtrichtung Westen. Von der Autobahn bis Mannheim sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 10,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Barockschloss_Mannheim.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Barockschloss_Mannheim.jpg",
+      "urheber": "Quadratestadt Mannheim Bernhard Kunz / Stadtmarketing Mannheim GmbH",
+      "lizenz": "CC BY-SA 2.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt": "Foto: Schloss Mannheim (Barockschloss Mannheim)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Schloss Mannheim",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Mannheim"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-664",
+    "slug": "schloss-und-schlossgarten-schwetzingen",
+    "titel": "Schloss und Schlossgarten Schwetzingen",
+    "schildtext": "Schlossgarten Schwetzingen",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 569.7
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 581.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "natur",
+    "ort": "Schwetzingen",
+    "koordinaten_schild": {
+      "lat": 49.38312,
+      "lng": 8.54375,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.3839,
+      "lng": 8.5697
+    },
+    "beschreibung": "Schloss Schwetzingen war die Sommerresidenz der Kurfürsten von der Pfalz. Unter Kurfürst Karl Theodor wurde es ab 1752 ausgebaut, und der Baumeister Nicolas de Pigage schuf einen der schönsten Schlossgärten Europas. Die Tafel weist vor allem auf diesen Garten hin.\n\nDer Garten verbindet einen streng geometrischen französischen Teil mit einem englischen Landschaftsgarten. Überall gibt es Überraschungen: eine Moschee im türkischen Stil, ein römisches Wasserkastell, ein Badhaus, Tempel und Brunnen. Besonders bekannt ist die Perspektive am Ende eines Laubengangs, die einen Blick in eine scheinbar endlose Landschaft vortäuscht. Im Schloss liegt ein Rokokotheater, in dem die Schwetzinger Festspiele stattfinden.\n\nIm Frühjahr ist Schwetzingen außerdem für seinen Spargel bekannt. Für Schloss und Garten sollte man einen halben Tag einplanen.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Schloss und Schlossgarten Schwetzingen“: bei Kilometer 569,7 in Fahrtrichtung Osten und bei Kilometer 581,2 in Fahrtrichtung Westen. Von der Autobahn bis Schwetzingen sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 11,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Schwetzingen_BW_2014-07-22_16-43-37.jpg/1920px-Schwetzingen_BW_2014-07-22_16-43-37.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schwetzingen_BW_2014-07-22_16-43-37.jpg",
+      "urheber": "Berthold Werner",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Schloss Schwetzingen (Schwetzingen BW 2014 07 22 16 43 37)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Schloss Schwetzingen",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Schwetzingen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-665",
+    "slug": "weinland-kraichgau",
+    "titel": "Weinland Kraichgau",
+    "schildtext": "Weinland Kraichgau",
+    "autobahn": "A6",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 584
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "natur",
+    "ort": "Kraichgau",
+    "koordinaten_schild": {
+      "lat": 49.26051,
+      "lng": 8.80966,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.1167,
+      "lng": 8.7167
+    },
+    "beschreibung": "Der Kraichgau ist eine Hügellandschaft im Nordwesten Baden-Württembergs zwischen Odenwald, Schwarzwald und Rheinebene. Wegen seiner vielen sanften Hügel nennt man ihn auch das Land der tausend Hügel. Die A6 durchquert ihn zwischen Heidelberg und Heilbronn.\n\nDie fruchtbaren Lössböden machen den Kraichgau zu einer Landschaft aus Feldern, Obstwiesen und Weinbergen. Die Tafel spricht vom Weinland: An den Hängen werden vor allem Riesling, Schwarzriesling und Burgunderrebsorten angebaut. Zwischen den Hügeln liegen Fachwerkstädtchen wie Eppingen und Bretten, Burgen wie Steinsberg und Ravensburg sowie Wasserschlösser.\n\nFür einen Abstecher eignen sich eine Radtour durch die Hügel, eine Weinprobe oder ein Bummel durch eines der Städtchen. Die Landschaft ist ruhig und eignet sich gut für eine Pause.\n\nDie braune Tafel für „Weinland Kraichgau“ steht laut unserer Quelle an der A6 bei Kilometer 584 in Fahrtrichtung Osten. Von der Autobahn bis Kraichgau sind es nach unserer Schätzung rund 31 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 31,
+    "abstecher_min": 36,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f9/NSG_Apfelberg_bei_%C3%96stringen-Tiefenbach.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:NSG_Apfelberg_bei_%C3%96stringen-Tiefenbach.jpg",
+      "urheber": "Michael Linnenbach",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Kraichgau (NSG Apfelberg bei Östringen Tiefenbach)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Kraichgau",
+        "url": "https://de.wikipedia.org/wiki/Kraichgau"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-666",
+    "slug": "kloster-rosenthal",
+    "titel": "Kloster Rosenthal",
+    "schildtext": "Kloster Rosenthal",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 589.7
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 595.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "kirche",
+    "ort": "Kerzenheim-Rosenthal",
+    "koordinaten_schild": {
+      "lat": 49.52405,
+      "lng": 8.05048,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.5603,
+      "lng": 8.0122
+    },
+    "beschreibung": "Kloster Rosenthal liegt im Rodenbachtal in der Nordpfalz. Es war eine Abtei der Zisterzienserinnen, die der Muttergottes geweiht war und im 13. Jahrhundert gegründet wurde. Nach der Reformation wurde das Kloster aufgelöst und verfiel.\n\nHeute ist Rosenthal eine idyllisch gelegene Klosterruine mit einem Weiher und einer Gaststätte, um die herum ein kleiner Ort entstanden ist. Erhalten sind Teile der Klosterkirche mit ihren gotischen Fenstern und Mauern. Die Ruine ist frei zugänglich und lädt zu einem Spaziergang ein.\n\nFür Reisende auf der A6 ist Rosenthal ein ruhiger Ort für eine Pause abseits des Verkehrs. Die Umgebung mit Wäldern und Wiesen gehört zum Rand des Pfälzerwalds, und Wanderwege führen durch das Tal.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Kloster Rosenthal“: bei Kilometer 589,7 in Fahrtrichtung Westen und bei Kilometer 595,6 in Fahrtrichtung Osten. Von der Autobahn bis Kerzenheim-Rosenthal sind es nach unserer Schätzung rund 14 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 14,
+    "abstecher_min": 15,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Kloster_rosenthal_pfalz.jpg/1920px-Kloster_rosenthal_pfalz.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Kloster_rosenthal_pfalz.jpg",
+      "urheber": "Historiograf",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Kloster Rosenthal (Pfalz) (Kloster rosenthal pfalz)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Kloster Rosenthal (Pfalz)",
+        "url": "https://de.wikipedia.org/wiki/Kloster_Rosenthal_(Pfalz)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-667",
+    "slug": "wallfahrtskapelle-letzenberg-bei-malsch",
+    "titel": "Wallfahrtskapelle Letzenberg bei Malsch",
+    "schildtext": "Malsch · Wallfahrtskapelle",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 591.2
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 597.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "kirche",
+    "ort": "Malsch (Rhein-Neckar-Kreis)",
+    "koordinaten_schild": {
+      "lat": 49.27264,
+      "lng": 8.67342,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.2464,
+      "lng": 8.6831
+    },
+    "beschreibung": "Malsch ist eine Gemeinde im Rhein-Neckar-Kreis am Rand des Kraichgaus, südlich von Heidelberg. Über dem Ort erhebt sich der Letzenberg mit einer Wallfahrtskapelle, auf die die Tafel hinweist.\n\nDie Kapelle ist der Muttergottes geweiht und bis heute Ziel von Wallfahrten. Ein Kreuzweg führt durch die Weinberge hinauf. Vom Letzenberg hat man einen weiten Blick über die Rheinebene bis zum Pfälzerwald und an klaren Tagen bis zum Odenwald.\n\nMalsch ist ein Weinort, und an den Hängen rund um den Letzenberg wachsen Reben. Für Reisende auf der A6 ist der Aufstieg zur Kapelle eine schöne Gelegenheit, sich nach der Fahrt zu bewegen und die Aussicht zu genießen.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Wallfahrtskapelle Letzenberg bei Malsch“: bei Kilometer 591,2 in Fahrtrichtung Osten und bei Kilometer 597,1 in Fahrtrichtung Westen. Von der Autobahn bis Malsch (Rhein-Neckar-Kreis) sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Malsch2011.jpg/1920px-Malsch2011.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Malsch2011.jpg",
+      "urheber": "peter schmelzle",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Malsch (Rhein-Neckar-Kreis) (Malsch2011)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Malsch (Rhein-Neckar-Kreis)",
+        "url": "https://de.wikipedia.org/wiki/Malsch_(Rhein-Neckar-Kreis)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-668",
+    "slug": "fachwerkstadt-eppingen",
+    "titel": "Fachwerkstadt Eppingen",
+    "schildtext": "Fachwerkstadt Eppingen",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 610
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 618.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "stadt",
+    "ort": "Eppingen",
+    "koordinaten_schild": {
+      "lat": 49.22598,
+      "lng": 8.92925,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.1369,
+      "lng": 8.9093
+    },
+    "beschreibung": "Eppingen im Kraichgau liegt etwa 22 Kilometer westlich von Heilbronn und hat eine der schönsten Fachwerk-Altstädte in Baden-Württemberg. Viele Häuser stammen aus dem 15. bis 18. Jahrhundert und sind mit kunstvoll geschnitzten Balken verziert.\n\nZu den bekanntesten Gebäuden gehören die Alte Universität, ein Fachwerkbau, in den die Heidelberger Universität während einer Pestepidemie ausweichen konnte, und das Baumannsche Haus mit seiner reich geschmückten Fassade. Der Pfeifferturm ist ein Rest der Stadtbefestigung. Ein ausgeschilderter Rundgang führt zu den wichtigsten Häusern.\n\nFür eine Pause von der A6 bietet sich ein Bummel durch die Altstadt an. Wer mehr Zeit hat, besucht die Burg Steinsberg oder das Technik-Museum Sinsheim, die beide in der Nähe liegen.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Fachwerkstadt Eppingen“: bei Kilometer 610 in Fahrtrichtung Osten und bei Kilometer 618,6 in Fahrtrichtung Westen. Von der Autobahn bis Eppingen sind es nach unserer Schätzung rund 12 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 12,
+    "abstecher_min": 15,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Eppingen_LGS_2021.jpg/1920px-Eppingen_LGS_2021.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Eppingen_LGS_2021.jpg",
+      "urheber": "JG2",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Eppingen (Eppingen LGS 2021)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Eppingen",
+        "url": "https://de.wikipedia.org/wiki/Eppingen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-669",
+    "slug": "japanischer-garten-kaiserslautern",
+    "titel": "Japanischer Garten Kaiserslautern",
+    "schildtext": "Japanischer Garten Kaiserslautern",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 612.6
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 628.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "natur",
+    "ort": "Kaiserslautern",
+    "koordinaten_schild": {
+      "lat": 49.45746,
+      "lng": 7.80445,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.4478,
+      "lng": 7.7656
+    },
+    "beschreibung": "Der Japanische Garten in Kaiserslautern gehört zu den größten japanischen Gärten in Europa. Er wurde im Jahr 2000 eröffnet und liegt mitten in der Stadt.\n\nDer Garten ist nach japanischen Vorbildern gestaltet, mit Teichen, Wasserfällen, Steinsetzungen, Brücken, einem Teehaus und sorgfältig geschnittenen Bäumen und Sträuchern. Verschiedene Bereiche stellen unterschiedliche Gartenstile Japans dar, vom Teegarten bis zum Trockengarten. Regelmäßig finden Veranstaltungen wie Taiko-Konzerte und traditionelle japanische Feste statt, etwa zur Kirschblüte.\n\nDer Garten ist ein Ort der Ruhe, ideal für eine Pause auf einer langen Fahrt. Kaiserslautern liegt direkt an der A6. Wer mehr Zeit hat, kann den Besuch mit einem Spaziergang durch die Stadt oder einem Abstecher in den Pfälzerwald verbinden.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Japanischer Garten Kaiserslautern“: bei Kilometer 612,6 in Fahrtrichtung Westen und bei Kilometer 628,8 in Fahrtrichtung Osten. Von der Autobahn bis Kaiserslautern sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Bach_Japangarten_Kaiserslautern_19.JPG/1920px-Bach_Japangarten_Kaiserslautern_19.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bach_Japangarten_Kaiserslautern_19.JPG",
+      "urheber": "Immanuel Giel",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Japanischer Garten (Kaiserslautern) (Bach Japangarten Kaiserslautern 19)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Japanischer Garten (Kaiserslautern)",
+        "url": "https://de.wikipedia.org/wiki/Japanischer_Garten_(Kaiserslautern)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-670",
+    "slug": "burg-steinsberg",
+    "titel": "Burg Steinsberg",
+    "schildtext": "Burg Steinsberg im Kraichgau",
+    "autobahn": "A6",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 613.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "burg",
+    "ort": "Sinsheim-Weiler",
+    "koordinaten_schild": {
+      "lat": 49.23018,
+      "lng": 8.90596,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.2144,
+      "lng": 8.8772
+    },
+    "beschreibung": "Die Burg Steinsberg steht auf einem Vulkankegel über dem Ort Weiler, einem Stadtteil von Sinsheim im Kraichgau. Weil sie weithin sichtbar ist, nennt man sie auch Kompass des Kraichgaus.\n\nDie mittelalterliche Höhenburg ist teilweise restauriert. Ihr achteckiger Bergfried ist ein besonderes Merkmal und gilt als einer der schönsten Burgtürme aus der Stauferzeit. Von oben hat man einen weiten Blick über die Hügel des Kraichgaus bis zum Odenwald und zum Schwarzwald. In der Burg gibt es eine Gaststätte.\n\nDer Aufstieg vom Parkplatz ist kurz. Für Reisende auf der A6 ist Steinsberg ein lohnender Halt mit Aussicht, nur wenige Kilometer vom Technik-Museum Sinsheim entfernt.\n\nDie braune Tafel für „Burg Steinsberg“ steht laut unserer Quelle an der A6 bei Kilometer 613,7 in Fahrtrichtung Westen. Von der Autobahn bis Sinsheim-Weiler sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 9,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Aerial_image_of_Steinsberg_Castle_%28view_from_the_southeast%29.jpg/1920px-Aerial_image_of_Steinsberg_Castle_%28view_from_the_southeast%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Steinsberg_Castle_(view_from_the_southeast).jpg",
+      "urheber": "Carsten Steger",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Burg Steinsberg (Aerial image of Steinsberg Castle (view from the southeast))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Burg Steinsberg",
+        "url": "https://de.wikipedia.org/wiki/Burg_Steinsberg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-671",
+    "slug": "technik-museum-sinsheim",
+    "titel": "Technik Museum Sinsheim",
+    "schildtext": "Museum Sinsheim",
+    "autobahn": "A6",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 615.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "museum",
+    "ort": "Sinsheim",
+    "koordinaten_schild": {
+      "lat": 49.23763,
+      "lng": 8.89615,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.2386,
+      "lng": 8.8972
+    },
+    "beschreibung": "Das Technik Museum Sinsheim liegt direkt an der A6 und ist schon von der Autobahn aus zu erkennen: Auf dem Dach stehen die beiden Überschall-Passagierflugzeuge Concorde und Tupolew Tu-144 – das einzige Museum der Welt, das beide zeigt.\n\nDas Museum wurde 1981 eröffnet. In den Hallen stehen Hunderte Oldtimer, Rennwagen, Motorräder, Lokomotiven, Flugzeuge und Militärfahrzeuge. Besonders beliebt ist es, über Treppen in die Flugzeuge auf dem Dach zu steigen und durch die Kabinen zu gehen. Ein IMAX-Kino ergänzt das Angebot.\n\nFür Technikfans und Familien ist das Museum ein Höhepunkt auf der Fahrt. Man sollte mindestens einen halben Tag einplanen, um alles zu sehen. Zum selben Betreiber gehört das Technik Museum Speyer.\n\nDie braune Tafel für „Technik Museum Sinsheim“ steht laut unserer Quelle an der A6 bei Kilometer 615,1 in Fahrtrichtung Westen. Von der Autobahn bis Sinsheim sind es nach unserer Schätzung rund 2 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 2,
+    "abstecher_min": 4,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Technik_Museum_Sinsheim%2C_Tu-144%2C_Concorde.jpg/1920px-Technik_Museum_Sinsheim%2C_Tu-144%2C_Concorde.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Technik_Museum_Sinsheim,_Tu-144,_Concorde.jpg",
+      "urheber": "Dr. Thomas Liptak",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Technik-Museum Sinsheim (Technik Museum Sinsheim, Tu 144, Concorde)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Technik-Museum Sinsheim",
+        "url": "https://de.wikipedia.org/wiki/Technik-Museum_Sinsheim"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-672",
+    "slug": "soleheilbad-bad-rappenau",
+    "titel": "Soleheilbad Bad Rappenau",
+    "schildtext": "Bad Rappenau · Soleheilbad",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 615.4
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 626.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "stadt",
+    "ort": "Bad Rappenau",
+    "koordinaten_schild": {
+      "lat": 49.21152,
+      "lng": 9.07235,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.2397,
+      "lng": 9.1025
+    },
+    "beschreibung": "Bad Rappenau liegt im Kraichgau rund 14 Kilometer nordwestlich von Heilbronn. Seit dem 19. Jahrhundert wird hier Sole gefördert, und die Stadt ist ein bekanntes Soleheilbad.\n\nMittelpunkt des Kurbetriebs ist die RappSoDie, ein Sole- und Saunabad mit Becken innen und außen. Im Kurpark steht ein Gradierwerk, an dem man salzhaltige Luft einatmen kann. Daneben gibt es das Wasserschloss Bad Rappenau, ein Renaissancebau, der heute als Veranstaltungsort dient.\n\nBad Rappenau liegt nur wenige Minuten von der A6 entfernt. Für Reisende, die eine längere Pause einlegen möchten, bieten sich ein Bad in der Sole oder ein Spaziergang durch den Kurpark an. Bad Wimpfen mit seiner Stauferpfalz liegt ganz in der Nähe.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Soleheilbad Bad Rappenau“: bei Kilometer 615,4 in Fahrtrichtung Osten und bei Kilometer 626,4 in Fahrtrichtung Westen. Von der Autobahn bis Bad Rappenau sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Bad Rappenau",
+        "url": "https://de.wikipedia.org/wiki/Bad_Rappenau"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-673",
+    "slug": "stauferpfalz-bad-wimpfen",
+    "titel": "Stauferpfalz Bad Wimpfen",
+    "schildtext": "Stauferpfalz Bad Wimpfen",
+    "autobahn": "A6",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 621.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "burg",
+    "ort": "Bad Wimpfen",
+    "koordinaten_schild": {
+      "lat": 49.18907,
+      "lng": 9.16956,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.2304,
+      "lng": 9.1631
+    },
+    "beschreibung": "Die Kaiserpfalz in Bad Wimpfen ist mit 215 Metern Länge die größte erhaltene Pfalzanlage der Staufer in Deutschland. Sie liegt auf einem Bergsporn hoch über dem Neckar. Kaiser wie Friedrich Barbarossa und sein Enkel Friedrich II. hielten sich hier auf.\n\nErhalten sind der Blaue Turm, das Wahrzeichen der Stadt, der Rote Turm, die Arkaden des Palas mit ihren romanischen Säulen, die Pfalzkapelle und das Steinhaus, eines der größten romanischen Wohnhäuser Deutschlands. Die Altstadt mit Fachwerkhäusern ist um die Pfalz gewachsen und lädt zu einem Bummel ein.\n\nVom Blauen Turm hat man einen weiten Blick über das Neckartal. Bad Wimpfen ist außerdem ein Solekurort. Für einen Abstecher von der A6 sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Stauferpfalz Bad Wimpfen“ steht laut unserer Quelle an der A6 bei Kilometer 621,3 in Fahrtrichtung Osten. Von der Autobahn bis Bad Wimpfen sind es nach unserer Schätzung rund 12 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 12,
+    "abstecher_min": 15,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Wimpfen-burgviertel-panoram.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Wimpfen-burgviertel-panoram.jpg",
+      "urheber": "peter schmelzle",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Pfalz Wimpfen (Wimpfen burgviertel panoram)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Pfalz Wimpfen",
+        "url": "https://de.wikipedia.org/wiki/Pfalz_Wimpfen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-674",
+    "slug": "experimenta-heilbronn",
+    "titel": "experimenta Heilbronn",
+    "schildtext": "experimenta Heilbronn · Das Science Center",
+    "autobahn": "A6",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 630.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "museum",
+    "ort": "Heilbronn",
+    "koordinaten_schild": {
+      "lat": 49.17205,
+      "lng": 9.2477,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.1444,
+      "lng": 9.2151
+    },
+    "beschreibung": "Die experimenta in Heilbronn ist eines der größten Science Center in Deutschland. Sie soll Naturwissenschaft und Technik für Menschen aller Altersgruppen begreifbar machen – nicht durch Hinsehen, sondern durch Ausprobieren.\n\nUntergebracht ist sie in einem früheren Lagerhaus und einem markanten Neubau auf der Kraneninsel im Neckar, der 2019 eröffnet wurde. In mehreren Themenwelten gibt es Hunderte Mitmachstationen zu Physik, Chemie, Biologie, Technik und Wahrnehmung. Dazu kommen Labore, ein Science Dome mit Shows und eine Sternwarte auf dem Dach.\n\nFür Familien mit Kindern ist die experimenta ein Ziel, bei dem man leicht einen halben Tag verbringt. Heilbronn liegt am Weinsberger Kreuz, wo sich A6 und A81 treffen. Die Altstadt mit der Kilianskirche liegt ganz in der Nähe.\n\nDie braune Tafel für „experimenta Heilbronn“ steht laut unserer Quelle an der A6 bei Kilometer 630,9 in Fahrtrichtung Osten. Von der Autobahn bis Heilbronn sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 11,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Experimenta.jpg/1920px-Experimenta.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Experimenta.jpg",
+      "urheber": "Sciencemarker",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Experimenta Heilbronn (Experimenta)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Experimenta Heilbronn",
+        "url": "https://de.wikipedia.org/wiki/Experimenta_Heilbronn"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-675",
+    "slug": "burg-nanstein",
+    "titel": "Burg Nanstein",
+    "schildtext": "Burg Nanstein",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 631.3
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 639.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "burg",
+    "ort": "Landstuhl",
+    "koordinaten_schild": {
+      "lat": 49.42101,
+      "lng": 7.5744,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.4097,
+      "lng": 7.573
+    },
+    "beschreibung": "Die Ruine der Burg Nanstein liegt hoch über der Stadt Landstuhl in der Westpfalz. Die mittelalterliche Burg stammt aus dem 12. Jahrhundert und wurde später zu einer Festung ausgebaut.\n\nBekannt ist sie durch Franz von Sickingen, einen rebellischen Reichsritter, dem sie im 16. Jahrhundert gehörte. Er stellte sich mit anderen Rittern gegen die Fürsten und unterstützte die Reformation. 1523 wurde die Burg belagert und mit neuen Geschützen beschossen; Sickingen wurde dabei tödlich verwundet. Sein Ende gilt als Wendepunkt, an dem das Rittertum gegen moderne Feuerwaffen nicht mehr bestehen konnte.\n\nDie Ruine ist begehbar, mit in den Fels gehauenen Räumen und Mauerresten. Vom Burgberg hat man einen weiten Blick über das Landstuhler Bruch. Landstuhl liegt direkt an der A6.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Burg Nanstein“: bei Kilometer 631,3 in Fahrtrichtung Westen und bei Kilometer 639,4 in Fahrtrichtung Osten. Von der Autobahn bis Landstuhl sind es nach unserer Schätzung rund 4 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 4,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Burg_Nanstein_Kernburg.JPG/1920px-Burg_Nanstein_Kernburg.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Burg_Nanstein_Kernburg.JPG",
+      "urheber": "Anaconda74",
+      "lizenz": "CC0",
+      "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt": "Foto: Burg Nanstein (Burg Nanstein Kernburg)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Burg Nanstein",
+        "url": "https://de.wikipedia.org/wiki/Burg_Nanstein"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-676",
+    "slug": "weinsberg-und-burg-weibertreu",
+    "titel": "Weinsberg und Burg Weibertreu",
+    "schildtext": "Weinsberg · Burg Weibertreu",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 637.6
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 643.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "burg",
+    "ort": "Weinsberg",
+    "koordinaten_schild": {
+      "lat": 49.15845,
+      "lng": 9.28945,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.1518,
+      "lng": 9.2857
+    },
+    "beschreibung": "Weinsberg liegt fünf Kilometer östlich von Heilbronn im Weinsberger Tal. Über der Stadt erhebt sich die Ruine der Burg Weibertreu, die mit einer berühmten Legende verbunden ist.\n\n1140 belagerte König Konrad III. die Burg. Als sie fiel, erlaubte er den Frauen, freien Abzug zu nehmen und mitzunehmen, was sie tragen konnten. Die Frauen trugen daraufhin ihre Männer auf dem Rücken aus der Burg – und der König hielt Wort. Seitdem heißt die Burg Weibertreu.\n\nDie Ruine ist frei zugänglich, und vom Burgberg blickt man über Weinberge und die Stadt. Weinsberg ist zudem Sitz einer der ältesten Weinbauschulen Deutschlands. Im Ort steht das Kernerhaus, in dem der Dichter Justinus Kerner lebte. Die A6 und die A81 treffen sich direkt bei Weinsberg.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Weinsberg und Burg Weibertreu“: bei Kilometer 637,6 in Fahrtrichtung Osten und bei Kilometer 643,3 in Fahrtrichtung Westen. Von der Autobahn bis Weinsberg sind es nach unserer Schätzung rund 13 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 13,
+    "abstecher_min": 13,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Weinsberg_-_Altstadt_-_Ansicht_von_S%C3%BCden_im_Winter_%281%29.jpg/1920px-Weinsberg_-_Altstadt_-_Ansicht_von_S%C3%BCden_im_Winter_%281%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Weinsberg_-_Altstadt_-_Ansicht_von_S%C3%BCden_im_Winter_(1).jpg",
+      "urheber": "Roman Eisele",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Weinsberg (Weinsberg   Altstadt   Ansicht von Süden im Winter (1))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Weinsberg",
+        "url": "https://de.wikipedia.org/wiki/Weinsberg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-677",
+    "slug": "kilianskirche-heilbronn",
+    "titel": "Kilianskirche Heilbronn",
+    "schildtext": "Kilianskirche · Heilbronn am Neckar",
+    "autobahn": "A6",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 638
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "kirche",
+    "ort": "Heilbronn",
+    "koordinaten_schild": {
+      "lat": 49.17126,
+      "lng": 9.24931,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.1417,
+      "lng": 9.2192
+    },
+    "beschreibung": "Die Kilianskirche ist das Wahrzeichen von Heilbronn. Die gotische Hallenkirche aus Heilbronner Sandstein geht mindestens auf das 11. Jahrhundert zurück und steht mitten in der Innenstadt.\n\nBerühmt ist vor allem der Westturm, der im frühen 16. Jahrhundert von Hans Schweiner errichtet wurde. Er gilt als eines der ersten bedeutenden Bauwerke der Renaissance nördlich der Alpen und ist mit fantasievollen Figuren und Ornamenten geschmückt. Auf seiner Spitze steht der Männle, eine Figur eines Landsknechts. Im Inneren ist der spätgotische Hochaltar von Hans Seyfer ein Meisterwerk der Schnitzkunst.\n\nDie Kirche wurde im Zweiten Weltkrieg schwer beschädigt und wieder aufgebaut. Für einen kurzen Halt in Heilbronn ist ein Besuch der Kilianskirche und des benachbarten Marktplatzes mit dem Rathaus lohnend.\n\nDie braune Tafel für „Kilianskirche Heilbronn“ steht laut unserer Quelle an der A6 bei Kilometer 638 in Fahrtrichtung Westen. Von der Autobahn bis Heilbronn sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 11,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Heilbronn-St._Kilian-12-2019-gje.jpg/1920px-Heilbronn-St._Kilian-12-2019-gje.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Heilbronn-St._Kilian-12-2019-gje.jpg",
+      "urheber": "Gerd Eichmann",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Kilianskirche (Heilbronn) (Heilbronn St. Kilian 12 2019 gje)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Kilianskirche (Heilbronn)",
+        "url": "https://de.wikipedia.org/wiki/Kilianskirche_(Heilbronn)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-678",
+    "slug": "kz-gedenkstaette-kochendorf",
+    "titel": "KZ-Gedenkstätte Kochendorf",
+    "schildtext": "KZ-Gedenkstätte · Salzbergwerk Bad Friedrichshall",
+    "autobahn": "A6",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 648.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "museum",
+    "ort": "Bad Friedrichshall-Kochendorf",
+    "koordinaten_schild": {
+      "lat": 49.18297,
+      "lng": 9.22124,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.2147,
+      "lng": 9.2383
+    },
+    "beschreibung": "In Kochendorf, einem Ortsteil von Bad Friedrichshall, bestand ab September 1944 ein Außenlager des Konzentrationslagers Natzweiler-Struthof mit dem Tarnnamen Eisbär. Weit über tausend Häftlinge mussten hier im Salzbergwerk Zwangsarbeit leisten.\n\nIm Bergwerk sollten unter der Erde Rüstungsbetriebe eingerichtet werden, geschützt vor Luftangriffen. Die Häftlinge arbeiteten unter unmenschlichen Bedingungen, viele starben. Ende März 1945, als alliierte Truppen näher rückten, wurden die Gefangenen auf Todesmärsche getrieben.\n\nDie KZ-Gedenkstätte erinnert an die Opfer und an das Unrecht, das hier geschah. Eine Ausstellung informiert über das Lager, die Häftlinge und die Rüstungsproduktion. Ein Besuch ist kein Ausflug im üblichen Sinn, sondern eine Gelegenheit zum Innehalten. Bad Friedrichshall liegt nahe der A6.\n\nDie braune Tafel für „KZ-Gedenkstätte Kochendorf“ steht laut unserer Quelle an der A6 bei Kilometer 648,6 in Fahrtrichtung Westen. Von der Autobahn bis Bad Friedrichshall-Kochendorf sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/KZ-Friedhof_Kochendorf.jpg/1920px-KZ-Friedhof_Kochendorf.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:KZ-Friedhof_Kochendorf.jpg",
+      "urheber": "RolfRoemmele",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: KZ Kochendorf (KZ Friedhof Kochendorf)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: KZ Kochendorf",
+        "url": "https://de.wikipedia.org/wiki/KZ_Kochendorf"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-679",
+    "slug": "schlossberghoehlen-homburg",
+    "titel": "Schlossberghöhlen Homburg",
+    "schildtext": "Homburg Schlossberghöhlen · Grottes du Schlossberg",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 651.8
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 657.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Saarland",
+    "kategorie": "natur",
+    "ort": "Homburg",
+    "koordinaten_schild": {
+      "lat": 49.34204,
+      "lng": 7.30127,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.3167,
+      "lng": 7.3333
+    },
+    "beschreibung": "Unter dem Schlossberg in Homburg im Saarland liegen die größten Buntsandsteinhöhlen Europas. Sie sind nicht natürlich entstanden, sondern wurden von Menschen gegraben: Über Jahrhunderte wurde hier Sand abgebaut, unter anderem für die Glasherstellung, und die Gänge dienten später auch als Festungsanlage und Schutzraum.\n\nBei Führungen geht es durch ein Labyrinth aus Gängen und Hallen auf mehreren Ebenen. Besonders eindrucksvoll sind die Farben des Sandsteins, die von Weiß über Gelb bis zu leuchtendem Rot reichen. Im Inneren ist es das ganze Jahr kühl, eine Jacke ist daher sinnvoll.\n\nAuf dem Schlossberg selbst stehen die Reste der Hohenburg und einer Festung, von denen man einen weiten Blick über Homburg hat. Die zweisprachige Tafel verweist auf die Nähe zu Frankreich. Für die Führung sollte man etwa eine Stunde einplanen.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Schlossberghöhlen Homburg“: bei Kilometer 651,8 in Fahrtrichtung Westen und bei Kilometer 657,3 in Fahrtrichtung Osten. Von der Autobahn bis Homburg sind es nach unserer Schätzung rund 11 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 11,
+    "abstecher_min": 10,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Homburg_%28Saar%29.jpg/1920px-Homburg_%28Saar%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Homburg_(Saar).jpg",
+      "urheber": "Arno.Ho",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Homburg (Homburg (Saar))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Homburg",
+        "url": "https://de.wikipedia.org/wiki/Homburg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-680",
+    "slug": "stiftskirche-oehringen",
+    "titel": "Stiftskirche Öhringen",
+    "schildtext": "Stiftskirche Öhringen",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 654.7
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 660.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "kirche",
+    "ort": "Öhringen",
+    "koordinaten_schild": {
+      "lat": 49.21008,
+      "lng": 9.49765,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.2006,
+      "lng": 9.5028
+    },
+    "beschreibung": "Die evangelische Stiftskirche St. Peter und Paul in Öhringen im Hohenlohekreis ist eine der bedeutendsten spätgotischen Kirchen in Württembergisch Franken. Sie war die Kirche eines Chorherrenstifts und Grablege des Hauses Hohenlohe.\n\nIm Inneren sind zahlreiche Grabmäler der Grafen und Fürsten von Hohenlohe zu sehen, darunter kunstvolle Renaissancegrabmäler. Der Margarethenaltar im Chor ist ein Meisterwerk der spätgotischen Schnitzkunst. Unter dem Chor liegt eine Krypta mit weiteren Grabstätten.\n\nÖhringen hat außerdem ein Schloss der Fürsten von Hohenlohe-Öhringen mit einem großen Hofgarten, der 2016 Teil der Landesgartenschau war. Die Altstadt mit Marktplatz und Fachwerkhäusern lädt zu einem Bummel ein. Öhringen liegt nur wenige Minuten von der A6 entfernt.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Stiftskirche Öhringen“: bei Kilometer 654,7 in Fahrtrichtung Osten und bei Kilometer 660,6 in Fahrtrichtung Westen. Von der Autobahn bis Öhringen sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/%C3%96hringen_Stiftskirche_20100911.jpg/1920px-%C3%96hringen_Stiftskirche_20100911.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:%C3%96hringen_Stiftskirche_20100911.jpg",
+      "urheber": "Rudolf Stricker",
+      "lizenz": "Attribution",
+      "alt": "Foto: Stiftskirche Öhringen (Öhringen Stiftskirche 20100911)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Stiftskirche Öhringen",
+        "url": "https://de.wikipedia.org/wiki/Stiftskirche_%C3%96hringen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-681",
+    "slug": "barockstadt-blieskastel",
+    "titel": "Barockstadt Blieskastel",
+    "schildtext": "Barockstadt Blieskastel · Ville baroque",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 661.5
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 668.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Saarland",
+    "kategorie": "stadt",
+    "ort": "Blieskastel",
+    "koordinaten_schild": {
+      "lat": 49.29434,
+      "lng": 7.21548,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.2331,
+      "lng": 7.25
+    },
+    "beschreibung": "Blieskastel im Saarpfalz-Kreis liegt etwa 15 Kilometer südwestlich von Homburg im Bliestal. Die Stadt ist im Saarland einzigartig: Ihre Altstadt wurde im 18. Jahrhundert unter den Grafen von der Leyen fast vollständig im Barockstil gestaltet.\n\nZu den sehenswerten Bauten gehören die Schlosskirche, das Rathaus, der Paradeplatz mit dem Napoleonsbrunnen und zahlreiche Bürgerhäuser mit barocken Fassaden. Über der Stadt steht die Heilig-Kreuz-Kapelle, eine Wallfahrtsstätte. Ein bekanntes Naturdenkmal ist der Gollenstein, ein fast sieben Meter hoher Menhir aus der Jungsteinzeit am Stadtrand.\n\nBlieskastel liegt im UNESCO-Biosphärenreservat Bliesgau. Für einen Abstecher eignet sich ein Bummel durch die barocke Altstadt, ergänzt durch einen Spaziergang zum Gollenstein. Die zweisprachige Tafel verweist auf die Nähe zu Frankreich.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Barockstadt Blieskastel“: bei Kilometer 661,5 in Fahrtrichtung Westen und bei Kilometer 668,7 in Fahrtrichtung Osten. Von der Autobahn bis Blieskastel sind es nach unserer Schätzung rund 14 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 14,
+    "abstecher_min": 16,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Blieskastel_Schlossberg.jpg/1920px-Blieskastel_Schlossberg.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Blieskastel_Schlossberg.jpg",
+      "urheber": "Mstp77",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Blieskastel (Blieskastel Schlossberg)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Blieskastel",
+        "url": "https://de.wikipedia.org/wiki/Blieskastel"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-682",
+    "slug": "schloss-neuenstein-hohenlohe",
+    "titel": "Schloss Neuenstein",
+    "schildtext": "Schloss Neuenstein",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 662
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 667.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "burg",
+    "ort": "Neuenstein (Hohenlohe)",
+    "koordinaten_schild": {
+      "lat": 49.21605,
+      "lng": 9.58178,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.204,
+      "lng": 9.5788
+    },
+    "beschreibung": "Schloss Neuenstein steht mitten in der Stadt Neuenstein im Hohenlohekreis. Es wurde als Sitz der Linie Hohenlohe-Neuenstein gebaut und ist ein typisches Wasserschloss der Renaissance mit Türmen, Giebeln und einem Graben.\n\nHeute beherbergt das Schloss ein Museum mit Sammlungen des Hauses Hohenlohe. Höhepunkt ist der Kaisersaal, ein großer Festsaal. Bemerkenswert ist auch die Schlossküche aus dem 15. Jahrhundert, eine der ältesten erhaltenen Großküchen in Deutschland, die noch vollständig eingerichtet ist. Dazu kommen eine Waffensammlung, eine Kunstkammer und Möbel aus mehreren Jahrhunderten.\n\nIm Schloss befindet sich außerdem das Hohenlohe-Zentralarchiv. Für den Besuch, der meist mit einer Führung verbunden ist, sollte man ein bis zwei Stunden einplanen. Neuenstein liegt direkt an der A6.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Schloss Neuenstein“: bei Kilometer 662 in Fahrtrichtung Osten und bei Kilometer 667,8 in Fahrtrichtung Westen. Von der Autobahn bis Neuenstein (Hohenlohe) sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 4,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/63/Neuensteinschloss.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Neuensteinschloss.jpg",
+      "urheber": "Xocolatl",
+      "lizenz": "Public domain",
+      "alt": "Foto: Schloss Neuenstein (Neuensteinschloss)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Schloss Neuenstein",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Neuenstein"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-683",
+    "slug": "forchtenberg",
+    "titel": "Forchtenberg",
+    "schildtext": "Forchtenberg · Geburtsstadt von Sophie Scholl",
+    "autobahn": "A6",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 663
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "stadt",
+    "ort": "Forchtenberg",
+    "koordinaten_schild": {
+      "lat": 49.21746,
+      "lng": 9.5671,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.2833,
+      "lng": 9.5667
+    },
+    "beschreibung": "Forchtenberg ist eine kleine Stadt im Hohenlohekreis am Zusammenfluss von Kocher und Kupfer. Die Tafel nennt sie die Geburtsstadt von Sophie Scholl: 1921 wurde die spätere Widerstandskämpferin hier geboren, als ihr Vater Robert Scholl Bürgermeister des Ortes war.\n\nSophie Scholl war Mitglied der Weißen Rose, einer Widerstandsgruppe von Studenten in München. Gemeinsam mit ihrem Bruder Hans verteilte sie Flugblätter gegen das NS-Regime und wurde 1943 hingerichtet. In Forchtenberg erinnern eine Gedenktafel am Rathaus, eine Skulptur und ein Rundweg an sie und ihre Familie.\n\nDie Altstadt mit Resten der Stadtmauer und einer Burgruine liegt malerisch über dem Kochertal. Für Reisende ist Forchtenberg ein Ort zum Innehalten und zugleich ein hübsches Städtchen in Hohenlohe.\n\nDie braune Tafel für „Forchtenberg“ steht laut unserer Quelle an der A6 bei Kilometer 663 in Fahrtrichtung Osten. Von der Autobahn bis Forchtenberg sind es nach unserer Schätzung rund 15 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 15,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Forchtenberg",
+        "url": "https://de.wikipedia.org/wiki/Forchtenberg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-684",
+    "slug": "naturpark-schwaebisch-fraenkischer-wald",
+    "titel": "Naturpark Schwäbisch-Fränkischer Wald",
+    "schildtext": "Naturpark Schwäbisch-Fränkischer Wald · Welterbe Limes",
+    "autobahn": "A6",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 663.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "natur",
+    "ort": "Schwäbisch-Fränkischer Wald",
+    "koordinaten_schild": {
+      "lat": 49.17802,
+      "lng": 9.4089,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.9795,
+      "lng": 9.5792
+    },
+    "beschreibung": "Der Naturpark Schwäbisch-Fränkischer Wald wurde 1979 gegründet und liegt im Nordosten Baden-Württembergs zwischen Stuttgart, Heilbronn und Schwäbisch Hall. Er umfasst Waldgebiete wie die Löwensteiner, Waldenburger und Limpurger Berge sowie den Schurwald und den Welzheimer Wald.\n\nDie Landschaft ist von Wäldern, tief eingeschnittenen Tälern, Bächen, Klingen und Seen geprägt. Mitten durch den Naturpark verlief der Obergermanisch-Raetische Limes, die frühere Grenze des Römischen Reichs, die seit 2005 zum UNESCO-Welterbe gehört; darauf weist die Tafel hin. Reste von Wachtürmen und Kastellen sind an mehreren Stellen zu sehen, etwa in Welzheim und Mainhardt.\n\nFür einen Abstecher eignen sich Wanderungen, etwa auf dem Limes-Wanderweg, oder ein Besuch an einem der zahlreichen Seen der Region.\n\nDie braune Tafel für „Naturpark Schwäbisch-Fränkischer Wald“ steht laut unserer Quelle an der A6 bei Kilometer 663,2 in Fahrtrichtung Westen. Von der Autobahn bis Schwäbisch-Fränkischer Wald sind es nach unserer Schätzung rund 37 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 37,
+    "abstecher_min": 42,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": true,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Pfedelbach-Gleichen-See.jpg/1920px-Pfedelbach-Gleichen-See.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Pfedelbach-Gleichen-See.jpg",
+      "urheber": "Pfedelbacher",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Naturpark Schwäbisch-Fränkischer Wald (Pfedelbach Gleichen See)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Naturpark Schwäbisch-Fränkischer Wald",
+        "url": "https://de.wikipedia.org/wiki/Naturpark_Schw%C3%A4bisch-Fr%C3%A4nkischer_Wald"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-685",
+    "slug": "waldenburger-berge",
+    "titel": "Waldenburger Berge und Schloss Waldenburg",
+    "schildtext": "Waldenburger Berge · Sammlung Würth · Künzelsau und Schwäbisch Hall",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 667.5
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 672.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "natur",
+    "ort": "Waldenburg (Württemberg)",
+    "koordinaten_schild": {
+      "lat": 49.19942,
+      "lng": 9.69274,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.1669,
+      "lng": 9.6708
+    },
+    "beschreibung": "Die Waldenburger Berge sind ein bewaldeter Höhenzug in den Landkreisen Schwäbisch Hall und Hohenlohe, bis zu gut 520 Meter hoch. Sie gehören zum Naturpark Schwäbisch-Fränkischer Wald. Die A6 führt in einem großen Bogen um sie herum.\n\nAuf einem Bergsporn liegt das Städtchen Waldenburg mit seinem Schloss, das eine der Tafeln nennt. Das Schloss der Fürsten zu Hohenlohe-Waldenburg wurde nach schweren Zerstörungen im Zweiten Weltkrieg wieder aufgebaut. Von seinem Standort hat man einen der weitesten Blicke über die Hohenloher Ebene, weshalb Waldenburg auch Balkon Hohenlohes genannt wird.\n\nDie zweite Tafel weist außerdem auf die Sammlung Würth hin, deren Häuser in Künzelsau und Schwäbisch Hall liegen. Für einen Abstecher eignen sich ein Spaziergang durch Waldenburg und eine Wanderung in den Wäldern.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Waldenburger Berge und Schloss Waldenburg“: bei Kilometer 667,5 in Fahrtrichtung Osten und bei Kilometer 672,5 in Fahrtrichtung Westen. Von der Autobahn bis Waldenburg (Württemberg) sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 20,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Schw%C3%A4bisch-Fr%C3%A4nkische_Waldberge.png",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schw%C3%A4bisch-Fr%C3%A4nkische_Waldberge.png",
+      "urheber": "Thoroe",
+      "lizenz": "CC BY-SA 2.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt": "Foto: Waldenburger Berge (Schwäbisch Fränkische Waldberge)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Waldenburger Berge",
+        "url": "https://de.wikipedia.org/wiki/Waldenburger_Berge"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-686",
+    "slug": "schwaebisch-hall",
+    "titel": "Schwäbisch Hall",
+    "schildtext": "Schwäbisch Hall",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 670.3
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 679.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "stadt",
+    "ort": "Schwäbisch Hall",
+    "koordinaten_schild": {
+      "lat": 49.18158,
+      "lng": 9.75357,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.1122,
+      "lng": 9.7375
+    },
+    "beschreibung": "Schwäbisch Hall am Kocher verdankt seinen Reichtum dem Salz. Schon die Kelten gewannen hier Sole, und im Mittelalter wurde die Stadt durch den Salzhandel reich. Auch der Heller, eine Münze, hat seinen Namen von Hall, denn er wurde hier geprägt.\n\nDie Altstadt ist eine der schönsten in Süddeutschland. Mittelpunkt ist der Marktplatz mit der Michaelskirche, zu der eine große Freitreppe hinaufführt. Auf dieser Treppe finden im Sommer die Freilichtspiele statt. Ringsum stehen Fachwerkhäuser und das barocke Rathaus. Über den Kocher führen überdachte Holzbrücken.\n\nIn der Kunsthalle Würth und der Johanniterkirche zeigt die Sammlung Würth Kunst von der Renaissance bis zur Gegenwart. Am Rand der Stadt liegt die Comburg, eine mächtige Klosterburg. Für einen Abstecher sollte man einen halben Tag einplanen.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Schwäbisch Hall“: bei Kilometer 670,3 in Fahrtrichtung Osten und bei Kilometer 679,8 in Fahrtrichtung Westen. Von der Autobahn bis Schwäbisch Hall sind es nach unserer Schätzung rund 12 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 12,
+    "abstecher_min": 15,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Blick_auf_die_Altstadt_von_Schw%C3%A4bisch_Hall.jpg/1920px-Blick_auf_die_Altstadt_von_Schw%C3%A4bisch_Hall.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Blick_auf_die_Altstadt_von_Schw%C3%A4bisch_Hall.jpg",
+      "urheber": "Jörg Braukmann",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Schwäbisch Hall (Blick auf die Altstadt von Schwäbisch Hall)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Schwäbisch Hall",
+        "url": "https://de.wikipedia.org/wiki/Schw%C3%A4bisch_Hall"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-687",
+    "slug": "hohenloher-freilandmuseum",
+    "titel": "Hohenloher Freilandmuseum",
+    "schildtext": "Hohenloher Freilandmuseum",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 675
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 684.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "museum",
+    "ort": "Schwäbisch Hall-Wackershofen",
+    "koordinaten_schild": {
+      "lat": 49.18509,
+      "lng": 9.73684,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.1356,
+      "lng": 9.698
+    },
+    "beschreibung": "Das Hohenloher Freilandmuseum liegt im Weiler Wackershofen, der zu Schwäbisch Hall gehört. Es wurde 1983 eröffnet und ist eines von sieben regionalen Freilichtmuseen in Baden-Württemberg.\n\nAuf dem Gelände stehen alte Gebäude aus dem Nordosten Baden-Württembergs, vor allem aus Hohenlohe und dem Raum Schwäbisch Hall. Bauernhöfe, ein Gasthaus, eine Schule, eine Mühle und Handwerkerhäuser wurden an ihren Ursprungsorten abgebaut und hier wieder errichtet. Sie zeigen das ländliche Leben vom 16. bis ins 20. Jahrhundert.\n\nAuf den Feldern und Weiden werden alte Nutzpflanzen angebaut und alte Haustierrassen gehalten, darunter das Schwäbisch-Hällische Landschwein. An Aktionstagen werden Handwerk und Landwirtschaft vorgeführt. Für Familien ist das Museum ein lohnendes Ziel für einen halben Tag.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Hohenloher Freilandmuseum“: bei Kilometer 675 in Fahrtrichtung Osten und bei Kilometer 684,1 in Fahrtrichtung Westen. Von der Autobahn bis Schwäbisch Hall-Wackershofen sind es nach unserer Schätzung rund 13 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 13,
+    "abstecher_min": 12,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Wackershofen_Freilandmuseum_Blick_von_oben_20070530.jpg/1920px-Wackershofen_Freilandmuseum_Blick_von_oben_20070530.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Wackershofen_Freilandmuseum_Blick_von_oben_20070530.jpg",
+      "urheber": "Rosenzweig",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Hohenloher Freilandmuseum Wackershofen (Wackershofen Freilandmuseum Blick von oben 20070530)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Hohenloher Freilandmuseum Wackershofen",
+        "url": "https://de.wikipedia.org/wiki/Hohenloher_Freilandmuseum_Wackershofen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-688",
+    "slug": "sammlung-wuerth-kuenzelsau",
+    "titel": "Sammlung Würth Künzelsau",
+    "schildtext": "Sammlung Würth · Künzelsau/Schwäbisch Hall",
+    "autobahn": "A6",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 675.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "museum",
+    "ort": "Künzelsau",
+    "koordinaten_schild": {
+      "lat": 49.20435,
+      "lng": 9.66945,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.2833,
+      "lng": 9.6833
+    },
+    "beschreibung": "Künzelsau ist die Kreisstadt des Hohenlohekreises im Kochertal. Die Stadt ist Sitz der Würth-Gruppe, eines der weltweit größten Händler für Befestigungs- und Montagetechnik. Der Unternehmer Reinhold Würth hat über Jahrzehnte eine der bedeutendsten privaten Kunstsammlungen Europas aufgebaut.\n\nIm Museum Würth in Künzelsau, im Verwaltungsgebäude des Unternehmens, werden wechselnde Ausstellungen aus dieser Sammlung gezeigt, mit Werken von der Klassischen Moderne bis zur Gegenwart. Weitere Häuser der Sammlung liegen in Schwäbisch Hall, die Kunsthalle Würth und die Johanniterkirche mit Werken alter Meister. Der Eintritt ist in der Regel frei.\n\nKünzelsau selbst hat eine kleine Altstadt am Kocher. Für Kunstinteressierte ist das Museum Würth ein lohnender Abstecher, für den man ein bis zwei Stunden einplanen sollte.\n\nDie braune Tafel für „Sammlung Würth Künzelsau“ steht laut unserer Quelle an der A6 bei Kilometer 675,8 in Fahrtrichtung Westen. Von der Autobahn bis Künzelsau sind es nach unserer Schätzung rund 13 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 13,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Kuenzelsau_Residenzschloss_Innenhof.jpg/1920px-Kuenzelsau_Residenzschloss_Innenhof.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Kuenzelsau_Residenzschloss_Innenhof.jpg",
+      "urheber": "Rudolf Stricker",
+      "lizenz": "Public domain",
+      "alt": "Foto: Künzelsau (Kuenzelsau Residenzschloss Innenhof)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Künzelsau",
+        "url": "https://de.wikipedia.org/wiki/K%C3%BCnzelsau"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-689",
+    "slug": "schloss-langenburg",
+    "titel": "Schloss Langenburg",
+    "schildtext": "Schloss Langenburg",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 684
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 689.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "burg",
+    "ort": "Langenburg",
+    "koordinaten_schild": {
+      "lat": 49.17433,
+      "lng": 9.84708,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.253,
+      "lng": 9.8432
+    },
+    "beschreibung": "Schloss Langenburg liegt auf einer Bergzunge hoch über dem Jagsttal im Landkreis Schwäbisch Hall. Es ist die Residenz der Fürsten zu Hohenlohe-Langenburg, die es bis heute bewohnen.\n\nDie Anlage entstand aus einer mittelalterlichen Burg und wurde in der Renaissance und im Barock ausgebaut. Bei Führungen sieht man Prunkräume, die Schlosskapelle und einen schönen Renaissance-Innenhof. Im früheren Marstall ist das Deutsche Automuseum untergebracht, das historische Automobile zeigt.\n\nDas Städtchen Langenburg mit nur einer Hauptstraße liegt auf dem schmalen Bergrücken vor dem Schloss. Im Sommer finden hier Veranstaltungen statt, etwa Gartentage und Konzerte. Vom Schlossgarten aus hat man einen weiten Blick ins Jagsttal. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Schloss Langenburg“: bei Kilometer 684 in Fahrtrichtung Osten und bei Kilometer 689,6 in Fahrtrichtung Westen. Von der Autobahn bis Langenburg sind es nach unserer Schätzung rund 15 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 15,
+    "abstecher_min": 18,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Schloss_Langenburg-msu-2021-0306-.jpg/1920px-Schloss_Langenburg-msu-2021-0306-.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schloss_Langenburg-msu-2021-0306-.jpg",
+      "urheber": "Matthias Süßen",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Schloss Langenburg (Schloss Langenburg msu 2021 0306)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Schloss Langenburg",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Langenburg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-690",
+    "slug": "kirchberg-an-der-jagst",
+    "titel": "Kirchberg an der Jagst",
+    "schildtext": "Kunst und Natur · Kirchberg/Jagst",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 690
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 696
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "stadt",
+    "ort": "Kirchberg an der Jagst",
+    "koordinaten_schild": {
+      "lat": 49.17578,
+      "lng": 9.97625,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.2039,
+      "lng": 9.9814
+    },
+    "beschreibung": "Kirchberg an der Jagst ist eine Landstadt im Landkreis Schwäbisch Hall, die auf einem Bergsporn über dem Jagsttal liegt. Die Tafel nennt Kunst und Natur – und beides findet sich hier auf engem Raum.\n\nDas Schloss Kirchberg war Residenz einer Linie der Fürsten von Hohenlohe und prägt mit seinem Hofgarten das Stadtbild. Im Ort finden regelmäßig Ausstellungen und Konzerte statt, und das Stadtbild mit Bürgerhäusern und Stadtmauerresten ist gut erhalten. Der Hofgarten bietet einen Blick ins Tal.\n\nRund um Kirchberg liegt das Jagsttal mit Wiesen, Wäldern und dem Fluss, der hier in Schleifen durch die Landschaft zieht. Wanderwege und der Jagsttal-Radweg laden zu Ausflügen ein. Für einen kurzen Halt nahe der A6 ist Kirchberg ein ruhiges Ziel.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Kirchberg an der Jagst“: bei Kilometer 690 in Fahrtrichtung Osten und bei Kilometer 696 in Fahrtrichtung Westen. Von der Autobahn bis Kirchberg an der Jagst sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/01/Kirchberg_Jagst_050605.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Kirchberg_Jagst_050605.jpg",
+      "urheber": "Bernd Haynold",
+      "lizenz": "CC BY 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by/2.5",
+      "alt": "Foto: Kirchberg an der Jagst (Kirchberg Jagst 050605)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Kirchberg an der Jagst",
+        "url": "https://de.wikipedia.org/wiki/Kirchberg_an_der_Jagst"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-691",
+    "slug": "hohenloher-ebene",
+    "titel": "Hohenloher Ebene",
+    "schildtext": "Hohenloher Ebene",
+    "autobahn": "A6",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 706
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "natur",
+    "ort": "Hohenlohe",
+    "koordinaten_schild": {
+      "lat": 49.18108,
+      "lng": 9.76524,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.2167,
+      "lng": 9.7667
+    },
+    "beschreibung": "Die Hohenloher Ebene ist eine Hochebene in den Landkreisen Hohenlohe, Heilbronn und Schwäbisch Hall sowie im Westen des Landkreises Ansbach. Der Begriff ist nicht genau abgegrenzt; meist versteht man darunter die offene, landwirtschaftlich genutzte Landschaft zwischen den Tälern von Kocher, Jagst und Tauber.\n\nDie Ebene ist von Feldern, kleinen Wäldern und Dörfern geprägt. Darin eingeschnitten sind die tiefen, gewundenen Täler der Flüsse, an deren Rändern Burgen und Schlösser der Hohenloher Fürsten stehen. Die Region ist bekannt für ihre Landwirtschaft, etwa das Schwäbisch-Hällische Landschwein und das Boeuf de Hohenlohe.\n\nFür einen Abstecher eignen sich Radtouren auf den flachen Wegen der Ebene, kombiniert mit einem Abstecher in eines der Täler. Die A6 durchquert die Hohenloher Ebene auf langer Strecke.\n\nDie braune Tafel für „Hohenloher Ebene“ steht laut unserer Quelle an der A6 bei Kilometer 706 in Fahrtrichtung Westen. Von der Autobahn bis Hohenlohe sind es nach unserer Schätzung rund 14 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 14,
+    "abstecher_min": 30,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Schw%C3%A4bisch-Fr%C3%A4nkische_Waldberge.png",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schw%C3%A4bisch-Fr%C3%A4nkische_Waldberge.png",
+      "urheber": "Thoroe",
+      "lizenz": "CC BY-SA 2.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt": "Foto: Hohenloher Ebene (Schwäbisch Fränkische Waldberge)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Hohenloher Ebene",
+        "url": "https://de.wikipedia.org/wiki/Hohenloher_Ebene"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-692",
+    "slug": "leiningerland",
+    "titel": "Leiningerland",
+    "schildtext": "Leiningerland",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 579.8
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 594.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "natur",
+    "ort": "Grünstadt",
+    "koordinaten_schild": {
+      "lat": 49.55364,
+      "lng": 8.16789,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.563,
+      "lng": 8.168
+    },
+    "beschreibung": "Das Leiningerland ist eine historische Landschaft in der Pfalz, benannt nach den Grafen von Leiningen, dem einst bedeutendsten Adelsgeschlecht der Gegend. Es liegt im Nordosten der Pfalz rund um Grünstadt, zwischen der Rheinebene und dem Pfälzerwald.\n\nDie Landschaft ist abwechslungsreich: im Osten Weinberge am Rand der Deutschen Weinstraße, im Westen bewaldete Hügel. Auf vielen Anhöhen stehen Burgruinen der Leininger, etwa Burg Altleiningen und Burg Neuleiningen, deren Mauern noch gut erhalten sind. Dazwischen liegen Winzerdörfer mit Fachwerkhäusern.\n\nSeit 2018 heißt auch eine Verbandsgemeinde Leiningerland. Für einen Abstecher eignen sich eine Wanderung auf dem Leiningerland-Wanderweg, ein Besuch einer der Burgen oder eine Weinprobe in einem der Dörfer. Die A6 führt mitten durch die Region.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Leiningerland“: bei Kilometer 579,8 in Fahrtrichtung Westen und bei Kilometer 594,4 in Fahrtrichtung Osten. Von der Autobahn bis Grünstadt sind es nach unserer Schätzung rund 4 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 4,
+    "abstecher_min": 4,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Pfaelzerwaldkarte_Leiningerland.png/1920px-Pfaelzerwaldkarte_Leiningerland.png",
+      "seite": "https://commons.wikimedia.org/wiki/File:Pfaelzerwaldkarte_Leiningerland.png",
+      "urheber": "Elop , based on work by Lencer",
+      "lizenz": "GFDL",
+      "lizenz_url": "https://www.gnu.org/copyleft/fdl.html",
+      "alt": "Foto: Leiningerland (Pfaelzerwaldkarte Leiningerland)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Leiningerland",
+        "url": "https://de.wikipedia.org/wiki/Leiningerland"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-693",
+    "slug": "deutsche-weinstrasse",
+    "titel": "Deutsche Weinstraße",
+    "schildtext": "Deutsche Weinstraße",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 581
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 586.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "natur",
+    "ort": "Pfalz",
+    "koordinaten_schild": {
+      "lat": 49.49203,
+      "lng": 7.99759,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.35,
+      "lng": 8.14
+    },
+    "beschreibung": "Die Deutsche Weinstraße ist eine der ältesten Ferienstraßen Deutschlands. Sie wurde 1935 eingerichtet und führt auf rund 85 Kilometern durch das Weinanbaugebiet Pfalz, das zweitgrößte in Deutschland, von Bockenheim im Norden bis Schweigen-Rechtenbach an der französischen Grenze.\n\nEntlang der Straße liegen Winzerdörfer mit Fachwerkhäusern, Weingütern und Straußwirtschaften. Am Rand des Pfälzerwalds thronen Burgen wie das Hambacher Schloss, Wiege der deutschen Demokratie, und die Rietburg. Im Frühjahr blühen Mandelbäume, im Herbst wird gelesen und gefeiert, etwa beim Wurstmarkt in Bad Dürkheim.\n\nFür einen Abstecher sollte man einen ganzen Tag einplanen, etwa für eine Fahrt durch die Orte Deidesheim, Neustadt und St. Martin, oder eine Wanderung durch die Weinberge mit Blick in die Rheinebene.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Deutsche Weinstraße“: bei Kilometer 581 in Fahrtrichtung Westen und bei Kilometer 586,3 in Fahrtrichtung Osten. Von der Autobahn bis Pfalz sind es nach unserer Schätzung rund 37 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 37,
+    "abstecher_min": 40,
+    "abstecher_index": 1,
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Deutsches_Weintor_S%C3%BCdliche_Weinstrasse.JPG/1920px-Deutsches_Weintor_S%C3%BCdliche_Weinstrasse.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Deutsches_Weintor_S%C3%BCdliche_Weinstrasse.JPG",
+      "urheber": "Usien",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Deutsche Weinstraße (Deutsches Weintor Südliche Weinstrasse)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Deutsche Weinstraße",
+        "url": "https://de.wikipedia.org/wiki/Deutsche_Weinstra%C3%9Fe"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
   }
 ]
