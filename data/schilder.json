@@ -1,0 +1,542 @@
+[
+  {
+    "id": "bsa-01",
+    "slug": "a1-beispiel-sehenswuerdigkeit-01",
+    "placeholder": true,
+    "title": "Beispiel-Sehenswürdigkeit 01",
+    "schildText": "[Platzhalter: Schildtext 01]",
+    "autobahn": "A1",
+    "richtung": "Fahrtrichtung Puttgarden",
+    "abschnitt": "zwischen [Anschlussstelle X] und [Anschlussstelle Y] – Platzhalter",
+    "bundesland": "Schleswig-Holstein",
+    "ort": "Beispielort 01",
+    "kategorie": "Natur",
+    "beschreibung": "Platzhaltertext: Hier steht später eine eigene, geprüfte Beschreibung der Sehenswürdigkeit „Beispiel-Sehenswürdigkeit 01“. Dieser Eintrag ist ein Demo-Datensatz und beschreibt keinen realen Ort.",
+    "koordinaten": {
+      "lat": 53.95,
+      "lng": 10.62,
+      "genau": false
+    },
+    "abstecher": {
+      "bewertung": null,
+      "umwegMinuten": null,
+      "fazit": "Platzhalter: Noch keine Bewertung. Bitte nach eigenem Besuch ergänzen."
+    },
+    "foto": null,
+    "quellen": [],
+    "zuletztGeprueft": null
+  },
+  {
+    "id": "bsa-02",
+    "slug": "a1-beispiel-sehenswuerdigkeit-02",
+    "placeholder": true,
+    "title": "Beispiel-Sehenswürdigkeit 02",
+    "schildText": "[Platzhalter: Schildtext 02]",
+    "autobahn": "A1",
+    "richtung": "Fahrtrichtung Köln",
+    "abschnitt": "zwischen [Anschlussstelle X] und [Anschlussstelle Y] – Platzhalter",
+    "bundesland": "Niedersachsen",
+    "ort": "Beispielort 02",
+    "kategorie": "Kultur",
+    "beschreibung": "Platzhaltertext: Hier steht später eine eigene, geprüfte Beschreibung der Sehenswürdigkeit „Beispiel-Sehenswürdigkeit 02“. Dieser Eintrag ist ein Demo-Datensatz und beschreibt keinen realen Ort.",
+    "koordinaten": {
+      "lat": 52.75,
+      "lng": 8.32,
+      "genau": false
+    },
+    "abstecher": {
+      "bewertung": null,
+      "umwegMinuten": null,
+      "fazit": "Platzhalter: Noch keine Bewertung. Bitte nach eigenem Besuch ergänzen."
+    },
+    "foto": null,
+    "quellen": [],
+    "zuletztGeprueft": null
+  },
+  {
+    "id": "bsa-03",
+    "slug": "a1-beispiel-sehenswuerdigkeit-03",
+    "placeholder": true,
+    "title": "Beispiel-Sehenswürdigkeit 03",
+    "schildText": "[Platzhalter: Schildtext 03]",
+    "autobahn": "A1",
+    "richtung": "Fahrtrichtung Bremen",
+    "abschnitt": "zwischen [Anschlussstelle X] und [Anschlussstelle Y] – Platzhalter",
+    "bundesland": "Nordrhein-Westfalen",
+    "ort": "Beispielort 03",
+    "kategorie": "Geschichte",
+    "beschreibung": "Platzhaltertext: Hier steht später eine eigene, geprüfte Beschreibung der Sehenswürdigkeit „Beispiel-Sehenswürdigkeit 03“. Dieser Eintrag ist ein Demo-Datensatz und beschreibt keinen realen Ort.",
+    "koordinaten": {
+      "lat": 51.72,
+      "lng": 7.68,
+      "genau": false
+    },
+    "abstecher": {
+      "bewertung": null,
+      "umwegMinuten": null,
+      "fazit": "Platzhalter: Noch keine Bewertung. Bitte nach eigenem Besuch ergänzen."
+    },
+    "foto": null,
+    "quellen": [],
+    "zuletztGeprueft": null
+  },
+  {
+    "id": "bsa-04",
+    "slug": "a2-beispiel-sehenswuerdigkeit-04",
+    "placeholder": true,
+    "title": "Beispiel-Sehenswürdigkeit 04",
+    "schildText": "[Platzhalter: Schildtext 04]",
+    "autobahn": "A2",
+    "richtung": "Fahrtrichtung Berlin",
+    "abschnitt": "zwischen [Anschlussstelle X] und [Anschlussstelle Y] – Platzhalter",
+    "bundesland": "Niedersachsen",
+    "ort": "Beispielort 04",
+    "kategorie": "Stadt",
+    "beschreibung": "Platzhaltertext: Hier steht später eine eigene, geprüfte Beschreibung der Sehenswürdigkeit „Beispiel-Sehenswürdigkeit 04“. Dieser Eintrag ist ein Demo-Datensatz und beschreibt keinen realen Ort.",
+    "koordinaten": {
+      "lat": 52.33,
+      "lng": 10.15,
+      "genau": false
+    },
+    "abstecher": {
+      "bewertung": null,
+      "umwegMinuten": null,
+      "fazit": "Platzhalter: Noch keine Bewertung. Bitte nach eigenem Besuch ergänzen."
+    },
+    "foto": null,
+    "quellen": [],
+    "zuletztGeprueft": null
+  },
+  {
+    "id": "bsa-05",
+    "slug": "a2-beispiel-sehenswuerdigkeit-05",
+    "placeholder": true,
+    "title": "Beispiel-Sehenswürdigkeit 05",
+    "schildText": "[Platzhalter: Schildtext 05]",
+    "autobahn": "A2",
+    "richtung": "Fahrtrichtung Oberhausen",
+    "abschnitt": "zwischen [Anschlussstelle X] und [Anschlussstelle Y] – Platzhalter",
+    "bundesland": "Sachsen-Anhalt",
+    "ort": "Beispielort 05",
+    "kategorie": "Landschaft",
+    "beschreibung": "Platzhaltertext: Hier steht später eine eigene, geprüfte Beschreibung der Sehenswürdigkeit „Beispiel-Sehenswürdigkeit 05“. Dieser Eintrag ist ein Demo-Datensatz und beschreibt keinen realen Ort.",
+    "koordinaten": {
+      "lat": 52.2,
+      "lng": 11.4,
+      "genau": false
+    },
+    "abstecher": {
+      "bewertung": null,
+      "umwegMinuten": null,
+      "fazit": "Platzhalter: Noch keine Bewertung. Bitte nach eigenem Besuch ergänzen."
+    },
+    "foto": null,
+    "quellen": [],
+    "zuletztGeprueft": null
+  },
+  {
+    "id": "bsa-06",
+    "slug": "a3-beispiel-sehenswuerdigkeit-06",
+    "placeholder": true,
+    "title": "Beispiel-Sehenswürdigkeit 06",
+    "schildText": "[Platzhalter: Schildtext 06]",
+    "autobahn": "A3",
+    "richtung": "Fahrtrichtung Passau",
+    "abschnitt": "zwischen [Anschlussstelle X] und [Anschlussstelle Y] – Platzhalter",
+    "bundesland": "Bayern",
+    "ort": "Beispielort 06",
+    "kategorie": "Kultur",
+    "beschreibung": "Platzhaltertext: Hier steht später eine eigene, geprüfte Beschreibung der Sehenswürdigkeit „Beispiel-Sehenswürdigkeit 06“. Dieser Eintrag ist ein Demo-Datensatz und beschreibt keinen realen Ort.",
+    "koordinaten": {
+      "lat": 49.62,
+      "lng": 10.85,
+      "genau": false
+    },
+    "abstecher": {
+      "bewertung": null,
+      "umwegMinuten": null,
+      "fazit": "Platzhalter: Noch keine Bewertung. Bitte nach eigenem Besuch ergänzen."
+    },
+    "foto": null,
+    "quellen": [],
+    "zuletztGeprueft": null
+  },
+  {
+    "id": "bsa-07",
+    "slug": "a3-beispiel-sehenswuerdigkeit-07",
+    "placeholder": true,
+    "title": "Beispiel-Sehenswürdigkeit 07",
+    "schildText": "[Platzhalter: Schildtext 07]",
+    "autobahn": "A3",
+    "richtung": "Fahrtrichtung Köln",
+    "abschnitt": "zwischen [Anschlussstelle X] und [Anschlussstelle Y] – Platzhalter",
+    "bundesland": "Hessen",
+    "ort": "Beispielort 07",
+    "kategorie": "Natur",
+    "beschreibung": "Platzhaltertext: Hier steht später eine eigene, geprüfte Beschreibung der Sehenswürdigkeit „Beispiel-Sehenswürdigkeit 07“. Dieser Eintrag ist ein Demo-Datensatz und beschreibt keinen realen Ort.",
+    "koordinaten": {
+      "lat": 50.2,
+      "lng": 8.3,
+      "genau": false
+    },
+    "abstecher": {
+      "bewertung": null,
+      "umwegMinuten": null,
+      "fazit": "Platzhalter: Noch keine Bewertung. Bitte nach eigenem Besuch ergänzen."
+    },
+    "foto": null,
+    "quellen": [],
+    "zuletztGeprueft": null
+  },
+  {
+    "id": "bsa-08",
+    "slug": "a4-beispiel-sehenswuerdigkeit-08",
+    "placeholder": true,
+    "title": "Beispiel-Sehenswürdigkeit 08",
+    "schildText": "[Platzhalter: Schildtext 08]",
+    "autobahn": "A4",
+    "richtung": "Fahrtrichtung Görlitz",
+    "abschnitt": "zwischen [Anschlussstelle X] und [Anschlussstelle Y] – Platzhalter",
+    "bundesland": "Sachsen",
+    "ort": "Beispielort 08",
+    "kategorie": "Geschichte",
+    "beschreibung": "Platzhaltertext: Hier steht später eine eigene, geprüfte Beschreibung der Sehenswürdigkeit „Beispiel-Sehenswürdigkeit 08“. Dieser Eintrag ist ein Demo-Datensatz und beschreibt keinen realen Ort.",
+    "koordinaten": {
+      "lat": 51.05,
+      "lng": 13.4,
+      "genau": false
+    },
+    "abstecher": {
+      "bewertung": null,
+      "umwegMinuten": null,
+      "fazit": "Platzhalter: Noch keine Bewertung. Bitte nach eigenem Besuch ergänzen."
+    },
+    "foto": null,
+    "quellen": [],
+    "zuletztGeprueft": null
+  },
+  {
+    "id": "bsa-09",
+    "slug": "a4-beispiel-sehenswuerdigkeit-09",
+    "placeholder": true,
+    "title": "Beispiel-Sehenswürdigkeit 09",
+    "schildText": "[Platzhalter: Schildtext 09]",
+    "autobahn": "A4",
+    "richtung": "Fahrtrichtung Eisenach",
+    "abschnitt": "zwischen [Anschlussstelle X] und [Anschlussstelle Y] – Platzhalter",
+    "bundesland": "Thüringen",
+    "ort": "Beispielort 09",
+    "kategorie": "Stadt",
+    "beschreibung": "Platzhaltertext: Hier steht später eine eigene, geprüfte Beschreibung der Sehenswürdigkeit „Beispiel-Sehenswürdigkeit 09“. Dieser Eintrag ist ein Demo-Datensatz und beschreibt keinen realen Ort.",
+    "koordinaten": {
+      "lat": 50.92,
+      "lng": 11.2,
+      "genau": false
+    },
+    "abstecher": {
+      "bewertung": null,
+      "umwegMinuten": null,
+      "fazit": "Platzhalter: Noch keine Bewertung. Bitte nach eigenem Besuch ergänzen."
+    },
+    "foto": null,
+    "quellen": [],
+    "zuletztGeprueft": null
+  },
+  {
+    "id": "bsa-10",
+    "slug": "a5-beispiel-sehenswuerdigkeit-10",
+    "placeholder": true,
+    "title": "Beispiel-Sehenswürdigkeit 10",
+    "schildText": "[Platzhalter: Schildtext 10]",
+    "autobahn": "A5",
+    "richtung": "Fahrtrichtung Basel",
+    "abschnitt": "zwischen [Anschlussstelle X] und [Anschlussstelle Y] – Platzhalter",
+    "bundesland": "Baden-Württemberg",
+    "ort": "Beispielort 10",
+    "kategorie": "Landschaft",
+    "beschreibung": "Platzhaltertext: Hier steht später eine eigene, geprüfte Beschreibung der Sehenswürdigkeit „Beispiel-Sehenswürdigkeit 10“. Dieser Eintrag ist ein Demo-Datensatz und beschreibt keinen realen Ort.",
+    "koordinaten": {
+      "lat": 48.4,
+      "lng": 7.95,
+      "genau": false
+    },
+    "abstecher": {
+      "bewertung": null,
+      "umwegMinuten": null,
+      "fazit": "Platzhalter: Noch keine Bewertung. Bitte nach eigenem Besuch ergänzen."
+    },
+    "foto": null,
+    "quellen": [],
+    "zuletztGeprueft": null
+  },
+  {
+    "id": "bsa-11",
+    "slug": "a6-beispiel-sehenswuerdigkeit-11",
+    "placeholder": true,
+    "title": "Beispiel-Sehenswürdigkeit 11",
+    "schildText": "[Platzhalter: Schildtext 11]",
+    "autobahn": "A6",
+    "richtung": "Fahrtrichtung Saarbrücken",
+    "abschnitt": "zwischen [Anschlussstelle X] und [Anschlussstelle Y] – Platzhalter",
+    "bundesland": "Rheinland-Pfalz",
+    "ort": "Beispielort 11",
+    "kategorie": "Natur",
+    "beschreibung": "Platzhaltertext: Hier steht später eine eigene, geprüfte Beschreibung der Sehenswürdigkeit „Beispiel-Sehenswürdigkeit 11“. Dieser Eintrag ist ein Demo-Datensatz und beschreibt keinen realen Ort.",
+    "koordinaten": {
+      "lat": 49.43,
+      "lng": 7.9,
+      "genau": false
+    },
+    "abstecher": {
+      "bewertung": null,
+      "umwegMinuten": null,
+      "fazit": "Platzhalter: Noch keine Bewertung. Bitte nach eigenem Besuch ergänzen."
+    },
+    "foto": null,
+    "quellen": [],
+    "zuletztGeprueft": null
+  },
+  {
+    "id": "bsa-12",
+    "slug": "a6-beispiel-sehenswuerdigkeit-12",
+    "placeholder": true,
+    "title": "Beispiel-Sehenswürdigkeit 12",
+    "schildText": "[Platzhalter: Schildtext 12]",
+    "autobahn": "A6",
+    "richtung": "Fahrtrichtung Mannheim",
+    "abschnitt": "zwischen [Anschlussstelle X] und [Anschlussstelle Y] – Platzhalter",
+    "bundesland": "Saarland",
+    "ort": "Beispielort 12",
+    "kategorie": "Kultur",
+    "beschreibung": "Platzhaltertext: Hier steht später eine eigene, geprüfte Beschreibung der Sehenswürdigkeit „Beispiel-Sehenswürdigkeit 12“. Dieser Eintrag ist ein Demo-Datensatz und beschreibt keinen realen Ort.",
+    "koordinaten": {
+      "lat": 49.28,
+      "lng": 7.12,
+      "genau": false
+    },
+    "abstecher": {
+      "bewertung": null,
+      "umwegMinuten": null,
+      "fazit": "Platzhalter: Noch keine Bewertung. Bitte nach eigenem Besuch ergänzen."
+    },
+    "foto": null,
+    "quellen": [],
+    "zuletztGeprueft": null
+  },
+  {
+    "id": "bsa-13",
+    "slug": "a7-beispiel-sehenswuerdigkeit-13",
+    "placeholder": true,
+    "title": "Beispiel-Sehenswürdigkeit 13",
+    "schildText": "[Platzhalter: Schildtext 13]",
+    "autobahn": "A7",
+    "richtung": "Fahrtrichtung Flensburg",
+    "abschnitt": "zwischen [Anschlussstelle X] und [Anschlussstelle Y] – Platzhalter",
+    "bundesland": "Schleswig-Holstein",
+    "ort": "Beispielort 13",
+    "kategorie": "Landschaft",
+    "beschreibung": "Platzhaltertext: Hier steht später eine eigene, geprüfte Beschreibung der Sehenswürdigkeit „Beispiel-Sehenswürdigkeit 13“. Dieser Eintrag ist ein Demo-Datensatz und beschreibt keinen realen Ort.",
+    "koordinaten": {
+      "lat": 54.3,
+      "lng": 9.62,
+      "genau": false
+    },
+    "abstecher": {
+      "bewertung": null,
+      "umwegMinuten": null,
+      "fazit": "Platzhalter: Noch keine Bewertung. Bitte nach eigenem Besuch ergänzen."
+    },
+    "foto": null,
+    "quellen": [],
+    "zuletztGeprueft": null
+  },
+  {
+    "id": "bsa-14",
+    "slug": "a7-beispiel-sehenswuerdigkeit-14",
+    "placeholder": true,
+    "title": "Beispiel-Sehenswürdigkeit 14",
+    "schildText": "[Platzhalter: Schildtext 14]",
+    "autobahn": "A7",
+    "richtung": "Fahrtrichtung Füssen",
+    "abschnitt": "zwischen [Anschlussstelle X] und [Anschlussstelle Y] – Platzhalter",
+    "bundesland": "Bayern",
+    "ort": "Beispielort 14",
+    "kategorie": "Natur",
+    "beschreibung": "Platzhaltertext: Hier steht später eine eigene, geprüfte Beschreibung der Sehenswürdigkeit „Beispiel-Sehenswürdigkeit 14“. Dieser Eintrag ist ein Demo-Datensatz und beschreibt keinen realen Ort.",
+    "koordinaten": {
+      "lat": 47.95,
+      "lng": 10.25,
+      "genau": false
+    },
+    "abstecher": {
+      "bewertung": null,
+      "umwegMinuten": null,
+      "fazit": "Platzhalter: Noch keine Bewertung. Bitte nach eigenem Besuch ergänzen."
+    },
+    "foto": null,
+    "quellen": [],
+    "zuletztGeprueft": null
+  },
+  {
+    "id": "bsa-15",
+    "slug": "a7-beispiel-sehenswuerdigkeit-15",
+    "placeholder": true,
+    "title": "Beispiel-Sehenswürdigkeit 15",
+    "schildText": "[Platzhalter: Schildtext 15]",
+    "autobahn": "A7",
+    "richtung": "Fahrtrichtung Hannover",
+    "abschnitt": "zwischen [Anschlussstelle X] und [Anschlussstelle Y] – Platzhalter",
+    "bundesland": "Hamburg",
+    "ort": "Beispielort 15",
+    "kategorie": "Stadt",
+    "beschreibung": "Platzhaltertext: Hier steht später eine eigene, geprüfte Beschreibung der Sehenswürdigkeit „Beispiel-Sehenswürdigkeit 15“. Dieser Eintrag ist ein Demo-Datensatz und beschreibt keinen realen Ort.",
+    "koordinaten": {
+      "lat": 53.58,
+      "lng": 9.92,
+      "genau": false
+    },
+    "abstecher": {
+      "bewertung": null,
+      "umwegMinuten": null,
+      "fazit": "Platzhalter: Noch keine Bewertung. Bitte nach eigenem Besuch ergänzen."
+    },
+    "foto": null,
+    "quellen": [],
+    "zuletztGeprueft": null
+  },
+  {
+    "id": "bsa-16",
+    "slug": "a8-beispiel-sehenswuerdigkeit-16",
+    "placeholder": true,
+    "title": "Beispiel-Sehenswürdigkeit 16",
+    "schildText": "[Platzhalter: Schildtext 16]",
+    "autobahn": "A8",
+    "richtung": "Fahrtrichtung Salzburg",
+    "abschnitt": "zwischen [Anschlussstelle X] und [Anschlussstelle Y] – Platzhalter",
+    "bundesland": "Bayern",
+    "ort": "Beispielort 16",
+    "kategorie": "Landschaft",
+    "beschreibung": "Platzhaltertext: Hier steht später eine eigene, geprüfte Beschreibung der Sehenswürdigkeit „Beispiel-Sehenswürdigkeit 16“. Dieser Eintrag ist ein Demo-Datensatz und beschreibt keinen realen Ort.",
+    "koordinaten": {
+      "lat": 47.82,
+      "lng": 12.4,
+      "genau": false
+    },
+    "abstecher": {
+      "bewertung": null,
+      "umwegMinuten": null,
+      "fazit": "Platzhalter: Noch keine Bewertung. Bitte nach eigenem Besuch ergänzen."
+    },
+    "foto": null,
+    "quellen": [],
+    "zuletztGeprueft": null
+  },
+  {
+    "id": "bsa-17",
+    "slug": "a8-beispiel-sehenswuerdigkeit-17",
+    "placeholder": true,
+    "title": "Beispiel-Sehenswürdigkeit 17",
+    "schildText": "[Platzhalter: Schildtext 17]",
+    "autobahn": "A8",
+    "richtung": "Fahrtrichtung Karlsruhe",
+    "abschnitt": "zwischen [Anschlussstelle X] und [Anschlussstelle Y] – Platzhalter",
+    "bundesland": "Baden-Württemberg",
+    "ort": "Beispielort 17",
+    "kategorie": "Geschichte",
+    "beschreibung": "Platzhaltertext: Hier steht später eine eigene, geprüfte Beschreibung der Sehenswürdigkeit „Beispiel-Sehenswürdigkeit 17“. Dieser Eintrag ist ein Demo-Datensatz und beschreibt keinen realen Ort.",
+    "koordinaten": {
+      "lat": 48.65,
+      "lng": 9.75,
+      "genau": false
+    },
+    "abstecher": {
+      "bewertung": null,
+      "umwegMinuten": null,
+      "fazit": "Platzhalter: Noch keine Bewertung. Bitte nach eigenem Besuch ergänzen."
+    },
+    "foto": null,
+    "quellen": [],
+    "zuletztGeprueft": null
+  },
+  {
+    "id": "bsa-18",
+    "slug": "a9-beispiel-sehenswuerdigkeit-18",
+    "placeholder": true,
+    "title": "Beispiel-Sehenswürdigkeit 18",
+    "schildText": "[Platzhalter: Schildtext 18]",
+    "autobahn": "A9",
+    "richtung": "Fahrtrichtung München",
+    "abschnitt": "zwischen [Anschlussstelle X] und [Anschlussstelle Y] – Platzhalter",
+    "bundesland": "Brandenburg",
+    "ort": "Beispielort 18",
+    "kategorie": "Kultur",
+    "beschreibung": "Platzhaltertext: Hier steht später eine eigene, geprüfte Beschreibung der Sehenswürdigkeit „Beispiel-Sehenswürdigkeit 18“. Dieser Eintrag ist ein Demo-Datensatz und beschreibt keinen realen Ort.",
+    "koordinaten": {
+      "lat": 52.05,
+      "lng": 12.75,
+      "genau": false
+    },
+    "abstecher": {
+      "bewertung": null,
+      "umwegMinuten": null,
+      "fazit": "Platzhalter: Noch keine Bewertung. Bitte nach eigenem Besuch ergänzen."
+    },
+    "foto": null,
+    "quellen": [],
+    "zuletztGeprueft": null
+  },
+  {
+    "id": "bsa-19",
+    "slug": "a11-beispiel-sehenswuerdigkeit-19",
+    "placeholder": true,
+    "title": "Beispiel-Sehenswürdigkeit 19",
+    "schildText": "[Platzhalter: Schildtext 19]",
+    "autobahn": "A11",
+    "richtung": "Fahrtrichtung Stettin",
+    "abschnitt": "zwischen [Anschlussstelle X] und [Anschlussstelle Y] – Platzhalter",
+    "bundesland": "Brandenburg",
+    "ort": "Beispielort 19",
+    "kategorie": "Natur",
+    "beschreibung": "Platzhaltertext: Hier steht später eine eigene, geprüfte Beschreibung der Sehenswürdigkeit „Beispiel-Sehenswürdigkeit 19“. Dieser Eintrag ist ein Demo-Datensatz und beschreibt keinen realen Ort.",
+    "koordinaten": {
+      "lat": 52.85,
+      "lng": 13.75,
+      "genau": false
+    },
+    "abstecher": {
+      "bewertung": null,
+      "umwegMinuten": null,
+      "fazit": "Platzhalter: Noch keine Bewertung. Bitte nach eigenem Besuch ergänzen."
+    },
+    "foto": null,
+    "quellen": [],
+    "zuletztGeprueft": null
+  },
+  {
+    "id": "bsa-20",
+    "slug": "a20-beispiel-sehenswuerdigkeit-20",
+    "placeholder": true,
+    "title": "Beispiel-Sehenswürdigkeit 20",
+    "schildText": "[Platzhalter: Schildtext 20]",
+    "autobahn": "A20",
+    "richtung": "Fahrtrichtung Lübeck",
+    "abschnitt": "zwischen [Anschlussstelle X] und [Anschlussstelle Y] – Platzhalter",
+    "bundesland": "Mecklenburg-Vorpommern",
+    "ort": "Beispielort 20",
+    "kategorie": "Geschichte",
+    "beschreibung": "Platzhaltertext: Hier steht später eine eigene, geprüfte Beschreibung der Sehenswürdigkeit „Beispiel-Sehenswürdigkeit 20“. Dieser Eintrag ist ein Demo-Datensatz und beschreibt keinen realen Ort.",
+    "koordinaten": {
+      "lat": 53.92,
+      "lng": 12.55,
+      "genau": false
+    },
+    "abstecher": {
+      "bewertung": null,
+      "umwegMinuten": null,
+      "fazit": "Platzhalter: Noch keine Bewertung. Bitte nach eigenem Besuch ergänzen."
+    },
+    "foto": null,
+    "quellen": [],
+    "zuletztGeprueft": null
+  }
+]
