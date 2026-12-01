@@ -9,7 +9,7 @@
 // ungefähre Tafelposition und Abstecher (OSRM), Abstecher-Index, Foto (Commons), Quellen.
 // Neue Einträge erhalten den Status „ungeprüft“.
 // Aufruf: NODE_USE_ENV_PROXY=1 node scripts/import/uebernehmen.mjs A7 [A9 …]
-import { holen, lesen, schreiben, slugify } from "./lib.mjs";
+import { holen, lesen, schreiben, slugify, distKm } from "./lib.mjs";
 import { strecke, naechsterPunkt } from "./strecken.mjs";
 import { mitTafelAbsatz, woerter } from "./texte.mjs";
 
@@ -36,10 +36,10 @@ async function bundeslaender(qids) {
 async function abstecher(von, nach) {
   const k = `${von.lat},${von.lng}>${nach.lat},${nach.lng}`;
   if (!routenCache[k]) {
-    const r1 = await holen(`https://router.project-osrm.org/route/v1/driving/${von.lng},${von.lat};${nach.lng},${nach.lat}?overview=false`, { pause: 1200 });
-    const r2 = await holen(`https://router.project-osrm.org/route/v1/driving/${nach.lng},${nach.lat};${von.lng},${von.lat}?overview=false`, { pause: 1200 });
-    const best = [r1.routes?.[0], r2.routes?.[0]].filter(Boolean).sort((a, b) => a.distance - b.distance)[0];
-    routenCache[k] = { km: best.distance / 1000, min: best.duration / 60 };
+    const route = (a, b) => holen(`https://router.project-osrm.org/route/v1/driving/${a.lng},${a.lat};${b.lng},${b.lat}?overview=false`, { pause: 1200 }).then((r) => r.routes?.[0]).catch(() => null);
+    const best = [await route(von, nach), await route(nach, von)].filter(Boolean).sort((a, b) => a.distance - b.distance)[0];
+    // ohne Route (Ziel abseits des Straßennetzes): Luftlinie × 1,3 und 50 km/h als grobe Schätzung
+    routenCache[k] = best ? { km: best.distance / 1000, min: best.duration / 60 } : { km: distKm(von, nach) * 1.3, min: distKm(von, nach) * 1.3 * 1.2, geschaetzt: true };
     schreiben("data/import/cache/abstecher.json", routenCache);
   }
   return routenCache[k];

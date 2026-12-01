@@ -22,10 +22,10 @@ export async function holen(url, { method = "GET", body, headers = {}, pause = 1
         const ra = Number(res.headers.get("retry-after"));
         const e = new Error(`HTTP ${res.status}`); e.retryAfter = Number.isFinite(ra) && ra > 0 ? ra * 1000 : 0; throw e;
       }
-      if (!res.ok) throw new Error(`HTTP ${res.status} für ${url}`);
+      if (!res.ok) { const e = new Error(`HTTP ${res.status} für ${url}`); e.endgueltig = true; throw e; }
       return json ? await res.json() : await res.text();
     } catch (e) {
-      if (i === versuche) throw e;
+      if (i === versuche || e.endgueltig) throw e;
       const ms = Math.max(e.retryAfter ?? 0, Math.min(60000, 3000 * 2 ** (i - 1)));
       console.warn(`  ! ${e.message} – neuer Versuch in ${ms / 1000}s`);
       await sleep(ms);
