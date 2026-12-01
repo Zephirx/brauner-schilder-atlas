@@ -1,0 +1,2884 @@
+{
+  "erzeugt": "2026-12-01T19:40:43.382Z",
+  "quellen": {
+    "wikipedia": "Daten aus der deutschsprachigen Wikipedia, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); Autoren: siehe Versionsgeschichte der jeweiligen Seite. Seiten: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Rev. 261860781); Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Rev. 269105517); Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Rev. 268658761); Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Rev. 261861019); Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Rev. 265563649); Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Rev. 268812351); Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Rev. 269432112); Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Rev. 249323645); Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Rev. 266253995)",
+    "osm": "nicht verwendet (data/import/osm.json fehlt)",
+    "wikidata": "Wikidata, CC0 1.0"
+  },
+  "eintraege": [
+    {
+      "id": "bsa-001",
+      "autobahn": "A7",
+      "titel": "Haithabu und Danewerk",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "UNESCO-Welterbe Haithabu und Danewerk Hedeby og Danevirke"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Süden",
+            "km": 37.4
+          },
+          {
+            "richtung": "Richtung Norden",
+            "km": 41
+          }
+        ],
+        "artikel": "Haithabu",
+        "qid": "Q165414",
+        "koord": {
+          "lat": 54.49111111,
+          "lng": 9.56527778
+        },
+        "bild": "Archäologisches Bodendenkmal Haithabu in der Gemeinde Busdorf im Kreis Schleswig-Flensburg in Schleswig-Holstein B1.JPG",
+        "unesco": true,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx",
+          "revid": 269432112,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Schildtext laut Wikipedia: „UNESCO-Welterbe Haithabu und Danewerk Hedeby og Danevirke“"
+      ]
+    },
+    {
+      "id": "bsa-002",
+      "autobahn": "A1",
+      "titel": "Hansestadt Lübeck",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "UNESCO-Welterbe Hansestadt Lübeck"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Norden",
+            "km": 52.9
+          },
+          {
+            "richtung": "Richtung Süden",
+            "km": 59
+          }
+        ],
+        "artikel": "Lübeck",
+        "qid": "Q2843",
+        "koord": {
+          "lat": 53.8677,
+          "lng": 10.68508
+        },
+        "bild": "Holstentor in Lübeck Frontseite - Zuschnitt.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx",
+          "revid": 261860781,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Norden: 52.9, Richtung Süden: 59 – in schilder.json: null: 59"
+      ]
+    },
+    {
+      "id": "bsa-003",
+      "autobahn": "A1",
+      "titel": "Schloss Ahrensburg",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Schloss Ahrensburg"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Norden",
+            "km": 16.9
+          },
+          {
+            "richtung": "Richtung Süden",
+            "km": 20.2
+          }
+        ],
+        "artikel": "Schloss Ahrensburg",
+        "qid": "Q315682",
+        "koord": {
+          "lat": 53.68012222,
+          "lng": 10.24014167
+        },
+        "bild": "Schloss Ahrensburg von Südosten.JPG",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx",
+          "revid": 261860781,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Norden: 16.9, Richtung Süden: 20.2 – in schilder.json: null: 20.2"
+      ]
+    },
+    {
+      "id": "bsa-004",
+      "autobahn": "A25",
+      "titel": "Bergedorfer Schloss und Hamburger Sternwarte",
+      "status": "ungeprüft",
+      "gefunden": false,
+      "wikipedia": null,
+      "anschlussstelle": null,
+      "abweichungen": []
+    },
+    {
+      "id": "bsa-005",
+      "autobahn": "A1",
+      "titel": "Bremer Rathaus und Roland",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "UNESCO-Welterbe Bremer Rathaus und Roland"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Süden",
+            "km": 101.2
+          },
+          {
+            "richtung": "Richtung Norden",
+            "km": 111.7
+          }
+        ],
+        "artikel": "Bremer Rathaus",
+        "qid": "Q19479",
+        "koord": {
+          "lat": 53.07611111,
+          "lng": 8.80805556
+        },
+        "bild": "Bremen (27823097069).jpg",
+        "unesco": true,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx",
+          "revid": 261860781,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Norden: 111.7, Richtung Süden: 101.2 – in schilder.json: null: 101.2"
+      ]
+    },
+    {
+      "id": "bsa-006",
+      "autobahn": "A27",
+      "titel": "Universum Bremen",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Universum Bremen"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Norden",
+            "km": 61.1
+          },
+          {
+            "richtung": "Richtung Süden",
+            "km": 71.1
+          }
+        ],
+        "artikel": "Universum Bremen",
+        "qid": "Q882811",
+        "koord": {
+          "lat": 53.10666667,
+          "lng": 8.845
+        },
+        "bild": "Universum Bremen085.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx",
+          "revid": 269105517,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": []
+    },
+    {
+      "id": "bsa-007",
+      "autobahn": "A27",
+      "titel": "Denkort Bunker Valentin",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Denkort Bunker Valentin"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Norden",
+            "km": 79.7
+          }
+        ],
+        "artikel": "U-Boot-Bunker Valentin",
+        "qid": "Q466256",
+        "koord": {
+          "lat": 53.21666667,
+          "lng": 8.50416667
+        },
+        "bild": "Luftbild Bunker Valentin.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx",
+          "revid": 269105517,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": []
+    },
+    {
+      "id": "bsa-008",
+      "autobahn": "A27",
+      "titel": "Künstlerort Worpswede",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Künstlerort Worpswede"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Norden",
+            "km": 74
+          }
+        ],
+        "artikel": "Worpswede",
+        "qid": "Q269174",
+        "koord": {
+          "lat": 53.22222222,
+          "lng": 8.92777778
+        },
+        "bild": "Haus im Schluh.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx",
+          "revid": 269105517,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": []
+    },
+    {
+      "id": "bsa-009",
+      "autobahn": "A1",
+      "titel": "Gesseler Goldhort",
+      "status": "ungeprüft",
+      "gefunden": false,
+      "wikipedia": null,
+      "anschlussstelle": null,
+      "abweichungen": []
+    },
+    {
+      "id": "bsa-010",
+      "autobahn": "A7",
+      "titel": "Lüneburger Heide",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Lüneburger Heide"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Süden",
+            "km": 27.8
+          },
+          {
+            "richtung": "Richtung Norden",
+            "km": 63.1
+          },
+          {
+            "richtung": "Richtung Norden",
+            "km": 100.3
+          },
+          {
+            "richtung": "Richtung Süden",
+            "km": 102.6
+          }
+        ],
+        "artikel": "Lüneburger Heide",
+        "qid": "Q311124",
+        "koord": {
+          "lat": 53.16861389,
+          "lng": 9.93969444
+        },
+        "bild": "Totengrund seitlich Seitenlicht.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx",
+          "revid": 269432112,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Norden: 100.3, Richtung Norden: 63.1, Richtung Süden: 102.6, Richtung Süden: 27.8 – in schilder.json: Richtung Norden: 102.6, Richtung Süden: 100.3"
+      ]
+    },
+    {
+      "id": "bsa-011",
+      "autobahn": "A7",
+      "titel": "St. Michaelis und Dom in Hildesheim",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "St. Michaelis und Dom UNESCO-Welterbe in Hildesheim"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Süden",
+            "km": 173.1
+          },
+          {
+            "richtung": "Richtung Norden",
+            "km": 184.3
+          }
+        ],
+        "artikel": "Dom und Michaeliskirche in Hildesheim",
+        "qid": "Q9710075",
+        "koord": {
+          "lat": 52.15278,
+          "lng": 9.94389
+        },
+        "bild": "St Mary's Cathedral and St Michael's Church at Hildesheim.jpg",
+        "unesco": true,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx",
+          "revid": 269432112,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Schildtext laut Wikipedia: „St. Michaelis und Dom UNESCO-Welterbe in Hildesheim“"
+      ]
+    },
+    {
+      "id": "bsa-012",
+      "autobahn": "A7",
+      "titel": "Goslar und Rammelsberg",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Goslar und Rammelsberg Weltkulturerbe im Harz"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Süden",
+            "km": 190
+          }
+        ],
+        "artikel": "Goslar",
+        "qid": "Q3896",
+        "koord": {
+          "lat": 51.90722222,
+          "lng": 10.43
+        },
+        "bild": "Goslar asv2022-06 img29 Rathaus.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx",
+          "revid": 269432112,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Süden: 190 – in schilder.json: null: 190"
+      ]
+    },
+    {
+      "id": "bsa-013",
+      "autobahn": "A2",
+      "titel": "Kaiser-Wilhelm-Denkmal Porta Westfalica",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Kaiser-Wilhelm-Denkmal Porta Westfalica"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Westen",
+            "km": 292.8
+          },
+          {
+            "richtung": "Richtung Osten",
+            "km": 301.3
+          }
+        ],
+        "artikel": "Kaiser-Wilhelm-Denkmal an der Porta Westfalica",
+        "qid": "Q181033",
+        "koord": {
+          "lat": 52.2454,
+          "lng": 8.9053
+        },
+        "bild": "Kaiser Wilhelm PW.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx",
+          "revid": 269105517,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": []
+    },
+    {
+      "id": "bsa-014",
+      "autobahn": "A4",
+      "titel": "Aachener Dom",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "UNESCO-Welterbe Kaiserdom zu Aachen"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Osten",
+            "km": 4.8
+          },
+          {
+            "richtung": "Richtung Westen",
+            "km": 8.7
+          }
+        ],
+        "artikel": "Aachener Dom",
+        "qid": "Q5908",
+        "koord": {
+          "lat": 50.77469444,
+          "lng": 6.08388889
+        },
+        "bild": "Aachen Germany Imperial-Cathedral-01.jpg",
+        "unesco": true,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx",
+          "revid": 261861019,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Schildtext laut Wikipedia: „UNESCO-Welterbe Kaiserdom zu Aachen“"
+      ]
+    },
+    {
+      "id": "bsa-015",
+      "autobahn": "A4",
+      "titel": "Kölner Dom",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Weltkulturerbe Kölner Dom"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Osten",
+            "km": 66.4
+          },
+          {
+            "richtung": "Richtung Westen",
+            "km": 85.1
+          }
+        ],
+        "artikel": "Kölner Dom",
+        "qid": "Q4176",
+        "koord": {
+          "lat": 50.94129,
+          "lng": 6.95817
+        },
+        "bild": "Kölner Dom von Osten.jpg",
+        "unesco": true,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx",
+          "revid": 261861019,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": []
+    },
+    {
+      "id": "bsa-016",
+      "autobahn": "A1",
+      "titel": "Rathaus des Westfälischen Friedens",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Münster Rathaus des Westfälischen Friedens"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Süden",
+            "km": 266
+          }
+        ],
+        "artikel": "Münster",
+        "qid": "Q2742",
+        "koord": {
+          "lat": 51.96294444,
+          "lng": 7.62869444
+        },
+        "bild": "Muenster-100725-16079-Lamberti.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx",
+          "revid": 261860781,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Süden: 266 – in schilder.json: null: 266"
+      ]
+    },
+    {
+      "id": "bsa-017",
+      "autobahn": "A7",
+      "titel": "documenta-Stadt Kassel",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "documenta-Stadt Kassel"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Süden",
+            "km": 303.5
+          },
+          {
+            "richtung": "Richtung Norden",
+            "km": 318.7
+          }
+        ],
+        "artikel": "Documenta",
+        "qid": "Q72823",
+        "koord": {
+          "lat": 51.31361111111111,
+          "lng": 9.497499999999999
+        },
+        "bild": "Kassel, festival documentaire 15.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx",
+          "revid": 269432112,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Norden: 318.7, Richtung Süden: 303.5 – in schilder.json: Richtung Norden: 318.3, Richtung Süden: 303.5"
+      ]
+    },
+    {
+      "id": "bsa-018",
+      "autobahn": "A7",
+      "titel": "Bergpark Wilhelmshöhe",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "UNESCO-Welterbe Bergpark Wilhelmshöhe"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Süden",
+            "km": 303.7
+          },
+          {
+            "richtung": "Richtung Norden",
+            "km": 318.3
+          }
+        ],
+        "artikel": "Bergpark Wilhelmshöhe",
+        "qid": "Q447441",
+        "koord": {
+          "lat": 51.31666667,
+          "lng": 9.4
+        },
+        "bild": "00 3152 Landschaftsbild im Bergpark Wilhelmshöhe - Kassel.jpg",
+        "unesco": true,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx",
+          "revid": 269432112,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Norden: 318.3, Richtung Süden: 303.7 – in schilder.json: Richtung Norden: 318.7, Richtung Süden: 303.7"
+      ]
+    },
+    {
+      "id": "bsa-019",
+      "autobahn": "A7",
+      "titel": "Barockstadt Fulda",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Barockstadt Fulda"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Süden",
+            "km": 556
+          }
+        ],
+        "artikel": "Fulda",
+        "qid": "Q3963",
+        "koord": {
+          "lat": 50.555894,
+          "lng": 9.681372
+        },
+        "bild": "Kathedrale Fulda-6385.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx",
+          "revid": 269432112,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Süden: 556 – in schilder.json: null: 556"
+      ]
+    },
+    {
+      "id": "bsa-020",
+      "autobahn": "A5",
+      "titel": "Bad Nauheim",
+      "status": "ungeprüft",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Jugendstilbad Bad Nauheim MetropolregionFrankfurtRheinMain"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Süden",
+            "km": 455
+          }
+        ],
+        "artikel": "Bad Nauheim",
+        "qid": "Q16105",
+        "koord": {
+          "lat": 50.36666667,
+          "lng": 8.75
+        },
+        "bild": "Bad Nauheim Aerial fg017.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx",
+          "revid": 265563649,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Süden: 455 – in schilder.json: null: 455",
+        "Schildtext laut Wikipedia: „Jugendstilbad Bad Nauheim MetropolregionFrankfurtRheinMain“"
+      ]
+    },
+    {
+      "id": "bsa-021",
+      "autobahn": "A61",
+      "titel": "Dom zu Worms",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Dom zu Worms"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Süden",
+            "km": 333.8
+          },
+          {
+            "richtung": "Richtung Norden",
+            "km": 346.8
+          }
+        ],
+        "artikel": "Wormser Dom",
+        "qid": "Q701996",
+        "koord": {
+          "lat": 49.63016667,
+          "lng": 8.35978889
+        },
+        "bild": "Worms Dom Ostfassade Vierung2005-05-27a.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx",
+          "revid": 268812351,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": []
+    },
+    {
+      "id": "bsa-022",
+      "autobahn": "A61",
+      "titel": "Dom zu Speyer",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Dom zu Speyer Weltkulturerbe",
+          "Dom zu Speyer"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Süden",
+            "km": 375.7
+          },
+          {
+            "richtung": "Richtung Norden",
+            "km": 385.8
+          }
+        ],
+        "artikel": "Speyerer Dom",
+        "qid": "Q22720",
+        "koord": {
+          "lat": 49.31722222,
+          "lng": 8.4425
+        },
+        "bild": "Aerial image of the Speyer Cathedral (view from the southwest) (cropped).jpg",
+        "unesco": true,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx",
+          "revid": 268812351,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": []
+    },
+    {
+      "id": "bsa-023",
+      "autobahn": "A60",
+      "titel": "Dom zu Mainz",
+      "status": "ungeprüft",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Dom zu Mainz"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Westen",
+            "km": 15.9
+          },
+          {
+            "richtung": "Richtung Osten",
+            "km": 21.6
+          }
+        ],
+        "artikel": "Mainzer Dom",
+        "qid": "Q666960",
+        "koord": {
+          "lat": 49.99888889,
+          "lng": 8.27416667
+        },
+        "bild": "Cathedral (Mainz) 2.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx",
+          "revid": 268812351,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Osten: 21.6, Richtung Westen: 15.9 – in schilder.json: null: 15.9, null: 21.6"
+      ]
+    },
+    {
+      "id": "bsa-024",
+      "autobahn": "A60",
+      "titel": "Kaiserpfalz Ingelheim",
+      "status": "ungeprüft",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Kaiserpfalz Ingelheim"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Westen",
+            "km": 33.7
+          },
+          {
+            "richtung": "Richtung Osten",
+            "km": 39
+          }
+        ],
+        "artikel": "Ingelheimer Kaiserpfalz",
+        "qid": "Q1662969",
+        "koord": {
+          "lat": 49.97754167,
+          "lng": 8.07149722
+        },
+        "bild": "NI-Kaiserpfalz.JPG",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx",
+          "revid": 268812351,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Osten: 39, Richtung Westen: 33.7 – in schilder.json: keine"
+      ]
+    },
+    {
+      "id": "bsa-025",
+      "autobahn": "A61",
+      "titel": "Tal der Loreley",
+      "status": "ungeprüft",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Tal der Loreley im Welterbe Oberes Mittelrheintal"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Süden",
+            "km": 249.6
+          },
+          {
+            "richtung": "Richtung Norden",
+            "km": 265.1
+          }
+        ],
+        "artikel": "Loreley",
+        "qid": "Q4168",
+        "koord": {
+          "lat": 50.13935278,
+          "lng": 7.72865556
+        },
+        "bild": "Loreley 2025.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx",
+          "revid": 268812351,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Norden: 265.1, Richtung Süden: 249.6 – in schilder.json: keine",
+        "Schildtext laut Wikipedia: „Tal der Loreley im Welterbe Oberes Mittelrheintal“"
+      ]
+    },
+    {
+      "id": "bsa-026",
+      "autobahn": "A61",
+      "titel": "Deutsches Eck",
+      "status": "ungeprüft",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Deutsches Eck–Koblenz im Welterbe Oberes Mittelrheintal"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Süden",
+            "km": 221.3
+          },
+          {
+            "richtung": "Richtung Norden",
+            "km": 243.1
+          }
+        ],
+        "artikel": "Kaiser-Wilhelm-Denkmal am Deutschen Eck",
+        "qid": "Q700785",
+        "koord": {
+          "lat": 50.36416667,
+          "lng": 7.60563889
+        },
+        "bild": "Koblenz im Buga-Jahr 2011 - Deutsches Eck 01.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx",
+          "revid": 268812351,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Norden: 243.1, Richtung Süden: 221.3 – in schilder.json: keine",
+        "Schildtext laut Wikipedia: „Deutsches Eck–Koblenz im Welterbe Oberes Mittelrheintal“"
+      ]
+    },
+    {
+      "id": "bsa-027",
+      "autobahn": "A6",
+      "titel": "Naturpark Pfälzerwald",
+      "status": "ungeprüft",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Naturpark Pfälzerwald Biosphärenreservat Pfälzerwald-Nordvogesen"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Westen",
+            "km": 603.9
+          },
+          {
+            "richtung": "Richtung Osten",
+            "km": 609.3
+          }
+        ],
+        "artikel": "Naturpark Pfälzerwald",
+        "qid": "Q787952",
+        "koord": {
+          "lat": 49.3,
+          "lng": 7.87
+        },
+        "bild": "Schindhard.JPG",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx",
+          "revid": 268812351,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Osten: 609.3, Richtung Westen: 603.9 – in schilder.json: Richtung Osten: 609, Richtung Westen: 609",
+        "Schildtext laut Wikipedia: „Naturpark Pfälzerwald Biosphärenreservat Pfälzerwald-Nordvogesen“",
+        "Zielkoordinate weicht 5.7 km vom Wikipedia-Artikel „Naturpark Pfälzerwald“ ab"
+      ]
+    },
+    {
+      "id": "bsa-028",
+      "autobahn": "A6",
+      "titel": "Ludwigskirche Saarbrücken",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Saarbrücken Ludwigskirche Sarrebruck Ludwigskirche"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Westen",
+            "km": 677.5
+          }
+        ],
+        "artikel": "Saarbrücken",
+        "qid": "Q1724",
+        "koord": {
+          "lat": 49.23265,
+          "lng": 6.99619
+        },
+        "bild": "SB-Rathaus.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx",
+          "revid": 268812351,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Westen: 677.5 – in schilder.json: null: 677.5",
+        "Schildtext laut Wikipedia: „Saarbrücken Ludwigskirche Sarrebruck Ludwigskirche“"
+      ]
+    },
+    {
+      "id": "bsa-029",
+      "autobahn": "A8",
+      "titel": "Weltkulturerbe Völklinger Hütte",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Weltkulturerbe Völklinger Hütte Patrimoine Culturel Mondial Site sidérurgique de Völklingen"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Westen",
+            "km": 33.2
+          },
+          {
+            "richtung": "Richtung Osten",
+            "km": 40
+          }
+        ],
+        "artikel": "Völklinger Hütte",
+        "qid": "Q127754",
+        "koord": {
+          "lat": 49.248873,
+          "lng": 6.8438
+        },
+        "bild": "Aerial image of the Völklingen Ironworks (view from the south).jpg",
+        "unesco": true,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx",
+          "revid": 249323645,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Osten: 40, Richtung Westen: 33.2 – in schilder.json: Richtung Osten: 40",
+        "Schildtext laut Wikipedia: „Weltkulturerbe Völklinger Hütte Patrimoine Culturel Mondial Site sidérurgique de Völklingen“"
+      ]
+    },
+    {
+      "id": "bsa-030",
+      "autobahn": "A8",
+      "titel": "Burg Teck",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Burg Teck"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Westen",
+            "km": 167.6
+          }
+        ],
+        "artikel": "Burg Teck",
+        "qid": "Q771389",
+        "koord": {
+          "lat": 48.588561,
+          "lng": 9.470207
+        },
+        "bild": "Burg Teck Vorderansicht.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx",
+          "revid": 249323645,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": []
+    },
+    {
+      "id": "bsa-031",
+      "autobahn": "A8",
+      "titel": "Ulmer Münster",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Ulmer Münster"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Westen",
+            "km": 117
+          },
+          {
+            "richtung": "Richtung Osten",
+            "km": 127
+          }
+        ],
+        "artikel": "Ulmer Münster",
+        "qid": "Q44562",
+        "koord": {
+          "lat": 48.39861111,
+          "lng": 9.9925
+        },
+        "bild": "Landappbw 526530 1820 Ulmer Münster Luftaufnahme Ulmer Münster (cropped).jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx",
+          "revid": 249323645,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": []
+    },
+    {
+      "id": "bsa-032",
+      "autobahn": "A5",
+      "titel": "Heidelberger Schloss",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Schloß Heidelberg"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Süden",
+            "km": 572.5
+          },
+          {
+            "richtung": "Richtung Norden",
+            "km": 585.2
+          }
+        ],
+        "artikel": "Heidelberger Schloss",
+        "qid": "Q327265",
+        "koord": {
+          "lat": 49.41,
+          "lng": 8.716
+        },
+        "bild": "Heidelberg-Schloß.JPG",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx",
+          "revid": 265563649,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Schildtext laut Wikipedia: „Schloß Heidelberg“"
+      ]
+    },
+    {
+      "id": "bsa-033",
+      "autobahn": "A5",
+      "titel": "Römerstadt Ladenburg",
+      "status": "ungeprüft",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Römerstadt Ladenburg"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Süden",
+            "km": 565
+          },
+          {
+            "richtung": "Richtung Norden",
+            "km": 569.5
+          }
+        ],
+        "artikel": "Lopodunum",
+        "qid": "Q1869794",
+        "koord": {
+          "lat": 49.471596,
+          "lng": 8.611178
+        },
+        "bild": null,
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx",
+          "revid": 265563649,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Norden: 569.5, Richtung Süden: 565 – in schilder.json: null: 565, null: 569.5",
+        "Schildtext laut Wikipedia: „Römerstadt Ladenburg“"
+      ]
+    },
+    {
+      "id": "bsa-034",
+      "autobahn": "A5",
+      "titel": "Freiburger Münster",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Freiburger Münster"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Süden",
+            "km": 751.7
+          },
+          {
+            "richtung": "Richtung Norden",
+            "km": 758
+          }
+        ],
+        "artikel": "Freiburger Münster",
+        "qid": "Q250212",
+        "koord": {
+          "lat": 47.99555556,
+          "lng": 7.85222222
+        },
+        "bild": "Freiburg Münster3 05 03 06.JPG",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx",
+          "revid": 265563649,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": []
+    },
+    {
+      "id": "bsa-035",
+      "autobahn": "A5",
+      "titel": "Augustinermuseum Freiburg",
+      "status": "ungeprüft",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Augustinermuseum"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Norden",
+            "km": 756.5
+          }
+        ],
+        "artikel": "Augustinermuseum",
+        "qid": "Q542932",
+        "koord": {
+          "lat": 47.99388889,
+          "lng": 7.8525
+        },
+        "bild": "Augustinermuseum Freiburg - DSC06509.JPG",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx",
+          "revid": 265563649,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Norden: 756.5 – in schilder.json: null: 756.5",
+        "Schildtext laut Wikipedia: „Augustinermuseum“"
+      ]
+    },
+    {
+      "id": "bsa-036",
+      "autobahn": "A5",
+      "titel": "Biosphärengebiet Schwarzwald",
+      "status": "ungeprüft",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "UNESCO Biosphärengebiet Schwarzwald"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Süden",
+            "km": 750.5
+          }
+        ],
+        "artikel": "Biosphärengebiet Schwarzwald",
+        "qid": "Q26271338",
+        "koord": {
+          "lat": 47.78916667,
+          "lng": 7.9575
+        },
+        "bild": "Dachsberg (Südschwarzwald) Naturschutzgebiet Rüttewies-Scheibenrain Bild 8.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx",
+          "revid": 265563649,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Süden: 750.5 – in schilder.json: null: 750.5",
+        "Schildtext laut Wikipedia: „UNESCO Biosphärengebiet Schwarzwald“",
+        "Zielkoordinate weicht 5.0 km vom Wikipedia-Artikel „Biosphärengebiet Schwarzwald“ ab"
+      ]
+    },
+    {
+      "id": "bsa-037",
+      "autobahn": "A7",
+      "titel": "Rothenburg ob der Tauber",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Rothenburg ob der Tauber"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Süden",
+            "km": 716.5
+          },
+          {
+            "richtung": "Richtung Norden",
+            "km": 724.9
+          }
+        ],
+        "artikel": "Rothenburg ob der Tauber",
+        "qid": "Q153494",
+        "koord": {
+          "lat": 49.3775,
+          "lng": 10.17888889
+        },
+        "bild": "Rothenburg BW 4.JPG",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx",
+          "revid": 269432112,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": []
+    },
+    {
+      "id": "bsa-038",
+      "autobahn": "A7",
+      "titel": "Historische Altstadt Füssen",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Füssen Historische Altstadt"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Süden",
+            "km": 956.3
+          }
+        ],
+        "artikel": "Füssen",
+        "qid": "Q262684",
+        "koord": {
+          "lat": 47.56666667,
+          "lng": 10.7
+        },
+        "bild": "Füssen -.JPG",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx",
+          "revid": 269432112,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": []
+    },
+    {
+      "id": "bsa-039",
+      "autobahn": "A7",
+      "titel": "Kreuzberg in der Rhön",
+      "status": "ungeprüft",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Kreuzberg/Rhön Kloster und Wallfahrt"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Süden",
+            "km": 594.8
+          },
+          {
+            "richtung": "Richtung Norden",
+            "km": 601.6
+          }
+        ],
+        "artikel": "Kreuzberg (Rhön)",
+        "qid": "Q464488",
+        "koord": {
+          "lat": 50.3701,
+          "lng": 9.9801
+        },
+        "bild": "Kreuzberg (Rhön), Südwestansicht.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx",
+          "revid": 269432112,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Norden: 601.6, Richtung Süden: 594.8 – in schilder.json: null: 594.8"
+      ]
+    },
+    {
+      "id": "bsa-040",
+      "autobahn": "A3",
+      "titel": "Residenz Würzburg",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Residenz Würzburg UNESCO – Weltkulturerbe"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Südosten",
+            "km": 283.9
+          }
+        ],
+        "artikel": "Würzburger Residenz",
+        "qid": "Q156316",
+        "koord": {
+          "lat": 49.7927976174702,
+          "lng": 9.93888904324529
+        },
+        "bild": "Wuerzburger Residenz vom Hofgarten.jpg",
+        "unesco": true,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx",
+          "revid": 268658761,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": []
+    },
+    {
+      "id": "bsa-041",
+      "autobahn": "A3",
+      "titel": "Welterbe Regensburg",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Welterbe Regensburg"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Südosten",
+            "km": 485.1
+          },
+          {
+            "richtung": "Richtung Nordwesten",
+            "km": 500.7
+          }
+        ],
+        "artikel": "Regensburg",
+        "qid": "Q2978",
+        "koord": {
+          "lat": 49.01525,
+          "lng": 12.10175
+        },
+        "bild": "Regensburg 08 2006 2.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx",
+          "revid": 268658761,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": []
+    },
+    {
+      "id": "bsa-042",
+      "autobahn": "A3",
+      "titel": "Walhalla",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Walhalla"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Südosten",
+            "km": 502.4
+          },
+          {
+            "richtung": "Richtung Nordwesten",
+            "km": 507.5
+          }
+        ],
+        "artikel": "Walhalla",
+        "qid": "Q321240",
+        "koord": {
+          "lat": 49.03148611,
+          "lng": 12.22408889
+        },
+        "bild": "Walhalla-Memorial 01.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx",
+          "revid": 268658761,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": []
+    },
+    {
+      "id": "bsa-043",
+      "autobahn": "A8",
+      "titel": "Chiemsee – Chiemgau",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Chiemsee– Chiemgau"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Osten",
+            "km": 68.9
+          }
+        ],
+        "artikel": "Chiemsee",
+        "qid": "Q4138",
+        "koord": {
+          "lat": 47.86194444,
+          "lng": 12.40111111
+        },
+        "bild": "Aerial image of the Chiemsee (view from the southwest).jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx",
+          "revid": 249323645,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Zielkoordinate weicht 4.2 km vom Wikipedia-Artikel „Chiemsee“ ab"
+      ]
+    },
+    {
+      "id": "bsa-044",
+      "autobahn": "A8",
+      "titel": "Schloss Herrenchiemsee",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Schloss Herrenchiemsee"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Osten",
+            "km": 74.9
+          },
+          {
+            "richtung": "Richtung Westen",
+            "km": 83.7
+          }
+        ],
+        "artikel": null,
+        "qid": null,
+        "koord": null,
+        "bild": null,
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx",
+          "revid": 249323645,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Schildtext laut Wikipedia: „Schloss Herrenchiemsee“"
+      ]
+    },
+    {
+      "id": "bsa-045",
+      "autobahn": "A9",
+      "titel": "Naturpark Fichtelgebirge",
+      "status": "ungeprüft",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Naturpark Fichtelgebirge"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Süden",
+            "km": 268.4
+          },
+          {
+            "richtung": "Richtung Norden",
+            "km": 296.1
+          }
+        ],
+        "artikel": "Naturpark Fichtelgebirge",
+        "qid": "Q459591",
+        "koord": {
+          "lat": 50.0734,
+          "lng": 12.0026
+        },
+        "bild": "Schneeberg (Fichtelgebirge).jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx",
+          "revid": 266253995,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Norden: 296.1, Richtung Süden: 268.4 – in schilder.json: Richtung Norden: 296, Richtung Süden: 268",
+        "Zielkoordinate weicht 11.9 km vom Wikipedia-Artikel „Naturpark Fichtelgebirge“ ab"
+      ]
+    },
+    {
+      "id": "bsa-046",
+      "autobahn": "A9",
+      "titel": "Naturpark Altmühltal",
+      "status": "ungeprüft",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Naturpark Altmühltal"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Süden",
+            "km": 404.9
+          },
+          {
+            "richtung": "Richtung Norden",
+            "km": 455.6
+          }
+        ],
+        "artikel": "Naturpark Altmühltal",
+        "qid": "Q49412",
+        "koord": {
+          "lat": 48.81782,
+          "lng": 11.22707
+        },
+        "bild": "Arnsberger Leite 04.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx",
+          "revid": 266253995,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Norden: 455.6, Richtung Süden: 404.9 – in schilder.json: Richtung Norden: 456, Richtung Süden: 405",
+        "Zielkoordinate weicht 15.6 km vom Wikipedia-Artikel „Naturpark Altmühltal“ ab"
+      ]
+    },
+    {
+      "id": "bsa-047",
+      "autobahn": "A9",
+      "titel": "Markgräfliches Opernhaus Bayreuth",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Bayreuth–Welterbe Markgräfliches Opernhaus"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Süden",
+            "km": 299.1
+          },
+          {
+            "richtung": "Richtung Norden",
+            "km": 319
+          }
+        ],
+        "artikel": "Bayreuth",
+        "qid": "Q3923",
+        "koord": {
+          "lat": 49.9475,
+          "lng": 11.5775
+        },
+        "bild": "Marktplatz Bayreuth.JPG",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx",
+          "revid": 266253995,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Schildtext laut Wikipedia: „Bayreuth–Welterbe Markgräfliches Opernhaus“"
+      ]
+    },
+    {
+      "id": "bsa-048",
+      "autobahn": "A93",
+      "titel": "Festspielstadt Wunsiedel",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Festspielstadt Wunsiedel"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Süden",
+            "km": 66.3
+          },
+          {
+            "richtung": "Richtung Norden",
+            "km": 70.8
+          }
+        ],
+        "artikel": "Luisenburg-Festspiele",
+        "qid": "Q1876693",
+        "koord": {
+          "lat": 50.0116,
+          "lng": 11.9914
+        },
+        "bild": "Luisenburg Festspiele.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx",
+          "revid": 266253995,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Zielkoordinate weicht 3.1 km vom Wikipedia-Artikel „Luisenburg-Festspiele“ ab"
+      ]
+    },
+    {
+      "id": "bsa-049",
+      "autobahn": "A96",
+      "titel": "Landsberg am Lech",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Landsberg am Lech an der Romantischen Straße"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Osten",
+            "km": 114.6
+          },
+          {
+            "richtung": "Richtung Westen",
+            "km": 123.9
+          }
+        ],
+        "artikel": "Landsberg am Lech",
+        "qid": "Q494299",
+        "koord": {
+          "lat": 48.04944444,
+          "lng": 10.87777778
+        },
+        "bild": "Landsberg Lechschnellen 3.JPG",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx",
+          "revid": 266253995,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Osten: 114.6, Richtung Westen: 123.9 – in schilder.json: Richtung Osten: 123.9",
+        "Schildtext laut Wikipedia: „Landsberg am Lech an der Romantischen Straße“"
+      ]
+    },
+    {
+      "id": "bsa-050",
+      "autobahn": "A96",
+      "titel": "Erzabtei St. Ottilien",
+      "status": "ungeprüft",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Erzabtei St. Ottilien"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Westen",
+            "km": 126.3
+          },
+          {
+            "richtung": "Richtung Osten",
+            "km": 128.9
+          }
+        ],
+        "artikel": "Erzabtei Sankt Ottilien",
+        "qid": "Q655086",
+        "koord": {
+          "lat": 48.09694444,
+          "lng": 11.04555556
+        },
+        "bild": "Aerial image of St. Ottilien Archabbey (view from the southeast).jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx",
+          "revid": 266253995,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Osten: 128.9, Richtung Westen: 126.3 – in schilder.json: keine"
+      ]
+    },
+    {
+      "id": "bsa-051",
+      "autobahn": "A9",
+      "titel": "Naumburger Dom",
+      "status": "ungeprüft",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "UNESCO-Welterbe Naumburger Dom"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Süden",
+            "km": 156
+          },
+          {
+            "richtung": "Richtung Norden",
+            "km": 162.9
+          }
+        ],
+        "artikel": "Naumburger Dom",
+        "qid": "Q5938",
+        "koord": {
+          "lat": 51.15472222,
+          "lng": 11.80388889
+        },
+        "bild": "Naumburger Dom.JPG",
+        "unesco": true,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx",
+          "revid": 266253995,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Norden: 162.9, Richtung Süden: 156 – in schilder.json: Richtung Süden: 156"
+      ]
+    },
+    {
+      "id": "bsa-052",
+      "autobahn": "A9",
+      "titel": "Weinstraße Saale-Unstrut",
+      "status": "ungeprüft",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Weinstraße Saale-Unstrut"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Süden",
+            "km": 154.7
+          },
+          {
+            "richtung": "Richtung Norden",
+            "km": 163.8
+          }
+        ],
+        "artikel": "Weinstraße Saale-Unstrut",
+        "qid": "Q1357145",
+        "koord": null,
+        "bild": null,
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx",
+          "revid": 266253995,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Norden: 163.8, Richtung Süden: 154.7 – in schilder.json: Richtung Norden: 164, Richtung Süden: 155"
+      ]
+    },
+    {
+      "id": "bsa-053",
+      "autobahn": "A38",
+      "titel": "Europa-Rosarium Sangerhausen",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Europa-Rosarium SANGERHAUSEN"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Osten",
+            "km": 110.3
+          },
+          {
+            "richtung": "Richtung Westen",
+            "km": 115.2
+          }
+        ],
+        "artikel": "Europa-Rosarium",
+        "qid": "Q446505",
+        "koord": {
+          "lat": 51.475159,
+          "lng": 11.314797
+        },
+        "bild": "Sangerhausen Rosarium.JPG",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx",
+          "revid": 268658761,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": []
+    },
+    {
+      "id": "bsa-054",
+      "autobahn": "A38",
+      "titel": "Arche Nebra",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Arche Nebra Himmelswege"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Osten",
+            "km": 134.2
+          },
+          {
+            "richtung": "Richtung Westen",
+            "km": 142.5
+          }
+        ],
+        "artikel": "Himmelsscheibe von Nebra",
+        "qid": "Q157094",
+        "koord": {
+          "lat": 51.28388889,
+          "lng": 11.52
+        },
+        "bild": "Himmelsscheibe von Nebra - Landesmuseum für Vorgeschichte in Halle - HD.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx",
+          "revid": 268658761,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": []
+    },
+    {
+      "id": "bsa-055",
+      "autobahn": "A38",
+      "titel": "Dom und Schloss Merseburg",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Dom u. Schloss Merseburg"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Osten",
+            "km": 158
+          }
+        ],
+        "artikel": "Merseburger Dom",
+        "qid": "Q878372",
+        "koord": {
+          "lat": 51.35861111,
+          "lng": 12.00083333
+        },
+        "bild": "Merseburger Dom.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx",
+          "revid": 268658761,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Schildtext laut Wikipedia: „Dom u. Schloss Merseburg“"
+      ]
+    },
+    {
+      "id": "bsa-056",
+      "autobahn": "A38",
+      "titel": "Naturpark Kyffhäuser",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Naturpark Kyffhäuser"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Osten",
+            "km": 86.5
+          },
+          {
+            "richtung": "Richtung Westen",
+            "km": 106
+          }
+        ],
+        "artikel": "Naturpark Kyffhäuser",
+        "qid": "Q1547216",
+        "koord": {
+          "lat": 51.3565,
+          "lng": 11.0282
+        },
+        "bild": "Naturpark Kyffhäuser 2020-06-01.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx",
+          "revid": 268658761,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Zielkoordinate weicht 8.3 km vom Wikipedia-Artikel „Naturpark Kyffhäuser“ ab"
+      ]
+    },
+    {
+      "id": "bsa-057",
+      "autobahn": "A4",
+      "titel": "Wartburg",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Weltkulturerbe Wartburg"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Westen",
+            "km": 275.5
+          },
+          {
+            "richtung": "Richtung Osten",
+            "km": 281.7
+          }
+        ],
+        "artikel": "Wartburg",
+        "qid": "Q151545",
+        "koord": {
+          "lat": 50.96611111,
+          "lng": 10.30642222
+        },
+        "bild": "Thuringia Eisenach asv2020-07 img23 Wartburg Castle.jpg",
+        "unesco": true,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx",
+          "revid": 261861019,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": []
+    },
+    {
+      "id": "bsa-058",
+      "autobahn": "A4",
+      "titel": "Bachhaus Eisenach",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Bachhaus Eisenach"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Osten",
+            "km": 270.5
+          },
+          {
+            "richtung": "Richtung Westen",
+            "km": 274.5
+          }
+        ],
+        "artikel": "Bachhaus Eisenach",
+        "qid": "Q798175",
+        "koord": {
+          "lat": 50.97149167,
+          "lng": 10.32261111
+        },
+        "bild": "Thuringia Eisenach asv2020-07 img20 Bach Museum.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx",
+          "revid": 261861019,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": []
+    },
+    {
+      "id": "bsa-059",
+      "autobahn": "A4",
+      "titel": "Goethehaus Weimar",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Goethehaus Weimar"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Westen",
+            "km": 192.6
+          },
+          {
+            "richtung": "Richtung Osten",
+            "km": 198.5
+          }
+        ],
+        "artikel": "Goethes Wohnhaus",
+        "qid": "Q882721",
+        "koord": {
+          "lat": 50.9775,
+          "lng": 11.32861111
+        },
+        "bild": "030430-goethehaus.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx",
+          "revid": 261861019,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": []
+    },
+    {
+      "id": "bsa-060",
+      "autobahn": "A4",
+      "titel": "Karl-May-Geburtsstadt Hohenstein-Ernstthal",
+      "status": "ungeprüft",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Karl-May-Geburtsstadt Hohenstein-Ernstthal"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Westen",
+            "km": 79.9
+          },
+          {
+            "richtung": "Richtung Osten",
+            "km": 93.3
+          }
+        ],
+        "artikel": "Hohenstein-Ernstthal",
+        "qid": "Q20073",
+        "koord": {
+          "lat": 50.8,
+          "lng": 12.71666667
+        },
+        "bild": "Flug Dortmund–Timișoara 07 Hohenstein-Ernstthal. Oberlungwitz.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx",
+          "revid": 261861019,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Osten: 93.3, Richtung Westen: 79.9 – in schilder.json: null: 93.3",
+        "Schildtext laut Wikipedia: „Karl-May-Geburtsstadt Hohenstein-Ernstthal“"
+      ]
+    },
+    {
+      "id": "bsa-061",
+      "autobahn": "A4",
+      "titel": "Europastadt Görlitz Zgorzelec",
+      "status": "ungeprüft",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Europastadt Görlitz Zgorzelec"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Osten",
+            "km": 91
+          }
+        ],
+        "artikel": "Görlitz",
+        "qid": "Q4077",
+        "koord": {
+          "lat": 51.15277778,
+          "lng": 14.98722222
+        },
+        "bild": "Altstadtbrücke und Peterskirche in Görlitz.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx",
+          "revid": 261861019,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Osten: 91 – in schilder.json: null: 85.2"
+      ]
+    },
+    {
+      "id": "bsa-062",
+      "autobahn": "A17",
+      "titel": "Nationalpark Sächsische Schweiz",
+      "status": "ungeprüft",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Nationalpark Sächsische Schweiz"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Süden",
+            "km": 17.5
+          },
+          {
+            "richtung": "Richtung Norden",
+            "km": 41.8
+          }
+        ],
+        "artikel": "Nationalpark Sächsische Schweiz",
+        "qid": "Q702566",
+        "koord": {
+          "lat": 50.914177,
+          "lng": 14.278405
+        },
+        "bild": "Basteibrücke morgens (Zuschnitt).jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx",
+          "revid": 261860781,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Norden: 41.8, Richtung Süden: 17.5 – in schilder.json: null: 17.5, null: 21.2",
+        "Zielkoordinate weicht 15.3 km vom Wikipedia-Artikel „Nationalpark Sächsische Schweiz“ ab"
+      ]
+    },
+    {
+      "id": "bsa-063",
+      "autobahn": "A17",
+      "titel": "Schloss Pillnitz",
+      "status": "ungeprüft",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Schloss Pillnitz"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Süden",
+            "km": 14.3
+          },
+          {
+            "richtung": "Richtung Norden",
+            "km": 35.8
+          }
+        ],
+        "artikel": "Schloss Pillnitz",
+        "qid": "Q462239",
+        "koord": {
+          "lat": 51.00891111,
+          "lng": 13.87015833
+        },
+        "bild": "Pillnitz-Wasseransicht.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx",
+          "revid": 261860781,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Norden: 35.8, Richtung Süden: 14.3 – in schilder.json: keine"
+      ]
+    },
+    {
+      "id": "bsa-064",
+      "autobahn": "A13",
+      "titel": "Schloss Moritzburg",
+      "status": "ungeprüft",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Schloss Moritzburg"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Süden",
+            "km": 145.8
+          }
+        ],
+        "artikel": "Schloss Moritzburg (Sachsen)",
+        "qid": "Q156803",
+        "koord": {
+          "lat": 51.167572222222,
+          "lng": 13.679611111111
+        },
+        "bild": "Schloss Moritzburg-003.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx",
+          "revid": 261860781,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Süden: 145.8 – in schilder.json: null: 145.8"
+      ]
+    },
+    {
+      "id": "bsa-065",
+      "autobahn": "A13",
+      "titel": "Meißen",
+      "status": "ungeprüft",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Meißen"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Süden",
+            "km": 139.2
+          }
+        ],
+        "artikel": "Meißen",
+        "qid": "Q8738",
+        "koord": {
+          "lat": 51.16361111,
+          "lng": 13.4775
+        },
+        "bild": "Meißen 002.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx",
+          "revid": 261860781,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Süden: 139.2 – in schilder.json: null: 139.2"
+      ]
+    },
+    {
+      "id": "bsa-066",
+      "autobahn": "A13",
+      "titel": "Festspielhaus Hellerau",
+      "status": "ungeprüft",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Festspielhaus Hellerau"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Süden",
+            "km": 145.8
+          }
+        ],
+        "artikel": "Festspielhaus Hellerau",
+        "qid": "Q825047",
+        "koord": {
+          "lat": 51.113729,
+          "lng": 13.753136
+        },
+        "bild": "Festspielhaus Hellerau 1913.png",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx",
+          "revid": 261860781,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Süden: 145.8 – in schilder.json: null: 145.8"
+      ]
+    },
+    {
+      "id": "bsa-067",
+      "autobahn": "A11",
+      "titel": "Schiffshebewerk Niederfinow",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Schiffshebewerk Niederfinow"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Norden",
+            "km": 10.9
+          },
+          {
+            "richtung": "Richtung Süden",
+            "km": 41
+          }
+        ],
+        "artikel": "Schiffshebewerk Niederfinow",
+        "qid": "Q99437",
+        "koord": {
+          "lat": 52.84888889,
+          "lng": 13.94138889
+        },
+        "bild": "17-05-23-Fotoflug Barnim-a RR70818.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx",
+          "revid": 261860781,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Norden: 10.9, Richtung Süden: 41 – in schilder.json: null: 41"
+      ]
+    },
+    {
+      "id": "bsa-068",
+      "autobahn": "A11",
+      "titel": "Kloster Chorin",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Kloster Chorin"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Norden",
+            "km": 38
+          }
+        ],
+        "artikel": "Kloster Chorin",
+        "qid": "Q314084",
+        "koord": {
+          "lat": 52.89277778,
+          "lng": 13.88361111
+        },
+        "bild": "2009-09-08-chorin-04.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx",
+          "revid": 261860781,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Norden: 38 – in schilder.json: null: 38"
+      ]
+    },
+    {
+      "id": "bsa-069",
+      "autobahn": "A10",
+      "titel": "Schloss Paretz",
+      "status": "ungeprüft",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Schloss Paretz"
+        ],
+        "tafeln": [
+          {
+            "richtung": "im Uhrzeigersinn",
+            "km": 125
+          },
+          {
+            "richtung": "gegen den Uhrzeigersinn",
+            "km": 133
+          }
+        ],
+        "artikel": "Schloss Paretz",
+        "qid": "Q2970185",
+        "koord": {
+          "lat": 52.46833333,
+          "lng": 12.87666667
+        },
+        "bild": "Paretz Schloss Front.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx",
+          "revid": 261860781,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: gegen den Uhrzeigersinn: 133, im Uhrzeigersinn: 125 – in schilder.json: null: 125"
+      ]
+    },
+    {
+      "id": "bsa-070",
+      "autobahn": "A10",
+      "titel": "Rennbahn Hoppegarten",
+      "status": "ungeprüft",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Rennbahn Hoppegarten"
+        ],
+        "tafeln": [
+          {
+            "richtung": "im Uhrzeigersinn",
+            "km": 16.3
+          }
+        ],
+        "artikel": "Galopprennbahn Hoppegarten",
+        "qid": "Q1492695",
+        "koord": {
+          "lat": 52.51305556,
+          "lng": 13.67444444
+        },
+        "bild": "Galopprennbahn Hoppegarten Haupttribüne.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx",
+          "revid": 261860781,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: im Uhrzeigersinn: 16.3 – in schilder.json: null: 16.3"
+      ]
+    },
+    {
+      "id": "bsa-071",
+      "autobahn": "A115",
+      "titel": "Potsdam – Schlösser und Gärten",
+      "status": "ungeprüft",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Potsdam Schlösser und Parks"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Norden",
+            "km": 1.3
+          },
+          {
+            "richtung": "Richtung Süden",
+            "km": 12.6
+          }
+        ],
+        "artikel": "Potsdam",
+        "qid": "Q1711",
+        "koord": {
+          "lat": 52.39583333,
+          "lng": 13.06138889
+        },
+        "bild": "2018-08-10 DE Potsdam, Havel, Potsdamer Stadtschloss, Charlottenhof 05609390 (49952695592).jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx",
+          "revid": 261860781,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Norden: 1.3, Richtung Süden: 12.6 – in schilder.json: keine"
+      ]
+    },
+    {
+      "id": "bsa-072",
+      "autobahn": "A115",
+      "titel": "Filmpark Babelsberg",
+      "status": "ungeprüft",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Filmpark Babelsberg"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Norden",
+            "km": 4.9
+          }
+        ],
+        "artikel": "Filmpark Babelsberg",
+        "qid": "Q1415173",
+        "koord": {
+          "lat": 52.38655,
+          "lng": 13.11705
+        },
+        "bild": "Potsdam Filmpark Babelsberg 09-2017 img1.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx",
+          "revid": 261860781,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Norden: 4.9 – in schilder.json: keine"
+      ]
+    },
+    {
+      "id": "bsa-073",
+      "autobahn": "A115",
+      "titel": "Deutsche Teilung 1945–1990",
+      "status": "ungeprüft",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Deutsche Teilung 1945–1990"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Norden",
+            "km": 15.5
+          },
+          {
+            "richtung": "Richtung Süden",
+            "km": 15.6
+          }
+        ],
+        "artikel": "Deutsche Teilung",
+        "qid": "Q14545580",
+        "koord": null,
+        "bild": "Bernauer Strasse 1973.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx",
+          "revid": 261860781,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": []
+    },
+    {
+      "id": "bsa-074",
+      "autobahn": "A10",
+      "titel": "Gärten der Welt",
+      "status": "ungeprüft",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Gärten der Welt"
+        ],
+        "tafeln": [
+          {
+            "richtung": "im Uhrzeigersinn",
+            "km": 5.6
+          },
+          {
+            "richtung": "gegen den Uhrzeigersinn",
+            "km": 15.2
+          }
+        ],
+        "artikel": "Gärten der Welt",
+        "qid": "Q464302",
+        "koord": {
+          "lat": 52.53944444,
+          "lng": 13.57666667
+        },
+        "bild": "Erholungspark Marzahn 2009.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx",
+          "revid": 261860781,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: gegen den Uhrzeigersinn: 15.2, im Uhrzeigersinn: 5.6 – in schilder.json: keine"
+      ]
+    },
+    {
+      "id": "bsa-075",
+      "autobahn": "A20",
+      "titel": "Hansestadt Wismar",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Hansestadt Wismar UNESCO – Welterbe"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Osten",
+            "km": 68.5
+          },
+          {
+            "richtung": "Richtung Westen",
+            "km": 74.8
+          }
+        ],
+        "artikel": "Wismar",
+        "qid": "Q7030",
+        "koord": {
+          "lat": 53.88821389,
+          "lng": 11.46201667
+        },
+        "bild": "Wismar Rathaus 2010-01-26 081.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx",
+          "revid": 269105517,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Osten: 68.5, Richtung Westen: 74.8 – in schilder.json: Richtung Westen: 74.8",
+        "Schildtext laut Wikipedia: „Hansestadt Wismar UNESCO – Welterbe“"
+      ]
+    },
+    {
+      "id": "bsa-076",
+      "autobahn": "A20",
+      "titel": "Hansestadt Stralsund",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Hansestadt Stralsund UNESCO-Welterbe"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Osten",
+            "km": 192.6
+          },
+          {
+            "richtung": "Richtung Westen",
+            "km": 197.5
+          }
+        ],
+        "artikel": "Stralsund",
+        "qid": "Q4065",
+        "koord": {
+          "lat": 54.31388889,
+          "lng": 13.08972222
+        },
+        "bild": "20-07-06-Stralsund-Innenstadt-RalfR-100-0613.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx",
+          "revid": 269105517,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Schildtext laut Wikipedia: „Hansestadt Stralsund UNESCO-Welterbe“"
+      ]
+    },
+    {
+      "id": "bsa-077",
+      "autobahn": "A19",
+      "titel": "Müritz-Nationalpark",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Müritz Nationalpark UNESCO-Welterbe Buchenwälder"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Norden",
+            "km": 24.5
+          },
+          {
+            "richtung": "Richtung Süden",
+            "km": 41
+          }
+        ],
+        "artikel": "Müritz-Nationalpark",
+        "qid": "Q702495",
+        "koord": {
+          "lat": 53.43638889,
+          "lng": 12.83666667
+        },
+        "bild": "20180611.Müritz-Nationalpark.Blick von der Müritz zum Nationalpark.-083.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx",
+          "revid": 261860781,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Norden: 24.5, Richtung Süden: 41 – in schilder.json: Richtung Süden: 41",
+        "Schildtext laut Wikipedia: „Müritz Nationalpark UNESCO-Welterbe Buchenwälder“",
+        "Zielkoordinate weicht 5.2 km vom Wikipedia-Artikel „Müritz-Nationalpark“ ab"
+      ]
+    },
+    {
+      "id": "bsa-078",
+      "autobahn": "A19",
+      "titel": "Röbel/Müritz",
+      "status": "verifiziert",
+      "gefunden": true,
+      "wikipedia": {
+        "schildtexte": [
+          "Röbel/Müritz Bunte Stadt am kleinen Meer"
+        ],
+        "tafeln": [
+          {
+            "richtung": "Richtung Süden",
+            "km": 28.7
+          }
+        ],
+        "artikel": "Röbel/Müritz",
+        "qid": "Q20265",
+        "koord": {
+          "lat": 53.37611111,
+          "lng": 12.60611111
+        },
+        "bild": "Stadtkern von Röbel Müritz.jpg",
+        "unesco": false,
+        "quelle": {
+          "seite": "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx",
+          "revid": 261860781,
+          "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+        }
+      },
+      "anschlussstelle": null,
+      "abweichungen": [
+        "Tafeln laut Wikipedia: Richtung Süden: 28.7 – in schilder.json: Richtung Norden: 28.7",
+        "Schildtext laut Wikipedia: „Röbel/Müritz Bunte Stadt am kleinen Meer“"
+      ]
+    }
+  ]
+}

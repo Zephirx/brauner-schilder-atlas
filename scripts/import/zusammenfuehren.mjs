@@ -98,40 +98,50 @@ function naechsteAS(autobahn, ziel) {
 const asText = (as) => as ? `AS${as.nummer ? ` ${as.nummer}` : ""} ${as.name}` : null;
 
 // ---------- 4. Zuordnung zu bestehenden Einträgen ----------
-const tokens = (s) => new Set(schluessel(s).split(" ").filter((w) => w.length > 2));
+const FUELL = new Set(["und", "der", "die", "das", "den", "dem", "des", "von", "vom", "mit", "unesco", "welterbe", "weltkulturerbe", "weltnaturerbe", "im", "am", "an", "in", "zu", "zum", "zur"]);
+const tokens = (s) => new Set(schluessel(s).split(" ").filter((w) => w.length > 2 && !FUELL.has(w)));
 const jaccard = (a, b) => { let n = 0; for (const x of a) if (b.has(x)) n++; return n / (a.size + b.size - n || 1); };
-const ueberdeckung = (a, b) => { let n = 0; for (const x of a) if (b.has(x)) n++; return n / (a.size || 1); };
 
-const zuordnung = new Map(); // gruppenKey -> schild.id
+const zuordnung = new Map(); // gruppenKey -> { id, score }
+const bewertung = (s, g) => {
+  const gt = tokens(g.schildtext), st = tokens(s.schildtext), alle = tokens(`${s.titel} ${s.schildtext}`);
+  const text = Math.max(jaccard(alle, gt), jaccard(st, gt));
+  const aehnlich = (w) => [...gt].some((x) => x === w || (w.length >= 6 && x.length >= 6 && (x.startsWith(w.slice(0, 6)) || w.startsWith(x.slice(0, 6)))));
+  const enthalten = st.size > 0 && [...st].every(aehnlich);
+  const kmTreffer = s.tafeln.some((a) => g.tafeln.some((b) => b.km != null && Math.abs(a.km - b.km) < 0.6));
+  const richtungBelegt = g.tafeln.every((b) => s.tafeln.some((a) => a.richtung === b.richtung));
+  // Kilometer + Text passen → sicher; nur Text → nur, wenn die Fahrtrichtung im Eintrag noch nicht mit anderen km belegt ist
+  const ok = kmTreffer ? text >= 0.34 || enthalten : !richtungBelegt && (text >= 0.7 || (enthalten && text >= 0.5));
+  return { text, kmTreffer, score: text + (kmTreffer ? 0.35 : 0), ok };
+};
+// Eine Gruppe gehört zu höchstens einem Eintrag (dem mit der besten Bewertung); ein Eintrag kann mehrere Gruppen haben
+// (z. B. „Dom zu Speyer“ und „Dom zu Speyer Weltkulturerbe“ in den beiden Fahrtrichtungen).
+for (const s of schilder) for (const [k, g] of gruppen) {
+  if (g.autobahn !== s.autobahn) continue;
+  const b = bewertung(s, g);
+  if (b.ok && (!zuordnung.has(k) || zuordnung.get(k).score < b.score)) zuordnung.set(k, { id: s.id, score: b.score });
+}
 const abgleich = [];
 for (const s of schilder) {
-  const st = tokens(`${s.titel} ${s.schildtext}`);
-  let best = null;
-  for (const [k, g] of gruppen) {
-    if (g.autobahn !== s.autobahn) continue;
-    const gt = tokens(g.schildtext);
-    const text = Math.max(jaccard(st, gt), ueberdeckung(tokens(s.schildtext), gt));
-    const kmTreffer = s.tafeln.some((a) => g.tafeln.some((b) => b.km != null && Math.abs(a.km - b.km) < 0.6));
-    const score = text + (kmTreffer ? 0.35 : 0);
-    if (!best || score > best.score) best = { k, g, score, text, kmTreffer };
-  }
-  const ok = best && (best.text >= 0.5 || (best.kmTreffer && best.text >= 0.2));
-  if (ok) zuordnung.set(best.k, s.id);
-  const g = ok ? best.g : null;
-  const ha = g ? hauptartikel(g) : null;
-  const zielWp = ha?.info?.koord ?? ha?.info?.wd?.koord ?? null;
+  const meine = [...zuordnung].filter(([, z]) => z.id === s.id).map(([k, z]) => ({ g: gruppen.get(k), score: z.score }));
   const abw = [];
-  if (g) {
-    const wpKm = g.tafeln.map((t) => `${t.richtung}: ${t.km}`).sort();
-    const daKm = s.tafeln.map((t) => `${t.richtung}: ${t.km}`).sort();
-    if (wpKm.join("|") !== daKm.join("|")) abw.push(`Tafeln laut Wikipedia: ${wpKm.join(", ")} – in schilder.json: ${daKm.join(", ") || "keine"}`);
-    if (schluessel(g.schildtext) !== schluessel(s.schildtext)) abw.push(`Schildtext laut Wikipedia: „${g.schildtext}“`);
+  const tafeln = meine.flatMap((m) => m.g.tafeln).filter((t) => t.km != null).sort((a, b) => a.km - b.km);
+  const ha = meine.length ? hauptartikel(meine.sort((a, b) => b.score - a.score)[0].g) : null;
+  const zielWp = ha?.info?.koord ?? ha?.info?.wd?.koord ?? null;
+  if (meine.length) {
+    const fmt = (l) => l.map((t) => `${t.richtung}: ${t.km}`).sort().join(", ");
+    if (fmt(tafeln) !== fmt(s.tafeln)) abw.push(`Tafeln laut Wikipedia: ${fmt(tafeln)} – in schilder.json: ${fmt(s.tafeln) || "keine"}`);
+    const texte = [...new Set(meine.map((m) => m.g.schildtext))];
+    if (!texte.some((t) => schluessel(t) === schluessel(s.schildtext))) abw.push(`Schildtext laut Wikipedia: ${texte.map((t) => `„${t}“`).join(" / ")}`);
     if (zielWp && distKm(zielWp, s.koordinaten_ziel) > 3) abw.push(`Zielkoordinate weicht ${distKm(zielWp, s.koordinaten_ziel).toFixed(1)} km vom Wikipedia-Artikel „${ha.info.titel}“ ab`);
   }
   abgleich.push({
-    id: s.id, autobahn: s.autobahn, titel: s.titel, status: s.status,
-    gefunden: Boolean(g), sicherheit: best ? Math.round(best.score * 100) / 100 : 0,
-    wikipedia: g ? { schildtext: g.schildtext, tafeln: g.tafeln, artikel: ha?.info?.titel ?? null, qid: ha?.info?.qid ?? null, koord: zielWp, bild: ha?.info?.wd?.p18 ?? null, quelle: g.quelle } : null,
+    id: s.id, autobahn: s.autobahn, titel: s.titel, status: s.status, gefunden: meine.length > 0,
+    wikipedia: meine.length ? {
+      schildtexte: [...new Set(meine.map((m) => m.g.schildtext))], tafeln,
+      artikel: ha?.info?.titel ?? null, qid: ha?.info?.qid ?? null, koord: zielWp, bild: ha?.info?.wd?.p18 ?? null,
+      unesco: Boolean(ha?.info?.wd?.welterbe), quelle: meine[0].g.quelle,
+    } : null,
     anschlussstelle: naechsteAS(s.autobahn, s.koordinaten_ziel),
     abweichungen: abw,
   });
