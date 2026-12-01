@@ -5778,5 +5778,1579 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-103",
+    "slug": "wildpark-lueneburger-heide-nindorf",
+    "titel": "Wildpark Lüneburger Heide",
+    "schildtext": "Wildpark Lüneburger Heide Nindorf",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 31.7
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 37.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "natur",
+    "ort": "Hanstedt-Nindorf",
+    "koordinaten_schild": {
+      "lat": 53.23264,
+      "lng": 10.07716,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.2367,
+      "lng": 10.0443
+    },
+    "beschreibung": "Am Nordrand der Lüneburger Heide, bei Nindorf in der Gemeinde Hanstedt, liegt der Wildpark Lüneburger Heide. Auf rund 61 Hektar leben etwa 1200 Tiere aus mehr als 130 Arten. Der Schwerpunkt liegt auf Tieren, die in Europa und in nördlichen Regionen heimisch sind.\n\nDie Wege führen durch Wald und offene Flächen, vorbei an Gehegen mit Wölfen, Bären, Luchsen, Elchen und vielen Vogelarten. Für Kinder gibt es Streichelgehege und Spielplätze, und regelmäßig finden Fütterungen und Flugvorführungen statt.\n\nDer Park liegt nur wenige Kilometer von der A7 entfernt und eignet sich gut für eine längere Pause, vor allem mit Kindern. Wer danach noch Zeit hat, kann in die Heide weiterfahren; bis zum Naturschutzgebiet rund um Wilsede ist es nicht weit.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Wildpark Lüneburger Heide“: bei Kilometer 31,7 in Fahrtrichtung Süden und bei Kilometer 37,3 in Fahrtrichtung Norden. Von der Autobahn bis Hanstedt-Nindorf sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 3,
+    "abstecher_index": 4,
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Sch%C3%B6ne_Aussicht_im_Wildpark_L%C3%BCneburger_Heide.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Sch%C3%B6ne_Aussicht_im_Wildpark_L%C3%BCneburger_Heide.jpg",
+      "urheber": "Michael Gäbler",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Wildpark Lüneburger Heide (Schöne Aussicht im Wildpark Lüneburger Heide)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Wildpark Lüneburger Heide",
+        "url": "https://de.wikipedia.org/wiki/Wildpark_L%C3%BCneburger_Heide"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-104",
+    "slug": "wilseder-berg",
+    "titel": "Wilseder Berg",
+    "schildtext": "Wilseder Berg",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 47.6
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 60.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "natur",
+    "ort": "Bispingen-Wilsede",
+    "koordinaten_schild": {
+      "lat": 53.13806,
+      "lng": 10.00015,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.1676,
+      "lng": 9.9398
+    },
+    "beschreibung": "Der Wilseder Berg ist mit gut 169 Metern die höchste Erhebung der Lüneburger Heide. Das klingt bescheiden, doch in der flachen Landschaft reicht der Blick vom Gipfel weit über Heideflächen, Wacholder und Wälder – bei klarer Sicht angeblich bis zu den Türmen Hamburgs.\n\nDer Berg liegt im Naturschutzgebiet Lüneburger Heide, einem der ältesten Schutzgebiete Deutschlands. Das Heidedorf Wilsede am Fuß des Berges ist für den Autoverkehr gesperrt. Man erreicht es zu Fuß, mit dem Fahrrad oder mit der Kutsche, etwa von den Parkplätzen in Undeloh, Niederhaverbeck oder Döhle aus.\n\nAm schönsten ist ein Besuch im August und September, wenn die Besenheide blüht und die Landschaft violett färbt. Für den Weg zum Gipfel und zurück sollte man ein paar Stunden einplanen; ein kurzer Halt ist dieser Abstecher nicht.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Wilseder Berg“: bei Kilometer 47,6 in Fahrtrichtung Süden und bei Kilometer 60,5 in Fahrtrichtung Norden. Von der Autobahn bis Bispingen-Wilsede sind es nach unserer Schätzung rund 17 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 17,
+    "abstecher_min": 43,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Wilseder_Berg_006.jpg/1920px-Wilseder_Berg_006.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Wilseder_Berg_006.jpg",
+      "urheber": "Willow",
+      "lizenz": "CC BY 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by/2.5",
+      "alt": "Foto: Wilseder Berg (Wilseder Berg 006)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Wilseder Berg",
+        "url": "https://de.wikipedia.org/wiki/Wilseder_Berg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-105",
+    "slug": "snow-dome-bispingen",
+    "titel": "Snow World Bispingen",
+    "schildtext": "SNOW DOME Bispingen",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 50.2
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 59.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "natur",
+    "ort": "Bispingen",
+    "koordinaten_schild": {
+      "lat": 53.10233,
+      "lng": 9.97799,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.1026,
+      "lng": 9.9799
+    },
+    "beschreibung": "Mitten in der Lüneburger Heide, direkt an der A7, steht eine Skihalle: die Snow World Bispingen, früher unter dem Namen Snow Dome bekannt. Sie wurde im Oktober 2006 eröffnet und bietet ganzjährig Schnee, unabhängig vom Wetter draußen.\n\nIn der Halle gibt es eine Piste zum Skifahren und Snowboarden, Bereiche für Anfänger und Kinder sowie Kurse und Verleih. Für Menschen aus Norddeutschland ist sie eine der wenigen Möglichkeiten, ohne lange Anreise auf Skiern zu stehen.\n\nAls kurzer Zwischenstopp eignet sich die Halle eher nicht, als bewusst geplante Unterbrechung auf dem Weg in den Süden oder Norden aber durchaus. Wer keine Ausrüstung dabeihat, kann sie vor Ort leihen; warme Kleidung sollte man trotzdem mitbringen. Bispingen selbst ist ein guter Ausgangspunkt für Ausflüge in die Heide.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Snow World Bispingen“: bei Kilometer 50,2 in Fahrtrichtung Süden und bei Kilometer 59,5 in Fahrtrichtung Norden. Von der Autobahn bis Bispingen sind es nach unserer Schätzung rund 1 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 1,
+    "abstecher_min": 2,
+    "abstecher_index": 4,
+    "besuchsdauer": "2–4 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Snowdome_H%C3%BCtte.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Snowdome_H%C3%BCtte.jpg",
+      "urheber": "AxelHH",
+      "lizenz": "Public domain",
+      "alt": "Foto: Snow World Bispingen (Snowdome Hütte)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Snow World Bispingen",
+        "url": "https://de.wikipedia.org/wiki/Snow_World_Bispingen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-106",
+    "slug": "deutsches-panzermuseum-munster",
+    "titel": "Deutsches Panzermuseum Munster",
+    "schildtext": "Deutsches Panzermuseum Munster",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 57.5
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 68.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "museum",
+    "ort": "Munster",
+    "koordinaten_schild": {
+      "lat": 52.98859,
+      "lng": 9.92906,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.9869,
+      "lng": 10.1106
+    },
+    "beschreibung": "Munster in der Lüneburger Heide ist seit über hundert Jahren ein großer Truppenstandort. Das Deutsche Panzermuseum ist eine gemeinsame Einrichtung der Stadt und der Panzertruppenschule der Bundeswehr und zeigt Panzer, Fahrzeuge, Bordwaffen und Geschütze.\n\nDer zeitliche Schwerpunkt liegt auf dem 20. Jahrhundert, inhaltlich steht die deutsche Militärgeschichte im Mittelpunkt. Hervorgegangen ist das Museum aus einer Lehrsammlung der Panzertruppenschule; seit einem Vertrag zwischen Verteidigungsministerium und Stadt im Jahr 1983 ist diese Sammlung öffentlich zugänglich.\n\nDas Museum versteht sich als Geschichts- und Technikmuseum und will nicht nur Fahrzeuge zeigen, sondern auch ihre Geschichte und Folgen einordnen. Wer sich für Technik- oder Zeitgeschichte interessiert, sollte zwei bis drei Stunden einplanen. Munster liegt etwa eine Viertelstunde östlich der A7.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Deutsches Panzermuseum Munster“: bei Kilometer 57,5 in Fahrtrichtung Süden und bei Kilometer 68,7 in Fahrtrichtung Norden. Von der Autobahn bis Munster sind es nach unserer Schätzung rund 17 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 17,
+    "abstecher_min": 17,
+    "abstecher_index": 3,
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Panzermuseum_Munster_Entrance.jpg/1920px-Panzermuseum_Munster_Entrance.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Panzermuseum_Munster_Entrance.jpg",
+      "urheber": "baku13",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Deutsches Panzermuseum Munster (Panzermuseum Munster Entrance)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Deutsches Panzermuseum Munster",
+        "url": "https://de.wikipedia.org/wiki/Deutsches_Panzermuseum_Munster"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-107",
+    "slug": "heide-park-resort",
+    "titel": "Heide Park Resort",
+    "schildtext": "Heide Park Resort",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 61.2
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 67.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "natur",
+    "ort": "Soltau",
+    "koordinaten_schild": {
+      "lat": 53.01288,
+      "lng": 9.93133,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.0244,
+      "lng": 9.8789
+    },
+    "beschreibung": "Das Heide Park Resort in Soltau ist mit rund 850.000 Quadratmetern der zweitgrößte Freizeitpark Deutschlands. Er liegt nahe der A7 und ist für viele Familien aus Norddeutschland das Ausflugsziel schlechthin. Betreiber ist die britische Merlin-Gruppe, zu der auch Legoland und Sea Life gehören.\n\nDer Park ist bekannt für seine Achterbahnen, darunter Holz- und Stahlbahnen, die zu den höchsten und schnellsten in Deutschland zählen. Daneben gibt es Wasserbahnen, Shows und viele Bereiche für kleinere Kinder. Zum Resort gehören ein Hotel und ein Feriendorf.\n\nFür einen kurzen Halt ist der Heide Park zu groß. Wer ihn besuchen möchte, plant am besten einen ganzen Tag ein und prüft vorher die Saisonzeiten; im Winter ist der Park weitgehend geschlossen.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Heide Park Resort“: bei Kilometer 61,2 in Fahrtrichtung Süden und bei Kilometer 67,5 in Fahrtrichtung Norden. Von der Autobahn bis Soltau sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 13,
+    "abstecher_index": 4,
+    "besuchsdauer": "ein Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Heide_Park_Eingang.jpg/1920px-Heide_Park_Eingang.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Heide_Park_Eingang.jpg",
+      "urheber": "Stefan Scheer",
+      "lizenz": "GFDL",
+      "lizenz_url": "https://www.gnu.org/copyleft/fdl.html",
+      "alt": "Foto: Heide Park Resort (Heide Park Eingang)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Heide Park Resort",
+        "url": "https://de.wikipedia.org/wiki/Heide_Park_Resort"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-108",
+    "slug": "residenzstadt-celle",
+    "titel": "Residenzstadt Celle",
+    "schildtext": "Residenzstadt Celle",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 69.8
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 141.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "stadt",
+    "ort": "Celle",
+    "koordinaten_schild": {
+      "lat": 52.56039,
+      "lng": 9.78939,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.6239,
+      "lng": 10.0775
+    },
+    "beschreibung": "Celle liegt am Südrand der Lüneburger Heide an der Aller und war lange Residenz der Herzöge von Braunschweig-Lüneburg. Das Celler Schloss ist das größte Schloss der südlichen Heide: eine vierflügelige Anlage mit markanten Ecktürmen, umgeben von einem Park und einem Wassergraben.\n\nIm Schloss befindet sich eines der ältesten erhaltenen Barocktheater Deutschlands, das bis heute bespielt wird. Ein Museum zeigt Räume und Geschichte der Residenz. Gleich nebenan beginnt die Altstadt mit mehr als 400 Fachwerkhäusern, die zu den geschlossensten Fachwerkensembles in Norddeutschland gehört.\n\nFür einen Abstecher bietet sich ein Rundgang vom Schloss durch die Gassen zur Stadtkirche an. Celle liegt etwas abseits der A7, sodass man für die Anfahrt etwas Zeit braucht; der Besuch lohnt sich trotzdem.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Residenzstadt Celle“: bei Kilometer 69,8 in Fahrtrichtung Süden und bei Kilometer 141,8 in Fahrtrichtung Norden. Von der Autobahn bis Celle sind es nach unserer Schätzung rund 24 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 24,
+    "abstecher_min": 31,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Celler_Schloss_April_2010.jpg/1920px-Celler_Schloss_April_2010.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Celler_Schloss_April_2010.jpg",
+      "urheber": "Hajotthu 09:29, 20. Apr. 2010 (CEST)",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Celler Schloss (Celler Schloss April 2010)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Celler Schloss",
+        "url": "https://de.wikipedia.org/wiki/Celler_Schloss"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-109",
+    "slug": "soltau-therme",
+    "titel": "Soltau-Therme",
+    "schildtext": "Soltau-Therme",
+    "autobahn": "A7",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 78.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "natur",
+    "ort": "Soltau",
+    "koordinaten_schild": {
+      "lat": 52.95933,
+      "lng": 9.89329,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.9917,
+      "lng": 9.8406
+    },
+    "beschreibung": "Die Soltau-Therme ist ein Sole- und Freizeitbad im Heidekreis und gehört mit mehreren Hunderttausend Gästen im Jahr zu den meistbesuchten Bädern Norddeutschlands. Das Besondere ist ihr Wasser: Die Sole wird aus 216 Metern Tiefe gefördert und hat ursprünglich einen Salzgehalt von etwa 30 Prozent.\n\nIn den Becken wird die Sole verdünnt, der Salzgehalt liegt dort bei bis zu 3,5 Prozent – ungefähr so viel wie im Meer. Das warme Salzwasser trägt den Körper und gilt als wohltuend für Haut und Atemwege. Neben Becken innen und außen gibt es einen Saunabereich.\n\nWer eine längere Fahrt durch die Heide unterbricht, kann hier entspannen, bevor es weitergeht. Badesachen gehören dafür ins Handgepäck. Soltau mit dem Heide Park und weiteren Ausflugszielen liegt gleich in der Nähe.\n\nDie braune Tafel für „Soltau-Therme“ steht laut unserer Quelle an der A7 bei Kilometer 78,2 in Fahrtrichtung Norden. Von der Autobahn bis Soltau sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 9,
+    "abstecher_index": 4,
+    "besuchsdauer": "2–4 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Soltau_-_Soltau-Therme_01_ies.jpg/1920px-Soltau_-_Soltau-Therme_01_ies.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Soltau_-_Soltau-Therme_01_ies.jpg",
+      "urheber": "Frank Vincentz",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Soltau-Therme (Soltau   Soltau Therme 01 ies)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Soltau-Therme",
+        "url": "https://de.wikipedia.org/wiki/Soltau-Therme"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-110",
+    "slug": "weltvogelpark-walsrode",
+    "titel": "Weltvogelpark Walsrode",
+    "schildtext": "Weltvogelpark Walsrode",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 86
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 90.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "natur",
+    "ort": "Walsrode",
+    "koordinaten_schild": {
+      "lat": 52.84898,
+      "lng": 9.69265,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.8811,
+      "lng": 9.6003
+    },
+    "beschreibung": "Der Weltvogelpark Walsrode gilt als größter Vogelpark der Welt. Er wurde 1962 eröffnet und liegt am nördlichen Stadtrand von Walsrode in der Lüneburger Heide. Auf 24 Hektar leben rund 4000 Vögel aus etwa 650 Arten – aus allen Kontinenten und Klimazonen.\n\nViele Vögel leben in begehbaren Volieren und Hallen, in denen man ihnen sehr nahe kommt. Es gibt Tropenhäuser, Wasserflächen mit Flamingos und Pelikanen, Papageien in großer Vielfalt und Freiflugvorführungen, bei denen Greifvögel und andere Arten über die Köpfe der Zuschauer hinwegfliegen.\n\nFür den Besuch sollte man mindestens einen halben Tag einplanen. Der Park ist weitläufig und gärtnerisch gestaltet, sodass er auch für Besucher ohne besonderes Interesse an Vögeln ein angenehmer Ort ist. Im Winter gelten eingeschränkte Öffnungszeiten.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Weltvogelpark Walsrode“: bei Kilometer 86 in Fahrtrichtung Süden und bei Kilometer 90,2 in Fahrtrichtung Norden. Von der Autobahn bis Walsrode sind es nach unserer Schätzung rund 11 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 11,
+    "abstecher_min": 13,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a5/VPW_Parkanlage.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:VPW_Parkanlage.jpg",
+      "urheber": "Thomas Hermes",
+      "lizenz": "CC BY 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by/2.5",
+      "alt": "Foto: Weltvogelpark Walsrode (VPW Parkanlage)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Weltvogelpark Walsrode",
+        "url": "https://de.wikipedia.org/wiki/Weltvogelpark_Walsrode"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-111",
+    "slug": "serengeti-park-hodenhagen",
+    "titel": "Serengeti-Park Hodenhagen",
+    "schildtext": "Serengeti-Park Hodenhagen",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 95.2
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 99.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "natur",
+    "ort": "Hodenhagen",
+    "koordinaten_schild": {
+      "lat": 52.75088,
+      "lng": 9.66577,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.7456,
+      "lng": 9.6167
+    },
+    "beschreibung": "Der Serengeti-Park in Hodenhagen ist nach eigenen Angaben der größte Safaripark Europas. Auf rund 220 Hektar leben etwa 2000 Tiere, dazu kommen über 100 Fahrgeschäfte und Shows. Seinen Namen hat der Park von der Savanne in Tansania.\n\nDas Herzstück ist die Safari: Mit dem eigenen Auto oder einem Parkbus fährt man durch große Gehege, in denen Zebras, Giraffen, Nashörner, Antilopen und Raubkatzen leben. Daneben gibt es einen klassischen Freizeitbereich mit Fahrgeschäften sowie ein Resort mit Übernachtungsmöglichkeiten.\n\nMit knapp 750.000 Gästen im Jahr ist der Park ein großes Ausflugsziel. Wer ihn besuchen möchte, sollte einen ganzen Tag einplanen und die Saisonzeiten vorab prüfen. Hodenhagen liegt nur wenige Minuten westlich der A7.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Serengeti-Park Hodenhagen“: bei Kilometer 95,2 in Fahrtrichtung Süden und bei Kilometer 99,2 in Fahrtrichtung Norden. Von der Autobahn bis Hodenhagen sind es nach unserer Schätzung rund 15 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 15,
+    "abstecher_min": 28,
+    "abstecher_index": 3,
+    "besuchsdauer": "ein Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Serengetipark_Eingang.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Serengetipark_Eingang.jpg",
+      "urheber": "Axel Hindemith",
+      "lizenz": "Public domain",
+      "alt": "Foto: Serengeti-Park (Serengetipark Eingang)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Serengeti-Park",
+        "url": "https://de.wikipedia.org/wiki/Serengeti-Park"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-112",
+    "slug": "deutsches-erdoelmuseum-wietze",
+    "titel": "Deutsches Erdölmuseum Wietze",
+    "schildtext": "Deutsches Erdölmuseum Wietze",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 107.1
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 109.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "industrie",
+    "ort": "Wietze",
+    "koordinaten_schild": {
+      "lat": 52.62646,
+      "lng": 9.72483,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.6603,
+      "lng": 9.8342
+    },
+    "beschreibung": "Dass in der Heide einmal nach Öl gebohrt wurde, wissen heute nur wenige. Doch Wietze westlich von Celle war um 1900 eines der wichtigsten Erdölfelder Deutschlands. Auf einem Teil dieses früheren Ölfelds liegt das Deutsche Erdölmuseum, das 1970 eröffnet wurde.\n\nIm Freigelände stehen originale Förderanlagen, Bohrtürme, Tanks und Pumpen aus den Jahren um 1900 bis 1930; viele davon stehen unter Denkmalschutz. Die Dauerausstellung im Museumsgebäude wurde 2023 erweitert und neu gestaltet. Sie erklärt, wie Erdöl entsteht, gefördert und genutzt wird, und erzählt vom Alltag im Ölfeld.\n\nFür technikinteressierte Reisende ist das Museum ein ungewöhnlicher Halt. Wer Zeit hat, kann den Besuch mit einem Abstecher nach Celle verbinden, das nur wenige Kilometer entfernt liegt.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Deutsches Erdölmuseum Wietze“: bei Kilometer 107,1 in Fahrtrichtung Süden und bei Kilometer 109,4 in Fahrtrichtung Norden. Von der Autobahn bis Wietze sind es nach unserer Schätzung rund 17 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 17,
+    "abstecher_min": 15,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Deutsches Erdölmuseum Wietze",
+        "url": "https://de.wikipedia.org/wiki/Deutsches_Erd%C3%B6lmuseum_Wietze"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-113",
+    "slug": "naturpark-suedheide",
+    "titel": "Naturpark Südheide",
+    "schildtext": "Naturpark Südheide",
+    "autobahn": "A7",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 114.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "natur",
+    "ort": "Südheide bei Celle",
+    "koordinaten_schild": {
+      "lat": 52.96781,
+      "lng": 9.90699,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.8063,
+      "lng": 10.1788
+    },
+    "beschreibung": "Der Naturpark Südheide wurde 1964 ausgewiesen und liegt im südlichen Teil der Lüneburger Heide, nördlich von Celle. Er ist geprägt von großen Kiefern- und Mischwäldern, offenen Heideflächen, Mooren und kleinen Flüssen.\n\nFast der gesamte Naturpark steht unter Schutz: Rund 90 Prozent der Fläche sind Landschaftsschutzgebiet, etwa fünf Prozent Naturschutzgebiet. Typisch sind die stillen Flusstäler von Örtze und Lutter, in denen Wanderwege und Kanustrecken verlaufen, sowie kleine Heidedörfer mit Höfen aus Fachwerk.\n\nEin Abstecher lohnt sich vor allem für Wanderer und Radfahrer. Bekannte Ausgangspunkte sind Orte wie Müden an der Örtze oder Hermannsburg. Im Spätsommer blüht auch hier die Heide, die Landschaft ist dann aber weniger überlaufen als im Norden um Wilsede.\n\nDie braune Tafel für „Naturpark Südheide“ steht laut unserer Quelle an der A7 bei Kilometer 114,8 in Fahrtrichtung Norden. Von der Autobahn bis Südheide bei Celle sind es nach unserer Schätzung rund 42 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 42,
+    "abstecher_min": 47,
+    "abstecher_index": 1,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Fa%C3%9Fberg_Heidebl%C3%BCte10.JPG/1920px-Fa%C3%9Fberg_Heidebl%C3%BCte10.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Fa%C3%9Fberg_Heidebl%C3%BCte10.JPG",
+      "urheber": "Hajotthu",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Naturpark Südheide (Faßberg Heideblüte10)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Naturpark Südheide",
+        "url": "https://de.wikipedia.org/wiki/Naturpark_S%C3%BCdheide"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-114",
+    "slug": "erlebnis-zoo-hannover",
+    "titel": "Erlebnis-Zoo Hannover",
+    "schildtext": "Erlebnis-Zoo Hannover",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 135.7
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 157.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "natur",
+    "ort": "Hannover",
+    "koordinaten_schild": {
+      "lat": 52.34656,
+      "lng": 9.87056,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.3808,
+      "lng": 9.7706
+    },
+    "beschreibung": "Der Erlebnis-Zoo Hannover wurde 1865 als achter Zoo in Deutschland gegründet und liegt am Rand der Eilenriede, dem großen Stadtwald Hannovers. Auf 22 Hektar lebten Anfang 2024 knapp 1500 Tiere aus rund 160 Arten.\n\nUm die Jahrtausendwende wurde der Zoo grundlegend umgestaltet. Seitdem sind die Tiere in sieben Themenwelten untergebracht, die an ihre Herkunftsregionen erinnern sollen: ein Dschungelpalast mit Elefanten und Tigern, eine Flusslandschaft in Afrika, ein kanadisches Bergbaugelände, eine australische Outback-Welt und ein niedersächsischer Bauernhof.\n\nFür einen Besuch sollte man mindestens einen halben Tag einplanen. Von der A7 aus führt der Weg durch das Stadtgebiet von Hannover, was je nach Verkehr dauern kann. Wer ohnehin eine längere Pause plant, findet hier ein Ziel für die ganze Familie.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Erlebnis-Zoo Hannover“: bei Kilometer 135,7 in Fahrtrichtung Süden und bei Kilometer 157,5 in Fahrtrichtung Norden. Von der Autobahn bis Hannover sind es nach unserer Schätzung rund 13 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 13,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Erlebnis-Zoo Hannover",
+        "url": "https://de.wikipedia.org/wiki/Erlebnis-Zoo_Hannover"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-115",
+    "slug": "unesco-welterbe-fagus-werk-in-alfeld",
+    "titel": "Fagus-Werk in Alfeld",
+    "schildtext": "UNESCO-WELTERBE · FAGUS-WERK IN ALFELD",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 159
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 214.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "industrie",
+    "ort": "Alfeld (Leine)",
+    "koordinaten_schild": {
+      "lat": 52.13964,
+      "lng": 10.00499,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.9837,
+      "lng": 9.8126
+    },
+    "beschreibung": "Das Fagus-Werk in Alfeld an der Leine sieht auf den ersten Blick aus wie ein Gebäude aus den 1920er-Jahren. Tatsächlich wurde es schon 1911 entworfen – von Walter Gropius und Adolf Meyer. Mit seinen gläsernen Fassaden und den Ecken ohne Stützen gilt es als eines der ersten Bauwerke der architektonischen Moderne.\n\nSeit 2011 gehören zehn Gebäude der Fabrik zum UNESCO-Welterbe, weil sie als Meilenstein der modernen Architektur und des Industriedesigns gelten. Bemerkenswert ist, dass das Werk bis heute in Betrieb ist: Hier werden weiterhin Schuhleisten hergestellt, und mehrere Firmen haben ihren Sitz auf dem Gelände.\n\nIn einem Teil der Anlage gibt es eine Ausstellung zur Geschichte des Werks, zu Gropius und zur Schuhleistenproduktion. Für Architekturinteressierte ist der Abstecher ins Leinetal ein Muss.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Fagus-Werk in Alfeld“: bei Kilometer 159 in Fahrtrichtung Süden und bei Kilometer 214,6 in Fahrtrichtung Norden. Von der Autobahn bis Alfeld (Leine) sind es nach unserer Schätzung rund 36 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 36,
+    "abstecher_min": 43,
+    "abstecher_index": 2,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": true,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Fagus_Gropius_Hauptgebaeude_200705_wiki_front.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Fagus_Gropius_Hauptgebaeude_200705_wiki_front.jpg",
+      "urheber": "Carsten Janssen",
+      "lizenz": "CC BY-SA 2.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "alt": "Foto: Fagus-Werk (Fagus Gropius Hauptgebaeude 200705 wiki front)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Fagus-Werk",
+        "url": "https://de.wikipedia.org/wiki/Fagus-Werk"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-116",
+    "slug": "schloss-marienburg-sitz-der-welfen",
+    "titel": "Schloss Marienburg",
+    "schildtext": "Schloss Marienburg · Sitz der Welfen",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 172.9
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 182.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "burg",
+    "ort": "Pattensen",
+    "koordinaten_schild": {
+      "lat": 52.20609,
+      "lng": 9.93595,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.1728,
+      "lng": 9.7661
+    },
+    "beschreibung": "Hoch auf dem Marienberg bei Pattensen, südlich von Hannover, steht Schloss Marienburg. König Georg V. von Hannover ließ es von 1858 bis 1869 als Sommerresidenz bauen – als Geschenk an seine Frau, Königin Marie, zu ihrem 39. Geburtstag. Entworfen hat es der Architekt Conrad Wilhelm Hase.\n\nDie neugotische Vierflügelanlage mit Türmen und Zinnen wirkt wie eine mittelalterliche Burg, ist aber ein Bau des Historismus. Im Inneren gelten Rittersaal, Bibliothek und Schlosskapelle als besonders sehenswert. Das Schloss ist eng mit dem Haus der Welfen verbunden, darauf verweist auch die Tafel.\n\nWichtig für die Planung: Wegen umfangreicher Sanierungsarbeiten ist Schloss Marienburg seit 2023 bis auf Weiteres geschlossen. Den Blick auf die Anlage über dem Leinetal kann man dennoch genießen. Vor einem Besuch lohnt es sich, den aktuellen Stand zu prüfen.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Schloss Marienburg“: bei Kilometer 172,9 in Fahrtrichtung Süden und bei Kilometer 182,4 in Fahrtrichtung Norden. Von der Autobahn bis Pattensen sind es nach unserer Schätzung rund 25 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 25,
+    "abstecher_min": 27,
+    "abstecher_index": 2,
+    "besuchsdauer": "1 Std. (Außenansicht)",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Aerial_image_of_Marienburg_Castle_%28view_from_the_south%29.jpg/1920px-Aerial_image_of_Marienburg_Castle_%28view_from_the_south%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Marienburg_Castle_(view_from_the_south).jpg",
+      "urheber": "Carsten Steger",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Schloss Marienburg (Pattensen) (Aerial image of Marienburg Castle (view from the south))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Schloss Marienburg (Pattensen)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Marienburg_(Pattensen)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Das Schloss ist laut Wikipedia seit 2023 wegen Sanierung bis auf Weiteres geschlossen. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-117",
+    "slug": "freilichtmuseum-am-kiekeberg-wildpark-schwarze-berge",
+    "titel": "Freilichtmuseum am Kiekeberg",
+    "schildtext": "Freilichtmuseum am Kiekeberg · Wildpark Schwarze Berge",
+    "autobahn": "A7",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 174.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "museum",
+    "ort": "Rosengarten-Ehestorf",
+    "koordinaten_schild": {
+      "lat": 53.44203,
+      "lng": 9.91956,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.4391,
+      "lng": 9.904
+    },
+    "beschreibung": "Das Freilichtmuseum am Kiekeberg liegt in den Harburger Bergen, kurz hinter der Stadtgrenze Hamburgs, zwischen den Orten Ehestorf und Vahrendorf. Früher gehörte es zu Hamburg, heute wird es von einer gemeinnützigen Stiftung getragen.\n\nAuf dem Gelände stehen historische Bauernhäuser, Scheunen und Werkstätten aus der Region zwischen Elbe und Heide, die hier wieder aufgebaut wurden. Sie zeigen, wie Menschen in Dörfern der Lüneburger Heide und der Elbmarsch über die Jahrhunderte gelebt und gearbeitet haben. Es gibt Tiere alter Haustierrassen, Gärten und regelmäßige Vorführungen alter Handwerke.\n\nAuf der Tafel steht auch der Wildpark Schwarze Berge, der in direkter Nachbarschaft liegt. Beide Ziele lassen sich gut zu einem Familientag verbinden. Von der A7 sind es nur wenige Kilometer.\n\nDie braune Tafel für „Freilichtmuseum am Kiekeberg“ steht laut unserer Quelle an der A7 bei Kilometer 174,9 in Fahrtrichtung Norden. Von der Autobahn bis Rosengarten-Ehestorf sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Ines_Ausstellung%3B_Kiekeberg_026.jpg/1920px-Ines_Ausstellung%3B_Kiekeberg_026.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Ines_Ausstellung;_Kiekeberg_026.jpg",
+      "urheber": "John N.",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Freilichtmuseum am Kiekeberg (Ines Ausstellung; Kiekeberg 026)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Freilichtmuseum am Kiekeberg",
+        "url": "https://de.wikipedia.org/wiki/Freilichtmuseum_am_Kiekeberg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-118",
+    "slug": "moor-und-sole-bad-salzdetfurth",
+    "titel": "Bad Salzdetfurth",
+    "schildtext": "Moor und Sole · Bad Salzdetfurth",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 192
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 212
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "stadt",
+    "ort": "Bad Salzdetfurth",
+    "koordinaten_schild": {
+      "lat": 52.12438,
+      "lng": 10.05817,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.0653,
+      "lng": 10.0092
+    },
+    "beschreibung": "Bad Salzdetfurth liegt im Tal der Lamme südlich von Hildesheim. Die Tafel nennt die beiden Dinge, für die der Ort bekannt ist: Moor und Sole. Die Stadt ist als Sole- und Moorheilbad staatlich anerkannt.\n\nDie Geschichte des Ortes ist eng mit dem Salz verbunden. Erstmals urkundlich erwähnt wurde er 1194, und die ersten Bewohner waren wohl Salzsieder. Später kam der Kalibergbau hinzu: Die Kaliwerke Salzdetfurth, eine der ältesten Vorgängergesellschaften des heutigen Konzerns K+S, hatten von 1889 bis 1971 hier ihren Sitz.\n\nHeute ist Bad Salzdetfurth ein ruhiger Kurort mit Kurpark, Gradierwerk und Fachwerkhäusern im alten Ortskern. Für einen Abstecher bietet sich ein Spaziergang am Gradierwerk an, wo man die salzhaltige Luft einatmen kann.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Bad Salzdetfurth“: bei Kilometer 192 in Fahrtrichtung Süden und bei Kilometer 212 in Fahrtrichtung Norden. Von der Autobahn bis Bad Salzdetfurth sind es nach unserer Schätzung rund 10 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 10,
+    "abstecher_min": 13,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/04/Bad_Salzdetfurth.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bad_Salzdetfurth.JPG",
+      "urheber": "Elelicht",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Bad Salzdetfurth (Bad Salzdetfurth)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Bad Salzdetfurth",
+        "url": "https://de.wikipedia.org/wiki/Bad_Salzdetfurth"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-119",
+    "slug": "kloster-lamspringe",
+    "titel": "Kloster Lamspringe",
+    "schildtext": "Kloster Lamspringe",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 210.7
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 217.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "kirche",
+    "ort": "Lamspringe",
+    "koordinaten_schild": {
+      "lat": 51.95955,
+      "lng": 10.13992,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.9634,
+      "lng": 10.0161
+    },
+    "beschreibung": "Das Kloster Lamspringe im Landkreis Hildesheim hat eine ungewöhnliche Geschichte. Gegründet wurde es im 9. Jahrhundert als Benediktinerinnenkloster und war über lange Zeit ein reicher Wirtschaftsbetrieb mit großem Landbesitz.\n\nNach der Reformation kamen im 17. Jahrhundert englische Benediktinermönche nach Lamspringe, die in ihrer Heimat nicht als katholische Ordensgemeinschaft leben durften. So wurde Lamspringe zum einzigen englischen Kloster auf deutschem Boden – ein Kapitel, das bis zur Aufhebung im 19. Jahrhundert dauerte.\n\nErhalten sind die barocke Klosterkirche und weitere Gebäude der Anlage, umgeben von einem Park. Für Reisende ist es ein ruhiger Ort für eine kurze Pause abseits der Autobahn, an dem sich ein Stück europäischer Kirchengeschichte entdecken lässt.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Kloster Lamspringe“: bei Kilometer 210,7 in Fahrtrichtung Süden und bei Kilometer 217,3 in Fahrtrichtung Norden. Von der Autobahn bis Lamspringe sind es nach unserer Schätzung rund 12 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 12,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Lamspringe_Kirche_2210.JPG/1920px-Lamspringe_Kirche_2210.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Lamspringe_Kirche_2210.JPG",
+      "urheber": "Kirchenfan",
+      "lizenz": "CC0",
+      "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt": "Foto: Kloster Lamspringe (Lamspringe Kirche 2210)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Kloster Lamspringe",
+        "url": "https://de.wikipedia.org/wiki/Kloster_Lamspringe"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-120",
+    "slug": "festspiel-und-roswitha-stadt-bad-gandersheim",
+    "titel": "Bad Gandersheim",
+    "schildtext": "Festspiel- und Roswitha-Stadt · Bad Gandersheim",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 215.3
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 236.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "stadt",
+    "ort": "Bad Gandersheim",
+    "koordinaten_schild": {
+      "lat": 51.86685,
+      "lng": 10.12631,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.8701,
+      "lng": 10.026
+    },
+    "beschreibung": "Bad Gandersheim nennt sich auf der Tafel Festspiel- und Roswitha-Stadt. Beides hat mit dem Stift zu tun, um das die Stadt gewachsen ist: Im 10. Jahrhundert lebte hier die Kanonisse Roswitha von Gandersheim, die als erste namentlich bekannte Dichterin im deutschen Raum gilt.\n\nVor der romanischen Stiftskirche finden jeden Sommer, von Mitte Juni bis Mitte August, die Gandersheimer Domfestspiele statt. Sie sind das größte Freilichttheater Niedersachsens und gehören zu den traditionsreichsten Festspielen in Deutschland; jährlich kommen über 55.000 Zuschauer.\n\nAuch außerhalb der Festspielzeit lohnt sich ein Abstecher: Die Altstadt hat schöne Fachwerkhäuser, und die Stiftskirche ist ein bedeutender romanischer Bau. Bad Gandersheim ist zudem ein Kurort mit Solebad.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Bad Gandersheim“: bei Kilometer 215,3 in Fahrtrichtung Süden und bei Kilometer 236,3 in Fahrtrichtung Norden. Von der Autobahn bis Bad Gandersheim sind es nach unserer Schätzung rund 13 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 13,
+    "abstecher_min": 15,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Gandersheimer Domfestspiele",
+        "url": "https://de.wikipedia.org/wiki/Gandersheimer_Domfestspiele"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-121",
+    "slug": "harz",
+    "titel": "Harz",
+    "schildtext": "UNESCO-Welterbe im Harz",
+    "autobahn": "A7",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 215.9
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 226.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "natur",
+    "ort": "Harz",
+    "koordinaten_schild": {
+      "lat": 51.83886,
+      "lng": 10.11867,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.75,
+      "lng": 10.6333
+    },
+    "beschreibung": "Der Harz ist das höchste Gebirge Norddeutschlands und liegt im Dreieck von Niedersachsen, Sachsen-Anhalt und Thüringen. Höchster Gipfel ist der Brocken mit rund 1141 Metern. Von der A7 aus sieht man den Harz bei gutem Wetter als dunklen Höhenzug im Osten.\n\nTypisch sind dichte Wälder, Hochflächen, tief eingeschnittene Täler mit Bächen und Wasserfällen und viele Stauseen. Über Jahrhunderte prägte der Bergbau die Region; davon zeugen Bergwerke, Teiche und Gräben, die heute teilweise zum UNESCO-Welterbe gehören – darauf weist eine der beiden Tafeln ausdrücklich hin. Ein Teil des Gebirges ist Nationalpark.\n\nDer Harz ist eher ein Ziel für einen ganzen Tag oder mehrere Tage als für einen kurzen Halt. Gut erreichbare Ausgangspunkte von der A7 sind etwa Goslar, Osterode oder Seesen.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Harz“: bei Kilometer 215,9 in Fahrtrichtung Norden und bei Kilometer 226,4 in Fahrtrichtung Norden. Von der Autobahn bis Harz sind es nach unserer Schätzung rund 57 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 57,
+    "abstecher_min": 51,
+    "abstecher_index": 2,
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "unesco": true,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Ilfeld%2C_Poppenberg%2C_Blick_zu_den_Bergen_im_Brockenmassiv.jpg/1920px-Ilfeld%2C_Poppenberg%2C_Blick_zu_den_Bergen_im_Brockenmassiv.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Ilfeld,_Poppenberg,_Blick_zu_den_Bergen_im_Brockenmassiv.jpg",
+      "urheber": "Dguendel",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Harz (Mittelgebirge) (Ilfeld, Poppenberg, Blick zu den Bergen im Brockenmassiv)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Harz (Mittelgebirge)",
+        "url": "https://de.wikipedia.org/wiki/Harz_(Mittelgebirge)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-122",
+    "slug": "einbeck-ps-speicher",
+    "titel": "Einbeck und PS-Speicher",
+    "schildtext": "Oldtimer – Fachwerk – Bier · Einbeck",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 238
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 238.1
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 244.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "museum",
+    "ort": "Einbeck",
+    "koordinaten_schild": {
+      "lat": 51.7278,
+      "lng": 9.95731,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.8195,
+      "lng": 9.8601
+    },
+    "beschreibung": "„Oldtimer – Fachwerk – Bier“: Die Tafel fasst in drei Worten zusammen, wofür Einbeck bekannt ist. Die Stadt im Leinetal hat eine der schönsten Fachwerk-Altstädte Niedersachsens, und Einbecker Bier wurde schon im Mittelalter weit exportiert. Der Name des Biertyps Bock soll sich vom Wort Einbeck ableiten.\n\nFür die Oldtimer steht der PS-Speicher, auf den eine zweite Tafel eigens hinweist. Das Museum für Motorräder und Automobile wurde im Juli 2014 in einem umgebauten Kornspeicher eröffnet. Es versteht sich als Erlebnisausstellung zur Geschichte der individuellen Mobilität: vom Laufrad über frühe Motorräder bis zu Autos des 20. Jahrhunderts. Träger ist eine gemeinnützige Stiftung.\n\nMuseum und Altstadt liegen nah beieinander, sodass sich beides gut zu einem längeren Halt verbinden lässt. Für den PS-Speicher allein sollte man zwei bis drei Stunden einplanen.\n\nAn der A7 gibt es laut unserer Quelle drei Tafeln für „Einbeck und PS-Speicher“: bei Kilometer 238 in Fahrtrichtung Süden, bei Kilometer 238,1 in Fahrtrichtung Süden und bei Kilometer 244,1 in Fahrtrichtung Norden. Von der Autobahn bis Einbeck sind es nach unserer Schätzung rund 16 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 16,
+    "abstecher_min": 17,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/10/Daimler-Reitwagen_PS-Speicher_Einbeck.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Daimler-Reitwagen_PS-Speicher_Einbeck.jpg",
+      "urheber": "Dirk Godlinski",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: PS-Speicher (Daimler Reitwagen PS Speicher Einbeck)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: PS-Speicher",
+        "url": "https://de.wikipedia.org/wiki/PS-Speicher"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-123",
+    "slug": "northeimer-seenplatte",
+    "titel": "Northeimer Seenplatte",
+    "schildtext": "Northeimer Seenplatte",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 239.4
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 243.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "natur",
+    "ort": "Northeim",
+    "koordinaten_schild": {
+      "lat": 51.73098,
+      "lng": 9.96569,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.7342,
+      "lng": 9.9623
+    },
+    "beschreibung": "Die Northeimer Seenplatte liegt direkt an der A7 im Leinetal bei Northeim. Die Seen sind nicht natürlich entstanden, sondern durch den Abbau von Kies. Nach dem Ende der Arbeiten füllten sie sich mit Grundwasser und wurden zu einem Naherholungsgebiet.\n\nHeute gibt es hier Badestellen, Wege für Spaziergänger und Radfahrer sowie Möglichkeiten für Wassersport wie Segeln, Surfen und Tauchen. Einige Bereiche sind der Natur vorbehalten; auf den Wasserflächen rasten viele Wasservögel, die man von Beobachtungspunkten aus sehen kann.\n\nFür eine Pause von der Autobahn ist die Seenplatte ein guter Ort: kurze Wege, viel Wasser und im Sommer die Gelegenheit zum Baden. Die Altstadt von Northeim mit Fachwerkhäusern liegt nur wenige Minuten entfernt.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Northeimer Seenplatte“: bei Kilometer 239,4 in Fahrtrichtung Süden und bei Kilometer 243,7 in Fahrtrichtung Norden. Von der Autobahn bis Northeim sind es nach unserer Schätzung rund 2 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 2,
+    "abstecher_min": 4,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Northeim_und_Northeimer_Seenplatte.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Northeim_und_Northeimer_Seenplatte.jpg",
+      "urheber": "Toksave",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Northeimer Seenplatte (Northeim und Northeimer Seenplatte)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Northeimer Seenplatte",
+        "url": "https://de.wikipedia.org/wiki/Northeimer_Seenplatte"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-124",
+    "slug": "hardenberg-burgruine-burg-plesse",
+    "titel": "Burg Hardenberg und Burg Plesse",
+    "schildtext": "Hardenberg Burgruine · Burg Plesse",
+    "autobahn": "A7",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 251
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "burg",
+    "ort": "Nörten-Hardenberg",
+    "koordinaten_schild": {
+      "lat": 51.6322,
+      "lng": 9.92001,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.6299,
+      "lng": 9.949
+    },
+    "beschreibung": "Gleich zwei Burgruinen nennt diese Tafel im Leinetal zwischen Northeim und Göttingen. Die Burg Hardenberg bei Nörten-Hardenberg ist eine Felsenburg auf einer Kuppe mit steil abfallenden Wänden. Von ihr aus beherrschten die Herren von Hardenberg über Jahrhunderte das Umland.\n\nDie Burg Plesse liegt auf einem Bergsporn bei Bovenden auf der anderen Seite des Tals. Ihr Bergfried und die Mauerreste sind schon von Weitem zu sehen, und vom Burgberg hat man einen weiten Blick über das Leinetal bis nach Göttingen.\n\nBeide Ruinen lassen sich zu Fuß erkunden und sind beliebte Ausflugsziele in der Region. Wer nur kurz Zeit hat, entscheidet sich für eine von beiden; zusammen sind sie ein schöner Halbtagesausflug mit Wanderung und Aussicht.\n\nDie braune Tafel für „Burg Hardenberg und Burg Plesse“ steht laut unserer Quelle an der A7 bei Kilometer 251 in Fahrtrichtung Süden. Von der Autobahn bis Nörten-Hardenberg sind es nach unserer Schätzung rund 4 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 4,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Burg Hardenberg (Nörten-Hardenberg)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Hardenberg_(N%C3%B6rten-Hardenberg)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-125",
+    "slug": "duderstadt-historische-fachwerkstadt",
+    "titel": "Duderstadt",
+    "schildtext": "Duderstadt · Historische Fachwerkstadt",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 251.1
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 274.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "stadt",
+    "ort": "Duderstadt",
+    "koordinaten_schild": {
+      "lat": 51.57969,
+      "lng": 9.9117,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.5123,
+      "lng": 10.2575
+    },
+    "beschreibung": "Duderstadt im Untereichsfeld ist eine der großen Fachwerkstädte Deutschlands. Rund 600 Bürgerhäuser aus verschiedenen Epochen prägen die Altstadt, die meisten davon in Fachwerk. Die Stadt gehört zur Deutschen Fachwerkstraße.\n\nBesonders auffällig ist der Westerturm, ein Stadttor mit einer gedrehten Turmspitze, die schon von Weitem zu erkennen ist. Dazu kommen zwei große Stadtkirchen, St. Cyriakus und St. Servatius, mit mächtigen Türmen, eine restaurierte Stadtmauer und das Rathaus, das zu den ältesten in Deutschland zählt.\n\nDuderstadt liegt etwa eine halbe Stunde östlich der A7. Für den Abstecher sollte man sich daher etwas Zeit nehmen, wird aber mit einer der geschlossensten historischen Altstädte Niedersachsens belohnt. Ein Rundgang vom Westerturm über die Marktstraße zum Rathaus zeigt das Wichtigste.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Duderstadt“: bei Kilometer 251,1 in Fahrtrichtung Süden und bei Kilometer 274,8 in Fahrtrichtung Norden. Von der Autobahn bis Duderstadt sind es nach unserer Schätzung rund 37 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 37,
+    "abstecher_min": 36,
+    "abstecher_index": 1,
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Westerturm_09-08-02.jpg/1920px-Westerturm_09-08-02.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Westerturm_09-08-02.jpg",
+      "urheber": "Amrhingar",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Duderstadt (Westerturm 09 08 02)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Duderstadt",
+        "url": "https://de.wikipedia.org/wiki/Duderstadt"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-126",
+    "slug": "weserbergland",
+    "titel": "Weserbergland",
+    "schildtext": "Weserbergland",
+    "autobahn": "A7",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 261
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "natur",
+    "ort": "Weserbergland",
+    "koordinaten_schild": {
+      "lat": 52.14602,
+      "lng": 9.99602,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.9667,
+      "lng": 9.5
+    },
+    "beschreibung": "Das Weserbergland ist eine Mittelgebirgslandschaft beiderseits der Weser zwischen Hann. Münden im Süden und Porta Westfalica im Norden. Es reicht über Teile von Niedersachsen, Hessen und Nordrhein-Westfalen und erreicht knapp 528 Meter Höhe.\n\nDie Landschaft ist von Wäldern, Höhenzügen und dem gewundenen Tal der Weser geprägt. Am Fluss liegen Städte wie Höxter, Holzminden und Hameln, in denen die sogenannte Weserrenaissance zu sehen ist: prächtige Bürgerhäuser und Schlösser aus dem 16. und frühen 17. Jahrhundert. Bekannt ist die Region auch als Heimat vieler Märchen und Sagen.\n\nEin Abstecher ins Weserbergland eignet sich eher für einen ganzen Tag. Von der A7 aus gelangt man über Göttingen und Hann. Münden ins Wesertal; der Weser-Radweg folgt dem Fluss auf ganzer Länge.\n\nDie braune Tafel für „Weserbergland“ steht laut unserer Quelle an der A7 bei Kilometer 261 in Fahrtrichtung Norden. Von der Autobahn bis Weserbergland sind es nach unserer Schätzung rund 63 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 63,
+    "abstecher_min": 86,
+    "abstecher_index": 1,
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Das_Weserbergland_mit_Blick_auf_die_M%C3%BCnchhausenstadt_Bodenwerder_und_die_R%C3%BChler_Schweiz.JPG/1920px-Das_Weserbergland_mit_Blick_auf_die_M%C3%BCnchhausenstadt_Bodenwerder_und_die_R%C3%BChler_Schweiz.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Das_Weserbergland_mit_Blick_auf_die_M%C3%BCnchhausenstadt_Bodenwerder_und_die_R%C3%BChler_Schweiz.JPG",
+      "urheber": "Angela2463",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Weserbergland (Das Weserbergland mit Blick auf die Münchhausenstadt Bodenwerder und die Rühler Schweiz)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Weserbergland",
+        "url": "https://de.wikipedia.org/wiki/Weserbergland"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-127",
+    "slug": "goettingen-universitaetsstadt",
+    "titel": "Universitätsstadt Göttingen",
+    "schildtext": "Göttingen · Universitätsstadt",
+    "autobahn": "A7",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 270.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "stadt",
+    "ort": "Göttingen",
+    "koordinaten_schild": {
+      "lat": 51.5324,
+      "lng": 9.87931,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.5339,
+      "lng": 9.9356
+    },
+    "beschreibung": "Göttingen ist durch und durch Universitätsstadt: Etwa ein Viertel der Einwohner studiert. Die Georg-August-Universität ist die älteste und größte Hochschule Niedersachsens, und zahlreiche Nobelpreisträger haben hier gelehrt oder geforscht.\n\nDie Stadt an der Leine wurde 953 erstmals als Dorf Gutingi erwähnt und erhielt um 1230 die Stadtrechte. Die Altstadt mit Fachwerkhäusern, gotischen Kirchen und dem Alten Rathaus ist gut erhalten. Davor steht das Gänseliesel, eine kleine Brunnenfigur, die von frisch promovierten Studierenden traditionell geküsst wird.\n\nFür einen Abstecher eignet sich ein Rundgang durch die Fußgängerzone und über den Wall, der die Altstadt umgibt. Cafés und Buchhandlungen gibt es reichlich. Göttingen liegt direkt an der A7 und ist schnell erreichbar.\n\nDie braune Tafel für „Universitätsstadt Göttingen“ steht laut unserer Quelle an der A7 bei Kilometer 270,4 in Fahrtrichtung Norden. Von der Autobahn bis Göttingen sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 12,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Goettingen_Marktplatz_Oct06_Antilived.jpg/1920px-Goettingen_Marktplatz_Oct06_Antilived.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Goettingen_Marktplatz_Oct06_Antilived.jpg",
+      "urheber": "Daniel Schwen",
+      "lizenz": "CC BY 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by/2.5",
+      "alt": "Foto: Göttingen (Goettingen Marktplatz Oct06 Antilived)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Göttingen",
+        "url": "https://de.wikipedia.org/wiki/G%C3%B6ttingen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-128",
+    "slug": "schloss-berlepsch",
+    "titel": "Schloss Berlepsch",
+    "schildtext": "Schloss Berlepsch · Tor zum Mittelalter GrimmHeimat NordHessen",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 279.2
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 283.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "burg",
+    "ort": "Witzenhausen-Hübenthal",
+    "koordinaten_schild": {
+      "lat": 51.40809,
+      "lng": 9.82084,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.3961,
+      "lng": 9.8322
+    },
+    "beschreibung": "Schloss Berlepsch liegt im Werra-Meißner-Kreis in Nordhessen, nur wenige Hundert Meter von der Landesgrenze zu Niedersachsen entfernt. Die Tafel nennt es „Tor zum Mittelalter“ – und tatsächlich wirkt die Anlage mit Türmen, Mauern und Innenhof wie aus einer anderen Zeit.\n\nEs handelt sich um eine dreiflügelige Burganlage mit Innenhof und Park, etwa 400 Meter nordöstlich des Witzenhausener Ortsteils Hübenthal. Benannt ist sie nach dem Adelsgeschlecht von Berlepsch, das hier seit dem Mittelalter seinen Sitz hat. Ihr heutiges Aussehen erhielt die Anlage zu großen Teilen durch Umbauten im 19. Jahrhundert.\n\nDas Schloss wird für Veranstaltungen, Führungen und Feiern genutzt. Die Tafel in Fahrtrichtung Süden nennt zusätzlich die „GrimmHeimat NordHessen“, den touristischen Namen der Region. Ob und wann Führungen stattfinden, sollte man vor dem Besuch erfragen.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Schloss Berlepsch“: bei Kilometer 279,2 in Fahrtrichtung Süden und bei Kilometer 283,5 in Fahrtrichtung Norden. Von der Autobahn bis Witzenhausen-Hübenthal sind es nach unserer Schätzung rund 14 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 14,
+    "abstecher_min": 13,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Schloss_Berlepsch001.jpg/1920px-Schloss_Berlepsch001.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schloss_Berlepsch001.jpg",
+      "urheber": "Bytfisch",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Schloss Berlepsch (Schloss Berlepsch001)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Schloss Berlepsch",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Berlepsch"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-129",
+    "slug": "historische-altstadt-hann-muenden",
+    "titel": "Hann. Münden",
+    "schildtext": "Historische Altstadt Hann. Münden",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 282.8
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 299.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "stadt",
+    "ort": "Hann. Münden",
+    "koordinaten_schild": {
+      "lat": 51.39719,
+      "lng": 9.67155,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.4167,
+      "lng": 9.65
+    },
+    "beschreibung": "Hann. Münden – ausgeschrieben Hannoversch Münden – liegt dort, wo Werra und Fulda zusammenfließen und zur Weser werden. Deshalb nennt sich die Stadt auch Drei-Flüsse-Stadt. An der Spitze der Landzunge, dem Weserstein, wird der Zusammenfluss mit einem Spruch gewürdigt.\n\nDie Altstadt ist ein dichtes Ensemble aus Fachwerkhäusern, ergänzt durch das Rathaus im Stil der Weserrenaissance und das Welfenschloss. Bekannt ist Hann. Münden außerdem als Sterbeort des Wanderarztes Johann Andreas Eisenbarth, besser bekannt als Doktor Eisenbarth, an den in der Stadt vieles erinnert. Auch Alexander von Humboldt soll von der Lage im Tal begeistert gewesen sein.\n\nFür einen Abstecher bietet sich ein Spaziergang durch die Gassen bis zum Weserstein an. Im Sommer starten von hier Ausflugsschiffe auf der Weser.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Hann. Münden“: bei Kilometer 282,8 in Fahrtrichtung Süden und bei Kilometer 299,7 in Fahrtrichtung Norden. Von der Autobahn bis Hann. Münden sind es nach unserer Schätzung rund 14 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 14,
+    "abstecher_min": 12,
+    "abstecher_index": 3,
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/00_8133_Hann._M%C3%BCnden_-_Niedersachsen.jpg/1920px-00_8133_Hann._M%C3%BCnden_-_Niedersachsen.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:00_8133_Hann._M%C3%BCnden_-_Niedersachsen.jpg",
+      "urheber": "W. Bulach",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Hann. Münden (00 8133 Hann. Münden   Niedersachsen)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Hann. Münden",
+        "url": "https://de.wikipedia.org/wiki/Hann._M%C3%BCnden"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-130",
+    "slug": "tierpark-sababurg",
+    "titel": "Tierpark Sababurg",
+    "schildtext": "Tierpark Sababurg",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 303.1
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 304.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "natur",
+    "ort": "Hofgeismar-Sababurg",
+    "koordinaten_schild": {
+      "lat": 51.39766,
+      "lng": 9.67273,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.5453,
+      "lng": 9.5353
+    },
+    "beschreibung": "Der Tierpark Sababurg im Reinhardswald zählt zu den ältesten Wildparks Europas. Er wurde bereits 1571 als Tiergarten an der Zapfenburg angelegt, wie die Sababurg damals hieß, und trägt seit 1973 seinen heutigen Namen.\n\nMit rund 130 Hektar ist der Park sehr weitläufig. Lange Eichenalleen durchziehen das Gelände, und im Westen grenzt der Urwald Sababurg an, ein seit Langem nicht mehr bewirtschafteter Wald mit uralten Bäumen. In großzügigen Freigehegen leben heimische Tierarten, darunter auch solche, die vom Aussterben bedroht sind.\n\nÜber dem Park thront die Sababurg, die als Dornröschenschloss bekannt ist. Wer Zeit hat, verbindet Tierpark, Burg und einen Spaziergang im Urwald zu einem Ausflug in die Märchenlandschaft Nordhessens. Für den Tierpark allein sollte man einige Stunden einplanen.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Tierpark Sababurg“: bei Kilometer 303,1 in Fahrtrichtung Süden und bei Kilometer 304,8 in Fahrtrichtung Norden. Von der Autobahn bis Hofgeismar-Sababurg sind es nach unserer Schätzung rund 37 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 37,
+    "abstecher_min": 38,
+    "abstecher_index": 1,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Tierpark_Sababurg_Wildpark.jpg/1920px-Tierpark_Sababurg_Wildpark.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Tierpark_Sababurg_Wildpark.jpg",
+      "urheber": "Presse03",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Tierpark Sababurg (Tierpark Sababurg Wildpark)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Tierpark Sababurg",
+        "url": "https://de.wikipedia.org/wiki/Tierpark_Sababurg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
   }
 ]
