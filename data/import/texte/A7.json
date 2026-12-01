@@ -1023,5 +1023,478 @@
     "besuchsdauer": "halber Tag",
     "eintritt": true,
     "beschreibung": "Am Südrand der Altstadt von Bad Windsheim liegt eines der großen Freilichtmuseen Deutschlands. Das Fränkische Freilandmuseum umfasst 45 Hektar und gehört dem Bezirk Mittelfranken. Gegründet wurde es 1976, die ersten Gebäude wurden ab 1979 aufgebaut.\n\nInzwischen stehen über 120 Gebäude auf dem Gelände. Sie wurden an ihren ursprünglichen Standorten in Franken abgebaut und hier möglichst originalgetreu wieder errichtet. Bauernhöfe, Mühlen, Handwerkerhäuser, eine Brauerei und ein mittelalterliches Bauernhaus zeigen, wie Menschen in Franken über viele Jahrhunderte gelebt und gearbeitet haben. Die Häuser sind in Baugruppen nach Regionen geordnet.\n\nZum Museum gehören Gärten, Felder und alte Haustierrassen. Für den Besuch sollte man mindestens einen halben Tag einplanen; gutes Schuhwerk ist sinnvoll, denn die Wege sind lang."
+  },
+  {
+    "kandidaten": [
+      "burg-colmberg"
+    ],
+    "titel": "Burg Colmberg",
+    "kategorie": "burg",
+    "ort": "Colmberg",
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "beschreibung": "Die Burg Colmberg, auch Burg Kolbenberg genannt, thront auf einem gut 500 Meter hohen Bergsporn über dem Markt Colmberg im oberen Altmühltal. Die Spornburg liegt rund 35 Meter über dem Ort und ist schon von Weitem zu sehen.\n\nDie Anlage geht ins Hochmittelalter zurück und gehörte später lange den Burggrafen von Nürnberg aus dem Haus Hohenzollern, die von hier aus einen Teil ihres fränkischen Besitzes verwalteten. Mit Ringmauer, Torbau und Bergfried hat sie das Bild einer mittelalterlichen Burg weitgehend bewahrt.\n\nDie Burg ist in Privatbesitz; ob Innenräume oder Gastronomie zugänglich sind, sollte man vorab prüfen. Auch so lohnt der kurze Weg hinauf, um die Mauern zu sehen und den Blick über das Altmühltal zu genießen. Rothenburg ob der Tauber liegt nur wenige Kilometer entfernt."
+  },
+  {
+    "kandidaten": [
+      "schloss-schillingsfuerst-bayerischer-jagdfalkenhof"
+    ],
+    "titel": "Schloss Schillingsfürst",
+    "kategorie": "burg",
+    "ort": "Schillingsfürst",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Schloss Schillingsfürst steht auf einem nach Westen vorspringenden Bergsporn der Frankenhöhe und beherrscht weithin die Landschaft. Es ist bis heute Sitz der Fürsten zu Hohenlohe-Schillingsfürst. Zwei Halsgräben trennen das Schloss vom Hinterland; die dazugehörigen Wälle sind inzwischen verschwunden.\n\nDie barocke Anlage kann bei Führungen besichtigt werden. Gezeigt werden Räume mit historischer Ausstattung, die von der Geschichte des Adelshauses erzählen, aus dem unter anderem ein Reichskanzler des Kaiserreichs hervorging.\n\nIm Schlosshof ist der Bayerische Jagdfalkenhof untergebracht, den die Tafel ebenfalls nennt. Dort finden Flugvorführungen mit Falken, Adlern und Geiern statt, die besonders bei Familien beliebt sind. Vom Schlossberg reicht der Blick bei gutem Wetter weit über die Frankenhöhe und das Taubertal."
+  },
+  {
+    "kandidaten": [
+      "festspielstadt-feuchtwangen"
+    ],
+    "titel": "Festspielstadt Feuchtwangen",
+    "kategorie": "stadt",
+    "ort": "Feuchtwangen",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Feuchtwangen liegt an der Romantischen Straße im Landkreis Ansbach. Mit 137 Quadratkilometern ist die Stadt flächenmäßig die größte Gemeinde des Landkreises. Die Tafel stellt sie als Festspielstadt vor.\n\nJeden Sommer finden im romanischen Kreuzgang des früheren Stifts die Kreuzgangspiele statt, ein Theaterfestival unter freiem Himmel mit Schauspiel und Stücken für Kinder. Der Kreuzgang gehört zur Stiftskirche, die zusammen mit dem Marktplatz das Zentrum der Altstadt bildet. Der Marktplatz mit seinen Bürgerhäusern und dem Röhrenbrunnen gilt als einer der schönsten in Franken.\n\nFeuchtwangen liegt direkt an der A7 und ist schnell erreichbar. Für eine kurze Pause reicht ein Bummel über den Marktplatz mit einem Blick in den Kreuzgang. Dinkelsbühl und Rothenburg sind nicht weit."
+  },
+  {
+    "kandidaten": [
+      "limeseum-welterbe-roemerpark-ruffenhofen"
+    ],
+    "titel": "Limeseum und Römerpark Ruffenhofen",
+    "kategorie": "museum",
+    "ort": "Weiltingen-Ruffenhofen",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": true,
+    "beschreibung": "Im Römerpark Ruffenhofen im Landkreis Ansbach lag einst ein römisches Kastell am obergermanisch-raetischen Limes, der früheren Grenze des Römischen Reichs. Der Limes gehört seit 2005 zum UNESCO-Welterbe, darauf weist auch die Tafel hin.\n\nVon dem Kastell und der zugehörigen Zivilsiedlung, dem Vicus, ist oberirdisch kaum etwas erhalten. Im Römerpark werden die Grundrisse deshalb durch Bepflanzungen und Geländemodellierungen sichtbar gemacht, sodass man das Lager im Gelände abschreiten kann.\n\nDas Limeseum, ein seit 2012 bestehendes archäologisches Museum am Rand des Parks, erklärt das Leben am Limes und zeigt Funde aus der Ausgrabung. Für geschichtsinteressierte Reisende ist der Römerpark ein ruhiger, weitläufiger Ort, der sich auch gut für einen Spaziergang eignet."
+  },
+  {
+    "kandidaten": [
+      "crailsheim-tuerme-an-der-jagst"
+    ],
+    "titel": "Crailsheim",
+    "kategorie": "stadt",
+    "ort": "Crailsheim",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Crailsheim liegt an der Jagst im fränkisch geprägten Nordosten Baden-Württembergs, etwa 25 Kilometer östlich von Schwäbisch Hall. Die Große Kreisstadt ist nach Schwäbisch Hall die zweitgrößte Stadt ihres Landkreises.\n\nDie Tafel spricht von den „Türmen an der Jagst“. Gemeint sind die markanten Türme, die die Silhouette der Stadt prägen, darunter der Turm der Johanneskirche und der Diebsturm, ein Rest der früheren Stadtbefestigung. Crailsheim wurde im Zweiten Weltkrieg stark zerstört, weshalb das Stadtbild heute vor allem vom Wiederaufbau geprägt ist; einzelne historische Bauten sind aber erhalten.\n\nFür Reisende ist Crailsheim vor allem ein praktischer Halt nahe dem Kreuz Feuchtwangen/Crailsheim. Wer etwas Zeit hat, spaziert an der Jagst entlang oder besucht die Johanneskirche mit ihrem spätgotischen Altar."
+  },
+  {
+    "kandidaten": [
+      "dinkelsbuehl-an-der-romantischen-strasse"
+    ],
+    "titel": "Dinkelsbühl",
+    "kategorie": "stadt",
+    "ort": "Dinkelsbühl",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "beschreibung": "Dinkelsbühl an der Romantischen Straße hat eines der am besten erhaltenen spätmittelalterlichen Stadtbilder Deutschlands. Die frühere Reichsstadt wirbt selbst mit dem Slogan „schönste Altstadt Deutschlands“, den ein Magazin einmal geprägt hat.\n\nEine fast vollständige Stadtmauer mit Toren und Türmen umgibt die Altstadt. Innen reihen sich Fachwerk- und Giebelhäuser in kräftigen Farben aneinander, darunter das Deutsche Haus am Weinmarkt. Das Münster St. Georg ist eine der bedeutendsten spätgotischen Hallenkirchen Süddeutschlands. Jedes Jahr im Juli erinnert das Fest der Kinderzeche an eine Episode aus dem Dreißigjährigen Krieg.\n\nFür einen Besuch sollte man sich Zeit lassen: ein Spaziergang entlang der Mauer, ein Blick in das Münster und eine Pause am Weinmarkt. Dinkelsbühl liegt nur wenige Kilometer östlich der A7."
+  },
+  {
+    "kandidaten": [
+      "ellwangen-schoenenbergkirche"
+    ],
+    "titel": "Ellwangen und Schönenbergkirche",
+    "kategorie": "kirche",
+    "ort": "Ellwangen (Jagst)",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Ellwangen an der Jagst liegt etwa 17 Kilometer nördlich von Aalen und ist mit rund 25.000 Einwohnern die drittgrößte Stadt im Ostalbkreis. Die Stadt entstand um ein Kloster und war bis 1803 Sitz einer Fürstpropstei; kurzzeitig war sie danach Regierungssitz von Neuwürttemberg.\n\nDie Tafel nennt die Schönenbergkirche, eine barocke Wallfahrtskirche auf einem Hügel östlich der Stadt. Mit ihren beiden Türmen ist sie weithin sichtbar und eines der Wahrzeichen der Region. Unten in der Stadt stehen die romanische Basilika St. Vitus und das Schloss ob Ellwangen, in dem ein Museum untergebracht ist.\n\nFür einen Abstecher bietet sich ein Bummel durch die Altstadt mit anschließender Fahrt oder Wanderung zur Schönenbergkirche an. Vom Kirchberg hat man einen schönen Blick über das Jagsttal."
+  },
+  {
+    "kandidaten": [
+      "schloss-kapfenburg"
+    ],
+    "titel": "Schloss Kapfenburg",
+    "kategorie": "burg",
+    "ort": "Lauchheim",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "Schloss Kapfenburg liegt auf einer Felskuppe am Nordrand des Härtsfelds, hoch über dem Städtchen Lauchheim. Es war über Jahrhunderte Sitz einer Kommende des Deutschen Ordens, der hier Besitz und Untertanen verwaltete.\n\nDie Anlage besteht aus mehreren Gebäudekomplexen aus Mittelalter, Renaissance und Barock. Besonders sehenswert ist der Rittersaal im sogenannten Hohenlohebau. Heute ist das Schloss eine internationale Musikschulakademie, in der Kurse, Konzerte und Festivals stattfinden, darunter ein Sommerfestival im Schlosshof.\n\nFür Reisende lohnt sich der Abstecher vor allem wegen der Lage und des Blicks über das Tal der Jagst und das Ries. Führungen gibt es nur zu bestimmten Zeiten; wer das Innere sehen möchte, sollte sich vorher erkundigen."
+  },
+  {
+    "kandidaten": [
+      "limesmuseum-aalen-unesco-weltkulturerbe"
+    ],
+    "titel": "Limesmuseum Aalen",
+    "kategorie": "museum",
+    "ort": "Aalen",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": true,
+    "beschreibung": "In Aalen lag in römischer Zeit das größte Reiterkastell nördlich der Alpen. An dieser Stelle zeigt heute das Limesmuseum, wie die Grenze des Römischen Reichs in Süddeutschland funktionierte. Das Museum gehört der Stadt und ist zugleich ein Zweigmuseum des Archäologischen Landesmuseums Baden-Württemberg.\n\nAls eines der Informationszentren zum UNESCO-Welterbe Obergermanisch-Raetischer Limes erklärt es das Leben der Soldaten, ihre Ausrüstung und den Alltag an der Grenze. Zu sehen sind Funde aus dem Kastell und der Umgebung, Modelle und Rekonstruktionen.\n\nIm Außenbereich sind die Grundmauern des Stabsgebäudes freigelegt, und rekonstruierte Teile vermitteln die Dimensionen der Anlage. Für Familien und Geschichtsinteressierte ist das Museum ein lohnender Halt. Aalen liegt einige Kilometer westlich der A7."
+  },
+  {
+    "kandidaten": [
+      "brenzursprung-koenigsbronn-heimat-von-georg-elser"
+    ],
+    "titel": "Brenzursprung Königsbronn",
+    "kategorie": "natur",
+    "ort": "Königsbronn",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "In Königsbronn auf der östlichen Schwäbischen Alb sprudelt die Brenz aus dem Boden. Der Brenztopf ist eine große Karstquelle: Regenwasser versickert auf der Albhochfläche, fließt unterirdisch durch das Kalkgestein und tritt hier als klarer Quelltopf zutage. Die Brenz fließt von hier aus zur Donau.\n\nAm Brenztopf entstand früh ein Hüttenwerk, denn das Wasser lieferte Energie für Hammerwerke und Gebläse. Die Tradition der Eisenverarbeitung prägt den Ort bis heute.\n\nDie Tafel nennt Königsbronn außerdem als Heimat von Georg Elser. Der Schreiner wuchs hier auf und verübte 1939 im Münchner Bürgerbräukeller ein Attentat auf Adolf Hitler, das knapp scheiterte. Eine Gedenkstätte im Ort erinnert an ihn. Ein kurzer Halt verbindet so Natur und Zeitgeschichte."
+  },
+  {
+    "kandidaten": [
+      "haertsfeld-abtei-neresheim"
+    ],
+    "titel": "Härtsfeld und Abtei Neresheim",
+    "kategorie": "kirche",
+    "ort": "Neresheim",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 48.7547,
+      "lng": 10.3378
+    },
+    "hinweis": "Zielpunkt bei der Abtei Neresheim gesetzt; das Härtsfeld ist eine Region. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Das Härtsfeld ist eine Hochfläche im Osten der Schwäbischen Alb zwischen Aalen, Bopfingen, Neresheim und Heidenheim. Die Jurahochfläche ist eher karg und dünn besiedelt, mit Wäldern, Wacholderheiden und weiten Feldern.\n\nIhr bekanntestes Bauwerk ist die Benediktinerabtei Neresheim, auf die die Tafel ebenfalls hinweist. Die Abteikirche auf dem Ulrichsberg wurde im 18. Jahrhundert nach Plänen von Balthasar Neumann errichtet. Ihre Kuppelfresken von Martin Knoller zählen zu den eindrucksvollsten Deckenmalereien des Spätbarocks. Die Abtei wird bis heute von Mönchen bewohnt.\n\nVon der Abtei aus hat man einen weiten Blick über das Härtsfeld. Wer Zeit hat, kann den Besuch mit einer Fahrt durch die Dörfer der Hochfläche oder einem Abstecher zur Burg Katzenstein verbinden."
+  },
+  {
+    "kandidaten": [
+      "aalen-limes-thermen-heilklima-tiefer-stollen"
+    ],
+    "titel": "Aalen",
+    "kategorie": "stadt",
+    "ort": "Aalen",
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "beschreibung": "Aalen liegt im Tal des oberen Kocher am Nordrand der Schwäbischen Alb, etwa 70 Kilometer östlich von Stuttgart. Die Stadt wurde im 13. Jahrhundert gegründet, in der Nähe eines römischen Kastells, und war ab 1360 Reichsstadt.\n\nDie Tafel nennt drei Angebote: Die Limes-Thermen sind ein Thermalbad auf dem Aalener Hausberg, gespeist von Thermalwasser aus großer Tiefe. Der Tiefe Stollen ist ein früheres Erzbergwerk, in das man mit einer Grubenbahn einfahren kann. Wegen der besonderen Luft im Stollen wird dort auch Heilklimatherapie für Menschen mit Atemwegserkrankungen angeboten.\n\nDazu kommt die Altstadt mit dem Alten Rathaus und dem Spionle, einer kleinen Figur am Turm. Für Familien ist vor allem der Besucherstollen spannend; warme Kleidung ist dort auch im Sommer ratsam."
+  },
+  {
+    "kandidaten": [
+      "burg-katzenstein"
+    ],
+    "titel": "Burg Katzenstein",
+    "kategorie": "burg",
+    "ort": "Dischingen-Katzenstein",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Burg Katzenstein auf dem Härtsfeld gilt als eine der ältesten erhaltenen Stauferburgen. Sie steht im gleichnamigen Ortsteil von Dischingen im Landkreis Heidenheim und hat ihr mittelalterliches Erscheinungsbild weitgehend bewahrt.\n\nBesonders bemerkenswert ist die romanische Burgkapelle mit Wandmalereien aus der Entstehungszeit. Dazu kommen Bergfried, Ringmauer und Palas, die einen guten Eindruck vom Leben auf einer Burg im Hochmittelalter vermitteln.\n\nDie Burg ist in Privatbesitz, kann aber zu bestimmten Zeiten besichtigt werden; es gibt eine Burgschänke. Für Familien und Burgenfreunde lohnt sich der Abstecher auf die Albhochfläche. Öffnungszeiten sollte man vorab prüfen, da die Burg nicht ganzjährig zugänglich ist."
+  },
+  {
+    "kandidaten": [
+      "meteorkrater-steinheim"
+    ],
+    "titel": "Meteorkrater Steinheim",
+    "kategorie": "natur",
+    "ort": "Steinheim am Albuch",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Vor rund 15 Millionen Jahren schlug bei Steinheim am Albuch ein Meteorit ein. Er hinterließ einen Krater von mehreren Kilometern Durchmesser, das Steinheimer Becken. Wer heute durch den Ort fährt, bemerkt den Krater zunächst kaum – doch von den Rändern aus erkennt man die Senke mit dem Zentralhügel in der Mitte.\n\nDer Zentralhügel ist typisch für komplexe Einschlagskrater: Nach dem Aufprall federte der Untergrund zurück und wölbte sich in der Mitte auf. Das Becken ist Naturschutzgebiet und gehört zu einem größeren Schutzgebiet. Ein Meteorkrater-Museum im Ortsteil Sontheim erklärt die Entstehung, und ein Lehrpfad führt zu Aufschlüssen.\n\nDer Einschlag geschah vermutlich gleichzeitig mit dem des Nördlinger Rieses. Für naturkundlich Interessierte ist Steinheim ein ungewöhnlicher Halt, der sich gut mit Heidenheim verbinden lässt."
+  },
+  {
+    "kandidaten": [
+      "schloss-hellenstein"
+    ],
+    "titel": "Schloss Hellenstein",
+    "kategorie": "burg",
+    "ort": "Heidenheim an der Brenz",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "Schloss Hellenstein thront auf einem Felsen über der Stadt Heidenheim an der Brenz. Ursprünglich war die Anlage Stammsitz der Herren von Hellenstein. Im Spätmittelalter kam sie unter bayerische, mit Beginn der Neuzeit unter württembergische Herrschaft und wurde zu einer Festung ausgebaut.\n\nHeute beherbergt das Schloss Museen, darunter ein Museum für Kutschen und Fahrzeuge, sowie Ausstellungen zur Geschichte der Anlage. Im Sommer finden im Rittersaal und im Schlosshof die Opernfestspiele Heidenheim statt, die überregional bekannt sind.\n\nVom Schlossberg hat man einen weiten Blick über die Stadt und das Brenztal. Unterhalb liegt ein Wildpark. Wer von der A7 kommt, erreicht Heidenheim in wenigen Minuten und kann einen Spaziergang auf den Schlossberg gut in eine Pause einbauen."
+  },
+  {
+    "kandidaten": [
+      "hoehlen-steiff-museum-giengen-a-d-brenz"
+    ],
+    "titel": "Giengen: Charlottenhöhle und Steiff Museum",
+    "kategorie": "museum",
+    "ort": "Giengen an der Brenz",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "beschreibung": "Giengen an der Brenz bietet gleich zwei sehr unterschiedliche Ziele, die beide auf der Tafel stehen. Im Stadtteil Hürben liegt die Charlottenhöhle, eine Tropfsteinhöhle auf der Schwäbischen Alb. Sie ist mit Seitengängen 587 Meter lang und dürfte zwei bis drei Millionen Jahre alt sein.\n\nDer Eingang, das Hundsloch, war schon 1591 auf einer Forstkarte verzeichnet. 1893 stieg ein Oberförster erstmals an einer Strickleiter hinab, danach wurde die Höhle freigelegt und für Besucher erschlossen. Führungen zeigen Tropfsteine in vielen Formen; daneben gibt es ein Höhlenhaus.\n\nIn der Kernstadt steht das Steiff Museum. Margarete Steiff gründete in Giengen das Unternehmen, das mit Stofftieren und dem Teddybären weltbekannt wurde. Das Museum zeigt Geschichte und Produktion und ist vor allem für Familien ein beliebtes Ziel."
+  },
+  {
+    "kandidaten": [
+      "eselsburger-tal"
+    ],
+    "titel": "Eselsburger Tal",
+    "kategorie": "natur",
+    "ort": "Herbrechtingen",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Das Eselsburger Tal ist ein Abschnitt des Brenztals bei Herbrechtingen im Landkreis Heidenheim. Die Brenz windet sich hier in einer großen Schleife durch die Schwäbische Alb, gesäumt von Wacholderheiden und hellen Kalkfelsen.\n\nDas Tal steht unter Naturschutz. Bekannt sind die beiden Felsnadeln, die im Volksmund Steinerne Jungfrauen heißen und um die sich eine Sage rankt. Wacholderheiden mit Schafbeweidung und seltenen Pflanzen prägen die Hänge, unten am Fluss wachsen Auwälder.\n\nFür einen Abstecher eignet sich ein Rundweg durch das Tal, der in etwa zwei Stunden zu bewältigen ist und an den Felsen vorbeiführt. Für Reisende auf der A7 ist das eine gute Gelegenheit, sich die Beine zu vertreten und ein Stück typischer Alblandschaft kennenzulernen."
+  },
+  {
+    "kandidaten": [
+      "unesco-welterbe-lonetal-hoehlen-und-eiszeitkunst"
+    ],
+    "titel": "Lonetal – Höhlen und Eiszeitkunst",
+    "kategorie": "natur",
+    "ort": "Lonetal bei Niederstotzingen",
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": null,
+    "unesco": true,
+    "beschreibung": "Das Lonetal auf der Schwäbischen Alb ist ein stilles Trockental – die Lone führt auf weiten Strecken nur selten Wasser. Doch in seinen Höhlen wurden einige der ältesten Kunstwerke der Menschheit gefunden. Seit 2017 gehören sie zum UNESCO-Welterbe Höhlen und Eiszeitkunst der Schwäbischen Alb.\n\nIn der Vogelherdhöhle und im Hohlenstein-Stadel fanden Archäologen kleine Figuren aus Mammutelfenbein, die rund 40.000 Jahre alt sind. Am bekanntesten ist der Löwenmensch, eine Figur mit Menschenkörper und Löwenkopf. Im Archäopark Vogelherd werden die Funde erklärt, einige Originale sind dort ausgestellt.\n\nDas Lonetal wurde 2006 auch als eines der bedeutendsten Geotope Deutschlands ausgezeichnet. Für einen Abstecher eignet sich ein Besuch im Archäopark oder eine Wanderung durch das Tal zu den Höhlen."
+  },
+  {
+    "kandidaten": [
+      "galluskirche-schloss-sontheim-a-d-brenz"
+    ],
+    "titel": "Galluskirche Brenz",
+    "kategorie": "kirche",
+    "ort": "Sontheim-Brenz",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "In Brenz an der Brenz, einem Ortsteil von Sontheim, steht eine bemerkenswerte romanische Kirche. Die evangelische Galluskirche ist eine spätromanische Säulenbasilika aus der Zeit um 1200.\n\nIhr besonderes Merkmal sind die Rundbogenfriese, die fast den ganzen Außenbau umlaufen. Sie sind mit Kopfkonsolen und Reliefsteinen geschmückt, die Menschen, Tiere und Fabelwesen zeigen. Solche Skulpturen haben sich nur selten so vollständig erhalten. Innen tragen Säulen die Arkaden des Mittelschiffs.\n\nNeben der Kirche steht das Schloss Brenz, in dem ein Museum untergebracht ist; die Tafel nennt beides. Für Reisende ist es ein ruhiger Halt im Brenztal, bei dem sich romanische Baukunst aus der Nähe betrachten lässt."
+  },
+  {
+    "kandidaten": [
+      "langenauer-ried"
+    ],
+    "titel": "Langenauer Ried",
+    "kategorie": "natur",
+    "ort": "Langenau",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Das Langenauer Ried ist ein Naturschutzgebiet im Donauried auf dem Gebiet der Stadt Langenau und der Gemeinde Rammingen im Alb-Donau-Kreis. Es liegt nahe der A7 nordöstlich von Ulm.\n\nRiede sind feuchte Niederungen mit Wiesen, Gräben und Mooren. Das Langenauer Ried ist Lebensraum für Wiesenbrüter wie den Großen Brachvogel und für viele Pflanzen feuchter Standorte. Zugleich liegt hier ein wichtiges Grundwasservorkommen, aus dem ein großer Teil Baden-Württembergs mit Trinkwasser versorgt wird.\n\nFür einen Abstecher eignen sich Spaziergänge oder Radtouren auf den Wegen am Rand des Schutzgebiets. Wer Vögel beobachten möchte, sollte ein Fernglas mitnehmen und auf den Wegen bleiben, um die Tiere nicht zu stören."
+  },
+  {
+    "kandidaten": [
+      "ulmer-muenster"
+    ],
+    "titel": "Ulmer Münster",
+    "kategorie": "kirche",
+    "ort": "Ulm",
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "beschreibung": "Das Ulmer Münster ist eine der größten gotischen Kirchen Deutschlands. Ulmer Bürger begannen 1377 mit dem Bau, vollendet wurde der Hauptturm aber erst 1890. Mit 161,53 Metern war er rund 135 Jahre lang der höchste Kirchturm der Welt, bis ihn im Oktober 2025 ein Turm der Sagrada Família in Barcelona übertraf.\n\nDie evangelische Kirche beeindruckt innen mit ihrem weiten, fünfschiffigen Raum, dem Chorgestühl von Jörg Syrlin und alten Glasfenstern. Wer schwindelfrei ist, steigt die 768 Stufen bis zur obersten Aussichtsplattform hinauf. Von dort reicht der Blick über Ulm, die Donau und bei klarem Wetter bis zu den Alpen.\n\nRund um den Münsterplatz liegen die Altstadt, das Fischerviertel an der Blau und das Donauufer. Für einen Abstecher sollte man mindestens zwei Stunden einplanen, mit Turmbesteigung etwas mehr."
+  },
+  {
+    "kandidaten": [
+      "fuggerstadt-weissenhorn"
+    ],
+    "titel": "Fuggerstadt Weißenhorn",
+    "kategorie": "stadt",
+    "ort": "Weißenhorn",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Weißenhorn im Landkreis Neu-Ulm nennt sich Fuggerstadt. Anfang des 16. Jahrhunderts erwarb der Augsburger Kaufmann Jakob Fugger die Herrschaft über die Stadt, und die Familie prägte sie über lange Zeit.\n\nAus dieser Zeit stammen Bauten rund um den Rathausplatz, darunter das Fuggerschloss, dessen Gebäude heute für Verwaltung und Kultur genutzt werden. Erhalten sind auch das Obere und das Untere Tor der Stadtbefestigung. Im Heimatmuseum geht es um die Geschichte der Stadt und den Bauernkrieg, in dem Weißenhorn eine Rolle spielte.\n\nDie Altstadt ist klein und lässt sich in einer Stunde erkunden. Für Reisende auf der A7 ist Weißenhorn ein ruhiger Halt abseits des Verkehrs, der sich gut mit einem Besuch im nahen Kloster Roggenburg verbinden lässt."
+  },
+  {
+    "kandidaten": [
+      "kloster-roggenburg"
+    ],
+    "titel": "Kloster Roggenburg",
+    "kategorie": "kirche",
+    "ort": "Roggenburg",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Kloster Roggenburg im Landkreis Neu-Ulm ist ein Stift der Prämonstratenser-Chorherren. Bekannt ist es vor allem für seine fast unverändert erhaltenen barocken Gebäude, die weithin sichtbar auf einer Anhöhe stehen.\n\nDie Klosterkirche ist ein prächtiger Barockbau mit reicher Ausstattung. Regelmäßig finden hier Orgelkonzerte statt, für die Roggenburg überregional bekannt ist. Heute wird das Kloster als Priorat geführt, das von der niederbayerischen Abtei Windberg abhängt.\n\nZum Kloster gehören eine Bildungsstätte, ein Museum und ein Klostergasthof. Der Klostergarten und die Umgebung laden zu einem Spaziergang ein. Für Reisende auf der A7 ist Roggenburg ein ruhiger Ort für eine längere Pause, an dem sich Kunst, Geschichte und Landschaft verbinden."
+  },
+  {
+    "kandidaten": [
+      "wallfahrtskirche-witzighausen"
+    ],
+    "titel": "Wallfahrtskirche Witzighausen",
+    "kategorie": "kirche",
+    "ort": "Senden-Witzighausen",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Im Sendener Ortsteil Witzighausen steht die Wallfahrtskirche Mariä Geburt. Sie ist katholische Pfarrkirche und zugleich Ziel von Wallfahrern aus der Region.\n\nMit dem Bau der Kirche wurde 1733 begonnen. Ganz abgeschlossen war er allerdings erst 1860, als der Turm erhöht wurde. Innen zeigt sich die Kirche im Stil des Barocks mit Stuck, Deckenbildern und Altären, die die Marienverehrung in den Mittelpunkt stellen.\n\nWitzighausen liegt in ruhiger Landschaft zwischen Iller und Roth, wenige Minuten von der A7 entfernt. Für Reisende ist die Kirche ein Ort für eine kurze, stille Pause. Wer mehr Zeit hat, kann den Besuch mit dem nahen Kloster Roggenburg verbinden."
+  },
+  {
+    "kandidaten": [
+      "voehlinschloss-illertissen"
+    ],
+    "titel": "Vöhlinschloss Illertissen",
+    "kategorie": "museum",
+    "ort": "Illertissen",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Das Vöhlinschloss steht in beherrschender Lage über der Stadt Illertissen im Landkreis Neu-Ulm. Es ist der Nachfolgebau der hochmittelalterlichen Burg Tissen und wurde nach der Familie Vöhlin benannt, die im 16. Jahrhundert Herrschaft und Schloss erwarb.\n\nHeute beherbergt das Schloss zwei Museen: das Bayerische Bienenmuseum, das über Bienen, Imkerei und ihre Bedeutung für die Natur informiert, und das Museum Illertissen mit Stadtgeschichte. Daneben dient das Hochschloss als Tagungszentrum der schwäbischen Hochschulen.\n\nEin restaurierter Barocksaal und eine kleine Barockkapelle werden für Konzerte und Trauungen genutzt. Für Familien ist vor allem das Bienenmuseum interessant. Vom Schlossberg aus hat man einen schönen Blick über das Illertal."
+  },
+  {
+    "kandidaten": [
+      "fuggerschloss-babenhausen"
+    ],
+    "titel": "Fuggerschloss Babenhausen",
+    "kategorie": "burg",
+    "ort": "Babenhausen (Schwaben)",
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "beschreibung": "Das Fuggerschloss im Markt Babenhausen im Landkreis Unterallgäu ist Sitz der Fürsten Fugger von Babenhausen. Das schwäbische Adelsgeschlecht wurde 1803 in den Reichsfürstenstand erhoben und lebt bis heute hier.\n\nDie Schlossanlage umfasst neben dem Hauptbau einen Garten sowie Verwaltungs- und Wirtschaftsgebäude, die gemeinsam unter Ensembleschutz stehen. Die Fugger, die als Kaufleute in Augsburg zu einer der reichsten Familien Europas aufgestiegen waren, erwarben im 16. Jahrhundert zahlreiche Herrschaften in Schwaben, darunter Babenhausen.\n\nDa das Schloss bewohnt ist, ist es nicht ohne Weiteres zu besichtigen; über mögliche Führungen oder Ausstellungen sollte man sich vorab informieren. Der Ortskern mit Kirche und Schloss lohnt aber auch so einen kurzen Rundgang."
+  },
+  {
+    "kandidaten": [
+      "krippenweg-kloster-bonlanden"
+    ],
+    "titel": "Kloster Bonlanden",
+    "kategorie": "kirche",
+    "ort": "Berkheim-Bonlanden",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "In Bonlanden, einem Ortsteil von Berkheim an der Iller in Oberschwaben, liegt das Mutterhaus der Franziskanerinnen von Bonlanden. Die Gemeinschaft wurde 1855 gegründet und hat heute weltweit rund 40 Niederlassungen, die meisten davon in Südamerika.\n\nDie Tafel weist auf den Krippenweg hin. Gemeint sind Krippendarstellungen, die rund um das Kloster gezeigt werden und Besucher besonders in der Advents- und Weihnachtszeit anziehen. Sie greifen eine in Oberschwaben lebendige Tradition auf.\n\nDas Kloster liegt ruhig im Illertal, nur wenige Minuten von der A7 entfernt. Wer eine Pause in besinnlicher Umgebung sucht, findet hier einen Ort zum Innehalten. Zu welchen Zeiten der Krippenweg zugänglich ist, sollte man vorab erfragen."
+  },
+  {
+    "kandidaten": [
+      "kloster-rot-a-d-rot"
+    ],
+    "titel": "Kloster Rot an der Rot",
+    "kategorie": "kirche",
+    "ort": "Rot an der Rot",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Die frühere Reichsabtei Rot an der Rot im Landkreis Biberach war eines der ersten Prämonstratenserklöster in Oberschwaben. Bis zur Säkularisation war sie ein eigenständiges geistliches Territorium, das an die Reichsabtei Ochsenhausen, die Kartause Buxheim und die Reichsstadt Memmingen grenzte.\n\nHeute prägen die barocke Klosterkirche mit ihren zwei Türmen und die weitläufigen Konventsgebäude das Bild des Ortes. Die Kirche ist innen hell und festlich ausgestattet, mit Stuck, Deckenfresken und einer bekannten Orgel. Die Gebäude werden unter anderem als Jugendbildungsstätte genutzt.\n\nRot an der Rot liegt an der Oberschwäbischen Barockstraße, die zahlreiche Klöster und Kirchen der Region verbindet. Für Reisende ist es ein ruhiger Halt mit einer sehenswerten Kirche, nur wenige Kilometer westlich der A7."
+  },
+  {
+    "kandidaten": [
+      "memmingen-stadt-der-freiheitsrechte"
+    ],
+    "titel": "Memmingen",
+    "kategorie": "stadt",
+    "ort": "Memmingen",
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": false,
+    "beschreibung": "Memmingen nennt sich Stadt der Freiheitsrechte. Im März 1525 verfassten aufständische Bauern hier die Zwölf Artikel, in denen sie unter anderem die Abschaffung der Leibeigenschaft forderten. Sie gelten als eine der ersten schriftlichen Forderungen nach Menschen- und Freiheitsrechten in Europa.\n\nDie frühere Reichsstadt hat ihre mittelalterliche Altstadt gut bewahrt. Teile der Stadtmauer mit Toren und Türmen sind erhalten, dazu kommen der Marktplatz mit dem Rathaus, das Steuerhaus und die Martinskirche. Kleine Stadtbäche fließen durch die Gassen. Alle vier Jahre erinnert das Fest Wallenstein 1630 an den Aufenthalt des Feldherrn in der Stadt.\n\nMemmingen liegt direkt an der A7 und der A96. Für eine Pause eignet sich ein Rundgang durch die Altstadt, der in zwei Stunden gut zu schaffen ist."
+  },
+  {
+    "kandidaten": [
+      "abtei-ottobeuren"
+    ],
+    "titel": "Basilika und Abtei Ottobeuren",
+    "kategorie": "kirche",
+    "ort": "Ottobeuren",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Die Benediktinerabtei Ottobeuren im Unterallgäu wird wegen ihrer Größe auch Schwäbischer Escorial genannt. Die gewaltige Klosteranlage gehört zur Bayerischen Benediktinerkongregation, und bis heute leben dort Mönche.\n\nIhr Höhepunkt ist die Basilika, eine der bedeutendsten Barockkirchen Europas. Sie wurde im 18. Jahrhundert unter Mitwirkung von Johann Michael Fischer errichtet und beeindruckt mit einem lichten, weiten Raum, prachtvollem Stuck und Deckenfresken. Berühmt sind auch die Orgeln, auf denen regelmäßig Konzerte stattfinden.\n\nTeile der Klosteranlage, darunter Bibliothek und Kaisersaal, sind im Klostermuseum zugänglich. Ottobeuren liegt etwa eine Viertelstunde östlich der A7. Wer Barockkunst mag, sollte sich den Abstecher nicht entgehen lassen."
+  },
+  {
+    "kandidaten": [
+      "bauernhofmuseum-illerbeuren"
+    ],
+    "titel": "Schwäbisches Freilichtmuseum Illerbeuren",
+    "kategorie": "museum",
+    "ort": "Kronburg-Illerbeuren",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "beschreibung": "Das Schwäbische Freilichtmuseum in Illerbeuren, bis 2023 Schwäbisches Bauernhofmuseum genannt, ist eines der älteren Freilichtmuseen Deutschlands. Als es 1955 eröffnete, war es das erste seiner Art im Süden der Bundesrepublik.\n\nEs liegt rund zwölf Kilometer südlich von Memmingen im Illertal. Auf dem Gelände stehen Bauernhöfe, Werkstätten, eine Kapelle und weitere Gebäude aus Schwaben, die hier wieder aufgebaut wurden. Sie zeigen das Leben auf dem Land von früheren Jahrhunderten bis ins 20. Jahrhundert. Es gibt Tiere, Gärten und regelmäßig Vorführungen alter Handwerke.\n\nTräger ist ein Zweckverband aus Bezirk, Landkreis, Gemeinde und einem Heimatverein. Für Familien ist das Museum ein abwechslungsreiches Ziel, für das man gut einen halben Tag einplanen kann."
+  },
+  {
+    "kandidaten": [
+      "kartause-buxheim"
+    ],
+    "titel": "Kartause Buxheim",
+    "kategorie": "kirche",
+    "ort": "Buxheim",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Die Kartause Buxheim bei Memmingen ist eine der am besten erhaltenen Kartausen in Deutschland. Kartäuser lebten als Einsiedler in Gemeinschaft, jeder Mönch in einem eigenen Häuschen mit Garten, und diese Struktur lässt sich in Buxheim noch gut erkennen.\n\nDas Kloster wurde vermutlich um 1100 als Kollegiatstift gegründet und 1402 an die Kartäuser übergeben. Ab 1548 war es als Reichskartause ein eigenständiges Reichsstift. Berühmt ist das barocke Chorgestühl, das nach einer wechselvollen Geschichte im Ausland zurückgekauft wurde und wieder hier steht.\n\nHeute nutzen das Deutsche Kartausenmuseum, die Salesianer Don Boscos und ein Gymnasium mit Internat die Gebäude. Das Museum zeigt eine Mönchszelle, den langen Kreuzgang und die Kirche. Buxheim liegt nur wenige Minuten von der A7 entfernt."
+  },
+  {
+    "kandidaten": [
+      "bad-groenenbach-kneippheilbad"
+    ],
+    "titel": "Kneippheilbad Bad Grönenbach",
+    "kategorie": "stadt",
+    "ort": "Bad Grönenbach",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Bad Grönenbach liegt im Unterallgäu zwischen Memmingen und Kempten, nur wenig westlich der A7. Der Ort ist als Kneippheilbad staatlich anerkannt und trägt seit 1997 den Zusatz Bad.\n\nGrönenbach wurde 1099 erstmals urkundlich erwähnt. Über die Jahrhunderte wechselte die Herrschaft mehrfach zwischen verschiedenen Adelsgeschlechtern, bis der Ort 1803 an Bayern fiel. Über dem Ort stehen das Hohe Schloss und die Stiftskirche St. Philippus und Jakobus, die das Ortsbild prägen.\n\nKneippanlagen, Kurpark und Wanderwege in die hügelige Allgäuer Landschaft machen den Ort zu einem ruhigen Ziel für eine Pause. Wer möchte, kann im Wassertretbecken die Füße abkühlen, bevor es auf der Autobahn weitergeht."
+  },
+  {
+    "kandidaten": [
+      "allgaeuer-freilichtbuehne-altusried"
+    ],
+    "titel": "Freilichtbühne Altusried",
+    "kategorie": "stadt",
+    "ort": "Altusried",
+    "besuchsdauer": "ein Abend",
+    "eintritt": true,
+    "beschreibung": "In Altusried bei Kempten spielt fast ein ganzes Dorf Theater. Die Freilichtspiele haben eine Tradition von rund 140 Jahren und finden alle drei Jahre statt. Auf der Bühne stehen nahezu ausschließlich Bewohnerinnen und Bewohner des Ortes, und zwar ehrenamtlich.\n\nDie Allgäuer Freilichtbühne ist eine große Anlage mit überdachter Tribüne. Gespielt werden historische Stoffe und Volksstücke mit Hunderten Mitwirkenden, Pferden und aufwendigen Kulissen. Zwischen den großen Freilichtspielen gibt es weitere Veranstaltungen und Konzerte.\n\nFür Reisende lohnt sich der Abstecher vor allem in einem Spieljahr, dann am besten mit vorab gekauften Karten. Außerhalb der Spielzeiten ist Altusried ein ruhiges Allgäuer Dorf im Illertal.",
+    "bundesland": "Bayern"
+  },
+  {
+    "kandidaten": [
+      "roemerstadt-kempten-allgaeu"
+    ],
+    "titel": "Römerstadt Kempten",
+    "kategorie": "stadt",
+    "ort": "Kempten (Allgäu)",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "beschreibung": "Kempten gilt als eine der ältesten Städte Deutschlands. Unter dem Namen Cambodunum wurde der Ort schon in antiken Schriften erwähnt, und die Römer errichteten hier eine Stadt mit Forum, Thermen und Tempelbezirk. Im Archäologischen Park Cambodunum sind Teile davon zu sehen.\n\nHeute ist Kempten mit rund 68.000 Einwohnern das Zentrum des Allgäus und die südlichste kreisfreie Stadt Deutschlands. Prägend ist die Doppelgeschichte der Stadt: Über Jahrhunderte gab es nebeneinander eine Reichsstadt und das Gebiet der Fürstäbte. Davon zeugen die barocke Residenz mit ihren Prunkräumen und die Basilika St. Lorenz.\n\nFür einen Abstecher bietet sich ein Spaziergang von der Residenz über den Rathausplatz zur Iller an. Wer sich für die Römerzeit interessiert, sollte zusätzlich den Archäologischen Park einplanen."
+  },
+  {
+    "kandidaten": [
+      "allgaeuer-hochalpen-bad-hindelang"
+    ],
+    "titel": "Allgäuer Hochalpen",
+    "kategorie": "natur",
+    "ort": "Bad Hindelang",
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Die Allgäuer Hochalpen sind das größte Naturschutzgebiet im Regierungsbezirk Schwaben und eines der größten in ganz Deutschland. Mit rund 20.700 Hektar ist es größer als manche Nationalparks. Ausgewiesen wurde es 1992; zugleich ist es Vogelschutzgebiet und Teil eines europäischen Schutzgebiets.\n\nDas Gebiet umfasst Gipfel, Grate, Almen und Bergwälder rund um Oberstdorf und Bad Hindelang, darunter einige der höchsten Berge der Allgäuer Alpen. Typisch sind steile Grasberge mit einer reichen Alpenflora sowie Gämsen, Steinböcke und Steinadler.\n\nBad Hindelang, das die Tafel nennt, ist ein guter Ausgangspunkt für Wanderungen. Ein Abstecher von der A7 lohnt sich eher für einen ganzen Tag; für einen kurzen Halt sind die Wege in die Berge zu weit."
+  },
+  {
+    "kandidaten": [
+      "historische-wallfahrtskirche-maria-rain"
+    ],
+    "titel": "Wallfahrtskirche Maria Rain",
+    "kategorie": "kirche",
+    "ort": "Oy-Mittelberg-Maria Rain",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Maria Rain ist ein kleiner Ortsteil der Gemeinde Oy-Mittelberg im Oberallgäu, über dem die gleichnamige Wallfahrtskirche steht. Sie liegt auf einer Anhöhe über dem Tal der Wertach und ist schon von Weitem zu sehen.\n\nDie Kirche ist Pfarr- und Wallfahrtskirche zugleich. Ihre Gemeinde feiert das Patrozinium an den Festen Kreuzauffindung im Mai und Kreuzerhöhung im September. Zur Pfarrei wurde Maria Rain erst 1852 erhoben. Die Kirche zeigt eine reiche, über Jahrhunderte gewachsene Ausstattung mit gotischen und barocken Elementen.\n\nVon der Kirche aus hat man einen weiten Blick über das Allgäuer Voralpenland bis zu den Bergen. Für Reisende kurz vor dem Ende der A7 ist Maria Rain ein ruhiger Ort für eine Pause mit Aussicht."
+  },
+  {
+    "kandidaten": [
+      "alpspitze-nesselwang"
+    ],
+    "titel": "Alpspitz in Nesselwang",
+    "kategorie": "natur",
+    "ort": "Nesselwang",
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "beschreibung": "Die Alpspitz ist ein gut 1500 Meter hoher Nebengipfel des Edelsbergs in den Allgäuer Alpen, direkt über Nesselwang. Nicht zu verwechseln ist sie mit der bekannten Alpspitze im Wettersteingebirge bei Garmisch.\n\nVon Nesselwang führt eine Bergbahn hinauf, sodass man ohne langen Aufstieg in die Höhe kommt. Oben warten Wanderwege, Almen und ein weiter Blick über das Voralpenland mit seinen Seen sowie auf die Allgäuer und Tiroler Berge. Im Winter ist die Alpspitz ein Skigebiet, im Sommer gibt es neben Wanderungen auch eine Sommerrodelbahn.\n\nNesselwang liegt nur wenige Minuten von der A7 entfernt. Für einen Abstecher sollte man mindestens einen halben Tag einplanen; schon die Fahrt mit der Bahn und der Blick vom Gipfel lohnen sich."
+  },
+  {
+    "kandidaten": [
+      "falkenstein-hohenfreyberg-eisenberg-burgenland-ostallgaeu"
+    ],
+    "titel": "Burgenregion Ostallgäu",
+    "kategorie": "burg",
+    "ort": "Pfronten und Eisenberg",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "beschreibung": "Im Ostallgäu stehen auf engem Raum mehrere Burgruinen, und die Tafel nennt drei davon: Falkenstein, Hohenfreyberg und Eisenberg. Zusammen bilden sie das sogenannte Burgenland Ostallgäu.\n\nDie Burgruine Falkenstein bei Pfronten liegt direkt an der Grenze zu Tirol auf einem Felsgipfel und gilt als höchstgelegene Burganlage Deutschlands. König Ludwig II. plante hier ein weiteres Märchenschloss, das jedoch nie gebaut wurde. Hohenfreyberg und Eisenberg liegen nebeneinander auf zwei Bergkuppen bei Zell in der Gemeinde Eisenberg und bilden ein eindrucksvolles Burgenpaar.\n\nAlle drei Ruinen erreicht man über Wanderwege, teils mit kurzen, steilen Aufstiegen. Belohnt wird man mit Ausblicken über das Voralpenland, die Seen und auf die Alpen. Für eine Tour zu mehreren Burgen braucht man einen halben Tag."
+  },
+  {
+    "kandidaten": [
+      "rokoko-kirche-seeg"
+    ],
+    "titel": "Rokokokirche St. Ulrich in Seeg",
+    "kategorie": "kirche",
+    "ort": "Seeg",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Die Pfarrkirche St. Ulrich in Seeg im Ostallgäu gilt als eine der bedeutendsten Rokokokirchen Bayerns. Wegen ihrer Ähnlichkeit mit der berühmten Wieskirche bei Steingaden wird sie auch Kleine Wies genannt.\n\nInnen zeigt sich die Kirche hell und verspielt, mit feinem Stuck, farbigen Deckenfresken und reich geschmückten Altären – typisch für das Rokoko, das im 18. Jahrhundert im süddeutschen Raum seine Blüte erlebte. Die Kirche ist als Baudenkmal geschützt und gehört zum Bistum Augsburg.\n\nSeeg liegt in einer hügeligen Landschaft mit Seen, nur wenige Minuten von der A7 entfernt. Für Reisende auf dem Weg nach Füssen ist die Kirche ein lohnender, kurzer Halt, bei dem man ein Stück bayerischer Kirchenkunst ohne große Menschenmengen erleben kann."
+  },
+  {
+    "kandidaten": [
+      "neuschwanstein-hohenschwangau-koenigsschloesser"
+    ],
+    "titel": "Königsschlösser Neuschwanstein und Hohenschwangau",
+    "kategorie": "burg",
+    "ort": "Schwangau",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": true,
+    "beschreibung": "Kurz vor dem Ende der A7 weist die Tafel auf eines der bekanntesten Bauwerke der Welt hin: Schloss Neuschwanstein. König Ludwig II. von Bayern ließ es ab 1869 nach Plänen von Eduard Riedel im Stil der Neuromanik bauen, mit mittelalterlichen Ritterburgen als Vorbild. Fertig wurde es erst 1892, Jahre nach dem Tod des Königs.\n\nBesonders sehenswert sind der Thronsaal, das Schlafzimmer und der Sängersaal. Mit über einer Million Besuchern im Jahr zählt Neuschwanstein zu den meistbesuchten Sehenswürdigkeiten Deutschlands. Seit 2025 gehört es zur UNESCO-Welterbestätte der Schlösser König Ludwigs II.\n\nGegenüber liegt Schloss Hohenschwangau, in dem Ludwig einen Teil seiner Kindheit verbrachte. Für die Besichtigung beider Schlösser sollte man Tickets unbedingt vorab reservieren. Der Aufstieg zu Neuschwanstein dauert zu Fuß etwa eine halbe Stunde."
+  },
+  {
+    "kandidaten": [
+      "tegelbergbahn-schwangau-koenigliche-kristall-therme"
+    ],
+    "titel": "Tegelbergbahn und Kristall-Therme Schwangau",
+    "kategorie": "natur",
+    "ort": "Schwangau",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "beschreibung": "Die Tegelbergbahn in Schwangau ist eine Luftseilbahn, die auf einer Länge von gut zwei Kilometern fast 900 Höhenmeter überwindet. Zwei Kabinen für je bis zu 44 Personen pendeln zwischen Tal- und Bergstation.\n\nOben am Tegelberg erwartet einen ein weiter Blick über das Ostallgäuer Seenland, den Forggensee und das Alpenvorland – und hinunter auf Schloss Neuschwanstein. Von der Bergstation starten Wanderwege und Gleitschirmflieger. An der Talstation sind Reste einer römischen Villa zu sehen, und im Sommer gibt es eine Sommerrodelbahn.\n\nDie Tafel nennt außerdem die Königliche Kristall-Therme in Schwangau, ein Thermalbad mit Blick auf die Berge. Wer nach einem Ausflug zu den Königsschlössern noch Zeit hat, kann Bergfahrt und Badebesuch gut verbinden."
   }
 ]
