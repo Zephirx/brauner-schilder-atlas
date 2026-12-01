@@ -24658,5 +24658,1640 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-440",
+    "slug": "landpark-lauenbrueck",
+    "titel": "LandPark Lauenbrück",
+    "schildtext": "LandPark Lauenbrück",
+    "autobahn": "A1",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 55.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "natur",
+    "ort": "Lauenbrück",
+    "koordinaten_schild": {
+      "lat": 53.26378,
+      "lng": 9.44313,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.2089,
+      "lng": 9.5342
+    },
+    "beschreibung": "Der LandPark Lauenbrück liegt im Landkreis Rotenburg (Wümme) zwischen Bremen und Hamburg. Die Familie von Schiller gründete ihn 1969 als Wildpark Lauenbrück. Heute leben hier über 200 Huf- und Wildtiere in Freilandhaltung auf einer naturnah gestalteten Fläche von 22 Hektar.\n\nZu sehen sind vor allem Tiere, die in Europa heimisch sind oder waren, darunter Hirsche, Wildschweine und weitere Huftiere. Die Wege führen durch Wald und Wiesen, und an vielen Stellen kommt man den Tieren nahe. Seit 2005 ist der Park als gemeinnützig anerkannt und engagiert sich für Umweltbildung.\n\nFür Familien ist der LandPark ein guter Ort für eine längere Pause auf der Strecke zwischen Hamburg und Bremen. Die Anfahrt von der A1 über die Bundesstraße 75 ist kurz.\n\nDie braune Tafel für „LandPark Lauenbrück“ steht laut unserer Quelle an der A1 bei Kilometer 55,5 in Fahrtrichtung Norden. Von der Autobahn bis Lauenbrück sind es nach unserer Schätzung rund 19 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 19,
+    "abstecher_min": 20,
+    "abstecher_index": 3,
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: LandPark Lauenbrück",
+        "url": "https://de.wikipedia.org/wiki/LandPark_Lauenbr%C3%BCck"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-441",
+    "slug": "europaeisches-hansemuseum",
+    "titel": "Europäisches Hansemuseum",
+    "schildtext": "EUROPÄISCHES HANSEMUSEUM",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 56.5
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 59.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Schleswig-Holstein",
+    "kategorie": "museum",
+    "ort": "Lübeck",
+    "koordinaten_schild": {
+      "lat": 53.88563,
+      "lng": 10.6663,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.8741,
+      "lng": 10.6896
+    },
+    "beschreibung": "Lübeck war über Jahrhunderte die Königin der Hanse, des mächtigen Bundes von Kaufleuten und Städten, der den Handel in Nord- und Mitteleuropa prägte. Das Europäische Hansemuseum erzählt diese Geschichte. Es wurde im Mai 2015 eröffnet und ist das größte Museum zur Hanse weltweit.\n\nDie Ausstellung führt durch inszenierte Räume, die Orte wie Nowgorod, Brügge, London und Bergen darstellen, wo die Hansekaufleute Niederlassungen hatten. Originalobjekte, Dokumente und Medienstationen zeigen, wie Handel, Politik und Alltag funktionierten. Zum Museum gehört das Burgkloster, eines der bedeutendsten mittelalterlichen Klöster Norddeutschlands, mit eindrucksvollen Gewölben.\n\nDas Museum liegt am nördlichen Ende der Lübecker Altstadt an der Trave. Der Besuch lässt sich gut mit einem Rundgang durch die Altstadt verbinden, die zum UNESCO-Welterbe gehört.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Europäisches Hansemuseum“: bei Kilometer 56,5 in Fahrtrichtung Norden und bei Kilometer 59,4 in Fahrtrichtung Süden. Von der Autobahn bis Lübeck sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 10,
+    "abstecher_index": 4,
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Europ%C3%A4isches_Hansemuseum_2015.jpg/1920px-Europ%C3%A4isches_Hansemuseum_2015.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Europ%C3%A4isches_Hansemuseum_2015.jpg",
+      "urheber": "BS Hochschulstadtteil 20:27, 11. Jun. 2015 (CEST)",
+      "lizenz": "CC BY 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt": "Foto: Europäisches Hansemuseum (Europäisches Hansemuseum 2015)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Europäisches Hansemuseum",
+        "url": "https://de.wikipedia.org/wiki/Europ%C3%A4isches_Hansemuseum"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-442",
+    "slug": "blaudruck-scheessel",
+    "titel": "Blaudruck Scheeßel",
+    "schildtext": "Blaudruck Scheeßel UNESCO-Kulturerbe",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 63.2
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 69.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "museum",
+    "ort": "Scheeßel",
+    "koordinaten_schild": {
+      "lat": 53.24308,
+      "lng": 9.40214,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.1706,
+      "lng": 9.4831
+    },
+    "beschreibung": "Scheeßel im Landkreis Rotenburg (Wümme) ist ein Ort des Blaudrucks. Bei diesem alten Handwerk wird Stoff mit einer Reservemasse bedruckt und anschließend mit Indigo gefärbt; die bedruckten Stellen bleiben hell, und es entstehen weiße Muster auf tiefblauem Grund. Der Blaudruck gehört seit 2018 zum immateriellen Kulturerbe der UNESCO, worauf die Tafel hinweist.\n\nIn Scheeßel wird das Handwerk weiter gepflegt; wo und wann man beim Drucken mit den alten Holzmodeln zusehen kann, sollte man vorab erfragen. Die Stoffe werden für Tischdecken, Kleidung und Trachten verwendet.\n\nScheeßel liegt in der Wümmeniederung zwischen Bremen und Hamburg, nicht weit von der A1. Bekannt ist der Ort auch als Schauplatz eines großen Rockfestivals. Wer sich für altes Handwerk interessiert, findet hier einen ungewöhnlichen Halt.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Blaudruck Scheeßel“: bei Kilometer 63,2 in Fahrtrichtung Süden und bei Kilometer 69,5 in Fahrtrichtung Norden. Von der Autobahn bis Scheeßel sind es nach unserer Schätzung rund 17 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 17,
+    "abstecher_min": 17,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Schee%C3%9Fel_-_Sankt_Lukas-Gerichtslinde_01_ies.jpg/1920px-Schee%C3%9Fel_-_Sankt_Lukas-Gerichtslinde_01_ies.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schee%C3%9Fel_-_Sankt_Lukas-Gerichtslinde_01_ies.jpg",
+      "urheber": "Frank Vincentz",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Scheeßel (Scheeßel   Sankt Lukas Gerichtslinde 01 ies)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Scheeßel",
+        "url": "https://de.wikipedia.org/wiki/Schee%C3%9Fel"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-443",
+    "slug": "zevener-geest",
+    "titel": "Zevener Geest",
+    "schildtext": "Zevener Geest",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 64.1
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 68.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "natur",
+    "ort": "Zeven",
+    "koordinaten_schild": {
+      "lat": 53.30503,
+      "lng": 9.54574,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.3872,
+      "lng": 9.4492
+    },
+    "beschreibung": "Die Zevener Geest ist ein Naturraum im Nordosten Niedersachsens und gehört zur Stader Geest. Benannt ist sie nach der Stadt Zeven im Landkreis Rotenburg (Wümme). Geest nennt man in Norddeutschland die höher gelegenen, sandigen Landschaften, die in den Eiszeiten entstanden sind – im Gegensatz zu den tiefer liegenden Marschen an den Flüssen und an der Küste.\n\nDie Landschaft ist eben bis leicht gewellt, mit Feldern, Wäldern, Mooren und Heideflächen. Dazwischen liegen kleine Dörfer mit Bauernhäusern aus Backstein und Fachwerk. In Zeven selbst gibt es eine Kirche aus dem Mittelalter und einen kleinen Stadtkern.\n\nFür einen Abstecher eignen sich Radtouren auf den flachen Wegen durch die Geest. Die Region ist ruhig und wenig touristisch – ein Ort, um auf einer langen Fahrt zwischen Hamburg und Bremen kurz Luft zu holen.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Zevener Geest“: bei Kilometer 64,1 in Fahrtrichtung Süden und bei Kilometer 68,6 in Fahrtrichtung Norden. Von der Autobahn bis Zeven sind es nach unserer Schätzung rund 16 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 16,
+    "abstecher_min": 18,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Zevener Geest",
+        "url": "https://de.wikipedia.org/wiki/Zevener_Geest"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-444",
+    "slug": "naturpark-holsteinische-schweiz",
+    "titel": "Naturpark Holsteinische Schweiz",
+    "schildtext": "Naturpark Holsteinische Schweiz",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 70.9
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 92.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Schleswig-Holstein",
+    "kategorie": "natur",
+    "ort": "Holsteinische Schweiz",
+    "koordinaten_schild": {
+      "lat": 54.05243,
+      "lng": 10.73384,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 54.129,
+      "lng": 10.511
+    },
+    "beschreibung": "Der Naturpark Holsteinische Schweiz liegt im Osten Schleswig-Holsteins zwischen Kiel und Lübeck. Er ist der größte der sechs Naturparks im Land. Getragen wird er seit 1986 von einem Verein, in dem Kreise, Städte und Gemeinden der Region zusammengeschlossen sind.\n\nDie Landschaft ist von der Eiszeit geprägt: sanfte Hügel, Buchenwälder und mehr als 200 Seen, darunter der Große Plöner See, der größte See Schleswig-Holsteins. Den Namen Schweiz erhielt die Gegend im 19. Jahrhundert von Reisenden, die sich an Bergland erinnert fühlten – auch wenn die höchsten Hügel kaum 170 Meter erreichen.\n\nFür einen Abstecher bieten sich eine Fünf-Seen-Fahrt mit dem Schiff ab Plön, eine Wanderung oder eine Radtour an. Städte wie Plön, Eutin und Malente sind gute Ausgangspunkte.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Naturpark Holsteinische Schweiz“: bei Kilometer 70,9 in Fahrtrichtung Norden und bei Kilometer 92,6 in Fahrtrichtung Süden. Von der Autobahn bis Holsteinische Schweiz sind es nach unserer Schätzung rund 21 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 21,
+    "abstecher_min": 20,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Freibadeanstalt_von_1913_an_der_Fissauer_Bucht_des_Gro%C3%9Fen_Eutiner_Sees.JPG/1920px-Freibadeanstalt_von_1913_an_der_Fissauer_Bucht_des_Gro%C3%9Fen_Eutiner_Sees.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Freibadeanstalt_von_1913_an_der_Fissauer_Bucht_des_Gro%C3%9Fen_Eutiner_Sees.JPG",
+      "urheber": "selbst erstellt",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Naturpark Holsteinische Schweiz (Freibadeanstalt von 1913 an der Fissauer Bucht des Großen Eutiner Sees)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Naturpark Holsteinische Schweiz",
+        "url": "https://de.wikipedia.org/wiki/Naturpark_Holsteinische_Schweiz"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-445",
+    "slug": "festspielstadt-eutin",
+    "titel": "Festspielstadt Eutin",
+    "schildtext": "Festspielstadt Eutin",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 78
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 80.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Schleswig-Holstein",
+    "kategorie": "stadt",
+    "ort": "Eutin",
+    "koordinaten_schild": {
+      "lat": 54.11109,
+      "lng": 10.78321,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 54.1368,
+      "lng": 10.6238
+    },
+    "beschreibung": "Eutin liegt am Großen Eutiner See in der Holsteinischen Schweiz und war Residenzstadt der Fürstbischöfe von Lübeck und später der Herzöge von Oldenburg. Die Tafel nennt Eutin Festspielstadt: Von 1951 bis 2025 fanden auf einer Freilichtbühne im Schlossgarten die Eutiner Festspiele statt, ein Opernfestival mit langer Tradition. Die Spielzeit 2026 wurde abgesagt, wie es weitergeht, ist offen.\n\nUnabhängig davon lohnt Eutin einen Besuch. Das Schloss am See zeigt Räume und Sammlungen der früheren Herrscher, der Schlossgarten lädt zum Spazierengehen am Ufer ein. In Eutin wurde 1786 der Komponist Carl Maria von Weber geboren, an den in der Stadt vieles erinnert. Um 1800 war die Stadt ein Treffpunkt von Dichtern und Gelehrten, weshalb man sie auch Weimar des Nordens nannte.\n\nFür einen Abstecher eignet sich ein Rundgang über den Marktplatz, durch den Schlossgarten und am Seeufer entlang.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Festspielstadt Eutin“: bei Kilometer 78 in Fahrtrichtung Norden und bei Kilometer 80,4 in Fahrtrichtung Süden. Von der Autobahn bis Eutin sind es nach unserer Schätzung rund 16 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 16,
+    "abstecher_min": 18,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Freilichtb%C3%BChne_in_Eutin.jpg/1920px-Freilichtb%C3%BChne_in_Eutin.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Freilichtb%C3%BChne_in_Eutin.jpg",
+      "urheber": "Dinkum",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Eutiner Festspiele (Freilichtbühne in Eutin)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Eutiner Festspiele",
+        "url": "https://de.wikipedia.org/wiki/Eutiner_Festspiele"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Die Eutiner Festspiele fanden laut Wikipedia bis 2025 statt; die Spielzeit 2026 wurde abgesagt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-446",
+    "slug": "hansa-park-sierksdorf",
+    "titel": "Hansa-Park Sierksdorf",
+    "schildtext": "HANSA-PARK Sierksdorf",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 82.2
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 87.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Schleswig-Holstein",
+    "kategorie": "natur",
+    "ort": "Sierksdorf",
+    "koordinaten_schild": {
+      "lat": 54.07976,
+      "lng": 10.76144,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 54.0769,
+      "lng": 10.78
+    },
+    "beschreibung": "Der Hansa-Park in Sierksdorf liegt direkt an der Ostsee an der Lübecker Bucht. Mit 46 Hektar und nach eigenen Angaben mehr als 125 Attraktionen gehört er zu den fünf größten und beliebtesten Freizeitparks in Deutschland. 2016 kamen rund 1,4 Millionen Besucher.\n\nDer Park ist in Themenbereiche gegliedert, die sich an der Geschichte der Hanse und an Regionen der Welt orientieren. Bekannt ist er für seine Achterbahnen, darunter einige der spektakulärsten Deutschlands, sowie für Wasserbahnen und Shows. Für kleinere Kinder gibt es eigene Bereiche. Besonders ist die Lage: Von manchen Fahrgeschäften blickt man direkt aufs Meer.\n\nDer Hansa-Park ist ein saisonaler Freizeitpark und im Winter geschlossen. Für einen Besuch sollte man einen ganzen Tag einplanen. Die A1 führt in unmittelbarer Nähe vorbei.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Hansa-Park Sierksdorf“: bei Kilometer 82,2 in Fahrtrichtung Norden und bei Kilometer 87,1 in Fahrtrichtung Süden. Von der Autobahn bis Sierksdorf sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "ein Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Hansapark1.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Hansapark1.jpg",
+      "urheber": "Wolfgang Hägele",
+      "lizenz": "CC BY 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by/2.5",
+      "alt": "Foto: Hansa-Park (Hansapark1)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Hansa-Park",
+        "url": "https://de.wikipedia.org/wiki/Hansa-Park"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-447",
+    "slug": "kloster-cismar",
+    "titel": "Kloster Cismar",
+    "schildtext": "Kloster Cismar",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 98.5
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 103.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Schleswig-Holstein",
+    "kategorie": "kirche",
+    "ort": "Grömitz-Cismar",
+    "koordinaten_schild": {
+      "lat": 54.19992,
+      "lng": 10.89823,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 54.19,
+      "lng": 10.9858
+    },
+    "beschreibung": "Das Kloster Cismar in Ostholstein war von 1245 bis 1561 eine Benediktinerabtei. Heute gehört es zur Gemeinde Grömitz und dient im Sommer als Außenstelle des Landesmuseums Schleswig-Holstein für Kunstausstellungen.\n\nVon der mittelalterlichen Anlage sind die Klosterkirche und Teile der Klausurgebäude erhalten. Die gotische Backsteinkirche ist innen schlicht, birgt aber einen bedeutenden Schatz: einen Flügelaltar aus dem frühen 14. Jahrhundert, der zu den ältesten Schnitzaltären in Deutschland zählt. Er zeigt Szenen aus dem Leben Jesu und der Heiligen und ist kunstgeschichtlich sehr wertvoll.\n\nCismar liegt nur wenige Kilometer von der Ostseeküste bei Grömitz entfernt. Für Reisende, die an die Ostsee unterwegs sind, ist ein Abstecher zur Klosterkirche eine lohnende Unterbrechung. Die Ausstellungen sind nur im Sommer geöffnet.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Kloster Cismar“: bei Kilometer 98,5 in Fahrtrichtung Norden und bei Kilometer 103,5 in Fahrtrichtung Süden. Von der Autobahn bis Grömitz-Cismar sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 9,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Kloster_Cismar.jpg/1920px-Kloster_Cismar.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Kloster_Cismar.jpg",
+      "urheber": "Rosa-Maria Rinkl",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Kloster Cismar (Kloster Cismar)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Kloster Cismar",
+        "url": "https://de.wikipedia.org/wiki/Kloster_Cismar"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-448",
+    "slug": "hohwachter-bucht",
+    "titel": "Hohwachter Bucht",
+    "schildtext": "Hohwachter Bucht",
+    "autobahn": "A1",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 105.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Schleswig-Holstein",
+    "kategorie": "natur",
+    "ort": "Hohwacht",
+    "koordinaten_schild": {
+      "lat": 54.2961,
+      "lng": 10.87208,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 54.3425,
+      "lng": 10.7391
+    },
+    "beschreibung": "Die Hohwachter Bucht ist eine Unterbucht der Kieler Bucht an der Ostseeküste Schleswig-Holsteins. Sie erstreckt sich an der Nordküste der Landschaft Wagrien bis nach Heiligenhafen. An ihren Ufern liegen lange Sandstrände, Steilküsten und kleine Badeorte.\n\nDer Ort Hohwacht ist ein ruhiges Ostseebad mit Strandpromenade und Steilufer. Weitere Strände gibt es bei Behrensdorf, Lütjenburg und Weißenhäuser Strand. Hinter der Küste liegen Strandseen wie der Große Binnensee, die wichtige Rastplätze für Wasservögel sind und unter Naturschutz stehen.\n\nFür einen Abstecher von der A1 eignen sich ein Strandspaziergang, ein Bad in der Ostsee oder eine Radtour auf dem Ostseeküstenradweg. Die Bucht ist weniger überlaufen als die Lübecker Bucht und daher ein Ziel für alle, die Ruhe suchen.\n\nDie braune Tafel für „Hohwachter Bucht“ steht laut unserer Quelle an der A1 bei Kilometer 105,7 in Fahrtrichtung Norden. Von der Autobahn bis Hohwacht sind es nach unserer Schätzung rund 12 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 12,
+    "abstecher_min": 22,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Weissenhaeuser_Strand-msu-5669.jpg/1920px-Weissenhaeuser_Strand-msu-5669.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Weissenhaeuser_Strand-msu-5669.jpg",
+      "urheber": "Matthias Süßen",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Hohwachter Bucht (Weissenhaeuser Strand msu 5669)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Hohwachter Bucht",
+        "url": "https://de.wikipedia.org/wiki/Hohwachter_Bucht"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-449",
+    "slug": "weissenhaeuser-strand",
+    "titel": "Weissenhäuser Strand",
+    "schildtext": "Ferien- und Freizeitpark · Weissenhäuser Strand",
+    "autobahn": "A1",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 107.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Schleswig-Holstein",
+    "kategorie": "natur",
+    "ort": "Wangels-Weißenhäuser Strand",
+    "koordinaten_schild": {
+      "lat": 54.29389,
+      "lng": 10.87074,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 54.305,
+      "lng": 10.765
+    },
+    "beschreibung": "Weißenhäuser Strand ist ein Ortsteil der Gemeinde Wangels an der Ostseeküste in Ostholstein. Bekannt ist er vor allem durch den gleichnamigen Ferien- und Freizeitpark, eine große Ferienanlage direkt am Meer, auf die die Tafel hinweist.\n\nZur Anlage gehören Ferienwohnungen und Hotels, ein subtropisches Badeparadies mit Rutschen und Wellenbecken, Sportangebote und Gastronomie. Der Strand ist breit und sandig und gehört zur Hohwachter Bucht. Im Sommer finden hier auch Veranstaltungen statt, darunter ein großes Musikfestival.\n\nFür Reisende, die an die Ostsee fahren, ist Weißenhäuser Strand ein Ziel für Urlaub oder einen Badetag. Als kurzer Halt eignet sich ein Spaziergang am Strand. Die Anfahrt von der A1 bei Oldenburg in Holstein ist kurz.\n\nDie braune Tafel für „Weissenhäuser Strand“ steht laut unserer Quelle an der A1 bei Kilometer 107,5 in Fahrtrichtung Norden. Von der Autobahn bis Wangels-Weißenhäuser Strand sind es nach unserer Schätzung rund 11 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 11,
+    "abstecher_min": 11,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/68/WHS_2008_blick_Westen.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:WHS_2008_blick_Westen.jpg",
+      "urheber": "Jörg Hammes",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Weißenhäuser Strand (WHS 2008 blick Westen)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Weißenhäuser Strand",
+        "url": "https://de.wikipedia.org/wiki/Wei%C3%9Fenh%C3%A4user_Strand"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-450",
+    "slug": "oldenburger-wallmuseum",
+    "titel": "Oldenburger Wallmuseum",
+    "schildtext": "Wallmuseum Oldenburg",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 111.2
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 111.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Schleswig-Holstein",
+    "kategorie": "museum",
+    "ort": "Oldenburg in Holstein",
+    "koordinaten_schild": {
+      "lat": 54.29937,
+      "lng": 10.87974,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 54.2964,
+      "lng": 10.8825
+    },
+    "beschreibung": "Das Oldenburger Wallmuseum in Oldenburg in Holstein zeigt die Geschichte der Slawen in Ostholstein. Im frühen Mittelalter lebte hier der slawische Stamm der Wagrier, und Oldenburg, damals Starigard genannt, war ihr Hauptort mit einer großen Burg. Der mächtige Ringwall dieser Burg ist bis heute im Stadtbild zu sehen.\n\nDas Museum ist in mehreren historischen Gebäuden untergebracht und hat ein großes Freigelände. Dort wurden Häuser, ein Hafen und Boote nach archäologischen Befunden rekonstruiert. An Aktionstagen zeigen Darsteller, wie die Menschen vor rund tausend Jahren lebten, kochten und Handwerk trieben. Die Straße, an der das Museum liegt, ist nach dem Archäologen Karl Wilhelm Struve benannt, der die Burgen der Wagrier erforschte.\n\nFür Familien und Geschichtsinteressierte ist das Wallmuseum ein anschaulicher Halt. Oldenburg liegt direkt an der A1.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Oldenburger Wallmuseum“: bei Kilometer 111,2 in Fahrtrichtung Norden und bei Kilometer 111,5 in Fahrtrichtung Süden. Von der Autobahn bis Oldenburg in Holstein sind es nach unserer Schätzung rund 2 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 2,
+    "abstecher_min": 3,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/89/Oldenburg-oh-wallmuseum.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Oldenburg-oh-wallmuseum.jpg",
+      "urheber": "Malte Tychsen",
+      "lizenz": "CC BY-SA 2.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "alt": "Foto: Oldenburger Wallmuseum (Oldenburg oh wallmuseum)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Oldenburger Wallmuseum",
+        "url": "https://de.wikipedia.org/wiki/Oldenburger_Wallmuseum"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-451",
+    "slug": "naturpark-wildeshauser-geest",
+    "titel": "Naturpark Wildeshauser Geest",
+    "schildtext": "Naturpark Wildeshauser Geest",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 125.1
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 154.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "natur",
+    "ort": "Wildeshauser Geest",
+    "koordinaten_schild": {
+      "lat": 52.91252,
+      "lng": 8.38608,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.9201,
+      "lng": 8.3821
+    },
+    "beschreibung": "Der Naturpark Wildeshauser Geest liegt im westlichen Niedersachsen zwischen Bremen, Oldenburg und Vechta, vor allem im Landkreis Oldenburg. Die A1 führt mitten durch ihn hindurch.\n\nDie Landschaft ist von der Eiszeit geprägt: sandige Geest mit Wäldern, Heideflächen, Mooren und Bachtälern wie dem der Hunte. Bekannt ist die Region für ihre zahlreichen Großsteingräber aus der Jungsteinzeit, die zu den ältesten Bauwerken Norddeutschlands gehören. Viele davon liegen an der Straße der Megalithkultur, einer Ferienstraße zu den Steingräbern.\n\nFür einen Abstecher eignen sich Rad- und Wanderwege durch Wälder und Heide, etwa im Hasbruch, einem alten Eichenwald, oder entlang der Hunte. Wildeshausen ist ein guter Ausgangspunkt. Die Pestruper Gräberfelder mit Hunderten Grabhügeln liegen am Rand der Stadt.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Naturpark Wildeshauser Geest“: bei Kilometer 125,1 in Fahrtrichtung Süden und bei Kilometer 154,3 in Fahrtrichtung Norden. Von der Autobahn bis Wildeshauser Geest sind es nach unserer Schätzung rund 11 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 11,
+    "abstecher_min": 11,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/NSG_WE079_Huntloser_Moor.JPG/1920px-NSG_WE079_Huntloser_Moor.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:NSG_WE079_Huntloser_Moor.JPG",
+      "urheber": "Ralf Krebs",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Naturpark Wildeshauser Geest (NSG WE079 Huntloser Moor)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Naturpark Wildeshauser Geest",
+        "url": "https://de.wikipedia.org/wiki/Naturpark_Wildeshauser_Geest"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-452",
+    "slug": "luftkurort-bruchhausen-vilsen",
+    "titel": "Luftkurort Bruchhausen-Vilsen",
+    "schildtext": "Luftkurort Bruchhausen-Vilsen",
+    "autobahn": "A1",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 125.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "stadt",
+    "ort": "Bruchhausen-Vilsen",
+    "koordinaten_schild": {
+      "lat": 53.02754,
+      "lng": 8.94659,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.8224,
+      "lng": 8.9868
+    },
+    "beschreibung": "Bruchhausen-Vilsen ist ein Flecken im Landkreis Diepholz und staatlich anerkannter Luftkurort. Der Ort liegt südlich von Bremen in einer Landschaft aus Wäldern, Wiesen und kleinen Bächen.\n\nBekannt ist Bruchhausen-Vilsen vor allem durch den Deutschen Eisenbahn-Verein, der hier seit den 1960er-Jahren eine Museumseisenbahn betreibt. Mit historischen Dampfzügen und Triebwagen fährt sie auf einer Schmalspurstrecke nach Asendorf – es war die erste Museumseisenbahn Deutschlands. Im Ort gibt es außerdem eine Fachwerk-Altstadt und den Heiligenberg mit einem Wald und einer Gaststätte.\n\nFür Eisenbahnfreunde lohnt sich der Abstecher besonders an Fahrtagen, die vor allem am Wochenende im Sommer stattfinden. Wer an anderen Tagen kommt, kann durch den Ort bummeln oder im Wald spazieren gehen.\n\nDie braune Tafel für „Luftkurort Bruchhausen-Vilsen“ steht laut unserer Quelle an der A1 bei Kilometer 125,2 in Fahrtrichtung Norden. Von der Autobahn bis Bruchhausen-Vilsen sind es nach unserer Schätzung rund 38 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 38,
+    "abstecher_min": 40,
+    "abstecher_index": 1,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Bruchhausen-Vilsen",
+        "url": "https://de.wikipedia.org/wiki/Bruchhausen-Vilsen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-453",
+    "slug": "wildeshausen",
+    "titel": "Wildeshausen",
+    "schildtext": "Urgeschichtliches Zentrum Wildeshausen",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 138.3
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 151.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "museum",
+    "ort": "Wildeshausen",
+    "koordinaten_schild": {
+      "lat": 52.91463,
+      "lng": 8.43114,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.8931,
+      "lng": 8.4314
+    },
+    "beschreibung": "Wildeshausen ist die Kreisstadt des Landkreises Oldenburg und liegt an der Hunte inmitten des Naturparks Wildeshauser Geest. Die Tafel verweist auf das Urgeschichtliche Zentrum, denn rund um die Stadt gibt es eine außergewöhnliche Dichte vorgeschichtlicher Denkmäler.\n\nAm Stadtrand liegt das Pestruper Gräberfeld, eines der größten erhaltenen Hügelgräberfelder Nordwesteuropas, mit mehreren Hundert Grabhügeln aus der Bronze- und Eisenzeit in einer Heidelandschaft. In der Umgebung stehen außerdem Großsteingräber aus der Jungsteinzeit, wie die Kleinenkneter Steine. Informationstafeln und Wege erschließen die Fundstätten.\n\nDie Altstadt mit der Alexanderkirche, einer der ältesten Backsteinkirchen Norddeutschlands, ist ebenfalls sehenswert. Für einen Abstecher bietet sich ein Spaziergang über das Gräberfeld an, besonders im August, wenn die Heide blüht.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Wildeshausen“: bei Kilometer 138,3 in Fahrtrichtung Süden und bei Kilometer 151,1 in Fahrtrichtung Norden. Von der Autobahn bis Wildeshausen sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Wildeshausen_Luftaufnahme_2009_069.JPG/1920px-Wildeshausen_Luftaufnahme_2009_069.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Wildeshausen_Luftaufnahme_2009_069.JPG",
+      "urheber": "Fotoflug Wildeshausen",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Wildeshausen (Wildeshausen Luftaufnahme 2009 069)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Wildeshausen",
+        "url": "https://de.wikipedia.org/wiki/Wildeshausen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-454",
+    "slug": "oldenburger-muensterland",
+    "titel": "Oldenburger Münsterland",
+    "schildtext": "OLDENBURGER MÜNSTERLAND",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 153.8
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 198.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "natur",
+    "ort": "Oldenburger Münsterland",
+    "koordinaten_schild": {
+      "lat": 52.75167,
+      "lng": 8.18087,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.7833,
+      "lng": 8.0167
+    },
+    "beschreibung": "Das Oldenburger Münsterland umfasst die Landkreise Cloppenburg und Vechta im Westen Niedersachsens. Inoffiziell nennt man die Region auch Südoldenburg. Der Name erinnert daran, dass das Gebiet bis 1803 zum Fürstbistum Münster gehörte, bevor es an das Herzogtum Oldenburg kam.\n\nDie Region ist bis heute überwiegend katholisch geprägt und landwirtschaftlich stark. Typisch sind flache Geestlandschaften, Moore, Wälder und Dörfer mit großen Bauernhöfen. Bekannte Ziele sind das Museumsdorf Cloppenburg, eines der ältesten Freilichtmuseen Deutschlands, die Dammer Berge und der Dümmer See am südlichen Rand.\n\nFür einen Abstecher eignen sich Radtouren auf den flachen Wegen oder ein Besuch im Museumsdorf. Die A1 führt mitten durch das Oldenburger Münsterland.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Oldenburger Münsterland“: bei Kilometer 153,8 in Fahrtrichtung Süden und bei Kilometer 198,1 in Fahrtrichtung Norden. Von der Autobahn bis Oldenburger Münsterland sind es nach unserer Schätzung rund 18 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 18,
+    "abstecher_min": 17,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/25/Cloppenburg_Museumsdorf_Wehlburg.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Cloppenburg_Museumsdorf_Wehlburg.JPG",
+      "urheber": "Corradox",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Oldenburger Münsterland (Cloppenburg Museumsdorf Wehlburg)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Oldenburger Münsterland",
+        "url": "https://de.wikipedia.org/wiki/Oldenburger_M%C3%BCnsterland"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-455",
+    "slug": "museumsdorf-cloppenburg",
+    "titel": "Museumsdorf Cloppenburg",
+    "schildtext": "Freilichtmuseum Cloppenburg",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 160.3
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 165.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "museum",
+    "ort": "Cloppenburg",
+    "koordinaten_schild": {
+      "lat": 52.8302,
+      "lng": 8.21538,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.8489,
+      "lng": 8.0511
+    },
+    "beschreibung": "Das Museumsdorf Cloppenburg ist eines der ältesten Freilichtmuseen Deutschlands. Es wurde in den 1930er-Jahren gegründet und trägt heute den Namen Niedersächsisches Freilichtmuseum. Seine Aufgabe ist es, die ländlichen Baudenkmäler und die Alltagskultur Niedersachsens zu erforschen und zu zeigen.\n\nAuf dem Gelände stehen zahlreiche Gebäude aus verschiedenen Regionen Niedersachsens, die an ihren Ursprungsorten abgebaut und hier wieder aufgebaut wurden: Bauernhäuser, Scheunen, Mühlen, eine Kirche, eine Schule und Handwerkerhäuser. Ein Höhepunkt ist der Quatmannshof, ein großes Hallenhaus. In vielen Häusern sind Möbel und Hausrat aus mehreren Jahrhunderten zu sehen.\n\nFür den Besuch sollte man einen halben Tag einplanen. Cloppenburg liegt westlich der A1 im Oldenburger Münsterland; die Anfahrt dauert etwa eine Viertelstunde.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Museumsdorf Cloppenburg“: bei Kilometer 160,3 in Fahrtrichtung Süden und bei Kilometer 165,1 in Fahrtrichtung Norden. Von der Autobahn bis Cloppenburg sind es nach unserer Schätzung rund 16 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 16,
+    "abstecher_min": 13,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Cloppenburg_Museumsdorf_Arkenstede.JPG/1920px-Cloppenburg_Museumsdorf_Arkenstede.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Cloppenburg_Museumsdorf_Arkenstede.JPG",
+      "urheber": "Corradox",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Museumsdorf Cloppenburg (Cloppenburg Museumsdorf Arkenstede)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Museumsdorf Cloppenburg",
+        "url": "https://de.wikipedia.org/wiki/Museumsdorf_Cloppenburg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-456",
+    "slug": "burg-vechta-mittelalterzentrum",
+    "titel": "Burg Vechta – Mittelalterzentrum",
+    "schildtext": "Mittelalterzentrum im Museum Vechta",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 167.7
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 178.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "museum",
+    "ort": "Vechta",
+    "koordinaten_schild": {
+      "lat": 52.74409,
+      "lng": 8.17739,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.7289,
+      "lng": 8.2786
+    },
+    "beschreibung": "Im Zitadellenpark von Vechta entsteht eine Burg. Das Zentrum für Experimentelles Mittelalter baut dort eine Burganlage aus dem 11. Jahrhundert nach, die sich an der historischen Burg Vechta orientiert. Überreste dieser Burg wurden bei Bauarbeiten für eine Tiefgarage in der Innenstadt entdeckt.\n\nGebaut wird mit Werkzeugen und Techniken des Mittelalters. Besucher können den Handwerkern bei der Arbeit zusehen und erfahren, wie Holzbau, Wallanlagen und Gebäude vor fast tausend Jahren entstanden. Die Tafel nennt das Mittelalterzentrum im Museum Vechta, das die Funde und die Stadtgeschichte zeigt.\n\nVechta ist Kreisstadt im Oldenburger Münsterland und liegt etwas östlich der A1. Für Familien und Geschichtsinteressierte ist die Baustelle ein lebendiger Ort; Öffnungs- und Bauzeiten sollte man vorab prüfen.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Burg Vechta – Mittelalterzentrum“: bei Kilometer 167,7 in Fahrtrichtung Süden und bei Kilometer 178,7 in Fahrtrichtung Norden. Von der Autobahn bis Vechta sind es nach unserer Schätzung rund 10 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 10,
+    "abstecher_min": 11,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Castrum_Vechtense_14091.JPG/1920px-Castrum_Vechtense_14091.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Castrum_Vechtense_14091.JPG",
+      "urheber": "Corradox",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Castrum Vechtense (Castrum Vechtense 14091)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Castrum Vechtense",
+        "url": "https://de.wikipedia.org/wiki/Castrum_Vechtense"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-457",
+    "slug": "industrie-museum-lohne",
+    "titel": "Industrie Museum Lohne",
+    "schildtext": "Industrie Museum Lohne",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 175.1
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 184
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "industrie",
+    "ort": "Lohne (Oldenburg)",
+    "koordinaten_schild": {
+      "lat": 52.67336,
+      "lng": 8.16994,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.6657,
+      "lng": 8.2303
+    },
+    "beschreibung": "Das Industrie Museum Lohne im Landkreis Vechta erzählt die ungewöhnlich vielfältige Industriegeschichte der Stadt. Lohne hat sich vom Bauerndorf zu einem Industriestandort entwickelt, und das auf ganz eigene Weise.\n\nDie Ausstellung zeigt die verschiedenen Gewerbe, die hier nacheinander oder nebeneinander blühten: Schreibfedern aus Gänsekielen, Tabakverarbeitung, Korkenherstellung, Pinsel und Bürsten, Maschinenbau, Kunststoffverarbeitung und Torfverarbeitung. Eine eigene Abteilung widmet sich dem Moor und seiner Nutzung. Viele historische Maschinen werden vorgeführt.\n\nDas Museum ist in einem früheren Fabrikgebäude untergebracht. Für technik- und geschichtsinteressierte Reisende ist es ein überraschender Halt im Oldenburger Münsterland. Lohne liegt nur wenige Minuten von der A1 entfernt.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Industrie Museum Lohne“: bei Kilometer 175,1 in Fahrtrichtung Süden und bei Kilometer 184 in Fahrtrichtung Norden. Von der Autobahn bis Lohne (Oldenburg) sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 9,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/K%C3%BCstermeyerstra%C3%9Fe_IML_Vorplatz_2023_06_12_%2818%29.jpg/1920px-K%C3%BCstermeyerstra%C3%9Fe_IML_Vorplatz_2023_06_12_%2818%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:K%C3%BCstermeyerstra%C3%9Fe_IML_Vorplatz_2023_06_12_(18).jpg",
+      "urheber": "Industrie Museum Lohne",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Industriemuseum Lohne (Küstermeyerstraße IML Vorplatz 2023 06 12 (18))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Industriemuseum Lohne",
+        "url": "https://de.wikipedia.org/wiki/Industriemuseum_Lohne"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-458",
+    "slug": "burg-dinklage",
+    "titel": "Burg Dinklage",
+    "schildtext": "Burg Dinklage",
+    "autobahn": "A1",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 176.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "kirche",
+    "ort": "Dinklage",
+    "koordinaten_schild": {
+      "lat": 52.64916,
+      "lng": 8.15785,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.6542,
+      "lng": 8.1367
+    },
+    "beschreibung": "Die Burg Dinklage im Landkreis Vechta ist eine Wasserburg, die bis 1949 im Besitz der westfälischen Adelsfamilie von Galen war. In ihr wurde 1878 Clemens August Graf von Galen geboren, der spätere Bischof von Münster, der im Nationalsozialismus öffentlich gegen die Ermordung von Kranken und Behinderten predigte. Er wurde 2005 seliggesprochen.\n\nHeute leben in der Burg Benediktinerinnen. Die Abtei St. Scholastika ist nach der Schwester des heiligen Benedikt benannt. Die Schwestern führen ein Gästehaus und laden Besucher zu Gottesdiensten und Stille ein.\n\nDie Burg liegt in einem Park mit Gräften und altem Baumbestand. Ein Spaziergang um die Wasserburg ist ein ruhiger Halt auf der Fahrt. Neben der Burg führt der Kardinalsweg, ein Pilgerweg zu Ehren des Kardinals, durch die Landschaft.\n\nDie braune Tafel für „Burg Dinklage“ steht laut unserer Quelle an der A1 bei Kilometer 176,1 in Fahrtrichtung Süden. Von der Autobahn bis Dinklage sind es nach unserer Schätzung rund 4 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 4,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Burg_Dinklage_Wikipedia.JPG/1920px-Burg_Dinklage_Wikipedia.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Burg_Dinklage_Wikipedia.JPG",
+      "urheber": "Schwege in der Wikipedia auf Deutsch ( Originaltext: Selbst )",
+      "lizenz": "Public domain",
+      "alt": "Foto: Kloster Burg Dinklage (Burg Dinklage Wikipedia)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Kloster Burg Dinklage",
+        "url": "https://de.wikipedia.org/wiki/Kloster_Burg_Dinklage"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-459",
+    "slug": "heidesee-holdorf",
+    "titel": "Heidesee Holdorf",
+    "schildtext": "Heidesee Holdorf",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 182.4
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 193.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "natur",
+    "ort": "Holdorf",
+    "koordinaten_schild": {
+      "lat": 52.57607,
+      "lng": 8.10982,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.5765,
+      "lng": 8.114
+    },
+    "beschreibung": "Der Heidesee in Holdorf liegt direkt an der A1. Er ist ein Baggersee, aus dem einst Sand für den Damm der Autobahn gewonnen wurde. Heute ist er zusammen mit Sportanlagen ein Freizeit- und Erholungszentrum für die Region.\n\nAm See gibt es Liegewiesen, einen Badestrand, Spazierwege und einen Stellplatz für Wohnmobile. Für Reisende ist er damit eine der wenigen Gelegenheiten, nur wenige Minuten von der Autobahn entfernt ins Wasser zu springen. Unmittelbar neben dem See verläuft der Kardinalsweg, ein gut 24 Kilometer langer Pilgerweg zu Ehren von Kardinal Clemens August Graf von Galen, der von Dinklage nach Damme führt.\n\nFür eine Pause mit Bewegung bietet sich ein Spaziergang um den See an, im Sommer auch ein Bad. Die Ausfahrt Holdorf liegt gleich nebenan.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Heidesee Holdorf“: bei Kilometer 182,4 in Fahrtrichtung Süden und bei Kilometer 193,7 in Fahrtrichtung Norden. Von der Autobahn bis Holdorf sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 9,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Holdorf_Heidesee.JPG/1920px-Holdorf_Heidesee.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Holdorf_Heidesee.JPG",
+      "urheber": "Corradox",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Heidesee (Holdorf) (Holdorf Heidesee)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Heidesee (Holdorf)",
+        "url": "https://de.wikipedia.org/wiki/Heidesee_(Holdorf)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-460",
+    "slug": "duemmer-und-dammer-berge",
+    "titel": "Dümmer und Dammer Berge",
+    "schildtext": "Dümmer · Dammer Berge",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 183.6
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 202.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "natur",
+    "ort": "Dümmer See",
+    "koordinaten_schild": {
+      "lat": 52.53475,
+      "lng": 8.11245,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.5131,
+      "lng": 8.3396
+    },
+    "beschreibung": "Der Dümmer ist mit gut zwölf Quadratkilometern einer der größten Seen Niedersachsens – und dabei extrem flach: An keiner Stelle ist er tiefer als etwa 1,4 Meter. Er liegt im Dreieck zwischen Lemförde, Damme und Diepholz und wird von der Hunte durchflossen.\n\nRund um den See erstreckt sich eine Niederung mit Mooren und Feuchtwiesen, die ein wichtiges Brut- und Rastgebiet für Wasservögel ist. Am Ufer gibt es Segelhäfen, Strände und Radwege; der Rundweg um den See ist rund 20 Kilometer lang. Nördlich des Sees erheben sich die Dammer Berge, ein bewaldeter Höhenzug, der für norddeutsche Verhältnisse überraschend hügelig ist.\n\nFür einen Abstecher eignen sich eine Radtour um den Dümmer, ein Spaziergang am Ufer oder eine Wanderung in den Dammer Bergen. Im Herbst lassen sich große Vogelschwärme beobachten.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Dümmer und Dammer Berge“: bei Kilometer 183,6 in Fahrtrichtung Süden und bei Kilometer 202,6 in Fahrtrichtung Norden. Von der Autobahn bis Dümmer See sind es nach unserer Schätzung rund 35 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 35,
+    "abstecher_min": 34,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Duemmerluft.jpg/1920px-Duemmerluft.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Duemmerluft.jpg",
+      "urheber": "Ro fio",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Dümmer (Duemmerluft)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Dümmer",
+        "url": "https://de.wikipedia.org/wiki/D%C3%BCmmer"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-461",
+    "slug": "alfsee",
+    "titel": "Alfsee",
+    "schildtext": "Alfsee Ferien- · und Erholungspark",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 196.2
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 205
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "natur",
+    "ort": "Rieste",
+    "koordinaten_schild": {
+      "lat": 52.46607,
+      "lng": 8.0506,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.4878,
+      "lng": 7.9747
+    },
+    "beschreibung": "Der Alfsee ist ein Stausee im Norden des Landkreises Osnabrück. Er ist Teil eines Hochwasserrückhaltebeckens, das die Haseniederung vor Überschwemmungen schützt, und dient zugleich als Naherholungsgebiet. Mit 2,2 Quadratkilometern ist er ein beliebter Freizeitsee in der Region.\n\nAm Ufer liegt der Alfsee Ferien- und Erholungspark mit Campingplatz, Ferienhäusern, Badestrand und Wasserskianlage. Ein Teil des Rückhaltebeckens steht unter Naturschutz und ist Rastplatz für Zugvögel, die man von Beobachtungsstellen aus sehen kann. Um den See führt ein Rad- und Wanderweg.\n\nFür eine Pause von der A1 eignet sich ein Spaziergang am Ufer oder im Sommer ein Bad. Familien finden Spielplätze und Freizeitangebote. Der See liegt nur wenige Minuten von der Autobahn entfernt.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Alfsee“: bei Kilometer 196,2 in Fahrtrichtung Süden und bei Kilometer 205 in Fahrtrichtung Norden. Von der Autobahn bis Rieste sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 15,
+    "abstecher_index": 4,
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Alfsee55.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Alfsee55.jpg",
+      "urheber": "Sail over",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Alfsee (Alfsee55)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Alfsee",
+        "url": "https://de.wikipedia.org/wiki/Alfsee"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-462",
+    "slug": "tuchmacher-museum-bramsche",
+    "titel": "Tuchmacher Museum Bramsche",
+    "schildtext": "Tuchmacher Museum Bramsche",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 201
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 221.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "industrie",
+    "ort": "Bramsche",
+    "koordinaten_schild": {
+      "lat": 52.40984,
+      "lng": 8.03206,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.405,
+      "lng": 7.978
+    },
+    "beschreibung": "Bramsche im Landkreis Osnabrück war über Jahrhunderte eine Stadt der Tuchmacher. Das Tuchmacher Museum, 1997 eröffnet, ist in den Gebäuden der früheren Tuchmacher-Innung untergebracht, die ihren Betrieb erst 1972 einstellte.\n\nIm Mittelpunkt stehen Vorführungen an historischen Maschinen. Besucher erleben den vollständigen Weg vom Rohstoff zum fertigen Stoff: das Kämmen der Wolle, das Färben, Spinnen und Weben bis zum Walken und Ausrüsten des Tuchs. Die Maschinen laufen und machen die Arbeit in der Fabrik mit allen Geräuschen anschaulich.\n\nDas Museum liegt an der Hase in der Innenstadt. Für technikinteressierte Reisende und Familien ist es ein lebendiger Halt. Ganz in der Nähe liegt Kalkriese, der vermutete Ort der Varusschlacht.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Tuchmacher Museum Bramsche“: bei Kilometer 201 in Fahrtrichtung Süden und bei Kilometer 221,4 in Fahrtrichtung Norden. Von der Autobahn bis Bramsche sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Bramsche_-_Tuchmachermuseum_01.jpg/1920px-Bramsche_-_Tuchmachermuseum_01.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bramsche_-_Tuchmachermuseum_01.jpg",
+      "urheber": "Basotxerri",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Tuchmacher-Museum Bramsche (Bramsche   Tuchmachermuseum 01)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Tuchmacher-Museum Bramsche",
+        "url": "https://de.wikipedia.org/wiki/Tuchmacher-Museum_Bramsche"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-463",
+    "slug": "varusschlacht-museum-und-park-kalkriese",
+    "titel": "Varusschlacht – Museum und Park Kalkriese",
+    "schildtext": "VARUSSCHLACHT",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 208.9
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 214.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "museum",
+    "ort": "Bramsche-Kalkriese",
+    "koordinaten_schild": {
+      "lat": 52.39234,
+      "lng": 8.03924,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.4075,
+      "lng": 8.13
+    },
+    "beschreibung": "Im Jahr 9 nach Christus vernichteten germanische Krieger unter Arminius drei römische Legionen unter dem Feldherrn Varus. Die Varusschlacht gilt als eine der folgenreichsten Niederlagen Roms. Lange wusste niemand, wo genau sie stattfand. Funde bei Kalkriese am Wiehengebirge sprechen dafür, dass hier zumindest einer der Schauplätze lag.\n\nMuseum und Park Kalkriese zeigen die Funde: römische Münzen, Waffenteile, Ausrüstung und eine berühmte Gesichtsmaske eines römischen Reiterhelms. Im Park ist der Verlauf eines germanischen Walls markiert, und Pavillons laden dazu ein, die Landschaft mit allen Sinnen wahrzunehmen. Ein Aussichtsturm bietet einen Überblick über das Gelände.\n\nDie Ausgrabungen gehen weiter, und das Museum stellt neue Erkenntnisse vor. Für den Besuch sollte man zwei bis drei Stunden einplanen. Kalkriese liegt nördlich von Osnabrück, einige Kilometer von der A1 entfernt.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Varusschlacht – Museum und Park Kalkriese“: bei Kilometer 208,9 in Fahrtrichtung Süden und bei Kilometer 214,6 in Fahrtrichtung Norden. Von der Autobahn bis Bramsche-Kalkriese sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/All_the_finds_from_the_excavations_at_Kalkriese%2C_Museum_und_Park_Kalkriese%2C_Germany_%289703011758%29.jpg/1920px-All_the_finds_from_the_excavations_at_Kalkriese%2C_Museum_und_Park_Kalkriese%2C_Germany_%289703011758%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:All_the_finds_from_the_excavations_at_Kalkriese,_Museum_und_Park_Kalkriese,_Germany_(9703011758).jpg",
+      "urheber": "Carole Raddato from FRANKFURT, Germany",
+      "lizenz": "CC BY-SA 2.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt": "Foto: Museum und Park Kalkriese (All the finds from the excavations at Kalkriese, Museum und Park Kalkriese, Germany (9703011758))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Museum und Park Kalkriese",
+        "url": "https://de.wikipedia.org/wiki/Museum_und_Park_Kalkriese"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-464",
+    "slug": "unesco-geopark-terra-vita",
+    "titel": "UNESCO-Geopark TERRA.vita",
+    "schildtext": "UNESCO Globalgeopark TERRA.vita",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 212.1
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 243
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "natur",
+    "ort": "Teutoburger Wald und Wiehengebirge",
+    "koordinaten_schild": {
+      "lat": 52.3566,
+      "lng": 8.03606,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.2682,
+      "lng": 8.3551
+    },
+    "beschreibung": "Der Natur- und Geopark TERRA.vita liegt im Südwesten Niedersachsens und im Nordosten Nordrhein-Westfalens rund um Osnabrück. Früher hieß er Naturpark Nördlicher Teutoburger Wald–Wiehengebirge. Die UNESCO hat ihn als Global Geopark ausgezeichnet.\n\nDer Name soll ausdrücken, dass aller Ursprung aus der Erde kommt. Im Geopark lassen sich rund 300 Millionen Jahre Erdgeschichte ablesen. Besonders bekannt sind die Saurierfährten von Bad Essen und Barkhausen, wo Fußspuren von Dinosauriern in einer schräg stehenden Gesteinsplatte zu sehen sind. Dazu kommen Steinbrüche, Höhlen, Quellen und Moore.\n\nFür einen Abstecher eignen sich Wanderungen auf den Höhenzügen von Teutoburger Wald und Wiehengebirge, etwa auf dem Hermannsweg. Infozentren und Lehrpfade erklären die Geologie. Die A1 führt mitten durch den Geopark.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „UNESCO-Geopark TERRA.vita“: bei Kilometer 212,1 in Fahrtrichtung Süden und bei Kilometer 243 in Fahrtrichtung Norden. Von der Autobahn bis Teutoburger Wald und Wiehengebirge sind es nach unserer Schätzung rund 34 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 34,
+    "abstecher_min": 36,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Porta-Westfalica_Weserbr%C3%BCcke_Hausberge.jpg/1920px-Porta-Westfalica_Weserbr%C3%BCcke_Hausberge.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Porta-Westfalica_Weserbr%C3%BCcke_Hausberge.jpg",
+      "urheber": "Grugerio",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Natur- und Geopark TERRA.vita (Porta Westfalica Weserbrücke Hausberge)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Natur- und Geopark TERRA.vita",
+        "url": "https://de.wikipedia.org/wiki/Natur-_und_Geopark_TERRA.vita"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-465",
+    "slug": "museum-industriekultur-osnabrueck",
+    "titel": "Museum Industriekultur Osnabrück",
+    "schildtext": "Museum Industriekultur Osnabrück",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 214.1
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 222.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "industrie",
+    "ort": "Osnabrück",
+    "koordinaten_schild": {
+      "lat": 52.34597,
+      "lng": 8.02562,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.3151,
+      "lng": 8.0089
+    },
+    "beschreibung": "Am Piesberg im Norden von Osnabrück wird seit Jahrhunderten Bergbau betrieben. In der Zeche Piesberg wurde unter Tage Steinkohle abgebaut, und der Steinbruch am Berg gehörte zu den größten Sandsteinbrüchen in Europa. Das Museum Industriekultur Osnabrück erzählt diese Geschichte.\n\nEs ist auf dem Gelände der früheren Zeche in historischen Gebäuden untergebracht, darunter das Haseschachtgebäude. Ein Stollen führt in den Berg, und die Ausstellung zeigt Bergbau, Energiegewinnung und Industrialisierung in der Region. Das Museum ist Teil der Route der Industriekultur im Nordwesten.\n\nRund um das Museum liegt der Kultur- und Landschaftspark Piesberg mit Wanderwegen auf eine frühere Mülldeponie und Aussichtspunkten über die Stadt und den Steinbruch. Für einen Abstecher von der A1 sollte man etwa zwei Stunden einplanen.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Museum Industriekultur Osnabrück“: bei Kilometer 214,1 in Fahrtrichtung Süden und bei Kilometer 222,3 in Fahrtrichtung Norden. Von der Autobahn bis Osnabrück sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Niedersachsen%2C_Osnabr%C3%BCck%2C_Museum_Industriekultur_NIK_9334.jpg/1920px-Niedersachsen%2C_Osnabr%C3%BCck%2C_Museum_Industriekultur_NIK_9334.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Niedersachsen,_Osnabr%C3%BCck,_Museum_Industriekultur_NIK_9334.jpg",
+      "urheber": "-- Nightflyer 18:51, 20 April 2016 (UTC)",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Museum Industriekultur (Osnabrück) (Niedersachsen, Osnabrück, Museum Industriekultur NIK 9334)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Museum Industriekultur (Osnabrück)",
+        "url": "https://de.wikipedia.org/wiki/Museum_Industriekultur_(Osnabr%C3%BCck)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-466",
+    "slug": "osnabrueck-rathaus-des-westfaelischen-friedens",
+    "titel": "Osnabrück – Rathaus des Westfälischen Friedens",
+    "schildtext": "Osnabrück · Rathaus des Westfälischen Friedens",
+    "autobahn": "A1",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 227.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "stadt",
+    "ort": "Osnabrück",
+    "koordinaten_schild": {
+      "lat": 52.34597,
+      "lng": 8.02562,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.2789,
+      "lng": 8.0431
+    },
+    "beschreibung": "Osnabrück ist die viertgrößte Stadt Niedersachsens und stolz auf seinen Beinamen Friedensstadt. Hier und im nahen Münster wurde von 1643 bis 1648 über das Ende des Dreißigjährigen Krieges verhandelt. In Osnabrück verhandelten vor allem die Gesandten des Kaisers mit Schweden und den protestantischen Reichsständen.\n\nIm historischen Rathaus erinnert der Friedenssaal mit Porträts der Gesandten an diese Zeit. Auf der Treppe des Rathauses wurde 1648 der Friede öffentlich verkündet. Das Rathaus steht am Markt neben der Marienkirche, umgeben von Giebelhäusern; nicht weit entfernt liegen der Dom St. Peter und das Felix-Nussbaum-Haus, ein von Daniel Libeskind entworfenes Museum für Werke des in Osnabrück geborenen Malers.\n\nFür einen Abstecher sollte man zwei bis drei Stunden einplanen. Die Altstadt ist kompakt und lässt sich gut zu Fuß erkunden.\n\nDie braune Tafel für „Osnabrück – Rathaus des Westfälischen Friedens“ steht laut unserer Quelle an der A1 bei Kilometer 227,6 in Fahrtrichtung Norden. Von der Autobahn bis Osnabrück sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 9,
+    "abstecher_index": 4,
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Osnabr%C3%BCck_S%C3%BCden.JPG/1920px-Osnabr%C3%BCck_S%C3%BCden.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Osnabr%C3%BCck_S%C3%BCden.JPG",
+      "urheber": "Jusos",
+      "lizenz": "Public domain",
+      "alt": "Foto: Osnabrück (Osnabrück Süden)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Osnabrück",
+        "url": "https://de.wikipedia.org/wiki/Osnabr%C3%BCck"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-467",
+    "slug": "kulturschatz-artland",
+    "titel": "Kulturschatz Artland",
+    "schildtext": "Kulturschatz Artland",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 170.6
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 185.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "stadt",
+    "ort": "Quakenbrück",
+    "koordinaten_schild": {
+      "lat": 52.61591,
+      "lng": 8.12833,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.677,
+      "lng": 7.957
+    },
+    "beschreibung": "Das Artland ist eine Landschaft rund um die Stadt Quakenbrück im Norden des Landkreises Osnabrück. Der Name bezeichnet sowohl eine Region als auch eine Samtgemeinde. Die Tafel spricht vom Kulturschatz Artland, und gemeint sind vor allem die prächtigen Bauernhöfe.\n\nDurch die fruchtbaren Böden an der Hase wurden die Bauern im Artland früh wohlhabend. Davon zeugen große, reich verzierte Fachwerk-Hallenhäuser mit geschnitzten Inschriften und Toren, die oft in Gruppen von Höfen liegen. Viele stehen unter Denkmalschutz und sind bis heute bewohnt. Quakenbrück selbst hat eine Altstadt mit Fachwerkhäusern und der Kirche St. Sylvester.\n\nFür einen Abstecher bietet sich eine Radtour durch die Bauerschaften an, bei der man die Höfe von außen bewundern kann. Die Region ist flach und gut zum Radfahren geeignet.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Kulturschatz Artland“: bei Kilometer 170,6 in Fahrtrichtung Süden und bei Kilometer 185,1 in Fahrtrichtung Norden. Von der Autobahn bis Quakenbrück sind es nach unserer Schätzung rund 20 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 20,
+    "abstecher_min": 22,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/KultArt_Vehs_3.JPG/1920px-KultArt_Vehs_3.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:KultArt_Vehs_3.JPG",
+      "urheber": "Corradox",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Artland (Landschaft) (KultArt Vehs 3)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Artland (Landschaft)",
+        "url": "https://de.wikipedia.org/wiki/Artland_(Landschaft)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-468",
+    "slug": "tecklenburger-land",
+    "titel": "Tecklenburger Land",
+    "schildtext": "Tecklenburger Land",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 231.7
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 245.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "natur",
+    "ort": "Tecklenburg",
+    "koordinaten_schild": {
+      "lat": 52.20439,
+      "lng": 7.8167,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.279,
+      "lng": 7.7533
+    },
+    "beschreibung": "Das Tecklenburger Land liegt im nordwestlichen Nordrhein-Westfalen und ist ein Teil des Kreises Steinfurt. Es wird vom Teutoburger Wald durchzogen und ist vom Münsterland, dem Emsland und dem Osnabrücker Land umgeben. Der Name geht auf die früheren Grafen von Tecklenburg zurück.\n\nDie Landschaft ist abwechslungsreich: bewaldete Höhenzüge, Täler, Heideflächen und kleine Orte. Der namensgebende Ort Tecklenburg liegt auf einem Bergrücken und hat eine malerische Altstadt mit Fachwerkhäusern und den Resten einer Burg. In der Burgruine finden jeden Sommer Freilichtspiele statt, die zu den größten in Deutschland zählen.\n\nFür einen Abstecher eignen sich ein Bummel durch Tecklenburg oder eine Wanderung auf dem Hermannsweg über den Kamm des Teutoburger Waldes. Von der A1 aus ist die Region schnell erreichbar.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Tecklenburger Land“: bei Kilometer 231,7 in Fahrtrichtung Süden und bei Kilometer 245,6 in Fahrtrichtung Norden. Von der Autobahn bis Tecklenburg sind es nach unserer Schätzung rund 15 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 15,
+    "abstecher_min": 16,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Laggenbeck_Aatal.jpg/1920px-Laggenbeck_Aatal.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Laggenbeck_Aatal.jpg",
+      "urheber": "postm2001",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Tecklenburger Land (Laggenbeck Aatal)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Tecklenburger Land",
+        "url": "https://de.wikipedia.org/wiki/Tecklenburger_Land"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
   }
 ]
