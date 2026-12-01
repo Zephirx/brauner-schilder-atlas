@@ -619,5 +619,513 @@
     "eintritt": true,
     "beschreibung": "Das Erlebnisbergwerk Merkers im Wartburgkreis führt Besucher tief unter die Erde in ein Kalibergwerk. Mit Fahrzeugen geht es durch ein weit verzweigtes Netz von Strecken in mehreren Hundert Metern Tiefe.\n\nUnterwegs sieht man den größten untertägigen Schaufelradbagger der Welt, eine riesige Kristallgrotte mit großen Salzkristallen und einen ehemaligen Bunker. Bekannt wurde Merkers auch durch ein Kapitel der Zeitgeschichte: Im April 1945 fanden amerikanische Soldaten hier die Goldreserven der Reichsbank und zahlreiche Kunstschätze, die gegen Kriegsende eingelagert worden waren. Daran erinnert eine Ausstellung im Bergwerk.\n\nFür die Einfahrt sollte man einen halben Tag einplanen und vorab reservieren. Für die Teilnahme gibt es eine Altersgrenze; unter Tage ist es warm und trocken.",
     "bundesland": "Thüringen"
+  },
+  {
+    "kandidaten": [
+      "staatliche-kunstsammlungen-dresden"
+    ],
+    "titel": "Staatliche Kunstsammlungen Dresden",
+    "kategorie": "museum",
+    "ort": "Dresden",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "beschreibung": "Die Staatlichen Kunstsammlungen Dresden sind ein Verbund aus 15 Museen, von denen mehrere Weltruf haben. Ihre Geschichte reicht zurück bis zur Kunstkammer, die die sächsischen Kurfürsten 1560 gründeten. August der Starke und seine Nachfolger bauten die Sammlungen im 18. Jahrhundert zu einer der reichsten Europas aus.\n\nIm Residenzschloss sind unter anderem das Grüne Gewölbe mit der Schatzkammer der Wettiner, die Rüstkammer und das Kupferstich-Kabinett untergebracht. Im Zwinger zeigt die Gemäldegalerie Alte Meister Werke wie Raffaels Sixtinische Madonna, dazu kommen die Porzellansammlung und der Mathematisch-Physikalische Salon. Das Albertinum widmet sich der Kunst von der Romantik bis zur Gegenwart.\n\nFür einen Besuch sollte man mindestens einen halben Tag einplanen, für mehrere Museen eher mehrere Tage. Die meisten Häuser liegen nah beieinander in der Altstadt. Für das Historische Grüne Gewölbe ist eine Zeitfenster-Reservierung sinnvoll."
+  },
+  {
+    "kandidaten": [
+      "karl-may-museum-radebeul"
+    ],
+    "titel": "Karl-May-Museum Radebeul",
+    "kategorie": "museum",
+    "ort": "Radebeul",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "In Radebeul bei Dresden verbrachte der Schriftsteller Karl May seine letzten Lebensjahre. In seinem Wohnhaus, der Villa Shatterhand, ist heute das Karl-May-Museum eingerichtet. Generationen von Lesern kennen seine Abenteuerromane um Winnetou und Old Shatterhand.\n\nDas Museum zeigt Mays Arbeitszimmer und Bibliothek, Erinnerungsstücke und Dokumente zu seinem Leben, das selbst voller Wendungen war. Im Blockhaus Villa Bärenfett im Garten ist eine ethnologische Sammlung über indigene Völker Nordamerikas zu sehen. Das Museum setzt sich dabei zunehmend kritisch mit dem Bild auseinander, das Mays Romane von Native Americans vermittelt haben.\n\nJedes Jahr finden in Radebeul die Karl-May-Festtage statt. Für Fans und Familien ist das Museum ein lohnender Halt; Karl Mays Geburtsort Hohenstein-Ernstthal liegt ebenfalls an der A4."
+  },
+  {
+    "kandidaten": [
+      "bierstadt-radeberg"
+    ],
+    "titel": "Bierstadt Radeberg",
+    "kategorie": "industrie",
+    "ort": "Radeberg",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "bundesland": "Sachsen",
+    "koordinaten_ziel": {
+      "lat": 51.1167,
+      "lng": 13.9167
+    },
+    "hinweis": "Zielpunkt in der Stadt Radeberg gesetzt, da der verlinkte Artikel die Brauereigruppe betrifft. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Radeberg liegt nordöstlich von Dresden und ist in ganz Deutschland für sein Bier bekannt. Die Radeberger Exportbierbrauerei wurde 1872 gegründet und braute als eine der ersten in Deutschland Bier nach Pilsner Brauart. Heute ist die Marke namensgebend für die Radeberger Gruppe, die größte Brauereigruppe des Landes.\n\nDie Brauerei bietet Führungen an, bei denen man sieht, wie das Bier entsteht, und am Ende probieren kann. In der Stadt erinnern weitere Orte an die Brautradition. Daneben hat Radeberg eine kleine Altstadt und das Schloss Klippenstein, das ein Museum zur Stadtgeschichte beherbergt.\n\nFür Bierliebhaber ist Radeberg ein naheliegender Abstecher von der A4. Wer eine Führung mitmachen möchte, sollte vorher reservieren – und für die Weiterfahrt eine Fahrerin oder einen Fahrer bestimmen, der beim Probieren verzichtet."
+  },
+  {
+    "kandidaten": [
+      "dresden"
+    ],
+    "titel": "Dresden",
+    "kategorie": "stadt",
+    "ort": "Dresden",
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "beschreibung": "Dresden, die Landeshauptstadt Sachsens, liegt an der Elbe und gehört zu den bekanntesten Kulturstädten Europas. Unter August dem Starken und seinen Nachfolgern entstand im 18. Jahrhundert eine prachtvolle Barockstadt, die man wegen ihrer Lage und Schönheit Elbflorenz nannte.\n\nIm Februar 1945 wurde die Innenstadt bei Luftangriffen weitgehend zerstört. Viele Bauwerke wurden seitdem wieder aufgebaut, zuletzt die Frauenkirche, die 2005 neu geweiht wurde und heute ein Symbol der Versöhnung ist. Zum Altstadt-Ensemble gehören Zwinger, Semperoper, Residenzschloss, Katholische Hofkirche und die Brühlsche Terrasse über dem Fluss.\n\nFür Dresden sollte man mindestens einen Tag einplanen. Wer nur kurz Zeit hat, spaziert von der Frauenkirche über die Brühlsche Terrasse zum Zwinger. Die Elbwiesen und der Blick auf die Altstadtsilhouette vom Neustädter Ufer sind besonders schön."
+  },
+  {
+    "kandidaten": [
+      "lessingstadt-kamenz"
+    ],
+    "titel": "Lessingstadt Kamenz",
+    "kategorie": "stadt",
+    "ort": "Kamenz",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Kamenz liegt etwa 40 Kilometer nordöstlich von Dresden in der Oberlausitz. Der Name geht auf ein sorbisches Wort für Steinbach zurück. Die Stadt nennt sich Lessingstadt, denn 1729 wurde hier Gotthold Ephraim Lessing geboren, einer der wichtigsten Dichter der deutschen Aufklärung und Autor von „Nathan der Weise“.\n\nDas Lessing-Museum erinnert an Leben und Werk des Dichters. Die Altstadt liegt auf einem Hügel und wird von der Hauptkirche St. Marien überragt. Daneben gibt es die Klosterkirche St. Annen, in der sakrale Kunst aus den Kamenzer Kirchen gezeigt wird – auf sie weist eine eigene Tafel hin.\n\nKamenz ist zudem Sitz eines Museums der Westlausitz mit naturkundlichen Sammlungen. Für einen Abstecher genügt ein Rundgang durch die Altstadt mit Besuch des Lessing-Museums. Die A4 liegt wenige Kilometer südlich."
+  },
+  {
+    "kandidaten": [
+      "militaerhistorisches-museum"
+    ],
+    "titel": "Militärhistorisches Museum Dresden",
+    "kategorie": "museum",
+    "ort": "Dresden",
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": true,
+    "beschreibung": "Das Militärhistorische Museum der Bundeswehr in Dresden ist eines der größten militärhistorischen Museen Europas und zählt zu den großen Geschichtsmuseen in Deutschland. Es befindet sich in einem früheren Arsenalgebäude in der Albertstadt.\n\nBekannt ist das Museum vor allem durch seine Architektur: Der Architekt Daniel Libeskind durchschnitt den klassizistischen Altbau mit einem Keil aus Stahl, Glas und Beton. Die Spitze des Keils zeigt in Richtung des Gebiets, von dem aus 1945 die Bombardierung Dresdens begann. Von einer Plattform hoch oben hat man einen Blick über die Stadt.\n\nDie Ausstellung versteht Militärgeschichte als Kulturgeschichte der Gewalt und fragt nach Ursachen, Folgen und Erfahrungen von Krieg. Neben Fahrzeugen und Waffen geht es um den Menschen im Krieg. Für den Besuch sollte man zwei bis drei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "seidenblumenstadt-sebnitz",
+      "sebnitz-seidenblumenstadt"
+    ],
+    "slug": "seidenblumenstadt-sebnitz",
+    "titel": "Seidenblumenstadt Sebnitz",
+    "kategorie": "stadt",
+    "ort": "Sebnitz",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "Sebnitz liegt am Rand des Nationalparks Sächsische Schweiz direkt an der Grenze zu Tschechien. Die Stadt ist ein staatlich anerkannter Erholungsort und wird Stadt der Kunstblumen oder Seidenblumenstadt genannt.\n\nAb dem 19. Jahrhundert wurden in Sebnitz Kunstblumen aus Seide, Papier und anderen Stoffen hergestellt, oft in Heimarbeit. Zur Blütezeit arbeitete ein großer Teil der Bevölkerung in diesem Gewerbe, und Sebnitzer Blumen wurden in die ganze Welt exportiert. In der Deutschen Kunstblume Sebnitz, einer Schauwerkstatt mit Museum, kann man zusehen, wie die Blüten entstehen, und selbst welche basteln.\n\nSebnitz ist außerdem ein guter Ausgangspunkt für Wanderungen in der Hinteren Sächsischen Schweiz. Von der A4 aus führt die Anfahrt über Stolpen durch das Hügelland; dafür sollte man etwas Zeit einplanen."
+  },
+  {
+    "kandidaten": [
+      "radebeul"
+    ],
+    "titel": "Radebeul",
+    "kategorie": "stadt",
+    "ort": "Radebeul",
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "beschreibung": "Radebeul liegt nordwestlich von Dresden an den Hängen des Elbtals und nennt sich Wein-, Villen- und Gartenstadt. Mit rund 34.000 Einwohnern ist sie die größte Stadt im Landkreis Meißen.\n\nAn den sonnigen Hängen wird seit Jahrhunderten Wein angebaut; Radebeul gehört zum Weinbaugebiet Sachsen, einem der nördlichsten in Europa. Bekannte Ausflugsziele sind Schloss Wackerbarth, ein Barockschloss mit Weingut und Sektkellerei, und das Spitzhaus hoch über den Weinbergen. Dazu kommen zahlreiche Villen aus der Gründerzeit und historische Dorfkerne wie Altkötzschenbroda.\n\nRadebeul ist auch die Stadt Karl Mays, dessen Museum hier steht, und Ausgangspunkt der Lößnitzgrundbahn, einer Schmalspurbahn mit Dampflokomotiven. Für einen Abstecher eignet sich ein Spaziergang durch die Weinberge oder ein Besuch auf Schloss Wackerbarth."
+  },
+  {
+    "kandidaten": [
+      "forststadt-tharandt"
+    ],
+    "titel": "Forststadt Tharandt",
+    "kategorie": "natur",
+    "ort": "Tharandt",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "Tharandt liegt an der Wilden Weißeritz südwestlich von Dresden, am Rand des Tharandter Waldes. Die Kleinstadt trägt den Beinamen Forststadt, denn hier wurde 1811 eine der ersten Forstlehranstalten der Welt gegründet. Ihr Gründer Heinrich Cotta prägte die Idee einer nachhaltigen Forstwirtschaft.\n\nHeute ist in Tharandt die Fakultät Umweltwissenschaften der Technischen Universität Dresden mit der Fachrichtung Forstwissenschaften zu Hause. Zum Forstcampus gehört der Forstbotanische Garten, einer der ältesten seiner Art, mit Bäumen und Sträuchern aus aller Welt. Über der Stadt steht die Ruine einer mittelalterlichen Burg.\n\nFür einen Abstecher bietet sich ein Spaziergang durch den Forstbotanischen Garten oder eine Wanderung im Tal der Weißeritz an. Tharandt liegt nur wenige Kilometer von der A4 und der A17 entfernt."
+  },
+  {
+    "kandidaten": [
+      "wilsdruff"
+    ],
+    "titel": "Wilsdruff",
+    "kategorie": "stadt",
+    "ort": "Wilsdruff",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Wilsdruff ist eine Kleinstadt westlich von Dresden am Bach Wilde Sau und Zentrum einer Gegend, die Wilsdruffer Land genannt wird. Sie liegt direkt am Autobahndreieck Dresden-West, wo sich A4 und A17 treffen.\n\nBekannt war Wilsdruff lange für zwei Dinge: den Mittelwellensender, dessen hoher Funkturm weithin zu sehen war, und die Möbeltischlerei, die im späten 19. und im 20. Jahrhundert auch industriell betrieben wurde.\n\nFür Reisende ist Wilsdruff vor allem ein ruhiger Ort für eine kurze Pause nahe der Autobahn. Der Tharandter Wald beginnt nur wenige Kilometer südlich und lädt zu Spaziergängen ein."
+  },
+  {
+    "kandidaten": [
+      "burg-stolpen"
+    ],
+    "titel": "Burg Stolpen",
+    "kategorie": "burg",
+    "ort": "Stolpen",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Burg Stolpen liegt etwa 27 Kilometer östlich von Dresden auf einem Basaltberg. Sie war über drei Jahrhunderte im Besitz der Bischöfe von Meißen und zeitweise ihre Hauptresidenz. Unter den Wettinern wurde sie später zu einem Renaissanceschloss und dann zu einer Festung ausgebaut.\n\nBerühmt ist Stolpen durch Anna Constantia von Cosel. Die Mätresse Augusts des Starken fiel in Ungnade und wurde 1716 auf die Burg verbannt, wo sie fast 49 Jahre bis zu ihrem Tod lebte. Ihr Gefängnis im Coselturm kann man besichtigen. Die Burg steht auf säulenförmigem Basalt, der hier besonders schön ausgebildet ist und als Nationales Geotop gilt.\n\nDer Brunnen der Burg wurde mühsam in den harten Basalt geschlagen und gilt als einer der tiefsten Basaltbrunnen der Welt. Für den Besuch sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "pfefferkuchenstadt-pulsnitz"
+    ],
+    "titel": "Pfefferkuchenstadt Pulsnitz",
+    "kategorie": "stadt",
+    "ort": "Pulsnitz",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "Pulsnitz liegt am westlichen Rand der Oberlausitz, etwa 25 Kilometer nordöstlich von Dresden. Überregional bekannt ist die Kleinstadt als Pfefferkuchenstadt. Seit Jahrhunderten backen hier Pfefferküchler, wie die Lebkuchenbäcker in Sachsen heißen, ihre würzigen Gebäcke.\n\nMehrere Pfefferküchlereien sind bis heute in Betrieb, und einige kann man besichtigen. Im Pfefferkuchenmuseum wird die Geschichte des Handwerks erzählt, mit alten Formen, Werkzeugen und Rezepten. Im November findet der Pulsnitzer Pfefferkuchenmarkt statt, zu dem viele Besucher kommen.\n\nPulsnitz ist außerdem Geburtsort des Bildhauers Ernst Rietschel, der unter anderem das Goethe-Schiller-Denkmal in Weimar schuf. Für einen Abstecher lohnt sich ein Bummel durch die kleine Stadt mit einem Besuch in einer der Pfefferküchlereien."
+  },
+  {
+    "kandidaten": [
+      "sakrale-schaetze-kamenz-kamjenc"
+    ],
+    "titel": "Sakralmuseum St. Annen Kamenz",
+    "kategorie": "kirche",
+    "ort": "Kamenz",
+    "besuchsdauer": "1 Std.",
+    "eintritt": true,
+    "beschreibung": "Die Klosterkirche St. Annen in Kamenz gehörte einst zum Franziskanerkloster der Stadt. Nach der Aufhebung des Klosters wurde sie für die evangelischen Gottesdienste der sorbischen Einwohner genutzt. Seit 2011 dient der Raum nicht nur der Kirche, sondern als Sakralmuseum der Präsentation kirchlicher Kunst.\n\nGezeigt werden Kunstwerke aus den Kamenzer Kirchen, vor allem spätgotische Flügelaltäre, Skulpturen und liturgische Geräte. Besonders wertvoll sind die Altäre in der Klosterkirche selbst, die zu den bedeutendsten ihrer Art in Sachsen gehören. Die Tafel spricht von sakralen Schätzen und nennt den Ort zweisprachig Kamenz/Kamjenc.\n\nEin zurückhaltender Neubau neben der Kirche beherbergt die Tourist-Information. Das Museum lässt sich gut mit einem Rundgang durch die Lessingstadt verbinden."
+  },
+  {
+    "kandidaten": [
+      "tier-und-kulturpark-bischofswerda"
+    ],
+    "titel": "Tier- und Kulturpark Bischofswerda",
+    "kategorie": "natur",
+    "ort": "Bischofswerda",
+    "besuchsdauer": "1 Std.",
+    "eintritt": true,
+    "beschreibung": "Der Tier- und Kulturpark in Bischofswerda gehört mit etwa 0,75 Hektar zu den kleinsten Zoos in Deutschland. Auf dieser kleinen Fläche leben rund 200 Tiere aus etwa 60 Arten.\n\nNeben Braunbären sind vor allem Haustiere und heimische Wildtiere zu sehen, etwa Schneeeulen und Luchse, aber auch Stachelschweine, Nasenbären, Waschbären, Totenkopfaffen und verschiedene Papageien. Weil die Wege kurz sind, ist der Park besonders für Familien mit kleinen Kindern geeignet. Der Zusatz Kulturpark verweist auf Veranstaltungen, die im Park stattfinden.\n\nBischofswerda liegt in der westlichen Oberlausitz, nur wenige Minuten von der A4 entfernt. Für eine kurze Pause mit Kindern ist der kleine Tierpark ideal. Die Altstadt mit ihrem Marktplatz liegt in der Nähe."
+  },
+  {
+    "kandidaten": [
+      "oberlausitz-hornja-uzyca",
+      "oberlausitz-niederschlesien"
+    ],
+    "slug": "oberlausitz",
+    "titel": "Oberlausitz",
+    "kategorie": "natur",
+    "ort": "Oberlausitz",
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Die Oberlausitz ist eine historische Region im Osten Sachsens, die heute zu rund zwei Dritteln in Sachsen, zu knapp einem Drittel in Polen und zu einem kleinen Teil in Brandenburg liegt. In Sachsen umfasst sie etwa die Landkreise Bautzen und Görlitz. Die zweisprachigen Tafeln weisen auf die Sorben hin, eine slawische Minderheit, die hier seit über tausend Jahren lebt.\n\nDie Landschaft reicht von der Heide- und Teichlandschaft im Norden über das Hügelland bis zum Zittauer Gebirge im Süden. Typisch sind die Umgebindehäuser, eine Bauweise, bei der ein Holzständerwerk das Obergeschoss trägt. Städte wie Bautzen, Görlitz, Zittau, Kamenz und Löbau bildeten im Mittelalter den Oberlausitzer Sechsstädtebund.\n\nEin Abstecher in die Oberlausitz lohnt sich für einen ganzen Tag oder länger. Von der A4 aus sind Bautzen und Görlitz besonders gut erreichbar."
+  },
+  {
+    "kandidaten": [
+      "tharandter-wald"
+    ],
+    "titel": "Tharandter Wald",
+    "kategorie": "natur",
+    "ort": "Tharandter Wald",
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Der Tharandter Wald, früher Grillenburger Wald genannt, liegt zwischen Dresden und Freiberg am Nordrand des Osterzgebirges. Er ist ein fast geschlossenes Waldgebiet von rund 60 Quadratkilometern – eine Besonderheit in einer sonst stark landwirtschaftlich genutzten Gegend. Im Wald liegt der geografische Mittelpunkt Sachsens.\n\nDass der Wald nicht gerodet wurde, liegt an den kargen Böden und daran, dass er lange ein herrschaftliches Jagdgebiet war. Heute ist er Forschungs- und Lehrwald der Forstwissenschaftler aus Tharandt, die hier seit über 200 Jahren Waldbau studieren.\n\nFür eine Pause von der A4 eignen sich Spaziergänge und Radtouren auf den breiten Forstwegen. Bekannte Ziele sind das Jagdschloss Grillenburg und der Rundweg durch den Forstbotanischen Garten in Tharandt."
+  },
+  {
+    "kandidaten": [
+      "manufaktur-meissen"
+    ],
+    "titel": "Porzellan-Manufaktur Meissen",
+    "kategorie": "museum",
+    "ort": "Meißen",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "bundesland": "Sachsen",
+    "koordinaten_ziel": {
+      "lat": 51.1567,
+      "lng": 13.4625
+    },
+    "hinweis": "Zielpunkt ungefähr bei der Manufaktur im Triebischtal gesetzt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "In Meißen wird seit 1710 Porzellan hergestellt. Zwei Jahre zuvor war es auf Geheiß Augusts des Starken gelungen, als erstes in Europa echtes Hartporzellan zu entwickeln, das bis dahin nur aus China und Japan bekannt war. Die gekreuzten blauen Schwerter sind die Marke der Manufaktur und gelten als älteste noch verwendete Luxusmarke der Welt.\n\nZunächst wurde das Porzellan auf der Albrechtsburg gefertigt, seit 1864 im Triebischtal am Rand der Altstadt. Dort kann man in der Schauwerkstatt verfolgen, wie Porzellan gedreht, geformt, bemalt und glasiert wird. Das Museum der Manufaktur zeigt Stücke aus drei Jahrhunderten, von Figuren des Barock bis zu modernem Design.\n\nFür Schauwerkstatt und Museum sollte man etwa zwei Stunden einplanen. Der Besuch lässt sich gut mit einem Rundgang durch die Altstadt mit Dom und Albrechtsburg verbinden."
+  },
+  {
+    "kandidaten": [
+      "energiefabrik-knappenrode"
+    ],
+    "titel": "Energiefabrik Knappenrode",
+    "kategorie": "industrie",
+    "ort": "Hoyerswerda-Knappenrode",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Die Energiefabrik Knappenrode liegt südöstlich von Hoyerswerda auf dem Gelände einer stillgelegten Brikettfabrik. Sie ist einer von vier Standorten des Sächsischen Industriemuseums und hieß früher Lausitzer Bergbaumuseum.\n\nDie denkmalgeschützte Fabrik zeigt, wie aus Braunkohle Briketts gepresst wurden, die über Jahrzehnte Wohnungen in ganz Deutschland heizten. Die riesigen Maschinen sind erhalten, und bei Führungen erlebt man den Weg der Kohle durch die Anlage. Im Außengelände stehen Bagger, Lokomotiven und Geräte aus dem Lausitzer Tagebau.\n\nDie Ausstellung erzählt auch vom Strukturwandel in der Lausitz, von abgebaggerten Dörfern und von den Seen, die heute aus den Tagebauen entstehen. Für Technikinteressierte und Familien ist die Energiefabrik ein lohnendes Ziel. Die Anfahrt von der A4 dauert etwa eine halbe Stunde."
+  },
+  {
+    "kandidaten": [
+      "lausitzer-seenland-uziska-jezorina"
+    ],
+    "titel": "Lausitzer Seenland",
+    "kategorie": "natur",
+    "ort": "Lausitzer Seenland",
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Im Lausitzer Seenland entsteht eine neue Landschaft. Dort, wo jahrzehntelang Braunkohle im Tagebau gefördert wurde, füllen sich die Gruben mit Wasser. Bis Ende der 2020er-Jahre soll so die größte künstliche Wasserlandschaft Europas entstehen, mit mehr als 20 Seen zwischen Senftenberg und Hoyerswerda.\n\nMehrere der größten Seen sind durch schiffbare Kanäle miteinander verbunden, sodass man von einem See zum nächsten fahren kann. An den Ufern entstehen Strände, Häfen, Radwege und Ferienanlagen. Bekannte Seen sind der Senftenberger See, der Geierswalder See mit seinen schwimmenden Häusern und der Partwitzer See.\n\nFür einen Abstecher sollte man einen ganzen Tag einplanen, etwa für eine Radtour auf den gut ausgebauten Wegen rund um die Seen. Die zweisprachige Tafel verweist auf die sorbische Tradition der Region."
+  },
+  {
+    "kandidaten": [
+      "zoo-schloss-hoyerswerda"
+    ],
+    "titel": "Zoo und Schloss Hoyerswerda",
+    "kategorie": "natur",
+    "ort": "Hoyerswerda",
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": true,
+    "beschreibung": "Der Zoo Hoyerswerda liegt mitten in der Altstadt, direkt am Schloss. Auf sechs Hektar leben rund 1000 Tiere aus etwa 120 Arten. Jedes Jahr kommen etwa 150.000 Besucher.\n\nGezeigt werden Tiere aus vielen Erdteilen. Der Zoo ist überschaubar und eignet sich gut für Familien mit Kindern. Im angrenzenden Schloss ist das Stadtmuseum untergebracht, das die Geschichte von Hoyerswerda erzählt – von der kleinen Ackerbürgerstadt bis zur großen Neubaustadt der DDR-Zeit.\n\nHoyerswerda liegt im sorbischen Siedlungsgebiet im Norden der Oberlausitz, am Rand des Lausitzer Seenlands. Die Anfahrt von der A4 dauert etwa eine halbe Stunde. Zoo und Schloss lassen sich gut zu einem gemeinsamen Ausflug verbinden."
+  },
+  {
+    "kandidaten": [
+      "barockschloss-rammenau"
+    ],
+    "titel": "Barockschloss Rammenau",
+    "kategorie": "burg",
+    "ort": "Rammenau",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Schloss Rammenau bei Bischofswerda gilt als eines der am besten erhaltenen barocken Landschlösser Sachsens. Die Anlage entstand ab 1720 für Ernst Ferdinand von Knoch. Obwohl Rammenau immer nur ein Rittergut des niederen Adels war, wirkt das Ensemble fast wie eine fürstliche Residenz.\n\nZum Schloss gehören ein Ehrenhof, Kavaliershäuser, das Rittergut und ein Park. Die Innenräume zeigen die adelige Wohnkultur des 18. und 19. Jahrhunderts, mit Stuck, Wandmalereien und historischer Ausstattung. Rammenau ist außerdem Geburtsort des Philosophen Johann Gottlieb Fichte, an den eine Ausstellung erinnert.\n\nDas Schloss liegt nur wenige Minuten von der A4 entfernt. Für einen Besuch mit Führung durch die Räume und einem Spaziergang durch den Park sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "spielzeugdorf-seiffen"
+    ],
+    "titel": "Spielzeugdorf Seiffen",
+    "kategorie": "museum",
+    "ort": "Kurort Seiffen",
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "beschreibung": "Seiffen im Erzgebirge ist weltbekannt für sein Holzspielzeug und trägt deshalb den Beinamen Spielzeugdorf. Nachdem der Bergbau im 18. Jahrhundert zurückging, begannen die Bewohner, Spielzeug aus Holz zu drechseln und zu schnitzen. Daraus entstand eine Tradition, die bis heute lebendig ist.\n\nAus Seiffen stammen Nussknacker, Räuchermännchen, Pyramiden, Schwibbögen und Engel mit Lichtern, die in der Weihnachtszeit in vielen Wohnungen stehen. In Schauwerkstätten kann man den Handwerkern beim Drechseln zusehen. Das Erzgebirgische Spielzeugmuseum zeigt die Geschichte, und im Freilichtmuseum steht ein Wasserkraft-Drehwerk. Die achteckige Bergkirche ist ein beliebtes Motiv der Seiffener Kunst.\n\nSeiffen liegt ein gutes Stück südlich der A4 nahe der tschechischen Grenze. Der Abstecher lohnt sich vor allem in der Adventszeit, ist dann aber auch gut besucht."
+  },
+  {
+    "kandidaten": [
+      "historische-altstadt-freiberg",
+      "silberstadt-freiberg"
+    ],
+    "slug": "silberstadt-freiberg",
+    "titel": "Silberstadt Freiberg",
+    "kategorie": "stadt",
+    "ort": "Freiberg",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": true,
+    "beschreibung": "Freiberg liegt in der Mitte Sachsens zwischen Dresden und Chemnitz und verdankt seinen Aufstieg dem Silber. Seit dem 12. Jahrhundert wurde hier Erz abgebaut, und Freiberg war lange eine der reichsten Städte Sachsens. Die gesamte Altstadt steht unter Denkmalschutz und gehört seit 2019 zum UNESCO-Welterbe Montanregion Erzgebirge.\n\nDer Dom St. Marien besitzt die Goldene Pforte, ein romanisches Figurenportal, und zwei Orgeln von Gottfried Silbermann. 1765 wurde in Freiberg die Bergakademie gegründet, die älteste bestehende montanwissenschaftliche Universität der Welt. Sie betreibt die Himmelfahrt Fundgrube als Lehr- und Besucherbergwerk, auf das eine zweite Tafel als Silberstadt Freiberg hinweist.\n\nBei Führungen unter Tage erfährt man, wie das Silber gewonnen wurde. Für Altstadt, Dom und Bergwerk sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "silbermann-orgel-crostau"
+    ],
+    "titel": "Silbermann-Orgel Crostau",
+    "kategorie": "kirche",
+    "ort": "Schirgiswalde-Kirschau-Crostau",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Die Kirche im Oberlausitzer Dorf Crostau ist vor allem wegen ihrer Orgel bekannt. Sie wurde von Gottfried Silbermann gebaut, dem berühmtesten Orgelbauer Sachsens im 18. Jahrhundert. Seine Instrumente sind für ihren klaren, kräftigen Klang bekannt und werden von Organisten in aller Welt geschätzt.\n\nDie Crostauer Orgel ist eines seiner Werke in der Oberlausitz und gut erhalten. Regelmäßig finden Konzerte statt, bei denen sie zu hören ist. Die Kirche selbst ist ein schlichter Bau, der durch die Orgel und ihren Prospekt geprägt wird.\n\nCrostau liegt im Lausitzer Bergland zwischen Bautzen und Schirgiswalde. Für Musikfreunde lohnt sich ein Abstecher besonders, wenn ein Konzert stattfindet. Wer nur vorbeikommt, sollte vorher fragen, ob die Kirche geöffnet ist."
+  },
+  {
+    "kandidaten": [
+      "blockhausen-kettensaegenkunst"
+    ],
+    "titel": "Blockhausen",
+    "kategorie": "natur",
+    "ort": "Dorfchemnitz",
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "beschreibung": "Blockhausen ist ein Walderlebniszentrum zwischen Mulda und Dorfchemnitz im Erzgebirge. Die Tafel nennt Kettensägenkunst, denn hier dreht sich alles um Holz und die Kunst, mit der Motorsäge Skulpturen zu schaffen.\n\nAuf dem Gelände stehen zahlreiche Holzfiguren und Blockhäuser, die von Künstlern aus aller Welt geschaffen wurden. Blockhausen ist Austragungsort des Huskycup, eines internationalen Kettensägen-Wettbewerbs, bei dem in kurzer Zeit erstaunliche Skulpturen entstehen. Daneben gibt es eine Qualifikation zur Deutschen Speedcarving-Meisterschaft.\n\nWer zu einem Wettbewerb kommt, erlebt Holzkunst im Entstehen. Außerhalb dieser Tage lädt das Gelände zu einem Rundgang zwischen den Figuren ein. Blockhausen liegt südlich der A4 im Osterzgebirge; Öffnungszeiten sollte man vorab prüfen."
+  },
+  {
+    "kandidaten": [
+      "schloss-und-park-gaussig"
+    ],
+    "titel": "Schloss und Park Gaußig",
+    "kategorie": "burg",
+    "ort": "Doberschau-Gaußig",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Schloss Gaußig war das Herrenhaus eines Guts in der Gemeinde Doberschau-Gaußig südwestlich von Bautzen. Es liegt am Fuß der nördlichsten Bergkette des Lausitzer Berglands, in einer gewachsenen Kulturlandschaft.\n\nDas Schloss ist umgeben von einem rund 30 Hektar großen Landschaftspark im englischen Stil, mit alten Bäumen, Teichen und Sichtachsen. Schloss, Orangerie, Kirche, Pfarrhaus und Gutshof bilden zusammen das Zentrum des Dorfes. Im Schloss finden Konzerte und Veranstaltungen statt.\n\nFür Reisende ist der Park ein ruhiger Ort für einen Spaziergang abseits der Autobahn. Besonders schön ist er im Frühjahr und Herbst. Gaußig liegt nur wenige Kilometer südlich der A4 zwischen Bischofswerda und Bautzen."
+  },
+  {
+    "kandidaten": [
+      "kloster-st-marienstern-kloster-marijina-hwezda"
+    ],
+    "titel": "Kloster St. Marienstern",
+    "kategorie": "kirche",
+    "ort": "Panschwitz-Kuckau",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Das Kloster St. Marienstern in Panschwitz-Kuckau ist eine Abtei der Zisterzienserinnen in der Oberlausitz. Es wurde 1248 gegründet und besteht seitdem ohne Unterbrechung – eine Seltenheit unter den Klöstern in Deutschland.\n\nFür die katholischen Sorben der Gegend ist St. Marienstern ein wichtiges religiöses und kulturelles Zentrum; deshalb steht der Name auf der Tafel auch auf Sorbisch. Die gotische Klosterkirche mit barocker Ausstattung, der Klosterhof und die Gebäude bilden ein eindrucksvolles Ensemble. Dank seiner Kontinuität besitzt das Kloster einen reichen Kirchenschatz.\n\nZum Kloster gehören ein Klostergarten, eine Gaststätte und Werkstätten. Rund um Panschwitz-Kuckau liegen Dörfer, in denen Sorbisch im Alltag gesprochen wird, besonders zu Ostern mit den Osterreitern. Für einen Besuch sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "saurierpark"
+    ],
+    "titel": "Saurierpark Kleinwelka",
+    "kategorie": "museum",
+    "ort": "Bautzen-Kleinwelka",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "beschreibung": "Der Saurierpark Kleinwelka bei Bautzen ist mit 16 Hektar der größte Saurierpark in Deutschland. Er liegt zwischen den Bautzener Ortsteilen Kleinwelka und Großwelka und ist aus dem benachbarten Sauriergarten hervorgegangen, mit dem Franz Gruß in der DDR-Zeit begann.\n\nIn beiden Anlagen stehen zusammen über 200 lebensgroße Figuren von Dinosauriern und anderen urzeitlichen Tieren, darunter Reptilien, Amphibien und Säugetiere aus verschiedenen Erdzeitaltern. Die Figuren sind in eine Landschaft mit Wald und Wasser eingebettet, sodass man auf einem Rundweg durch die Erdgeschichte wandert.\n\nFür Familien mit Kindern gibt es Spielplätze, Kletterbereiche und Mitmachangebote. Für den Besuch sollte man einen halben Tag einplanen. Kleinwelka liegt nur wenige Minuten von der A4 entfernt."
+  },
+  {
+    "kandidaten": [
+      "bischof-benno-haus-schlosspark-schmochtitz"
+    ],
+    "titel": "Bildungsgut Schmochtitz",
+    "kategorie": "kirche",
+    "ort": "Bautzen-Schmochtitz",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Das Bildungsgut Schmochtitz Sankt Benno, bis 2020 Bischof-Benno-Haus genannt, liegt in einem früheren Gut nördlich von Bautzen. Es gehört dem Bistum Dresden-Meißen und wird als katholische Bildungs- und Tagungsstätte, Veranstaltungsort und Herberge genutzt.\n\nBenannt ist es nach dem heiligen Benno, einem Bischof von Meißen aus dem 11. Jahrhundert, der als Schutzpatron Sachsens gilt. Zum Gut gehört ein Schlosspark, auf den die Tafel hinweist. Er lädt mit altem Baumbestand und Wegen zum Spazierengehen ein und ist öffentlich zugänglich.\n\nFür Reisende ist Schmochtitz ein ruhiger Ort für eine kurze Pause im Grünen. Bautzen mit seiner Altstadt liegt nur wenige Kilometer entfernt, ebenso der Saurierpark in Kleinwelka."
+  },
+  {
+    "kandidaten": [
+      "irrgarten-kleinwelka"
+    ],
+    "titel": "Irrgarten Kleinwelka",
+    "kategorie": "natur",
+    "ort": "Bautzen-Kleinwelka",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "In Kleinwelka, einem Ortsteil von Bautzen im sorbischen Siedlungsgebiet, liegt neben dem bekannten Saurierpark ein Irrgarten. Auf einem großen Gelände sind Labyrinthe aus Hecken angelegt, in denen man sich auf die Suche nach dem richtigen Weg macht.\n\nDie Irrgärten haben unterschiedliche Schwierigkeitsgrade und Formen, sodass sowohl kleine Kinder als auch Erwachsene ihren Spaß haben. Ergänzt wird das Angebot durch Spielplätze und Rätselstationen. Wer den Weg zum Ziel gefunden hat, kann von Aussichtspunkten aus das Labyrinth überblicken.\n\nKleinwelka ist außerdem durch die Herrnhuter Brüdergemeine geprägt, die hier im 18. Jahrhundert eine Siedlung gründete. Für Familien lässt sich der Irrgarten gut mit dem Saurierpark verbinden. Die A4 liegt nur wenige Minuten entfernt."
+  },
+  {
+    "kandidaten": [
+      "bautzen-budysin"
+    ],
+    "titel": "Bautzen/Budyšin",
+    "kategorie": "stadt",
+    "ort": "Bautzen",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "beschreibung": "Bautzen an der Spree ist die historische Hauptstadt der Oberlausitz und das politische und kulturelle Zentrum der Sorben. Darauf weist auch der zweisprachige Name auf der Tafel hin. Viele sorbische Einrichtungen, darunter das Sorbische Museum und das Deutsch-Sorbische Volkstheater, haben hier ihren Sitz.\n\nDie Altstadt mit ihren vielen Türmen thront über dem Tal der Spree. Zu den Sehenswürdigkeiten gehören die Ortenburg, die Alte Wasserkunst und der Dom St. Petri, eine Simultankirche, die seit der Reformation von Katholiken und Protestanten gemeinsam genutzt wird. Ein Gitter trennte früher die beiden Teile des Kirchenraums. Bekannt ist Bautzen auch für seinen Senf.\n\nFür einen Abstecher sollte man einen halben Tag einplanen. Der schönste Blick auf die Stadt bietet sich von der Friedensbrücke über das Spreetal."
+  },
+  {
+    "kandidaten": [
+      "dorfkirche-cunewalde"
+    ],
+    "titel": "Dorfkirche Cunewalde",
+    "kategorie": "kirche",
+    "ort": "Cunewalde",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "In Cunewalde im Lausitzer Bergland steht die größte Dorfkirche Deutschlands. Sie bietet 2632 Sitzplätze – mehr als manche Stadtkirche. Errichtet wurde sie im 18. Jahrhundert, als das lang gestreckte Dorf durch Weberei und Leinenhandel wohlhabend war und viele Menschen hier lebten.\n\nDie Kirche hat einen großen Innenraum mit mehreren übereinanderliegenden Emporen, damit alle Gemeindemitglieder Platz fanden. Sie gehört zur Via Sacra, einer Route zu bedeutenden sakralen Orten im Dreiländereck von Deutschland, Polen und Tschechien.\n\nCunewalde liegt in einem Tal zwischen Czorneboh und Bieleboh und ist von Umgebindehäusern aus dem 18. und 19. Jahrhundert geprägt. Im Ort gibt es außerdem einen Umgebindehauspark mit Miniaturen. Für einen Abstecher sollte man die Öffnungszeiten der Kirche prüfen."
+  },
+  {
+    "kandidaten": [
+      "gedenkstaette-bautzen"
+    ],
+    "titel": "Gedenkstätte Bautzen",
+    "kategorie": "museum",
+    "ort": "Bautzen",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Die Gedenkstätte Bautzen erinnert an die Opfer der beiden Gefängnisse Bautzen I und Bautzen II. Sie befindet sich seit 1993 im Gebäude der früheren Sonderhaftanstalt Bautzen II, die in der DDR als Stasi-Knast bekannt war.\n\nNach 1945 betrieb zunächst die sowjetische Besatzungsmacht in Bautzen ein Speziallager, in dem Tausende Menschen unter schlimmen Bedingungen festgehalten wurden; viele starben. In der DDR wurden in Bautzen II politische Häftlinge eingesperrt, die das Ministerium für Staatssicherheit als besonders gefährlich ansah. Zellen, Freihöfe und Verhörräume sind erhalten und vermitteln einen bedrückenden Eindruck.\n\nDie Gedenkstätte gehört zur Stiftung Sächsische Gedenkstätten. Für einen Besuch sollte man etwa zwei Stunden einplanen. Der Eintritt ist frei, Führungen sind möglich."
+  },
+  {
+    "kandidaten": [
+      "baerwalder-see-bjerwa-dski-jezor"
+    ],
+    "titel": "Bärwalder See",
+    "kategorie": "natur",
+    "ort": "Boxberg/O.L.",
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": false,
+    "beschreibung": "Der Bärwalder See ist mit 13 Quadratkilometern der größte See Sachsens. Er liegt in der Gemeinde Boxberg in der Oberlausitz und ist aus einem früheren Braunkohletagebau hervorgegangen. Im Lausitzer Seenland ist er der drittgrößte See.\n\nRund um den See führt ein Radweg von etwa 20 Kilometern, und an den Ufern gibt es Badestrände und Häfen für Segler. Am Nordufer liegt der namensgebende Ort Bärwalde. Im Hintergrund sind die Kühltürme des Kraftwerks Boxberg zu sehen – ein Hinweis darauf, dass der Bergbau in der Region noch nicht ganz Geschichte ist.\n\nFür eine Pause eignet sich eine Radtour oder ein Spaziergang am Ufer, im Sommer auch ein Bad. Die zweisprachige Tafel nennt den sorbischen Namen Bjerwałdski jězor."
+  },
+  {
+    "kandidaten": [
+      "hoyerswerda-wojerecy"
+    ],
+    "titel": "Hoyerswerda/Wojerecy",
+    "kategorie": "stadt",
+    "ort": "Hoyerswerda",
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "beschreibung": "Hoyerswerda liegt im Norden der Oberlausitz, etwa 55 Kilometer nordöstlich von Dresden, im sorbischen Siedlungsgebiet. Die Siedlung bestand vermutlich schon im 12. Jahrhundert und erhielt 1423 das Stadtrecht. Lange blieb sie eine kleine Ackerbürgerstadt.\n\nIn der DDR wuchs Hoyerswerda rasant: Für die Arbeiter des Kombinats Schwarze Pumpe entstand eine große Neustadt aus Plattenbauten, und die Einwohnerzahl stieg auf das Vielfache. Nach 1990 schrumpfte die Stadt stark, viele Gebäude wurden abgerissen. Die Schriftstellerin Brigitte Reimann lebte und schrieb hier, und ihr Roman „Franziska Linkerhand“ handelt von der Neustadt.\n\nDie Altstadt mit Schloss, Zoo und Kirche ist überschaubar. Für einen Abstecher lohnt sich ein Besuch von Zoo und Schloss oder ein Ausflug ins Lausitzer Seenland, das gleich hinter der Stadt beginnt."
+  },
+  {
+    "kandidaten": [
+      "herrnhut"
+    ],
+    "titel": "Herrnhut",
+    "kategorie": "kirche",
+    "ort": "Herrnhut",
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "beschreibung": "Herrnhut liegt zwischen Löbau und Zittau in der Oberlausitz. Die kleine Stadt wurde 1722 von Glaubensflüchtlingen aus Mähren auf dem Gut des Grafen Nikolaus Ludwig von Zinzendorf gegründet. Aus dieser Gemeinschaft ging die Herrnhuter Brüdergemeine hervor, eine evangelische Freikirche, die heute weltweit verbreitet ist.\n\nBekannt ist Herrnhut durch die Losungen, Bibelverse für jeden Tag, die seit 1731 jährlich erscheinen und in vielen Sprachen gelesen werden. Und durch die Herrnhuter Sterne, die hier hergestellt werden und in der Adventszeit Fenster in aller Welt schmücken. In der Schauwerkstatt kann man zusehen, wie sie entstehen. Das Völkerkundemuseum zeigt Sammlungen aus der Missionsarbeit.\n\n2016 erhielt Herrnhut den Titel Reformationsstadt Europas. Für einen Abstecher bieten sich ein Rundgang über den Zinzendorfplatz, der Gottesacker und die Sternemanufaktur an."
+  },
+  {
+    "kandidaten": [
+      "zittau-stadt-der-fastentuecher"
+    ],
+    "titel": "Zittau – Stadt der Fastentücher",
+    "kategorie": "museum",
+    "ort": "Zittau",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "beschreibung": "Zittau liegt im äußersten Südosten Sachsens im Dreiländereck von Deutschland, Polen und Tschechien. Die Hochschulstadt gehörte zum Oberlausitzer Sechsstädtebund und gibt dem Zittauer Gebirge seinen Namen. Die Tafel nennt sie Stadt der Fastentücher.\n\nGemeint sind zwei kostbare Tücher, mit denen in der Fastenzeit früher der Altarraum verhüllt wurde. Das Große Zittauer Fastentuch von 1472 zeigt in 90 Bildern die Heilsgeschichte vom Anfang der Welt bis zum Jüngsten Gericht; es ist im Museum Kirche zum Heiligen Kreuz ausgestellt. Das Kleine Zittauer Fastentuch von 1573 ist im Kulturhistorischen Museum Franziskanerkloster zu sehen. Beide gehören zu den bedeutendsten Textilkunstwerken ihrer Art.\n\nZittau hat eine schöne Altstadt mit Rathaus, Marktplatz und Kirchen. Von hier fährt die Zittauer Schmalspurbahn mit Dampfloks ins Gebirge."
+  },
+  {
+    "kandidaten": [
+      "koenigshainer-berge"
+    ],
+    "titel": "Königshainer Berge",
+    "kategorie": "natur",
+    "ort": "Königshain",
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": false,
+    "beschreibung": "Die Königshainer Berge liegen westlich von Görlitz in der östlichen Oberlausitz. Sie sind ein etwa 50 Quadratkilometer großes, überwiegend bewaldetes Granitgebiet rund um die Gemeinde Königshain. Die A4 führt durch einen Tunnel unter ihnen hindurch.\n\nDie höchsten Erhebungen sind die Kämpferberge mit gut 410 Metern und der bekannte Hochstein mit knapp 400 Metern, auf dem ein Aussichtsturm steht. Charakteristisch sind die Granitfelsen, die als Felsgruppen und Blockmeere aus dem Wald ragen. In alten Steinbrüchen wurde lange Granit gewonnen; das Granitabbaumuseum in Königshain erzählt davon.\n\nFür eine Pause eignet sich eine Wanderung zum Hochstein mit Blick über die Oberlausitz bis zum Riesengebirge. Die Wege sind gut ausgeschildert, und für die Runde genügen zwei bis drei Stunden."
+  },
+  {
+    "kandidaten": [
+      "naturpark-zittauer-gebirge"
+    ],
+    "titel": "Naturpark Zittauer Gebirge",
+    "kategorie": "natur",
+    "ort": "Zittauer Gebirge",
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Der Naturpark Zittauer Gebirge liegt im Länderdreieck von Deutschland, Tschechien und Polen. Er wurde 2007 als hundertster Naturpark Deutschlands gegründet und umfasst das kleinste Mittelgebirge Deutschlands sowie das Tal der Mandau.\n\nTypisch sind Sandsteinfelsen in bizarren Formen, ähnlich wie in der Sächsischen Schweiz, dazu Basalt- und Phonolithkuppen wie die Lausche, den höchsten Berg. In den Dörfern stehen zahlreiche Umgebindehäuser. Der Kurort Oybin mit seiner Burg- und Klosterruine auf einem Felsen und die Felsenstadt bei Jonsdorf sind beliebte Ziele.\n\nVon Zittau aus fährt eine Schmalspurbahn mit Dampflokomotiven nach Oybin und Jonsdorf. Für einen Abstecher sollte man einen ganzen Tag einplanen; Wanderwege führen zu Aussichtspunkten mit Blick ins Böhmische."
+  },
+  {
+    "kandidaten": [
+      "kulturinsel-einsiedel"
+    ],
+    "titel": "Turisede – Kulturinsel Einsiedel",
+    "kategorie": "natur",
+    "ort": "Neißeaue-Zentendorf",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "beschreibung": "Die geheime Welt von Turisede, früher Kulturinsel Einsiedel genannt, ist ein Abenteuer-Freizeitpark in der Gemeinde Neißeaue nördlich von Görlitz, direkt an der Neiße. Auf sieben Hektar erstreckt sich eine fantasievolle Welt aus Holz, mit Baumhäusern, Türmen, Brücken, Tunneln und verwinkelten Gängen.\n\nDer Park ist von Künstlern und Handwerkern geschaffen worden und erzählt die Geschichte eines erfundenen Volkes, der Turiseder. Kinder und Erwachsene können klettern, rutschen und Geheimgänge erkunden. Es gibt Übernachtungsmöglichkeiten in Baumhäusern und ungewöhnlichen Unterkünften sowie eine Dinnershow.\n\nDer Park erhielt mehrere Auszeichnungen und zieht jedes Jahr über 100.000 Besucher an. Für Familien ist er ein Ziel für einen halben oder ganzen Tag. Die Anfahrt von der A4 dauert etwa 20 Minuten."
+  },
+  {
+    "kandidaten": [
+      "goerlitz-schlesisches-museum"
+    ],
+    "titel": "Schlesisches Museum zu Görlitz",
+    "kategorie": "museum",
+    "ort": "Görlitz",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Görlitz ist die östlichste Stadt Deutschlands und liegt an der Neiße, die seit 1945 die Grenze zu Polen bildet. Die Tafel weist auf das Schlesische Museum zu Görlitz hin, das sich der Kultur und Geschichte Schlesiens widmet – einer Region, die heute größtenteils zu Polen gehört.\n\nDas Museum ist im Schönhof untergebracht, einem der ältesten Renaissance-Bürgerhäuser Deutschlands. Die Ausstellung erzählt die Geschichte Schlesiens vom Mittelalter bis zur Gegenwart, mit Kunst, Kunsthandwerk, Alltagsgegenständen und Zeugnissen von Flucht und Vertreibung nach dem Zweiten Weltkrieg. Dabei werden auch die Perspektiven der polnischen Nachbarn einbezogen.\n\nDer Schönhof liegt am Untermarkt mitten in der Altstadt. Der Museumsbesuch lässt sich gut mit einem Rundgang durch Görlitz verbinden, dessen Altstadt zu den am besten erhaltenen in Deutschland gehört."
+  },
+  {
+    "kandidaten": [
+      "landskron-brau-manufaktur"
+    ],
+    "titel": "Landskron Brau-Manufaktur Görlitz",
+    "kategorie": "industrie",
+    "ort": "Görlitz",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Die Landskron Brau-Manufaktur in Görlitz geht auf die 1869 gegründete Görlitzer Aktien-Brauerei zurück. Mehrere ihrer Gebäude aus der Gründungszeit sind bis heute in Betrieb und machen die Brauerei zu einem der ältesten produzierenden Industriedenkmäler Deutschlands. Da Görlitz die östlichste Stadt Deutschlands ist, nennt sie sich auch östlichste Brauerei des Landes.\n\nDas Bier reift hier in Kellern, die zwölf Meter tief liegen, und zwar 40 Tage lang – länger als bei vielen anderen Brauereien üblich. Diese Gärkeller von 1869 stehen unter Denkmalschutz. Bei Führungen geht es durch Sudhaus und Keller, mit einer Verkostung am Ende.\n\nDie Brauerei liegt etwas außerhalb der Görlitzer Altstadt. Für Bierfreunde ist eine Führung ein lohnender Programmpunkt; vorher sollte man reservieren."
+  },
+  {
+    "kandidaten": [
+      "kloster-marienthal"
+    ],
+    "titel": "Kloster St. Marienthal",
+    "kategorie": "kirche",
+    "ort": "Ostritz",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Das Kloster St. Marienthal liegt im Tal der Neiße bei Ostritz, direkt an der Grenze zu Polen. Es ist eine Abtei der Zisterzienserinnen und das älteste Frauenkloster des Ordens in Deutschland, das seit seiner Gründung im 13. Jahrhundert ununterbrochen besteht.\n\nDie barocke Klosteranlage mit ihrer Kirche, den Konventsgebäuden und dem Klosterhof wirkt in der Flussaue sehr malerisch. Das Kloster wurde beim Neißehochwasser 2010 schwer beschädigt und danach aufwendig instand gesetzt. Neben dem klösterlichen Leben gibt es hier ein Internationales Begegnungszentrum, einen Klostergarten mit Heilpflanzen und eine Gaststätte.\n\nFür Reisende ist Marienthal ein Ort der Ruhe. Ein Spaziergang durch die Anlage und am Neißeufer lässt sich gut mit einem Abstecher nach Görlitz oder Zittau verbinden."
+  },
+  {
+    "kandidaten": [
+      "unesco-biosphaerenreservat-heide-und-teiche"
+    ],
+    "titel": "Biosphärenreservat Oberlausitzer Heide- und Teichlandschaft",
+    "kategorie": "natur",
+    "ort": "Oberlausitzer Heide- und Teichgebiet",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Nördlich von Bautzen liegt eine Landschaft aus Hunderten von Teichen, Kiefernwäldern, Heiden und Dünen. Seit 1996 ist die Oberlausitzer Heide- und Teichlandschaft ein UNESCO-Biosphärenreservat, das dreizehnte in Deutschland.\n\nViele der Teiche wurden schon im Mittelalter für die Karpfenzucht angelegt, und die Teichwirtschaft wird bis heute betrieben. Im Herbst werden die Teiche abgefischt, was bei Abfischfesten gefeiert wird. Die Landschaft ist Lebensraum für Fischotter, Seeadler, Kraniche und viele andere seltene Arten.\n\nDas Haus der Tausend Teiche in Wartha informiert über das Biosphärenreservat. Für einen Abstecher eignen sich Rad- und Wanderwege durch die Teichlandschaft; besonders lohnend ist der Herbst, wenn Kraniche rasten und die Teiche abgefischt werden."
   }
 ]

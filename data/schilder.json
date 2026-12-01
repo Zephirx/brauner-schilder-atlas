@@ -20850,5 +20850,2427 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-371",
+    "slug": "staatliche-kunstsammlungen-dresden",
+    "titel": "Staatliche Kunstsammlungen Dresden",
+    "schildtext": "Staatliche Kunstsammlungen Dresden",
+    "autobahn": "A4",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 4.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "museum",
+    "ort": "Dresden",
+    "koordinaten_schild": {
+      "lat": 51.07814,
+      "lng": 13.68507,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.0527,
+      "lng": 13.7369
+    },
+    "beschreibung": "Die Staatlichen Kunstsammlungen Dresden sind ein Verbund aus 15 Museen, von denen mehrere Weltruf haben. Ihre Geschichte reicht zurück bis zur Kunstkammer, die die sächsischen Kurfürsten 1560 gründeten. August der Starke und seine Nachfolger bauten die Sammlungen im 18. Jahrhundert zu einer der reichsten Europas aus.\n\nIm Residenzschloss sind unter anderem das Grüne Gewölbe mit der Schatzkammer der Wettiner, die Rüstkammer und das Kupferstich-Kabinett untergebracht. Im Zwinger zeigt die Gemäldegalerie Alte Meister Werke wie Raffaels Sixtinische Madonna, dazu kommen die Porzellansammlung und der Mathematisch-Physikalische Salon. Das Albertinum widmet sich der Kunst von der Romantik bis zur Gegenwart.\n\nFür einen Besuch sollte man mindestens einen halben Tag einplanen, für mehrere Museen eher mehrere Tage. Die meisten Häuser liegen nah beieinander in der Altstadt. Für das Historische Grüne Gewölbe ist eine Zeitfenster-Reservierung sinnvoll.\n\nDie braune Tafel für „Staatliche Kunstsammlungen Dresden“ steht laut unserer Quelle an der A4 bei Kilometer 4,1 in Fahrtrichtung Westen. Von der Autobahn bis Dresden sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 11,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Staatliche Kunstsammlungen Dresden",
+        "url": "https://de.wikipedia.org/wiki/Staatliche_Kunstsammlungen_Dresden"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-372",
+    "slug": "karl-may-museum-radebeul",
+    "titel": "Karl-May-Museum Radebeul",
+    "schildtext": "Karl-May-Museum Radebeul",
+    "autobahn": "A4",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 4.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "museum",
+    "ort": "Radebeul",
+    "koordinaten_schild": {
+      "lat": 51.09361,
+      "lng": 13.69626,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.1027,
+      "lng": 13.6735
+    },
+    "beschreibung": "In Radebeul bei Dresden verbrachte der Schriftsteller Karl May seine letzten Lebensjahre. In seinem Wohnhaus, der Villa Shatterhand, ist heute das Karl-May-Museum eingerichtet. Generationen von Lesern kennen seine Abenteuerromane um Winnetou und Old Shatterhand.\n\nDas Museum zeigt Mays Arbeitszimmer und Bibliothek, Erinnerungsstücke und Dokumente zu seinem Leben, das selbst voller Wendungen war. Im Blockhaus Villa Bärenfett im Garten ist eine ethnologische Sammlung über indigene Völker Nordamerikas zu sehen. Das Museum setzt sich dabei zunehmend kritisch mit dem Bild auseinander, das Mays Romane von Native Americans vermittelt haben.\n\nJedes Jahr finden in Radebeul die Karl-May-Festtage statt. Für Fans und Familien ist das Museum ein lohnender Halt; Karl Mays Geburtsort Hohenstein-Ernstthal liegt ebenfalls an der A4.\n\nDie braune Tafel für „Karl-May-Museum Radebeul“ steht laut unserer Quelle an der A4 bei Kilometer 4,9 in Fahrtrichtung Westen. Von der Autobahn bis Radebeul sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Villa_Shatterhand-2.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Villa_Shatterhand-2.jpg",
+      "urheber": "Villa_Shatterhand.jpg : -- Immanuel Giel 10:42, 22 September 2005 (UTC) derivative work: Regi51",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Karl-May-Museum (Villa Shatterhand 2)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Karl-May-Museum",
+        "url": "https://de.wikipedia.org/wiki/Karl-May-Museum"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-373",
+    "slug": "bierstadt-radeberg",
+    "titel": "Bierstadt Radeberg",
+    "schildtext": "Bierstadt Radeberg",
+    "autobahn": "A4",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 4.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "industrie",
+    "ort": "Radeberg",
+    "koordinaten_schild": {
+      "lat": 51.16001,
+      "lng": 13.93264,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.1167,
+      "lng": 13.9167
+    },
+    "beschreibung": "Radeberg liegt nordöstlich von Dresden und ist in ganz Deutschland für sein Bier bekannt. Die Radeberger Exportbierbrauerei wurde 1872 gegründet und braute als eine der ersten in Deutschland Bier nach Pilsner Brauart. Heute ist die Marke namensgebend für die Radeberger Gruppe, die größte Brauereigruppe des Landes.\n\nDie Brauerei bietet Führungen an, bei denen man sieht, wie das Bier entsteht, und am Ende probieren kann. In der Stadt erinnern weitere Orte an die Brautradition. Daneben hat Radeberg eine kleine Altstadt und das Schloss Klippenstein, das ein Museum zur Stadtgeschichte beherbergt.\n\nFür Bierliebhaber ist Radeberg ein naheliegender Abstecher von der A4. Wer eine Führung mitmachen möchte, sollte vorher reservieren – und für die Weiterfahrt eine Fahrerin oder einen Fahrer bestimmen, der beim Probieren verzichtet.\n\nDie braune Tafel für „Bierstadt Radeberg“ steht laut unserer Quelle an der A4 bei Kilometer 4,9 in Fahrtrichtung Osten. Von der Autobahn bis Radeberg sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 9,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/57/Radeberger_Exportbierbrauerei_-_Darreturm.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Radeberger_Exportbierbrauerei_-_Darreturm.jpg",
+      "urheber": "Christian Koehn ( fragwürdig )",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Radeberger Gruppe (Radeberger Exportbierbrauerei   Darreturm)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Radeberger Gruppe",
+        "url": "https://de.wikipedia.org/wiki/Radeberger_Gruppe"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Zielpunkt in der Stadt Radeberg gesetzt, da der verlinkte Artikel die Brauereigruppe betrifft. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-374",
+    "slug": "dresden",
+    "titel": "Dresden",
+    "schildtext": "Dresden",
+    "autobahn": "A4",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 5.5
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 22
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "stadt",
+    "ort": "Dresden",
+    "koordinaten_schild": {
+      "lat": 51.07748,
+      "lng": 13.68425,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.0493,
+      "lng": 13.7384
+    },
+    "beschreibung": "Dresden, die Landeshauptstadt Sachsens, liegt an der Elbe und gehört zu den bekanntesten Kulturstädten Europas. Unter August dem Starken und seinen Nachfolgern entstand im 18. Jahrhundert eine prachtvolle Barockstadt, die man wegen ihrer Lage und Schönheit Elbflorenz nannte.\n\nIm Februar 1945 wurde die Innenstadt bei Luftangriffen weitgehend zerstört. Viele Bauwerke wurden seitdem wieder aufgebaut, zuletzt die Frauenkirche, die 2005 neu geweiht wurde und heute ein Symbol der Versöhnung ist. Zum Altstadt-Ensemble gehören Zwinger, Semperoper, Residenzschloss, Katholische Hofkirche und die Brühlsche Terrasse über dem Fluss.\n\nFür Dresden sollte man mindestens einen Tag einplanen. Wer nur kurz Zeit hat, spaziert von der Frauenkirche über die Brühlsche Terrasse zum Zwinger. Die Elbwiesen und der Blick auf die Altstadtsilhouette vom Neustädter Ufer sind besonders schön.\n\nAn der A4 gibt es laut unserer Quelle zwei Tafeln für „Dresden“: bei Kilometer 5,5 in Fahrtrichtung Westen und bei Kilometer 22 in Fahrtrichtung Osten. Von der Autobahn bis Dresden sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 13,
+    "abstecher_index": 4,
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/DD-canaletto-blick.jpg/1920px-DD-canaletto-blick.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:DD-canaletto-blick.jpg",
+      "urheber": "Bgabel",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Dresden (DD canaletto blick)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Dresden",
+        "url": "https://de.wikipedia.org/wiki/Dresden"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-375",
+    "slug": "lessingstadt-kamenz",
+    "titel": "Lessingstadt Kamenz",
+    "schildtext": "Lessingstadt Kamenz",
+    "autobahn": "A4",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "stadt",
+    "ort": "Kamenz",
+    "koordinaten_schild": {
+      "lat": 51.17601,
+      "lng": 14.09917,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.27,
+      "lng": 14.0953
+    },
+    "beschreibung": "Kamenz liegt etwa 40 Kilometer nordöstlich von Dresden in der Oberlausitz. Der Name geht auf ein sorbisches Wort für Steinbach zurück. Die Stadt nennt sich Lessingstadt, denn 1729 wurde hier Gotthold Ephraim Lessing geboren, einer der wichtigsten Dichter der deutschen Aufklärung und Autor von „Nathan der Weise“.\n\nDas Lessing-Museum erinnert an Leben und Werk des Dichters. Die Altstadt liegt auf einem Hügel und wird von der Hauptkirche St. Marien überragt. Daneben gibt es die Klosterkirche St. Annen, in der sakrale Kunst aus den Kamenzer Kirchen gezeigt wird – auf sie weist eine eigene Tafel hin.\n\nKamenz ist zudem Sitz eines Museums der Westlausitz mit naturkundlichen Sammlungen. Für einen Abstecher genügt ein Rundgang durch die Altstadt mit Besuch des Lessing-Museums. Die A4 liegt wenige Kilometer südlich.\n\nDie braune Tafel für „Lessingstadt Kamenz“ steht laut unserer Quelle an der A4 bei Kilometer 6 in Fahrtrichtung Osten. Von der Autobahn bis Kamenz sind es nach unserer Schätzung rund 19 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 19,
+    "abstecher_min": 22,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Kamenz_city_centre_aerial_view_north.jpg/1920px-Kamenz_city_centre_aerial_view_north.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Kamenz_city_centre_aerial_view_north.jpg",
+      "urheber": "Dabbelju",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Kamenz (Kamenz city centre aerial view north)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Kamenz",
+        "url": "https://de.wikipedia.org/wiki/Kamenz"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-376",
+    "slug": "militaerhistorisches-museum",
+    "titel": "Militärhistorisches Museum Dresden",
+    "schildtext": "Militärhistorisches Museum",
+    "autobahn": "A4",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 6.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "museum",
+    "ort": "Dresden",
+    "koordinaten_schild": {
+      "lat": 51.10566,
+      "lng": 13.73073,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.0784,
+      "lng": 13.76
+    },
+    "beschreibung": "Das Militärhistorische Museum der Bundeswehr in Dresden ist eines der größten militärhistorischen Museen Europas und zählt zu den großen Geschichtsmuseen in Deutschland. Es befindet sich in einem früheren Arsenalgebäude in der Albertstadt.\n\nBekannt ist das Museum vor allem durch seine Architektur: Der Architekt Daniel Libeskind durchschnitt den klassizistischen Altbau mit einem Keil aus Stahl, Glas und Beton. Die Spitze des Keils zeigt in Richtung des Gebiets, von dem aus 1945 die Bombardierung Dresdens begann. Von einer Plattform hoch oben hat man einen Blick über die Stadt.\n\nDie Ausstellung versteht Militärgeschichte als Kulturgeschichte der Gewalt und fragt nach Ursachen, Folgen und Erfahrungen von Krieg. Neben Fahrzeugen und Waffen geht es um den Menschen im Krieg. Für den Besuch sollte man zwei bis drei Stunden einplanen.\n\nDie braune Tafel für „Militärhistorisches Museum Dresden“ steht laut unserer Quelle an der A4 bei Kilometer 6,5 in Fahrtrichtung Westen. Von der Autobahn bis Dresden sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 9,
+    "abstecher_index": 4,
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Milit%C3%A4rhistorisches_Museum_in_Dresden_7.jpg/1920px-Milit%C3%A4rhistorisches_Museum_in_Dresden_7.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Milit%C3%A4rhistorisches_Museum_in_Dresden_7.jpg",
+      "urheber": "Bundeswehr-Fotos Wir.Dienen.Deutschland.",
+      "lizenz": "CC BY 2.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt": "Foto: Militärhistorisches Museum der Bundeswehr (Militärhistorisches Museum in Dresden 7)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Militärhistorisches Museum der Bundeswehr",
+        "url": "https://de.wikipedia.org/wiki/Milit%C3%A4rhistorisches_Museum_der_Bundeswehr"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-377",
+    "slug": "seidenblumenstadt-sebnitz",
+    "titel": "Seidenblumenstadt Sebnitz",
+    "schildtext": "Seidenblumenstadt Sebnitz",
+    "autobahn": "A4",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 8.6
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 33.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "stadt",
+    "ort": "Sebnitz",
+    "koordinaten_schild": {
+      "lat": 51.1752,
+      "lng": 14.13938,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.9667,
+      "lng": 14.2833
+    },
+    "beschreibung": "Sebnitz liegt am Rand des Nationalparks Sächsische Schweiz direkt an der Grenze zu Tschechien. Die Stadt ist ein staatlich anerkannter Erholungsort und wird Stadt der Kunstblumen oder Seidenblumenstadt genannt.\n\nAb dem 19. Jahrhundert wurden in Sebnitz Kunstblumen aus Seide, Papier und anderen Stoffen hergestellt, oft in Heimarbeit. Zur Blütezeit arbeitete ein großer Teil der Bevölkerung in diesem Gewerbe, und Sebnitzer Blumen wurden in die ganze Welt exportiert. In der Deutschen Kunstblume Sebnitz, einer Schauwerkstatt mit Museum, kann man zusehen, wie die Blüten entstehen, und selbst welche basteln.\n\nSebnitz ist außerdem ein guter Ausgangspunkt für Wanderungen in der Hinteren Sächsischen Schweiz. Von der A4 aus führt die Anfahrt über Stolpen durch das Hügelland; dafür sollte man etwas Zeit einplanen.\n\nAn der A4 gibt es laut unserer Quelle zwei Tafeln für „Seidenblumenstadt Sebnitz“: bei Kilometer 8,6 in Fahrtrichtung Osten und bei Kilometer 33,6 in Fahrtrichtung Westen. Von der Autobahn bis Sebnitz sind es nach unserer Schätzung rund 31 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 31,
+    "abstecher_min": 31,
+    "abstecher_index": 2,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Sebnitz",
+        "url": "https://de.wikipedia.org/wiki/Sebnitz"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-378",
+    "slug": "radebeul",
+    "titel": "Radebeul",
+    "schildtext": "Radebeul",
+    "autobahn": "A4",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 12.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "stadt",
+    "ort": "Radebeul",
+    "koordinaten_schild": {
+      "lat": 51.09251,
+      "lng": 13.69518,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.1058,
+      "lng": 13.6592
+    },
+    "beschreibung": "Radebeul liegt nordwestlich von Dresden an den Hängen des Elbtals und nennt sich Wein-, Villen- und Gartenstadt. Mit rund 34.000 Einwohnern ist sie die größte Stadt im Landkreis Meißen.\n\nAn den sonnigen Hängen wird seit Jahrhunderten Wein angebaut; Radebeul gehört zum Weinbaugebiet Sachsen, einem der nördlichsten in Europa. Bekannte Ausflugsziele sind Schloss Wackerbarth, ein Barockschloss mit Weingut und Sektkellerei, und das Spitzhaus hoch über den Weinbergen. Dazu kommen zahlreiche Villen aus der Gründerzeit und historische Dorfkerne wie Altkötzschenbroda.\n\nRadebeul ist auch die Stadt Karl Mays, dessen Museum hier steht, und Ausgangspunkt der Lößnitzgrundbahn, einer Schmalspurbahn mit Dampflokomotiven. Für einen Abstecher eignet sich ein Spaziergang durch die Weinberge oder ein Besuch auf Schloss Wackerbarth.\n\nDie braune Tafel für „Radebeul“ steht laut unserer Quelle an der A4 bei Kilometer 12,3 in Fahrtrichtung Osten. Von der Autobahn bis Radebeul sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 9,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Radebeul_Rathaus_2.jpg/1920px-Radebeul_Rathaus_2.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Radebeul_Rathaus_2.jpg",
+      "urheber": "X-Weinzar",
+      "lizenz": "CC BY-SA 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt": "Foto: Radebeul (Radebeul Rathaus 2)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Radebeul",
+        "url": "https://de.wikipedia.org/wiki/Radebeul"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-379",
+    "slug": "forststadt-tharandt",
+    "titel": "Forststadt Tharandt",
+    "schildtext": "Forststadt Tharandt",
+    "autobahn": "A4",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 15.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "natur",
+    "ort": "Tharandt",
+    "koordinaten_schild": {
+      "lat": 51.06042,
+      "lng": 13.52209,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.9833,
+      "lng": 13.5808
+    },
+    "beschreibung": "Tharandt liegt an der Wilden Weißeritz südwestlich von Dresden, am Rand des Tharandter Waldes. Die Kleinstadt trägt den Beinamen Forststadt, denn hier wurde 1811 eine der ersten Forstlehranstalten der Welt gegründet. Ihr Gründer Heinrich Cotta prägte die Idee einer nachhaltigen Forstwirtschaft.\n\nHeute ist in Tharandt die Fakultät Umweltwissenschaften der Technischen Universität Dresden mit der Fachrichtung Forstwissenschaften zu Hause. Zum Forstcampus gehört der Forstbotanische Garten, einer der ältesten seiner Art, mit Bäumen und Sträuchern aus aller Welt. Über der Stadt steht die Ruine einer mittelalterlichen Burg.\n\nFür einen Abstecher bietet sich ein Spaziergang durch den Forstbotanischen Garten oder eine Wanderung im Tal der Weißeritz an. Tharandt liegt nur wenige Kilometer von der A4 und der A17 entfernt.\n\nDie braune Tafel für „Forststadt Tharandt“ steht laut unserer Quelle an der A4 bei Kilometer 15,5 in Fahrtrichtung Westen. Von der Autobahn bis Tharandt sind es nach unserer Schätzung rund 10 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 10,
+    "abstecher_min": 16,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Tharandt_%C3%9Cbersicht.JPG/1920px-Tharandt_%C3%9Cbersicht.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Tharandt_%C3%9Cbersicht.JPG",
+      "urheber": "Paulae",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Tharandt (Tharandt Übersicht)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Tharandt",
+        "url": "https://de.wikipedia.org/wiki/Tharandt"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-380",
+    "slug": "wilsdruff",
+    "titel": "Wilsdruff",
+    "schildtext": "Wilsdruff",
+    "autobahn": "A4",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 16.3
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 23.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "stadt",
+    "ort": "Wilsdruff",
+    "koordinaten_schild": {
+      "lat": 51.06042,
+      "lng": 13.52209,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.0504,
+      "lng": 13.5369
+    },
+    "beschreibung": "Wilsdruff ist eine Kleinstadt westlich von Dresden am Bach Wilde Sau und Zentrum einer Gegend, die Wilsdruffer Land genannt wird. Sie liegt direkt am Autobahndreieck Dresden-West, wo sich A4 und A17 treffen.\n\nBekannt war Wilsdruff lange für zwei Dinge: den Mittelwellensender, dessen hoher Funkturm weithin zu sehen war, und die Möbeltischlerei, die im späten 19. und im 20. Jahrhundert auch industriell betrieben wurde.\n\nFür Reisende ist Wilsdruff vor allem ein ruhiger Ort für eine kurze Pause nahe der Autobahn. Der Tharandter Wald beginnt nur wenige Kilometer südlich und lädt zu Spaziergängen ein.\n\nAn der A4 gibt es laut unserer Quelle zwei Tafeln für „Wilsdruff“: bei Kilometer 16,3 in Fahrtrichtung Westen und bei Kilometer 23,2 in Fahrtrichtung Osten. Von der Autobahn bis Wilsdruff sind es nach unserer Schätzung rund 2 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 2,
+    "abstecher_min": 3,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Wilsdruff",
+        "url": "https://de.wikipedia.org/wiki/Wilsdruff"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-381",
+    "slug": "burg-stolpen",
+    "titel": "Burg Stolpen",
+    "schildtext": "Burg Stolpen",
+    "autobahn": "A4",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 16.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "burg",
+    "ort": "Stolpen",
+    "koordinaten_schild": {
+      "lat": 51.16017,
+      "lng": 14.03779,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.048,
+      "lng": 14.0845
+    },
+    "beschreibung": "Burg Stolpen liegt etwa 27 Kilometer östlich von Dresden auf einem Basaltberg. Sie war über drei Jahrhunderte im Besitz der Bischöfe von Meißen und zeitweise ihre Hauptresidenz. Unter den Wettinern wurde sie später zu einem Renaissanceschloss und dann zu einer Festung ausgebaut.\n\nBerühmt ist Stolpen durch Anna Constantia von Cosel. Die Mätresse Augusts des Starken fiel in Ungnade und wurde 1716 auf die Burg verbannt, wo sie fast 49 Jahre bis zu ihrem Tod lebte. Ihr Gefängnis im Coselturm kann man besichtigen. Die Burg steht auf säulenförmigem Basalt, der hier besonders schön ausgebildet ist und als Nationales Geotop gilt.\n\nDer Brunnen der Burg wurde mühsam in den harten Basalt geschlagen und gilt als einer der tiefsten Basaltbrunnen der Welt. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Burg Stolpen“ steht laut unserer Quelle an der A4 bei Kilometer 16,5 in Fahrtrichtung Osten. Von der Autobahn bis Stolpen sind es nach unserer Schätzung rund 20 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 20,
+    "abstecher_min": 22,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Schloss_Stolpen_%28Saksen%29_Germany_16.JPG/1920px-Schloss_Stolpen_%28Saksen%29_Germany_16.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schloss_Stolpen_(Saksen)_Germany_16.JPG",
+      "urheber": "Dickelbers",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Burg Stolpen (Schloss Stolpen (Saksen) Germany 16)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Burg Stolpen",
+        "url": "https://de.wikipedia.org/wiki/Burg_Stolpen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-382",
+    "slug": "pfefferkuchenstadt-pulsnitz",
+    "titel": "Pfefferkuchenstadt Pulsnitz",
+    "schildtext": "Pfefferkuchenstadt Pulsnitz",
+    "autobahn": "A4",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 16.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "stadt",
+    "ort": "Pulsnitz",
+    "koordinaten_schild": {
+      "lat": 51.15875,
+      "lng": 14.02438,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.1817,
+      "lng": 14.0131
+    },
+    "beschreibung": "Pulsnitz liegt am westlichen Rand der Oberlausitz, etwa 25 Kilometer nordöstlich von Dresden. Überregional bekannt ist die Kleinstadt als Pfefferkuchenstadt. Seit Jahrhunderten backen hier Pfefferküchler, wie die Lebkuchenbäcker in Sachsen heißen, ihre würzigen Gebäcke.\n\nMehrere Pfefferküchlereien sind bis heute in Betrieb, und einige kann man besichtigen. Im Pfefferkuchenmuseum wird die Geschichte des Handwerks erzählt, mit alten Formen, Werkzeugen und Rezepten. Im November findet der Pulsnitzer Pfefferkuchenmarkt statt, zu dem viele Besucher kommen.\n\nPulsnitz ist außerdem Geburtsort des Bildhauers Ernst Rietschel, der unter anderem das Goethe-Schiller-Denkmal in Weimar schuf. Für einen Abstecher lohnt sich ein Bummel durch die kleine Stadt mit einem Besuch in einer der Pfefferküchlereien.\n\nDie braune Tafel für „Pfefferkuchenstadt Pulsnitz“ steht laut unserer Quelle an der A4 bei Kilometer 16,8 in Fahrtrichtung Osten. Von der Autobahn bis Pulsnitz sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Markt_rathaus_pulsnitz.jpg/1920px-Markt_rathaus_pulsnitz.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Markt_rathaus_pulsnitz.jpg",
+      "urheber": "Anaximander",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Pulsnitz (Markt rathaus pulsnitz)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Pulsnitz",
+        "url": "https://de.wikipedia.org/wiki/Pulsnitz"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-383",
+    "slug": "sakrale-schaetze-kamenz-kamjenc",
+    "titel": "Sakralmuseum St. Annen Kamenz",
+    "schildtext": "Sakrale Schätze · Kamenz/Kamjenc",
+    "autobahn": "A4",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 21.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "kirche",
+    "ort": "Kamenz",
+    "koordinaten_schild": {
+      "lat": 51.17601,
+      "lng": 14.09917,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.2714,
+      "lng": 14.0944
+    },
+    "beschreibung": "Die Klosterkirche St. Annen in Kamenz gehörte einst zum Franziskanerkloster der Stadt. Nach der Aufhebung des Klosters wurde sie für die evangelischen Gottesdienste der sorbischen Einwohner genutzt. Seit 2011 dient der Raum nicht nur der Kirche, sondern als Sakralmuseum der Präsentation kirchlicher Kunst.\n\nGezeigt werden Kunstwerke aus den Kamenzer Kirchen, vor allem spätgotische Flügelaltäre, Skulpturen und liturgische Geräte. Besonders wertvoll sind die Altäre in der Klosterkirche selbst, die zu den bedeutendsten ihrer Art in Sachsen gehören. Die Tafel spricht von sakralen Schätzen und nennt den Ort zweisprachig Kamenz/Kamjenc.\n\nEin zurückhaltender Neubau neben der Kirche beherbergt die Tourist-Information. Das Museum lässt sich gut mit einem Rundgang durch die Lessingstadt verbinden.\n\nDie braune Tafel für „Sakralmuseum St. Annen Kamenz“ steht laut unserer Quelle an der A4 bei Kilometer 21,4 in Fahrtrichtung Osten. Von der Autobahn bis Kamenz sind es nach unserer Schätzung rund 19 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 19,
+    "abstecher_min": 20,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Klosterkirche_Sankt_Annen_Kamenz_2012-01-06.JPG/1920px-Klosterkirche_Sankt_Annen_Kamenz_2012-01-06.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Klosterkirche_Sankt_Annen_Kamenz_2012-01-06.JPG",
+      "urheber": "Schelm",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Klosterkirche St. Annen (Kamenz) (Klosterkirche Sankt Annen Kamenz 2012 01 06)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Klosterkirche St. Annen (Kamenz)",
+        "url": "https://de.wikipedia.org/wiki/Klosterkirche_St._Annen_(Kamenz)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-384",
+    "slug": "tier-und-kulturpark-bischofswerda",
+    "titel": "Tier- und Kulturpark Bischofswerda",
+    "schildtext": "Tier- und Kulturpark Bischofswerda",
+    "autobahn": "A4",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 22
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 34.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "natur",
+    "ort": "Bischofswerda",
+    "koordinaten_schild": {
+      "lat": 51.1752,
+      "lng": 14.13938,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.1264,
+      "lng": 14.1758
+    },
+    "beschreibung": "Der Tier- und Kulturpark in Bischofswerda gehört mit etwa 0,75 Hektar zu den kleinsten Zoos in Deutschland. Auf dieser kleinen Fläche leben rund 200 Tiere aus etwa 60 Arten.\n\nNeben Braunbären sind vor allem Haustiere und heimische Wildtiere zu sehen, etwa Schneeeulen und Luchse, aber auch Stachelschweine, Nasenbären, Waschbären, Totenkopfaffen und verschiedene Papageien. Weil die Wege kurz sind, ist der Park besonders für Familien mit kleinen Kindern geeignet. Der Zusatz Kulturpark verweist auf Veranstaltungen, die im Park stattfinden.\n\nBischofswerda liegt in der westlichen Oberlausitz, nur wenige Minuten von der A4 entfernt. Für eine kurze Pause mit Kindern ist der kleine Tierpark ideal. Die Altstadt mit ihrem Marktplatz liegt in der Nähe.\n\nAn der A4 gibt es laut unserer Quelle zwei Tafeln für „Tier- und Kulturpark Bischofswerda“: bei Kilometer 22 in Fahrtrichtung Osten und bei Kilometer 34,3 in Fahrtrichtung Westen. Von der Autobahn bis Bischofswerda sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 9,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Tier- und Kulturpark Bischofswerda",
+        "url": "https://de.wikipedia.org/wiki/Tier-_und_Kulturpark_Bischofswerda"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-385",
+    "slug": "oberlausitz",
+    "titel": "Oberlausitz",
+    "schildtext": "Oberlausitz · Hornja Łužyca",
+    "autobahn": "A4",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 22.5
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 94.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "natur",
+    "ort": "Oberlausitz",
+    "koordinaten_schild": {
+      "lat": 51.19413,
+      "lng": 14.35379,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.1667,
+      "lng": 14.3333
+    },
+    "beschreibung": "Die Oberlausitz ist eine historische Region im Osten Sachsens, die heute zu rund zwei Dritteln in Sachsen, zu knapp einem Drittel in Polen und zu einem kleinen Teil in Brandenburg liegt. In Sachsen umfasst sie etwa die Landkreise Bautzen und Görlitz. Die zweisprachigen Tafeln weisen auf die Sorben hin, eine slawische Minderheit, die hier seit über tausend Jahren lebt.\n\nDie Landschaft reicht von der Heide- und Teichlandschaft im Norden über das Hügelland bis zum Zittauer Gebirge im Süden. Typisch sind die Umgebindehäuser, eine Bauweise, bei der ein Holzständerwerk das Obergeschoss trägt. Städte wie Bautzen, Görlitz, Zittau, Kamenz und Löbau bildeten im Mittelalter den Oberlausitzer Sechsstädtebund.\n\nEin Abstecher in die Oberlausitz lohnt sich für einen ganzen Tag oder länger. Von der A4 aus sind Bautzen und Görlitz besonders gut erreichbar.\n\nAn der A4 gibt es laut unserer Quelle zwei Tafeln für „Oberlausitz“: bei Kilometer 22,5 in Fahrtrichtung Osten und bei Kilometer 94,5 in Fahrtrichtung Westen. Von der Autobahn bis Oberlausitz sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Bautzen_Altstadt_60.jpg/1920px-Bautzen_Altstadt_60.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bautzen_Altstadt_60.jpg",
+      "urheber": "Jan-Herm Janßen",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Oberlausitz (Bautzen Altstadt 60)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Oberlausitz",
+        "url": "https://de.wikipedia.org/wiki/Oberlausitz"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-386",
+    "slug": "tharandter-wald",
+    "titel": "Tharandter Wald",
+    "schildtext": "Tharandter Wald",
+    "autobahn": "A4",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 22.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "natur",
+    "ort": "Tharandter Wald",
+    "koordinaten_schild": {
+      "lat": 51.05933,
+      "lng": 13.48685,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.9589,
+      "lng": 13.4972
+    },
+    "beschreibung": "Der Tharandter Wald, früher Grillenburger Wald genannt, liegt zwischen Dresden und Freiberg am Nordrand des Osterzgebirges. Er ist ein fast geschlossenes Waldgebiet von rund 60 Quadratkilometern – eine Besonderheit in einer sonst stark landwirtschaftlich genutzten Gegend. Im Wald liegt der geografische Mittelpunkt Sachsens.\n\nDass der Wald nicht gerodet wurde, liegt an den kargen Böden und daran, dass er lange ein herrschaftliches Jagdgebiet war. Heute ist er Forschungs- und Lehrwald der Forstwissenschaftler aus Tharandt, die hier seit über 200 Jahren Waldbau studieren.\n\nFür eine Pause von der A4 eignen sich Spaziergänge und Radtouren auf den breiten Forstwegen. Bekannte Ziele sind das Jagdschloss Grillenburg und der Rundweg durch den Forstbotanischen Garten in Tharandt.\n\nDie braune Tafel für „Tharandter Wald“ steht laut unserer Quelle an der A4 bei Kilometer 22,6 in Fahrtrichtung Osten. Von der Autobahn bis Tharandter Wald sind es nach unserer Schätzung rund 20 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 20,
+    "abstecher_min": 25,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Warnsdorfer_Bach.jpg/1920px-Warnsdorfer_Bach.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Warnsdorfer_Bach.jpg",
+      "urheber": "Schwarzweisz",
+      "lizenz": "CC0",
+      "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt": "Foto: Tharandter Wald (Warnsdorfer Bach)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Tharandter Wald",
+        "url": "https://de.wikipedia.org/wiki/Tharandter_Wald"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-387",
+    "slug": "manufaktur-meissen",
+    "titel": "Porzellan-Manufaktur Meissen",
+    "schildtext": "Manufaktur Meissen",
+    "autobahn": "A4",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 25.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "museum",
+    "ort": "Meißen",
+    "koordinaten_schild": {
+      "lat": 51.06057,
+      "lng": 13.4546,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.1567,
+      "lng": 13.4625
+    },
+    "beschreibung": "In Meißen wird seit 1710 Porzellan hergestellt. Zwei Jahre zuvor war es auf Geheiß Augusts des Starken gelungen, als erstes in Europa echtes Hartporzellan zu entwickeln, das bis dahin nur aus China und Japan bekannt war. Die gekreuzten blauen Schwerter sind die Marke der Manufaktur und gelten als älteste noch verwendete Luxusmarke der Welt.\n\nZunächst wurde das Porzellan auf der Albrechtsburg gefertigt, seit 1864 im Triebischtal am Rand der Altstadt. Dort kann man in der Schauwerkstatt verfolgen, wie Porzellan gedreht, geformt, bemalt und glasiert wird. Das Museum der Manufaktur zeigt Stücke aus drei Jahrhunderten, von Figuren des Barock bis zu modernem Design.\n\nFür Schauwerkstatt und Museum sollte man etwa zwei Stunden einplanen. Der Besuch lässt sich gut mit einem Rundgang durch die Altstadt mit Dom und Albrechtsburg verbinden.\n\nDie braune Tafel für „Porzellan-Manufaktur Meissen“ steht laut unserer Quelle an der A4 bei Kilometer 25,3 in Fahrtrichtung Osten. Von der Autobahn bis Meißen sind es nach unserer Schätzung rund 20 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 20,
+    "abstecher_min": 23,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/MeissenGroup-JohannKaendler-BMA.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:MeissenGroup-JohannKaendler-BMA.jpg",
+      "urheber": "Johann Joachim Kändler",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Meissener Porzellan (MeissenGroup JohannKaendler BMA)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Meissener Porzellan",
+        "url": "https://de.wikipedia.org/wiki/Meissener_Porzellan"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Zielpunkt ungefähr bei der Manufaktur im Triebischtal gesetzt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-388",
+    "slug": "energiefabrik-knappenrode",
+    "titel": "Energiefabrik Knappenrode",
+    "schildtext": "Energiefabrik Knappenrode",
+    "autobahn": "A4",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 26
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 53.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "industrie",
+    "ort": "Hoyerswerda-Knappenrode",
+    "koordinaten_schild": {
+      "lat": 51.20333,
+      "lng": 14.30967,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.3975,
+      "lng": 14.3292
+    },
+    "beschreibung": "Die Energiefabrik Knappenrode liegt südöstlich von Hoyerswerda auf dem Gelände einer stillgelegten Brikettfabrik. Sie ist einer von vier Standorten des Sächsischen Industriemuseums und hieß früher Lausitzer Bergbaumuseum.\n\nDie denkmalgeschützte Fabrik zeigt, wie aus Braunkohle Briketts gepresst wurden, die über Jahrzehnte Wohnungen in ganz Deutschland heizten. Die riesigen Maschinen sind erhalten, und bei Führungen erlebt man den Weg der Kohle durch die Anlage. Im Außengelände stehen Bagger, Lokomotiven und Geräte aus dem Lausitzer Tagebau.\n\nDie Ausstellung erzählt auch vom Strukturwandel in der Lausitz, von abgebaggerten Dörfern und von den Seen, die heute aus den Tagebauen entstehen. Für Technikinteressierte und Familien ist die Energiefabrik ein lohnendes Ziel. Die Anfahrt von der A4 dauert etwa eine halbe Stunde.\n\nAn der A4 gibt es laut unserer Quelle zwei Tafeln für „Energiefabrik Knappenrode“: bei Kilometer 26 in Fahrtrichtung Osten und bei Kilometer 53,6 in Fahrtrichtung Westen. Von der Autobahn bis Hoyerswerda-Knappenrode sind es nach unserer Schätzung rund 34 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 34,
+    "abstecher_min": 35,
+    "abstecher_index": 2,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Hoyerswerda_Knappenrode_Aerial.jpg/1920px-Hoyerswerda_Knappenrode_Aerial.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Hoyerswerda_Knappenrode_Aerial.jpg",
+      "urheber": "Gunther Tschuch",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Energiefabrik Knappenrode (Hoyerswerda Knappenrode Aerial)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Energiefabrik Knappenrode",
+        "url": "https://de.wikipedia.org/wiki/Energiefabrik_Knappenrode"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-389",
+    "slug": "lausitzer-seenland-uziska-jezorina",
+    "titel": "Lausitzer Seenland",
+    "schildtext": "Lausitzer Seenland · Łužiska jězorina",
+    "autobahn": "A4",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 28.6
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 58.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "natur",
+    "ort": "Lausitzer Seenland",
+    "koordinaten_schild": {
+      "lat": 51.20385,
+      "lng": 14.25452,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.5167,
+      "lng": 14.2
+    },
+    "beschreibung": "Im Lausitzer Seenland entsteht eine neue Landschaft. Dort, wo jahrzehntelang Braunkohle im Tagebau gefördert wurde, füllen sich die Gruben mit Wasser. Bis Ende der 2020er-Jahre soll so die größte künstliche Wasserlandschaft Europas entstehen, mit mehr als 20 Seen zwischen Senftenberg und Hoyerswerda.\n\nMehrere der größten Seen sind durch schiffbare Kanäle miteinander verbunden, sodass man von einem See zum nächsten fahren kann. An den Ufern entstehen Strände, Häfen, Radwege und Ferienanlagen. Bekannte Seen sind der Senftenberger See, der Geierswalder See mit seinen schwimmenden Häusern und der Partwitzer See.\n\nFür einen Abstecher sollte man einen ganzen Tag einplanen, etwa für eine Radtour auf den gut ausgebauten Wegen rund um die Seen. Die zweisprachige Tafel verweist auf die sorbische Tradition der Region.\n\nAn der A4 gibt es laut unserer Quelle zwei Tafeln für „Lausitzer Seenland“: bei Kilometer 28,6 in Fahrtrichtung Osten und bei Kilometer 58,9 in Fahrtrichtung Westen. Von der Autobahn bis Lausitzer Seenland sind es nach unserer Schätzung rund 49 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 49,
+    "abstecher_min": 49,
+    "abstecher_index": 1,
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Lausitzer Seenland",
+        "url": "https://de.wikipedia.org/wiki/Lausitzer_Seenland"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-390",
+    "slug": "zoo-schloss-hoyerswerda",
+    "titel": "Zoo und Schloss Hoyerswerda",
+    "schildtext": "Zoo & Schloss · Hoyerswerda",
+    "autobahn": "A4",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 29
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "natur",
+    "ort": "Hoyerswerda",
+    "koordinaten_schild": {
+      "lat": 51.20395,
+      "lng": 14.25696,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.4382,
+      "lng": 14.2486
+    },
+    "beschreibung": "Der Zoo Hoyerswerda liegt mitten in der Altstadt, direkt am Schloss. Auf sechs Hektar leben rund 1000 Tiere aus etwa 120 Arten. Jedes Jahr kommen etwa 150.000 Besucher.\n\nGezeigt werden Tiere aus vielen Erdteilen. Der Zoo ist überschaubar und eignet sich gut für Familien mit Kindern. Im angrenzenden Schloss ist das Stadtmuseum untergebracht, das die Geschichte von Hoyerswerda erzählt – von der kleinen Ackerbürgerstadt bis zur großen Neubaustadt der DDR-Zeit.\n\nHoyerswerda liegt im sorbischen Siedlungsgebiet im Norden der Oberlausitz, am Rand des Lausitzer Seenlands. Die Anfahrt von der A4 dauert etwa eine halbe Stunde. Zoo und Schloss lassen sich gut zu einem gemeinsamen Ausflug verbinden.\n\nDie braune Tafel für „Zoo und Schloss Hoyerswerda“ steht laut unserer Quelle an der A4 bei Kilometer 29 in Fahrtrichtung Osten. Von der Autobahn bis Hoyerswerda sind es nach unserer Schätzung rund 35 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 35,
+    "abstecher_min": 37,
+    "abstecher_index": 2,
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Zoo_Pinguinanlage_HY.JPG/1920px-Zoo_Pinguinanlage_HY.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Zoo_Pinguinanlage_HY.JPG",
+      "urheber": "SeptemberWoman",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Zoo Hoyerswerda (Zoo Pinguinanlage HY)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Zoo Hoyerswerda",
+        "url": "https://de.wikipedia.org/wiki/Zoo_Hoyerswerda"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-391",
+    "slug": "barockschloss-rammenau",
+    "titel": "Barockschloss Rammenau",
+    "schildtext": "Barockschloss Rammenau",
+    "autobahn": "A4",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 29.3
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 33.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "burg",
+    "ort": "Rammenau",
+    "koordinaten_schild": {
+      "lat": 51.17328,
+      "lng": 14.12536,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.1591,
+      "lng": 14.1284
+    },
+    "beschreibung": "Schloss Rammenau bei Bischofswerda gilt als eines der am besten erhaltenen barocken Landschlösser Sachsens. Die Anlage entstand ab 1720 für Ernst Ferdinand von Knoch. Obwohl Rammenau immer nur ein Rittergut des niederen Adels war, wirkt das Ensemble fast wie eine fürstliche Residenz.\n\nZum Schloss gehören ein Ehrenhof, Kavaliershäuser, das Rittergut und ein Park. Die Innenräume zeigen die adelige Wohnkultur des 18. und 19. Jahrhunderts, mit Stuck, Wandmalereien und historischer Ausstattung. Rammenau ist außerdem Geburtsort des Philosophen Johann Gottlieb Fichte, an den eine Ausstellung erinnert.\n\nDas Schloss liegt nur wenige Minuten von der A4 entfernt. Für einen Besuch mit Führung durch die Räume und einem Spaziergang durch den Park sollte man ein bis zwei Stunden einplanen.\n\nAn der A4 gibt es laut unserer Quelle zwei Tafeln für „Barockschloss Rammenau“: bei Kilometer 29,3 in Fahrtrichtung Osten und bei Kilometer 33,3 in Fahrtrichtung Westen. Von der Autobahn bis Rammenau sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Castle_Rammenau_Germany_101.JPG/1920px-Castle_Rammenau_Germany_101.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Castle_Rammenau_Germany_101.JPG",
+      "urheber": "Stephan M. Höhne",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Schloss Rammenau (Castle Rammenau Germany 101)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Schloss Rammenau",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Rammenau"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-392",
+    "slug": "spielzeugdorf-seiffen",
+    "titel": "Spielzeugdorf Seiffen",
+    "schildtext": "Spielzeugdorf Seiffen",
+    "autobahn": "A4",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 32
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 42
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "museum",
+    "ort": "Kurort Seiffen",
+    "koordinaten_schild": {
+      "lat": 50.92727,
+      "lng": 13.05151,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.6483,
+      "lng": 13.4522
+    },
+    "beschreibung": "Seiffen im Erzgebirge ist weltbekannt für sein Holzspielzeug und trägt deshalb den Beinamen Spielzeugdorf. Nachdem der Bergbau im 18. Jahrhundert zurückging, begannen die Bewohner, Spielzeug aus Holz zu drechseln und zu schnitzen. Daraus entstand eine Tradition, die bis heute lebendig ist.\n\nAus Seiffen stammen Nussknacker, Räuchermännchen, Pyramiden, Schwibbögen und Engel mit Lichtern, die in der Weihnachtszeit in vielen Wohnungen stehen. In Schauwerkstätten kann man den Handwerkern beim Drechseln zusehen. Das Erzgebirgische Spielzeugmuseum zeigt die Geschichte, und im Freilichtmuseum steht ein Wasserkraft-Drehwerk. Die achteckige Bergkirche ist ein beliebtes Motiv der Seiffener Kunst.\n\nSeiffen liegt ein gutes Stück südlich der A4 nahe der tschechischen Grenze. Der Abstecher lohnt sich vor allem in der Adventszeit, ist dann aber auch gut besucht.\n\nAn der A4 gibt es laut unserer Quelle zwei Tafeln für „Spielzeugdorf Seiffen“: bei Kilometer 32 in Fahrtrichtung Westen und bei Kilometer 42 in Fahrtrichtung Osten. Von der Autobahn bis Kurort Seiffen sind es nach unserer Schätzung rund 62 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 62,
+    "abstecher_min": 63,
+    "abstecher_index": 1,
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Seiffen_%2802%29_2006-11-30.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Seiffen_(02)_2006-11-30.jpg",
+      "urheber": "Norbert Kaiser",
+      "lizenz": "CC BY-SA 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt": "Foto: Seiffen/Erzgeb. (Seiffen (02) 2006 11 30)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Seiffen/Erzgeb.",
+        "url": "https://de.wikipedia.org/wiki/Seiffen%2FErzgeb."
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-393",
+    "slug": "silberstadt-freiberg",
+    "titel": "Silberstadt Freiberg",
+    "schildtext": "Historische Altstadt Freiberg",
+    "autobahn": "A4",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 32.5
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 39.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "stadt",
+    "ort": "Freiberg",
+    "koordinaten_schild": {
+      "lat": 51.00572,
+      "lng": 13.23025,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.9171,
+      "lng": 13.3427
+    },
+    "beschreibung": "Freiberg liegt in der Mitte Sachsens zwischen Dresden und Chemnitz und verdankt seinen Aufstieg dem Silber. Seit dem 12. Jahrhundert wurde hier Erz abgebaut, und Freiberg war lange eine der reichsten Städte Sachsens. Die gesamte Altstadt steht unter Denkmalschutz und gehört seit 2019 zum UNESCO-Welterbe Montanregion Erzgebirge.\n\nDer Dom St. Marien besitzt die Goldene Pforte, ein romanisches Figurenportal, und zwei Orgeln von Gottfried Silbermann. 1765 wurde in Freiberg die Bergakademie gegründet, die älteste bestehende montanwissenschaftliche Universität der Welt. Sie betreibt die Himmelfahrt Fundgrube als Lehr- und Besucherbergwerk, auf das eine zweite Tafel als Silberstadt Freiberg hinweist.\n\nBei Führungen unter Tage erfährt man, wie das Silber gewonnen wurde. Für Altstadt, Dom und Bergwerk sollte man einen halben Tag einplanen.\n\nAn der A4 gibt es laut unserer Quelle zwei Tafeln für „Silberstadt Freiberg“: bei Kilometer 32,5 in Fahrtrichtung Westen und bei Kilometer 39,3 in Fahrtrichtung Osten. Von der Autobahn bis Freiberg sind es nach unserer Schätzung rund 20 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 20,
+    "abstecher_min": 24,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": true,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Altstadt_von_Freiberg.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Altstadt_von_Freiberg.jpg",
+      "urheber": "Detlev Müller",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Freiberg (Altstadt von Freiberg)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Freiberg",
+        "url": "https://de.wikipedia.org/wiki/Freiberg"
+      },
+      {
+        "titel": "Wikipedia: Himmelfahrt Fundgrube",
+        "url": "https://de.wikipedia.org/wiki/Himmelfahrt_Fundgrube"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-394",
+    "slug": "silbermann-orgel-crostau",
+    "titel": "Silbermann-Orgel Crostau",
+    "schildtext": "Silbermann-Orgel Crostau",
+    "autobahn": "A4",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 33.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "kirche",
+    "ort": "Schirgiswalde-Kirschau-Crostau",
+    "koordinaten_schild": {
+      "lat": 51.19628,
+      "lng": 14.46872,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.0831,
+      "lng": 14.4519
+    },
+    "beschreibung": "Die Kirche im Oberlausitzer Dorf Crostau ist vor allem wegen ihrer Orgel bekannt. Sie wurde von Gottfried Silbermann gebaut, dem berühmtesten Orgelbauer Sachsens im 18. Jahrhundert. Seine Instrumente sind für ihren klaren, kräftigen Klang bekannt und werden von Organisten in aller Welt geschätzt.\n\nDie Crostauer Orgel ist eines seiner Werke in der Oberlausitz und gut erhalten. Regelmäßig finden Konzerte statt, bei denen sie zu hören ist. Die Kirche selbst ist ein schlichter Bau, der durch die Orgel und ihren Prospekt geprägt wird.\n\nCrostau liegt im Lausitzer Bergland zwischen Bautzen und Schirgiswalde. Für Musikfreunde lohnt sich ein Abstecher besonders, wenn ein Konzert stattfindet. Wer nur vorbeikommt, sollte vorher fragen, ob die Kirche geöffnet ist.\n\nDie braune Tafel für „Silbermann-Orgel Crostau“ steht laut unserer Quelle an der A4 bei Kilometer 33,2 in Fahrtrichtung Osten. Von der Autobahn bis Schirgiswalde-Kirschau-Crostau sind es nach unserer Schätzung rund 16 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 16,
+    "abstecher_min": 21,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Crostau-church.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Crostau-church.jpg",
+      "urheber": "User:Knarf-bz",
+      "lizenz": "Public domain",
+      "alt": "Foto: Kirche zu Crostau (Crostau church)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Kirche zu Crostau",
+        "url": "https://de.wikipedia.org/wiki/Kirche_zu_Crostau"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-395",
+    "slug": "blockhausen-kettensaegenkunst",
+    "titel": "Blockhausen",
+    "schildtext": "Blockhausen · Kettensägenkunst",
+    "autobahn": "A4",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 33.7
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 56.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "natur",
+    "ort": "Dorfchemnitz",
+    "koordinaten_schild": {
+      "lat": 51.00409,
+      "lng": 13.22653,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.7805,
+      "lng": 13.439
+    },
+    "beschreibung": "Blockhausen ist ein Walderlebniszentrum zwischen Mulda und Dorfchemnitz im Erzgebirge. Die Tafel nennt Kettensägenkunst, denn hier dreht sich alles um Holz und die Kunst, mit der Motorsäge Skulpturen zu schaffen.\n\nAuf dem Gelände stehen zahlreiche Holzfiguren und Blockhäuser, die von Künstlern aus aller Welt geschaffen wurden. Blockhausen ist Austragungsort des Huskycup, eines internationalen Kettensägen-Wettbewerbs, bei dem in kurzer Zeit erstaunliche Skulpturen entstehen. Daneben gibt es eine Qualifikation zur Deutschen Speedcarving-Meisterschaft.\n\nWer zu einem Wettbewerb kommt, erlebt Holzkunst im Entstehen. Außerhalb dieser Tage lädt das Gelände zu einem Rundgang zwischen den Figuren ein. Blockhausen liegt südlich der A4 im Osterzgebirge; Öffnungszeiten sollte man vorab prüfen.\n\nAn der A4 gibt es laut unserer Quelle zwei Tafeln für „Blockhausen“: bei Kilometer 33,7 in Fahrtrichtung Westen und bei Kilometer 56,5 in Fahrtrichtung Osten. Von der Autobahn bis Dorfchemnitz sind es nach unserer Schätzung rund 42 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 42,
+    "abstecher_min": 62,
+    "abstecher_index": 1,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Blockhausen%2C_Freiberger_H%C3%BCtte%2C_001.jpg/1920px-Blockhausen%2C_Freiberger_H%C3%BCtte%2C_001.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Blockhausen,_Freiberger_H%C3%BCtte,_001.jpg",
+      "urheber": "Bybbisch94, Christian Gebhardt",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Blockhausen (Blockhausen, Freiberger Hütte, 001)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Blockhausen",
+        "url": "https://de.wikipedia.org/wiki/Blockhausen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-396",
+    "slug": "schloss-und-park-gaussig",
+    "titel": "Schloss und Park Gaußig",
+    "schildtext": "Schloss und Park Gaußig",
+    "autobahn": "A4",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 34.9
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 49.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "burg",
+    "ort": "Doberschau-Gaußig",
+    "koordinaten_schild": {
+      "lat": 51.1933,
+      "lng": 14.35664,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.134,
+      "lng": 14.3159
+    },
+    "beschreibung": "Schloss Gaußig war das Herrenhaus eines Guts in der Gemeinde Doberschau-Gaußig südwestlich von Bautzen. Es liegt am Fuß der nördlichsten Bergkette des Lausitzer Berglands, in einer gewachsenen Kulturlandschaft.\n\nDas Schloss ist umgeben von einem rund 30 Hektar großen Landschaftspark im englischen Stil, mit alten Bäumen, Teichen und Sichtachsen. Schloss, Orangerie, Kirche, Pfarrhaus und Gutshof bilden zusammen das Zentrum des Dorfes. Im Schloss finden Konzerte und Veranstaltungen statt.\n\nFür Reisende ist der Park ein ruhiger Ort für einen Spaziergang abseits der Autobahn. Besonders schön ist er im Frühjahr und Herbst. Gaußig liegt nur wenige Kilometer südlich der A4 zwischen Bischofswerda und Bautzen.\n\nAn der A4 gibt es laut unserer Quelle zwei Tafeln für „Schloss und Park Gaußig“: bei Kilometer 34,9 in Fahrtrichtung Osten und bei Kilometer 49,6 in Fahrtrichtung Westen. Von der Autobahn bis Doberschau-Gaußig sind es nach unserer Schätzung rund 10 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 10,
+    "abstecher_min": 10,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Schloss_Gaussig_01.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schloss_Gaussig_01.jpg",
+      "urheber": "Anna Klemm",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Schloss Gaußig (Schloss Gaussig 01)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Schloss Gaußig",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Gau%C3%9Fig"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-397",
+    "slug": "kloster-st-marienstern-kloster-marijina-hwezda",
+    "titel": "Kloster St. Marienstern",
+    "schildtext": "Kloster St. Marienstern · Klóšter Marijina Hwězda",
+    "autobahn": "A4",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 35.4
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 40.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "kirche",
+    "ort": "Panschwitz-Kuckau",
+    "koordinaten_schild": {
+      "lat": 51.19698,
+      "lng": 14.21139,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.2327,
+      "lng": 14.2013
+    },
+    "beschreibung": "Das Kloster St. Marienstern in Panschwitz-Kuckau ist eine Abtei der Zisterzienserinnen in der Oberlausitz. Es wurde 1248 gegründet und besteht seitdem ohne Unterbrechung – eine Seltenheit unter den Klöstern in Deutschland.\n\nFür die katholischen Sorben der Gegend ist St. Marienstern ein wichtiges religiöses und kulturelles Zentrum; deshalb steht der Name auf der Tafel auch auf Sorbisch. Die gotische Klosterkirche mit barocker Ausstattung, der Klosterhof und die Gebäude bilden ein eindrucksvolles Ensemble. Dank seiner Kontinuität besitzt das Kloster einen reichen Kirchenschatz.\n\nZum Kloster gehören ein Klostergarten, eine Gaststätte und Werkstätten. Rund um Panschwitz-Kuckau liegen Dörfer, in denen Sorbisch im Alltag gesprochen wird, besonders zu Ostern mit den Osterreitern. Für einen Besuch sollte man etwa zwei Stunden einplanen.\n\nAn der A4 gibt es laut unserer Quelle zwei Tafeln für „Kloster St. Marienstern“: bei Kilometer 35,4 in Fahrtrichtung Osten und bei Kilometer 40,5 in Fahrtrichtung Westen. Von der Autobahn bis Panschwitz-Kuckau sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Vogelperspektive_Marienstern.jpg/1920px-Vogelperspektive_Marienstern.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Vogelperspektive_Marienstern.jpg",
+      "urheber": "Dixflips",
+      "lizenz": "Public domain",
+      "alt": "Foto: Kloster St. Marienstern (Vogelperspektive Marienstern)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Kloster St. Marienstern",
+        "url": "https://de.wikipedia.org/wiki/Kloster_St._Marienstern"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-398",
+    "slug": "saurierpark",
+    "titel": "Saurierpark Kleinwelka",
+    "schildtext": "Saurierpark",
+    "autobahn": "A4",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 41.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "museum",
+    "ort": "Bautzen-Kleinwelka",
+    "koordinaten_schild": {
+      "lat": 51.1933,
+      "lng": 14.35664,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.2071,
+      "lng": 14.3845
+    },
+    "beschreibung": "Der Saurierpark Kleinwelka bei Bautzen ist mit 16 Hektar der größte Saurierpark in Deutschland. Er liegt zwischen den Bautzener Ortsteilen Kleinwelka und Großwelka und ist aus dem benachbarten Sauriergarten hervorgegangen, mit dem Franz Gruß in der DDR-Zeit begann.\n\nIn beiden Anlagen stehen zusammen über 200 lebensgroße Figuren von Dinosauriern und anderen urzeitlichen Tieren, darunter Reptilien, Amphibien und Säugetiere aus verschiedenen Erdzeitaltern. Die Figuren sind in eine Landschaft mit Wald und Wasser eingebettet, sodass man auf einem Rundweg durch die Erdgeschichte wandert.\n\nFür Familien mit Kindern gibt es Spielplätze, Kletterbereiche und Mitmachangebote. Für den Besuch sollte man einen halben Tag einplanen. Kleinwelka liegt nur wenige Minuten von der A4 entfernt.\n\nDie braune Tafel für „Saurierpark Kleinwelka“ steht laut unserer Quelle an der A4 bei Kilometer 41,1 in Fahrtrichtung Osten. Von der Autobahn bis Bautzen-Kleinwelka sind es nach unserer Schätzung rund 4 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 4,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Mitoseum.jpg/1920px-Mitoseum.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Mitoseum.jpg",
+      "urheber": "Canaletto",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Saurierpark Kleinwelka (Mitoseum)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Saurierpark Kleinwelka",
+        "url": "https://de.wikipedia.org/wiki/Saurierpark_Kleinwelka"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-399",
+    "slug": "bischof-benno-haus-schlosspark-schmochtitz",
+    "titel": "Bildungsgut Schmochtitz",
+    "schildtext": "Bischof-Benno-Haus · Schlosspark Schmochtitz",
+    "autobahn": "A4",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 41.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "kirche",
+    "ort": "Bautzen-Schmochtitz",
+    "koordinaten_schild": {
+      "lat": 51.19567,
+      "lng": 14.34848,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.2148,
+      "lng": 14.3618
+    },
+    "beschreibung": "Das Bildungsgut Schmochtitz Sankt Benno, bis 2020 Bischof-Benno-Haus genannt, liegt in einem früheren Gut nördlich von Bautzen. Es gehört dem Bistum Dresden-Meißen und wird als katholische Bildungs- und Tagungsstätte, Veranstaltungsort und Herberge genutzt.\n\nBenannt ist es nach dem heiligen Benno, einem Bischof von Meißen aus dem 11. Jahrhundert, der als Schutzpatron Sachsens gilt. Zum Gut gehört ein Schlosspark, auf den die Tafel hinweist. Er lädt mit altem Baumbestand und Wegen zum Spazierengehen ein und ist öffentlich zugänglich.\n\nFür Reisende ist Schmochtitz ein ruhiger Ort für eine kurze Pause im Grünen. Bautzen mit seiner Altstadt liegt nur wenige Kilometer entfernt, ebenso der Saurierpark in Kleinwelka.\n\nDie braune Tafel für „Bildungsgut Schmochtitz“ steht laut unserer Quelle an der A4 bei Kilometer 41,8 in Fahrtrichtung Osten. Von der Autobahn bis Bautzen-Schmochtitz sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Schmochtitz_Bischof_Benno_Haus_12.JPG/1920px-Schmochtitz_Bischof_Benno_Haus_12.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schmochtitz_Bischof_Benno_Haus_12.JPG",
+      "urheber": "Paulis",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Bildungsgut Schmochtitz Sankt Benno (Schmochtitz Bischof Benno Haus 12)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Bildungsgut Schmochtitz Sankt Benno",
+        "url": "https://de.wikipedia.org/wiki/Bildungsgut_Schmochtitz_Sankt_Benno"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-400",
+    "slug": "irrgarten-kleinwelka",
+    "titel": "Irrgarten Kleinwelka",
+    "schildtext": "Irrgarten Kleinwelka",
+    "autobahn": "A4",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 42.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "natur",
+    "ort": "Bautzen-Kleinwelka",
+    "koordinaten_schild": {
+      "lat": 51.1933,
+      "lng": 14.35664,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.2083,
+      "lng": 14.3917
+    },
+    "beschreibung": "In Kleinwelka, einem Ortsteil von Bautzen im sorbischen Siedlungsgebiet, liegt neben dem bekannten Saurierpark ein Irrgarten. Auf einem großen Gelände sind Labyrinthe aus Hecken angelegt, in denen man sich auf die Suche nach dem richtigen Weg macht.\n\nDie Irrgärten haben unterschiedliche Schwierigkeitsgrade und Formen, sodass sowohl kleine Kinder als auch Erwachsene ihren Spaß haben. Ergänzt wird das Angebot durch Spielplätze und Rätselstationen. Wer den Weg zum Ziel gefunden hat, kann von Aussichtspunkten aus das Labyrinth überblicken.\n\nKleinwelka ist außerdem durch die Herrnhuter Brüdergemeine geprägt, die hier im 18. Jahrhundert eine Siedlung gründete. Für Familien lässt sich der Irrgarten gut mit dem Saurierpark verbinden. Die A4 liegt nur wenige Minuten entfernt.\n\nDie braune Tafel für „Irrgarten Kleinwelka“ steht laut unserer Quelle an der A4 bei Kilometer 42,2 in Fahrtrichtung Osten. Von der Autobahn bis Bautzen-Kleinwelka sind es nach unserer Schätzung rund 4 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 4,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Zinzendorfplatz_8_Kleinwelka_1.JPG/1920px-Zinzendorfplatz_8_Kleinwelka_1.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Zinzendorfplatz_8_Kleinwelka_1.JPG",
+      "urheber": "Dr. Bernd Gross",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Kleinwelka (Zinzendorfplatz 8 Kleinwelka 1)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Kleinwelka",
+        "url": "https://de.wikipedia.org/wiki/Kleinwelka"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-401",
+    "slug": "bautzen-budysin",
+    "titel": "Bautzen/Budyšin",
+    "schildtext": "Bautzen · Budyšin",
+    "autobahn": "A4",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 48.4
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 58.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "stadt",
+    "ort": "Bautzen",
+    "koordinaten_schild": {
+      "lat": 51.19628,
+      "lng": 14.46872,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.1814,
+      "lng": 14.4239
+    },
+    "beschreibung": "Bautzen an der Spree ist die historische Hauptstadt der Oberlausitz und das politische und kulturelle Zentrum der Sorben. Darauf weist auch der zweisprachige Name auf der Tafel hin. Viele sorbische Einrichtungen, darunter das Sorbische Museum und das Deutsch-Sorbische Volkstheater, haben hier ihren Sitz.\n\nDie Altstadt mit ihren vielen Türmen thront über dem Tal der Spree. Zu den Sehenswürdigkeiten gehören die Ortenburg, die Alte Wasserkunst und der Dom St. Petri, eine Simultankirche, die seit der Reformation von Katholiken und Protestanten gemeinsam genutzt wird. Ein Gitter trennte früher die beiden Teile des Kirchenraums. Bekannt ist Bautzen auch für seinen Senf.\n\nFür einen Abstecher sollte man einen halben Tag einplanen. Der schönste Blick auf die Stadt bietet sich von der Friedensbrücke über das Spreetal.\n\nAn der A4 gibt es laut unserer Quelle zwei Tafeln für „Bautzen/Budyšin“: bei Kilometer 48,4 in Fahrtrichtung Osten und bei Kilometer 58,4 in Fahrtrichtung Westen. Von der Autobahn bis Bautzen sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/City_Bautzen_Germany_104.JPG/1920px-City_Bautzen_Germany_104.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:City_Bautzen_Germany_104.JPG",
+      "urheber": "Stephan M. Höhne",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Bautzen (City Bautzen Germany 104)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Bautzen",
+        "url": "https://de.wikipedia.org/wiki/Bautzen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-402",
+    "slug": "dorfkirche-cunewalde",
+    "titel": "Dorfkirche Cunewalde",
+    "schildtext": "Dorfkirche Cunewalde",
+    "autobahn": "A4",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 48.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "kirche",
+    "ort": "Cunewalde",
+    "koordinaten_schild": {
+      "lat": 51.19628,
+      "lng": 14.46872,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.0996,
+      "lng": 14.5026
+    },
+    "beschreibung": "In Cunewalde im Lausitzer Bergland steht die größte Dorfkirche Deutschlands. Sie bietet 2632 Sitzplätze – mehr als manche Stadtkirche. Errichtet wurde sie im 18. Jahrhundert, als das lang gestreckte Dorf durch Weberei und Leinenhandel wohlhabend war und viele Menschen hier lebten.\n\nDie Kirche hat einen großen Innenraum mit mehreren übereinanderliegenden Emporen, damit alle Gemeindemitglieder Platz fanden. Sie gehört zur Via Sacra, einer Route zu bedeutenden sakralen Orten im Dreiländereck von Deutschland, Polen und Tschechien.\n\nCunewalde liegt in einem Tal zwischen Czorneboh und Bieleboh und ist von Umgebindehäusern aus dem 18. und 19. Jahrhundert geprägt. Im Ort gibt es außerdem einen Umgebindehauspark mit Miniaturen. Für einen Abstecher sollte man die Öffnungszeiten der Kirche prüfen.\n\nDie braune Tafel für „Dorfkirche Cunewalde“ steht laut unserer Quelle an der A4 bei Kilometer 48,8 in Fahrtrichtung Osten. Von der Autobahn bis Cunewalde sind es nach unserer Schätzung rund 15 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 15,
+    "abstecher_min": 17,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Cunewalde_Kirche_%283%29.jpg/1920px-Cunewalde_Kirche_%283%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Cunewalde_Kirche_(3).jpg",
+      "urheber": "Frank Lehmann",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Dorfkirche Cunewalde (Cunewalde Kirche (3))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Dorfkirche Cunewalde",
+        "url": "https://de.wikipedia.org/wiki/Dorfkirche_Cunewalde"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-403",
+    "slug": "gedenkstaette-bautzen",
+    "titel": "Gedenkstätte Bautzen",
+    "schildtext": "Gedenkstätte Bautzen",
+    "autobahn": "A4",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 49.1
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 57.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "museum",
+    "ort": "Bautzen",
+    "koordinaten_schild": {
+      "lat": 51.19628,
+      "lng": 14.46872,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.178,
+      "lng": 14.4365
+    },
+    "beschreibung": "Die Gedenkstätte Bautzen erinnert an die Opfer der beiden Gefängnisse Bautzen I und Bautzen II. Sie befindet sich seit 1993 im Gebäude der früheren Sonderhaftanstalt Bautzen II, die in der DDR als Stasi-Knast bekannt war.\n\nNach 1945 betrieb zunächst die sowjetische Besatzungsmacht in Bautzen ein Speziallager, in dem Tausende Menschen unter schlimmen Bedingungen festgehalten wurden; viele starben. In der DDR wurden in Bautzen II politische Häftlinge eingesperrt, die das Ministerium für Staatssicherheit als besonders gefährlich ansah. Zellen, Freihöfe und Verhörräume sind erhalten und vermitteln einen bedrückenden Eindruck.\n\nDie Gedenkstätte gehört zur Stiftung Sächsische Gedenkstätten. Für einen Besuch sollte man etwa zwei Stunden einplanen. Der Eintritt ist frei, Führungen sind möglich.\n\nAn der A4 gibt es laut unserer Quelle zwei Tafeln für „Gedenkstätte Bautzen“: bei Kilometer 49,1 in Fahrtrichtung Osten und bei Kilometer 57,2 in Fahrtrichtung Westen. Von der Autobahn bis Bautzen sind es nach unserer Schätzung rund 4 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 4,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Blick_auf_das_Amtsgericht_Bautzen_vom_Freiganghof_der_Haftanstalt_Bautzen_II_aus_gesehen_%283%29_-_Gedenkst%C3%A4tte_Stasigef%C3%A4ngnis_Bautzen_II_Weigangstra%C3%9Fe_8a.JPG/1920px-Blick_auf_das_Amtsgericht_Bautzen_vom_Freiganghof_der_Haftanstalt_Bautzen_II_aus_gesehen_%283%29_-_Gedenkst%C3%A4tte_Stasigef%C3%A4ngnis_Bautzen_II_Weigangstra%C3%9Fe_8a.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Blick_auf_das_Amtsgericht_Bautzen_vom_Freiganghof_der_Haftanstalt_Bautzen_II_aus_gesehen_(3)_-_Gedenkst%C3%A4tte_Stasigef%C3%A4ngnis_Bautzen_II_Weigangstra%C3%9Fe_8a.JPG",
+      "urheber": "Fiver, der Hellseher",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Gedenkstätte Bautzen (Blick auf das Amtsgericht Bautzen vom Freiganghof der Haftanstalt Bautzen II aus gesehen (3)   Gedenkstätte Stasigefängnis Bautzen II Weigangstraße 8a)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Gedenkstätte Bautzen",
+        "url": "https://de.wikipedia.org/wiki/Gedenkst%C3%A4tte_Bautzen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-404",
+    "slug": "baerwalder-see-bjerwa-dski-jezor",
+    "titel": "Bärwalder See",
+    "schildtext": "Bärwalder See · Bjerwałdski jězor",
+    "autobahn": "A4",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 53
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 60.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "natur",
+    "ort": "Boxberg/O.L.",
+    "koordinaten_schild": {
+      "lat": 51.21106,
+      "lng": 14.55894,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.3667,
+      "lng": 14.5333
+    },
+    "beschreibung": "Der Bärwalder See ist mit 13 Quadratkilometern der größte See Sachsens. Er liegt in der Gemeinde Boxberg in der Oberlausitz und ist aus einem früheren Braunkohletagebau hervorgegangen. Im Lausitzer Seenland ist er der drittgrößte See.\n\nRund um den See führt ein Radweg von etwa 20 Kilometern, und an den Ufern gibt es Badestrände und Häfen für Segler. Am Nordufer liegt der namensgebende Ort Bärwalde. Im Hintergrund sind die Kühltürme des Kraftwerks Boxberg zu sehen – ein Hinweis darauf, dass der Bergbau in der Region noch nicht ganz Geschichte ist.\n\nFür eine Pause eignet sich eine Radtour oder ein Spaziergang am Ufer, im Sommer auch ein Bad. Die zweisprachige Tafel nennt den sorbischen Namen Bjerwałdski jězor.\n\nAn der A4 gibt es laut unserer Quelle zwei Tafeln für „Bärwalder See“: bei Kilometer 53 in Fahrtrichtung Osten und bei Kilometer 60,5 in Fahrtrichtung Westen. Von der Autobahn bis Boxberg/O.L. sind es nach unserer Schätzung rund 29 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 29,
+    "abstecher_min": 27,
+    "abstecher_index": 2,
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Kraftwerk_Boxberg.JPG/1920px-Kraftwerk_Boxberg.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Kraftwerk_Boxberg.JPG",
+      "urheber": "McBernie",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Bärwalder See (Kraftwerk Boxberg)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Bärwalder See",
+        "url": "https://de.wikipedia.org/wiki/B%C3%A4rwalder_See"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-405",
+    "slug": "hoyerswerda-wojerecy",
+    "titel": "Hoyerswerda/Wojerecy",
+    "schildtext": "Hoyerswerda · Wojerecy",
+    "autobahn": "A4",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 53.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "stadt",
+    "ort": "Hoyerswerda",
+    "koordinaten_schild": {
+      "lat": 51.20395,
+      "lng": 14.25696,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.4333,
+      "lng": 14.25
+    },
+    "beschreibung": "Hoyerswerda liegt im Norden der Oberlausitz, etwa 55 Kilometer nordöstlich von Dresden, im sorbischen Siedlungsgebiet. Die Siedlung bestand vermutlich schon im 12. Jahrhundert und erhielt 1423 das Stadtrecht. Lange blieb sie eine kleine Ackerbürgerstadt.\n\nIn der DDR wuchs Hoyerswerda rasant: Für die Arbeiter des Kombinats Schwarze Pumpe entstand eine große Neustadt aus Plattenbauten, und die Einwohnerzahl stieg auf das Vielfache. Nach 1990 schrumpfte die Stadt stark, viele Gebäude wurden abgerissen. Die Schriftstellerin Brigitte Reimann lebte und schrieb hier, und ihr Roman „Franziska Linkerhand“ handelt von der Neustadt.\n\nDie Altstadt mit Schloss, Zoo und Kirche ist überschaubar. Für einen Abstecher lohnt sich ein Besuch von Zoo und Schloss oder ein Ausflug ins Lausitzer Seenland, das gleich hinter der Stadt beginnt.\n\nDie braune Tafel für „Hoyerswerda/Wojerecy“ steht laut unserer Quelle an der A4 bei Kilometer 53,2 in Fahrtrichtung Westen. Von der Autobahn bis Hoyerswerda sind es nach unserer Schätzung rund 35 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 35,
+    "abstecher_min": 37,
+    "abstecher_index": 2,
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Marktplatz-Hoyerswerda.JPG/1920px-Marktplatz-Hoyerswerda.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Marktplatz-Hoyerswerda.JPG",
+      "urheber": "Frank Weiner",
+      "lizenz": "Public domain",
+      "alt": "Foto: Hoyerswerda (Marktplatz Hoyerswerda)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Hoyerswerda",
+        "url": "https://de.wikipedia.org/wiki/Hoyerswerda"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-406",
+    "slug": "herrnhut",
+    "titel": "Herrnhut",
+    "schildtext": "Herrnhut",
+    "autobahn": "A4",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 64.3
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 75.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "kirche",
+    "ort": "Herrnhut",
+    "koordinaten_schild": {
+      "lat": 51.20323,
+      "lng": 14.76,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.0167,
+      "lng": 14.7417
+    },
+    "beschreibung": "Herrnhut liegt zwischen Löbau und Zittau in der Oberlausitz. Die kleine Stadt wurde 1722 von Glaubensflüchtlingen aus Mähren auf dem Gut des Grafen Nikolaus Ludwig von Zinzendorf gegründet. Aus dieser Gemeinschaft ging die Herrnhuter Brüdergemeine hervor, eine evangelische Freikirche, die heute weltweit verbreitet ist.\n\nBekannt ist Herrnhut durch die Losungen, Bibelverse für jeden Tag, die seit 1731 jährlich erscheinen und in vielen Sprachen gelesen werden. Und durch die Herrnhuter Sterne, die hier hergestellt werden und in der Adventszeit Fenster in aller Welt schmücken. In der Schauwerkstatt kann man zusehen, wie sie entstehen. Das Völkerkundemuseum zeigt Sammlungen aus der Missionsarbeit.\n\n2016 erhielt Herrnhut den Titel Reformationsstadt Europas. Für einen Abstecher bieten sich ein Rundgang über den Zinzendorfplatz, der Gottesacker und die Sternemanufaktur an.\n\nAn der A4 gibt es laut unserer Quelle zwei Tafeln für „Herrnhut“: bei Kilometer 64,3 in Fahrtrichtung Osten und bei Kilometer 75,3 in Fahrtrichtung Westen. Von der Autobahn bis Herrnhut sind es nach unserer Schätzung rund 37 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 37,
+    "abstecher_min": 29,
+    "abstecher_index": 1,
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Vogtshof_Herrnhut.jpg/1920px-Vogtshof_Herrnhut.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Vogtshof_Herrnhut.jpg",
+      "urheber": "Rixxo",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Herrnhut (Vogtshof Herrnhut)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Herrnhut",
+        "url": "https://de.wikipedia.org/wiki/Herrnhut"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-407",
+    "slug": "zittau-stadt-der-fastentuecher",
+    "titel": "Zittau – Stadt der Fastentücher",
+    "schildtext": "Zittau · Stadt der Fastentücher",
+    "autobahn": "A4",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 66.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "museum",
+    "ort": "Zittau",
+    "koordinaten_schild": {
+      "lat": 51.20332,
+      "lng": 14.76872,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.8961,
+      "lng": 14.8072
+    },
+    "beschreibung": "Zittau liegt im äußersten Südosten Sachsens im Dreiländereck von Deutschland, Polen und Tschechien. Die Hochschulstadt gehörte zum Oberlausitzer Sechsstädtebund und gibt dem Zittauer Gebirge seinen Namen. Die Tafel nennt sie Stadt der Fastentücher.\n\nGemeint sind zwei kostbare Tücher, mit denen in der Fastenzeit früher der Altarraum verhüllt wurde. Das Große Zittauer Fastentuch von 1472 zeigt in 90 Bildern die Heilsgeschichte vom Anfang der Welt bis zum Jüngsten Gericht; es ist im Museum Kirche zum Heiligen Kreuz ausgestellt. Das Kleine Zittauer Fastentuch von 1573 ist im Kulturhistorischen Museum Franziskanerkloster zu sehen. Beide gehören zu den bedeutendsten Textilkunstwerken ihrer Art.\n\nZittau hat eine schöne Altstadt mit Rathaus, Marktplatz und Kirchen. Von hier fährt die Zittauer Schmalspurbahn mit Dampfloks ins Gebirge.\n\nDie braune Tafel für „Zittau – Stadt der Fastentücher“ steht laut unserer Quelle an der A4 bei Kilometer 66,5 in Fahrtrichtung Osten. Von der Autobahn bis Zittau sind es nach unserer Schätzung rund 53 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 53,
+    "abstecher_min": 43,
+    "abstecher_index": 1,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Zittau_Panorama.jpg/1920px-Zittau_Panorama.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Zittau_Panorama.jpg",
+      "urheber": "Jürgen Lindert, Lindi44",
+      "lizenz": "CC BY-SA 3.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "alt": "Foto: Zittau (Zittau Panorama)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Zittau",
+        "url": "https://de.wikipedia.org/wiki/Zittau"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-408",
+    "slug": "koenigshainer-berge",
+    "titel": "Königshainer Berge",
+    "schildtext": "Königshainer Berge",
+    "autobahn": "A4",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 74.8
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 85.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "natur",
+    "ort": "Königshain",
+    "koordinaten_schild": {
+      "lat": 51.21536,
+      "lng": 14.83392,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.1944,
+      "lng": 14.8389
+    },
+    "beschreibung": "Die Königshainer Berge liegen westlich von Görlitz in der östlichen Oberlausitz. Sie sind ein etwa 50 Quadratkilometer großes, überwiegend bewaldetes Granitgebiet rund um die Gemeinde Königshain. Die A4 führt durch einen Tunnel unter ihnen hindurch.\n\nDie höchsten Erhebungen sind die Kämpferberge mit gut 410 Metern und der bekannte Hochstein mit knapp 400 Metern, auf dem ein Aussichtsturm steht. Charakteristisch sind die Granitfelsen, die als Felsgruppen und Blockmeere aus dem Wald ragen. In alten Steinbrüchen wurde lange Granit gewonnen; das Granitabbaumuseum in Königshain erzählt davon.\n\nFür eine Pause eignet sich eine Wanderung zum Hochstein mit Blick über die Oberlausitz bis zum Riesengebirge. Die Wege sind gut ausgeschildert, und für die Runde genügen zwei bis drei Stunden.\n\nAn der A4 gibt es laut unserer Quelle zwei Tafeln für „Königshainer Berge“: bei Kilometer 74,8 in Fahrtrichtung Osten und bei Kilometer 85,9 in Fahrtrichtung Westen. Von der Autobahn bis Königshain sind es nach unserer Schätzung rund 15 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 15,
+    "abstecher_min": 17,
+    "abstecher_index": 3,
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Laubw%C3%A4lder_der_K%C3%B6nigshainer_Berge%2C_Blick_vom_Aussichtsturm_auf_dem_Hochstein-9587.jpg/1920px-Laubw%C3%A4lder_der_K%C3%B6nigshainer_Berge%2C_Blick_vom_Aussichtsturm_auf_dem_Hochstein-9587.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Laubw%C3%A4lder_der_K%C3%B6nigshainer_Berge,_Blick_vom_Aussichtsturm_auf_dem_Hochstein-9587.jpg",
+      "urheber": "Raimond Spekking",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Königshainer Berge (Laubwälder der Königshainer Berge, Blick vom Aussichtsturm auf dem Hochstein 9587)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Königshainer Berge",
+        "url": "https://de.wikipedia.org/wiki/K%C3%B6nigshainer_Berge"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-409",
+    "slug": "naturpark-zittauer-gebirge",
+    "titel": "Naturpark Zittauer Gebirge",
+    "schildtext": "Naturpark Zittauer Gebirge",
+    "autobahn": "A4",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 74.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "natur",
+    "ort": "Zittauer Gebirge",
+    "koordinaten_schild": {
+      "lat": 51.20332,
+      "lng": 14.76872,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.8961,
+      "lng": 14.8072
+    },
+    "beschreibung": "Der Naturpark Zittauer Gebirge liegt im Länderdreieck von Deutschland, Tschechien und Polen. Er wurde 2007 als hundertster Naturpark Deutschlands gegründet und umfasst das kleinste Mittelgebirge Deutschlands sowie das Tal der Mandau.\n\nTypisch sind Sandsteinfelsen in bizarren Formen, ähnlich wie in der Sächsischen Schweiz, dazu Basalt- und Phonolithkuppen wie die Lausche, den höchsten Berg. In den Dörfern stehen zahlreiche Umgebindehäuser. Der Kurort Oybin mit seiner Burg- und Klosterruine auf einem Felsen und die Felsenstadt bei Jonsdorf sind beliebte Ziele.\n\nVon Zittau aus fährt eine Schmalspurbahn mit Dampflokomotiven nach Oybin und Jonsdorf. Für einen Abstecher sollte man einen ganzen Tag einplanen; Wanderwege führen zu Aussichtspunkten mit Blick ins Böhmische.\n\nDie braune Tafel für „Naturpark Zittauer Gebirge“ steht laut unserer Quelle an der A4 bei Kilometer 74,9 in Fahrtrichtung Westen. Von der Autobahn bis Zittauer Gebirge sind es nach unserer Schätzung rund 53 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 53,
+    "abstecher_min": 43,
+    "abstecher_index": 1,
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Nonnenfelsen.jpg/1920px-Nonnenfelsen.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Nonnenfelsen.jpg",
+      "urheber": "( User:Alma )",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Naturpark Zittauer Gebirge (Nonnenfelsen)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Naturpark Zittauer Gebirge",
+        "url": "https://de.wikipedia.org/wiki/Naturpark_Zittauer_Gebirge"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-410",
+    "slug": "kulturinsel-einsiedel",
+    "titel": "Turisede – Kulturinsel Einsiedel",
+    "schildtext": "Kulturinsel Einsiedel",
+    "autobahn": "A4",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 84.8
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 90.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "natur",
+    "ort": "Neißeaue-Zentendorf",
+    "koordinaten_schild": {
+      "lat": 51.21812,
+      "lng": 14.92743,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.2964,
+      "lng": 15.0225
+    },
+    "beschreibung": "Die geheime Welt von Turisede, früher Kulturinsel Einsiedel genannt, ist ein Abenteuer-Freizeitpark in der Gemeinde Neißeaue nördlich von Görlitz, direkt an der Neiße. Auf sieben Hektar erstreckt sich eine fantasievolle Welt aus Holz, mit Baumhäusern, Türmen, Brücken, Tunneln und verwinkelten Gängen.\n\nDer Park ist von Künstlern und Handwerkern geschaffen worden und erzählt die Geschichte eines erfundenen Volkes, der Turiseder. Kinder und Erwachsene können klettern, rutschen und Geheimgänge erkunden. Es gibt Übernachtungsmöglichkeiten in Baumhäusern und ungewöhnlichen Unterkünften sowie eine Dinnershow.\n\nDer Park erhielt mehrere Auszeichnungen und zieht jedes Jahr über 100.000 Besucher an. Für Familien ist er ein Ziel für einen halben oder ganzen Tag. Die Anfahrt von der A4 dauert etwa 20 Minuten.\n\nAn der A4 gibt es laut unserer Quelle zwei Tafeln für „Turisede – Kulturinsel Einsiedel“: bei Kilometer 84,8 in Fahrtrichtung Osten und bei Kilometer 90,6 in Fahrtrichtung Westen. Von der Autobahn bis Neißeaue-Zentendorf sind es nach unserer Schätzung rund 18 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 18,
+    "abstecher_min": 17,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Kulturinsel_051014_3.JPG/1920px-Kulturinsel_051014_3.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Kulturinsel_051014_3.JPG",
+      "urheber": "Mike Krüger",
+      "lizenz": "CC BY 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by/2.5",
+      "alt": "Foto: Die geheime Welt von Turisede (Kulturinsel 051014 3)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Die geheime Welt von Turisede",
+        "url": "https://de.wikipedia.org/wiki/Die_geheime_Welt_von_Turisede"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-411",
+    "slug": "goerlitz-schlesisches-museum",
+    "titel": "Schlesisches Museum zu Görlitz",
+    "schildtext": "Görlitz · Schlesisches Museum",
+    "autobahn": "A4",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 85.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "museum",
+    "ort": "Görlitz",
+    "koordinaten_schild": {
+      "lat": 51.19872,
+      "lng": 14.9609,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.1528,
+      "lng": 14.9872
+    },
+    "beschreibung": "Görlitz ist die östlichste Stadt Deutschlands und liegt an der Neiße, die seit 1945 die Grenze zu Polen bildet. Die Tafel weist auf das Schlesische Museum zu Görlitz hin, das sich der Kultur und Geschichte Schlesiens widmet – einer Region, die heute größtenteils zu Polen gehört.\n\nDas Museum ist im Schönhof untergebracht, einem der ältesten Renaissance-Bürgerhäuser Deutschlands. Die Ausstellung erzählt die Geschichte Schlesiens vom Mittelalter bis zur Gegenwart, mit Kunst, Kunsthandwerk, Alltagsgegenständen und Zeugnissen von Flucht und Vertreibung nach dem Zweiten Weltkrieg. Dabei werden auch die Perspektiven der polnischen Nachbarn einbezogen.\n\nDer Schönhof liegt am Untermarkt mitten in der Altstadt. Der Museumsbesuch lässt sich gut mit einem Rundgang durch Görlitz verbinden, dessen Altstadt zu den am besten erhaltenen in Deutschland gehört.\n\nDie braune Tafel für „Schlesisches Museum zu Görlitz“ steht laut unserer Quelle an der A4 bei Kilometer 85,2 in Fahrtrichtung Osten. Von der Autobahn bis Görlitz sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 9,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Altstadtbr%C3%BCcke_und_Peterskirche_in_G%C3%B6rlitz.jpg/1920px-Altstadtbr%C3%BCcke_und_Peterskirche_in_G%C3%B6rlitz.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Altstadtbr%C3%BCcke_und_Peterskirche_in_G%C3%B6rlitz.jpg",
+      "urheber": "Schläsinger",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Görlitz (Altstadtbrücke und Peterskirche in Görlitz)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Görlitz",
+        "url": "https://de.wikipedia.org/wiki/G%C3%B6rlitz"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-412",
+    "slug": "landskron-brau-manufaktur",
+    "titel": "Landskron Brau-Manufaktur Görlitz",
+    "schildtext": "Landskron Brau-Manufaktur",
+    "autobahn": "A4",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 90.2
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 90.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "industrie",
+    "ort": "Görlitz",
+    "koordinaten_schild": {
+      "lat": 51.19872,
+      "lng": 14.9609,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.1403,
+      "lng": 14.9883
+    },
+    "beschreibung": "Die Landskron Brau-Manufaktur in Görlitz geht auf die 1869 gegründete Görlitzer Aktien-Brauerei zurück. Mehrere ihrer Gebäude aus der Gründungszeit sind bis heute in Betrieb und machen die Brauerei zu einem der ältesten produzierenden Industriedenkmäler Deutschlands. Da Görlitz die östlichste Stadt Deutschlands ist, nennt sie sich auch östlichste Brauerei des Landes.\n\nDas Bier reift hier in Kellern, die zwölf Meter tief liegen, und zwar 40 Tage lang – länger als bei vielen anderen Brauereien üblich. Diese Gärkeller von 1869 stehen unter Denkmalschutz. Bei Führungen geht es durch Sudhaus und Keller, mit einer Verkostung am Ende.\n\nDie Brauerei liegt etwas außerhalb der Görlitzer Altstadt. Für Bierfreunde ist eine Führung ein lohnender Programmpunkt; vorher sollte man reservieren.\n\nAn der A4 gibt es laut unserer Quelle zwei Tafeln für „Landskron Brau-Manufaktur Görlitz“: bei Kilometer 90,2 in Fahrtrichtung Westen und bei Kilometer 90,7 in Fahrtrichtung Osten. Von der Autobahn bis Görlitz sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 12,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a4/G%C3%B6rlitz_-_Browar_-_panoramio.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:G%C3%B6rlitz_-_Browar_-_panoramio.jpg",
+      "urheber": "qbanez",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Landskron Brau-Manufaktur Görlitz Dr. Lohbeck (Görlitz   Browar   panoramio)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Landskron Brau-Manufaktur Görlitz Dr. Lohbeck",
+        "url": "https://de.wikipedia.org/wiki/Landskron_Brau-Manufaktur_G%C3%B6rlitz_Dr._Lohbeck"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-413",
+    "slug": "kloster-marienthal",
+    "titel": "Kloster St. Marienthal",
+    "schildtext": "Kloster Marienthal",
+    "autobahn": "A4",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 90.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "kirche",
+    "ort": "Ostritz",
+    "koordinaten_schild": {
+      "lat": 51.19872,
+      "lng": 14.9609,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.998,
+      "lng": 14.9246
+    },
+    "beschreibung": "Das Kloster St. Marienthal liegt im Tal der Neiße bei Ostritz, direkt an der Grenze zu Polen. Es ist eine Abtei der Zisterzienserinnen und das älteste Frauenkloster des Ordens in Deutschland, das seit seiner Gründung im 13. Jahrhundert ununterbrochen besteht.\n\nDie barocke Klosteranlage mit ihrer Kirche, den Konventsgebäuden und dem Klosterhof wirkt in der Flussaue sehr malerisch. Das Kloster wurde beim Neißehochwasser 2010 schwer beschädigt und danach aufwendig instand gesetzt. Neben dem klösterlichen Leben gibt es hier ein Internationales Begegnungszentrum, einen Klostergarten mit Heilpflanzen und eine Gaststätte.\n\nFür Reisende ist Marienthal ein Ort der Ruhe. Ein Spaziergang durch die Anlage und am Neißeufer lässt sich gut mit einem Abstecher nach Görlitz oder Zittau verbinden.\n\nDie braune Tafel für „Kloster St. Marienthal“ steht laut unserer Quelle an der A4 bei Kilometer 90,5 in Fahrtrichtung Osten. Von der Autobahn bis Ostritz sind es nach unserer Schätzung rund 26 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 26,
+    "abstecher_min": 34,
+    "abstecher_index": 2,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Kloster_St._Marienthal.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Kloster_St._Marienthal.jpg",
+      "urheber": "Der ursprünglich hochladende Benutzer war Decius in der Wikipedia auf Deutsch",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Kloster St. Marienthal (Kloster St. Marienthal)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Kloster St. Marienthal",
+        "url": "https://de.wikipedia.org/wiki/Kloster_St._Marienthal"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-414",
+    "slug": "unesco-biosphaerenreservat-heide-und-teiche",
+    "titel": "Biosphärenreservat Oberlausitzer Heide- und Teichlandschaft",
+    "schildtext": "UNESCO-Biosphärenreservat · Heide und Teiche",
+    "autobahn": "A4",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 91.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "natur",
+    "ort": "Oberlausitzer Heide- und Teichgebiet",
+    "koordinaten_schild": {
+      "lat": 51.21106,
+      "lng": 14.55894,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.3246,
+      "lng": 14.5394
+    },
+    "beschreibung": "Nördlich von Bautzen liegt eine Landschaft aus Hunderten von Teichen, Kiefernwäldern, Heiden und Dünen. Seit 1996 ist die Oberlausitzer Heide- und Teichlandschaft ein UNESCO-Biosphärenreservat, das dreizehnte in Deutschland.\n\nViele der Teiche wurden schon im Mittelalter für die Karpfenzucht angelegt, und die Teichwirtschaft wird bis heute betrieben. Im Herbst werden die Teiche abgefischt, was bei Abfischfesten gefeiert wird. Die Landschaft ist Lebensraum für Fischotter, Seeadler, Kraniche und viele andere seltene Arten.\n\nDas Haus der Tausend Teiche in Wartha informiert über das Biosphärenreservat. Für einen Abstecher eignen sich Rad- und Wanderwege durch die Teichlandschaft; besonders lohnend ist der Herbst, wenn Kraniche rasten und die Teiche abgefischt werden.\n\nDie braune Tafel für „Biosphärenreservat Oberlausitzer Heide- und Teichlandschaft“ steht laut unserer Quelle an der A4 bei Kilometer 91,5 in Fahrtrichtung Westen. Von der Autobahn bis Oberlausitzer Heide- und Teichgebiet sind es nach unserer Schätzung rund 25 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 25,
+    "abstecher_min": 22,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": true,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Weg_am_Gro%C3%9Fteich_im_Teichgebiet_Guttau_Biosph%C3%A4renreservat_Oberlausitzer_Heide-_und_Teichlandschaft_03.JPG/1920px-Weg_am_Gro%C3%9Fteich_im_Teichgebiet_Guttau_Biosph%C3%A4renreservat_Oberlausitzer_Heide-_und_Teichlandschaft_03.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Weg_am_Gro%C3%9Fteich_im_Teichgebiet_Guttau_Biosph%C3%A4renreservat_Oberlausitzer_Heide-_und_Teichlandschaft_03.JPG",
+      "urheber": "Lemmonpepper",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Biosphärenreservat Oberlausitzer Heide- und Teichlandschaft (Weg am Großteich im Teichgebiet Guttau Biosphärenreservat Oberlausitzer Heide  und Teichlandschaft 03)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Biosphärenreservat Oberlausitzer Heide- und Teichlandschaft",
+        "url": "https://de.wikipedia.org/wiki/Biosph%C3%A4renreservat_Oberlausitzer_Heide-_und_Teichlandschaft"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
   }
 ]
