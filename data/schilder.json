@@ -38857,5 +38857,1867 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-694",
+    "slug": "museum-pioniere-der-luefte-leutershausen",
+    "titel": "Museum Pioniere der Lüfte Leutershausen",
+    "schildtext": "Museum Pioniere der Lüfte · Leutershausen",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 728
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 735.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "museum",
+    "ort": "Leutershausen",
+    "koordinaten_schild": {
+      "lat": 49.25515,
+      "lng": 10.42037,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.3007,
+      "lng": 10.4091
+    },
+    "beschreibung": "In Leutershausen im Landkreis Ansbach wurde 1874 Gustav Weißkopf geboren, der später in die USA auswanderte und sich dort Gustave Whitehead nannte. Ihm ist das Museum Pioniere der Lüfte gewidmet, das 1974 gegründet wurde.\n\nWeißkopf soll im August 1901 in Connecticut mit einem selbstgebauten Motorflugzeug geflogen sein – mehr als zwei Jahre vor den Brüdern Wright. Ob dieser Flug tatsächlich stattfand, ist bis heute umstritten, denn es gibt keine eindeutigen Fotos davon. Das Museum stellt sein Leben und seine Arbeit vor, zeigt einen Nachbau seines Flugapparats und widmet sich auch anderen Flugpionieren.\n\nLeutershausen selbst ist ein kleines Städtchen an der Altmühl mit Resten der Stadtbefestigung. Das Museum ist klein und eignet sich gut für einen kurzen Halt, besonders für Technik- und Luftfahrtinteressierte. Die Öffnungszeiten sind eingeschränkt und sollten vorher geprüft werden.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Museum Pioniere der Lüfte Leutershausen“: bei Kilometer 728 in Fahrtrichtung Osten und bei Kilometer 735,2 in Fahrtrichtung Westen. Von der Autobahn bis Leutershausen sind es nach unserer Schätzung rund 10 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 10,
+    "abstecher_min": 10,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Gustav_Weisskopf_Museum_Leutershausen.jpg/1920px-Gustav_Weisskopf_Museum_Leutershausen.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Gustav_Weisskopf_Museum_Leutershausen.jpg",
+      "urheber": "Stefan Karl",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Gustav-Weisskopf-Museum Pioniere der Lüfte (Gustav Weisskopf Museum Leutershausen)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Gustav-Weisskopf-Museum Pioniere der Lüfte",
+        "url": "https://de.wikipedia.org/wiki/Gustav-Weisskopf-Museum_Pioniere_der_L%C3%BCfte"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-695",
+    "slug": "deutsches-pinsel-und-buerstenmuseum-bechhofen",
+    "titel": "Deutsches Pinsel- und Bürstenmuseum Bechhofen",
+    "schildtext": "Deutsches Pinsel- und Bürstenmuseum · Bechhofen a. d. Heide",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 732.8
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 747.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "museum",
+    "ort": "Bechhofen (Mittelfranken)",
+    "koordinaten_schild": {
+      "lat": 49.25797,
+      "lng": 10.56083,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.1597,
+      "lng": 10.5533
+    },
+    "beschreibung": "Bechhofen an der Heide ist ein Markt im Landkreis Ansbach in Mittelfranken. Seit Jahrhunderten werden hier Pinsel und Bürsten hergestellt, und der Ort gilt als ein Zentrum dieses Handwerks in Deutschland. Daran erinnert das Deutsche Pinsel- und Bürstenmuseum, auf das die Tafel hinweist.\n\nDas Museum zeigt, wie aus Tierhaaren, Borsten und Pflanzenfasern Pinsel für Maler, Künstler und Handwerker entstehen. Zu sehen sind alte Werkzeuge, Maschinen und Werkstätten sowie eine große Auswahl an Pinseln und Bürsten für die unterschiedlichsten Zwecke, vom feinen Aquarellpinsel bis zum Malerquast. Oft wird das Handwerk auch vorgeführt.\n\nDie Umgebung von Bechhofen ist eine ruhige Landschaft mit Weihern und Wäldern. Für einen kurzen Halt abseits der A6 ist das Museum ein ungewöhnliches Ziel, das man so nicht überall findet.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Deutsches Pinsel- und Bürstenmuseum Bechhofen“: bei Kilometer 732,8 in Fahrtrichtung Osten und bei Kilometer 747,9 in Fahrtrichtung Westen. Von der Autobahn bis Bechhofen (Mittelfranken) sind es nach unserer Schätzung rund 14 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 14,
+    "abstecher_min": 15,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Bechhofen (Mittelfranken)",
+        "url": "https://de.wikipedia.org/wiki/Bechhofen_(Mittelfranken)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-696",
+    "slug": "ornbau-und-altmuehlbruecke",
+    "titel": "Ornbau und Altmühlbrücke",
+    "schildtext": "Ornbau · Altmühlbrücke",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 733.6
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 747.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Ornbau",
+    "koordinaten_schild": {
+      "lat": 49.25016,
+      "lng": 10.63511,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.1758,
+      "lng": 10.6564
+    },
+    "beschreibung": "Ornbau ist eine der kleinsten Städte Bayerns. Sie liegt an der Altmühl im Landkreis Ansbach, nicht weit vom Altmühlsee entfernt. Die Tafel weist auf die alte steinerne Brücke über die Altmühl hin, eines der Wahrzeichen des Ortes.\n\nDie mittelalterliche Bogenbrücke führt direkt in die Altstadt. Ornbau hat sich viel von seinem historischen Charakter bewahrt: Große Teile der Stadtmauer mit Türmen sind erhalten, und in den Gassen stehen alte Bürgerhäuser. Die Altmühl fließt hier noch gemächlich durch Wiesen und Auen.\n\nOrnbau liegt am Altmühltal-Radweg, der vom Fränkischen Seenland bis zur Donau führt, und ist ein beliebter Rastort für Radfahrer. Für Reisende auf der A6 bietet sich ein kurzer Spaziergang über die Brücke und durch das Städtchen an, verbunden mit einem Blick auf die Flusslandschaft.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Ornbau und Altmühlbrücke“: bei Kilometer 733,6 in Fahrtrichtung Osten und bei Kilometer 747,7 in Fahrtrichtung Westen. Von der Autobahn bis Ornbau sind es nach unserer Schätzung rund 15 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 15,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/87/Altmuehl_bei_Ornbau.jpeg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Altmuehl_bei_Ornbau.jpeg",
+      "urheber": "Mef.ellingen",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Ornbau (Altmuehl bei Ornbau)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Ornbau",
+        "url": "https://de.wikipedia.org/wiki/Ornbau"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-697",
+    "slug": "stiftsbasilika-herrieden",
+    "titel": "Stiftsbasilika Herrieden",
+    "schildtext": "Herrieden · Stiftsbasilika",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 734.1
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 738.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "kirche",
+    "ort": "Herrieden",
+    "koordinaten_schild": {
+      "lat": 49.25211,
+      "lng": 10.48304,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.2331,
+      "lng": 10.4978
+    },
+    "beschreibung": "Herrieden ist eine Kleinstadt an der Altmühl im Landkreis Ansbach. Die Stadt entstand um ein Kloster, das schon im 8. Jahrhundert gegründet wurde und später in ein Chorherrenstift umgewandelt wurde. Die Stiftskirche St. Vitus und Deocar ist das wichtigste Bauwerk des Ortes; sie trägt den Ehrentitel einer päpstlichen Basilika.\n\nDie Kirche verbindet Bauteile aus Gotik und Barock. Der gotische Chor und die barocke Ausstattung prägen das Innere. Herrieden besitzt zudem eine gut erhaltene Altstadt mit Stadttoren und Türmen, die sich gut zu Fuß erkunden lässt.\n\nDie Altmühl fließt am Rand der Stadt vorbei, und der Altmühltal-Radweg führt hindurch. Für eine kurze Pause von der A6 eignen sich ein Besuch der Basilika und ein Spaziergang durch die Gassen. Das Fränkische Seenland liegt ganz in der Nähe.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Stiftsbasilika Herrieden“: bei Kilometer 734,1 in Fahrtrichtung Osten und bei Kilometer 738,6 in Fahrtrichtung Westen. Von der Autobahn bis Herrieden sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Herrieden_003.jpg/1920px-Herrieden_003.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Herrieden_003.jpg",
+      "urheber": "Wolkenkratzer",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Herrieden (Herrieden 003)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Herrieden",
+        "url": "https://de.wikipedia.org/wiki/Herrieden"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-698",
+    "slug": "schlosspark-dennenlohe",
+    "titel": "Schlosspark Dennenlohe",
+    "schildtext": "Schlosspark Dennenlohe",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 739
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 748.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "natur",
+    "ort": "Unterschwaningen-Dennenlohe",
+    "koordinaten_schild": {
+      "lat": 49.24969,
+      "lng": 10.62309,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.0968,
+      "lng": 10.61
+    },
+    "beschreibung": "Schloss Dennenlohe ist ein Barockschloss aus dem 18. Jahrhundert im Dorf Dennenlohe, das zur Gemeinde Unterschwaningen im Landkreis Ansbach gehört. Bekannt ist es vor allem für seinen Park, auf den die Tafel hinweist.\n\nNeben dem historischen Schlossgarten wurde seit 1990 ein rund 26 Hektar großer Landschaftspark mit botanischem Garten angelegt. Er gilt als einer der größten Rhododendronparks in Süddeutschland. Im Frühjahr, wenn Tausende Rhododendren und Azaleen blühen, ist der Park besonders farbenprächtig. Dazu kommen Teiche, Brücken, ein asiatisch inspirierter Gartenteil und zahlreiche seltene Gehölze.\n\nDas Schloss selbst ist bewohnt und nur bei Führungen oder Veranstaltungen zugänglich. Der Park ist in der Saison geöffnet. Für Gartenliebhaber ist Dennenlohe ein lohnender Abstecher, für den man etwa zwei Stunden einplanen sollte.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Schlosspark Dennenlohe“: bei Kilometer 739 in Fahrtrichtung Osten und bei Kilometer 748,2 in Fahrtrichtung Westen. Von der Autobahn bis Unterschwaningen-Dennenlohe sind es nach unserer Schätzung rund 23 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 23,
+    "abstecher_min": 22,
+    "abstecher_index": 2,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/2016_Schloss_%28D-5-71-208-19%29_05.jpg/1920px-2016_Schloss_%28D-5-71-208-19%29_05.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:2016_Schloss_(D-5-71-208-19)_05.jpg",
+      "urheber": "Derzno",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Schloss Dennenlohe (2016 Schloss (D 5 71 208 19) 05)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Schloss Dennenlohe",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Dennenlohe"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-699",
+    "slug": "festspielstadt-ansbach",
+    "titel": "Festspielstadt Ansbach",
+    "schildtext": "Ansbach · Festspielstadt",
+    "autobahn": "A6",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 740.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Ansbach",
+    "koordinaten_schild": {
+      "lat": 49.25815,
+      "lng": 10.57394,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.3008,
+      "lng": 10.5717
+    },
+    "beschreibung": "Ansbach ist die Hauptstadt des Regierungsbezirks Mittelfranken. Über Jahrhunderte war sie Residenz der Markgrafen von Brandenburg-Ansbach, und aus dieser Zeit stammt das barocke Gesicht der Stadt.\n\nMittelpunkt ist die Residenz Ansbach mit prunkvollen Räumen im Stil des Rokoko, darunter ein Spiegelkabinett und ein Saal mit Fayencen. Gegenüber liegt der Hofgarten mit der Orangerie. Hier wurde 1833 Kaspar Hauser, das rätselhafte Findelkind, tödlich verletzt; ein Gedenkstein erinnert daran. Die Altstadt mit den Kirchen St. Gumbertus und St. Johannis lädt zu einem Bummel ein.\n\nDen Titel Festspielstadt verdankt Ansbach vor allem der Bachwoche, einem traditionsreichen Musikfestival, sowie den Rokoko-Festspielen. Für einen Abstecher von der A6 sollte man einen halben Tag einplanen.\n\nDie braune Tafel für „Festspielstadt Ansbach“ steht laut unserer Quelle an der A6 bei Kilometer 740,3 in Fahrtrichtung Osten. Von der Autobahn bis Ansbach sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Ansbach%2C_Martin-Luther-Platz-001.jpg/1920px-Ansbach%2C_Martin-Luther-Platz-001.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Ansbach,_Martin-Luther-Platz-001.jpg",
+      "urheber": "Tilman2007",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Ansbach (Ansbach, Martin Luther Platz 001)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Ansbach",
+        "url": "https://de.wikipedia.org/wiki/Ansbach"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-700",
+    "slug": "wolframs-eschenbach",
+    "titel": "Wolframs-Eschenbach",
+    "schildtext": "Minnesängerstadt · Wolframs-Eschenbach",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 745.4
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 755.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Wolframs-Eschenbach",
+    "koordinaten_schild": {
+      "lat": 49.26486,
+      "lng": 10.69198,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.2264,
+      "lng": 10.7231
+    },
+    "beschreibung": "Wolframs-Eschenbach im Landkreis Ansbach trägt den Namen des berühmtesten Dichters, der hier gelebt haben soll: Wolfram von Eschenbach, Minnesänger und Verfasser des Parzival, eines der bedeutendsten Epen des deutschen Mittelalters. 1917 wurde die Stadt ihm zu Ehren von Eschenbach in Wolframs-Eschenbach umbenannt.\n\nDie kleine Stadt war lange im Besitz des Deutschen Ordens und ist fast vollständig von einer mittelalterlichen Stadtmauer umgeben. In der Altstadt stehen das Liebfrauenmünster, in dem Wolfram begraben sein soll, das Deutschordensschloss und Fachwerkhäuser. Auf dem Marktplatz erinnert ein Brunnen an den Dichter. Das Museum Wolfram von Eschenbach stellt sein Werk vor.\n\nFür Reisende auf der A6 ist Wolframs-Eschenbach ein ruhiges, gut erhaltenes Städtchen für einen Spaziergang. Das Fränkische Seenland liegt in der Nähe.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Wolframs-Eschenbach“: bei Kilometer 745,4 in Fahrtrichtung Osten und bei Kilometer 755,5 in Fahrtrichtung Westen. Von der Autobahn bis Wolframs-Eschenbach sind es nach unserer Schätzung rund 10 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 10,
+    "abstecher_min": 10,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Hauptstrasse_Wolframs-Eschenbach.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Hauptstrasse_Wolframs-Eschenbach.jpg",
+      "urheber": "User:Jarlhelm",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Wolframs-Eschenbach (Hauptstrasse Wolframs Eschenbach)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Wolframs-Eschenbach",
+        "url": "https://de.wikipedia.org/wiki/Wolframs-Eschenbach"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-701",
+    "slug": "festung-lichtenau",
+    "titel": "Festung Lichtenau",
+    "schildtext": "Festung Lichtenau",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 749
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 755.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "burg",
+    "ort": "Lichtenau (Mittelfranken)",
+    "koordinaten_schild": {
+      "lat": 49.26688,
+      "lng": 10.69742,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.2786,
+      "lng": 10.6869
+    },
+    "beschreibung": "Die Festung Lichtenau steht im Markt Lichtenau im Landkreis Ansbach an der Fränkischen Rezat. Sie war eine Wehranlage der Reichsstadt Nürnberg, die hier im Gebiet der Markgrafen von Ansbach einen eigenen Stützpunkt besaß – eine Lage, die immer wieder zu Spannungen führte.\n\nDie heutige Anlage wurde im 16. Jahrhundert errichtet, nachdem die ältere Burg im Markgrafenkrieg zerstört worden war. Mit ihren mächtigen Mauern, Bastionen und Wassergräben ist sie ein seltenes Beispiel einer Festung der Renaissance in Franken. Später diente sie unter anderem als Gefängnis.\n\nDie Festung prägt das Ortsbild von Lichtenau und kann bei Führungen und Veranstaltungen besichtigt werden. Für einen kurzen Halt nahe der A6 ist sie ein ungewöhnliches Ziel. Wer mehr Zeit hat, kann den Besuch mit Ansbach oder Heilsbronn verbinden.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Festung Lichtenau“: bei Kilometer 749 in Fahrtrichtung Osten und bei Kilometer 755,8 in Fahrtrichtung Westen. Von der Autobahn bis Lichtenau (Mittelfranken) sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Aerial_image_of_Lichtenau_Fortress_%28view_from_the_east%29.jpg/1920px-Aerial_image_of_Lichtenau_Fortress_%28view_from_the_east%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Lichtenau_Fortress_(view_from_the_east).jpg",
+      "urheber": "Carsten Steger",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Festung Lichtenau (Aerial image of Lichtenau Fortress (view from the east))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Festung Lichtenau",
+        "url": "https://de.wikipedia.org/wiki/Festung_Lichtenau"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-702",
+    "slug": "burg-cadolzburg",
+    "titel": "Burg Cadolzburg",
+    "schildtext": "Burgerlebnis Cadolzburg",
+    "autobahn": "A6",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 755.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "burg",
+    "ort": "Cadolzburg",
+    "koordinaten_schild": {
+      "lat": 49.31596,
+      "lng": 10.86203,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.4602,
+      "lng": 10.8571
+    },
+    "beschreibung": "Die Cadolzburg liegt westlich von Fürth auf einem Höhenrücken über dem gleichnamigen Markt. Sie wurde 1157 erstmals erwähnt und war eine der wichtigsten Burgen der Hohenzollern, die als Burggrafen von Nürnberg und später als Markgrafen in Franken herrschten.\n\nIm April 1945 brannte die Burg aus. Über Jahrzehnte wurde sie wieder aufgebaut, und 2017 eröffnete darin ein Erlebnismuseum, auf das die Tafel hinweist. Unter dem Titel HerrschaftsZeiten zeigt es das Leben auf einer mittelalterlichen Burg, mit vielen Mitmachstationen für Kinder und Erwachsene: Man kann Rüstungen anprobieren, sich mit Wappen beschäftigen und das höfische Leben kennenlernen.\n\nDer Ort Cadolzburg selbst hat einen schönen historischen Kern mit Torturm. Für den Besuch der Burg sollte man etwa zwei Stunden einplanen. Sie liegt einige Kilometer nördlich der A6.\n\nDie braune Tafel für „Burg Cadolzburg“ steht laut unserer Quelle an der A6 bei Kilometer 755,5 in Fahrtrichtung Osten. Von der Autobahn bis Cadolzburg sind es nach unserer Schätzung rund 33 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 33,
+    "abstecher_min": 29,
+    "abstecher_index": 2,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Cadolzburg_Ortskern_Panorama_%282020%29.jpg/1920px-Cadolzburg_Ortskern_Panorama_%282020%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Cadolzburg_Ortskern_Panorama_(2020).jpg",
+      "urheber": "HaSe",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Cadolzburg (Cadolzburg Ortskern Panorama (2020))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Cadolzburg",
+        "url": "https://de.wikipedia.org/wiki/Cadolzburg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-703",
+    "slug": "krautstadt-merkendorf",
+    "titel": "Krautstadt Merkendorf",
+    "schildtext": "Merkendorf · Historische Krautstadt",
+    "autobahn": "A6",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 756.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Merkendorf (Mittelfranken)",
+    "koordinaten_schild": {
+      "lat": 49.26025,
+      "lng": 10.67492,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.205,
+      "lng": 10.7019
+    },
+    "beschreibung": "Merkendorf ist eine kleine Stadt im Landkreis Ansbach. Sie entstand aus einer slawischen Siedlung und erhielt 1398 das Stadtrecht. Die Tafel nennt sie Historische Krautstadt, denn rund um Merkendorf wird seit Langem Weißkraut angebaut.\n\nDas Kraut prägt die Stadt bis heute: Auf den Feldern ringsum wächst der Kohl, und jedes Jahr wird ein Krautfest gefeiert. Die Altstadt ist fast vollständig von einer spätmittelalterlichen Stadtmauer umschlossen, mit Türmen und Toren, die gut erhalten sind. Zwischen den Mauern stehen Fachwerkhäuser und die Stadtkirche.\n\nFür einen kurzen Halt nahe der A6 ist ein Spaziergang entlang der Stadtmauer lohnend. Merkendorf liegt am Rand des Fränkischen Seenlands, und Wolframs-Eschenbach ist nur wenige Kilometer entfernt.\n\nDie braune Tafel für „Krautstadt Merkendorf“ steht laut unserer Quelle an der A6 bei Kilometer 756,1 in Fahrtrichtung Westen. Von der Autobahn bis Merkendorf (Mittelfranken) sind es nach unserer Schätzung rund 15 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 15,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Stadtmauerpartie_in_Merkendorf.JPG/1920px-Stadtmauerpartie_in_Merkendorf.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Stadtmauerpartie_in_Merkendorf.JPG",
+      "urheber": "Benutzer:Krauterer (reworked by Saibo )",
+      "lizenz": "Public domain",
+      "alt": "Foto: Merkendorf (Mittelfranken) (Stadtmauerpartie in Merkendorf)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Merkendorf (Mittelfranken)",
+        "url": "https://de.wikipedia.org/wiki/Merkendorf_(Mittelfranken)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-704",
+    "slug": "stein-bleistift-schloss-therme",
+    "titel": "Stein – Bleistift, Schloss, Therme",
+    "schildtext": "Stadt Stein · Bleistift • Schloss • Therme",
+    "autobahn": "A6",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 756.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "industrie",
+    "ort": "Stein (Mittelfranken)",
+    "koordinaten_schild": {
+      "lat": 49.38141,
+      "lng": 11.14249,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.4142,
+      "lng": 11.0156
+    },
+    "beschreibung": "Stein ist eine Stadt im Landkreis Fürth am südwestlichen Rand von Nürnberg. Sie ist vor allem als Sitz des Schreibwarenherstellers Faber-Castell bekannt, der hier seit dem 18. Jahrhundert Bleistifte herstellt. Die Tafel nennt die drei Dinge, für die Stein steht: Bleistift, Schloss und Therme.\n\nDas Faber-Castell'sche Schloss wurde Anfang des 20. Jahrhunderts für die Unternehmerfamilie gebaut und ist mit seinen Türmen und der prächtigen Ausstattung ein Wahrzeichen der Stadt. Bei Führungen kann man die Räume besichtigen und mehr über die Geschichte des Bleistifts und des Unternehmens erfahren. Gleich daneben liegt das Werk.\n\nDie Therme ist das Palm Beach, ein großes Freizeitbad mit Rutschen, Saunen und Becken. Für einen Abstecher eignet sich eine Schlossführung oder eine Pause im Bad. Stein liegt am südwestlichen Stadtrand von Nürnberg, wenige Kilometer nördlich der A6.\n\nDie braune Tafel für „Stein – Bleistift, Schloss, Therme“ steht laut unserer Quelle an der A6 bei Kilometer 756,3 in Fahrtrichtung Osten. Von der Autobahn bis Stein (Mittelfranken) sind es nach unserer Schätzung rund 17 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 17,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Stein (Mittelfranken)",
+        "url": "https://de.wikipedia.org/wiki/Stein_(Mittelfranken)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-705",
+    "slug": "muenster-heilsbronn",
+    "titel": "Münster Heilsbronn",
+    "schildtext": "Münsterstadt Heilsbronn",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 756.6
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 764
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "kirche",
+    "ort": "Heilsbronn",
+    "koordinaten_schild": {
+      "lat": 49.30518,
+      "lng": 10.78636,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.3378,
+      "lng": 10.7919
+    },
+    "beschreibung": "Heilsbronn liegt zwischen Ansbach und Nürnberg. Die Stadt entstand um ein Kloster der Zisterzienser, das 1132 gegründet wurde und zu den bedeutendsten Klöstern Frankens gehörte. Sein Münster ist bis heute der Mittelpunkt der Stadt.\n\nVon 1297 bis 1625 war das Münster die Grablege der fränkischen Hohenzollern, also der Burggrafen von Nürnberg und der Markgrafen von Ansbach und Kulmbach. Zahlreiche Grabmäler und Totenschilde erinnern an sie. Die Kirche verbindet eine romanische Basilika mit gotischen Erweiterungen und ist reich ausgestattet, unter anderem mit spätgotischen Altären.\n\nNach der Reformation wurde das Kloster aufgelöst. Heute nutzt die evangelische Kirche in Bayern Teile der Gebäude, etwa für ihr Religionspädagogisches Zentrum. Für einen kurzen Halt von der A6 ist ein Besuch des Münsters lohnend.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Münster Heilsbronn“: bei Kilometer 756,6 in Fahrtrichtung Osten und bei Kilometer 764 in Fahrtrichtung Westen. Von der Autobahn bis Heilsbronn sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Heilsbronn_M%C3%BCnster_au%C3%9Fen3.jpg/1920px-Heilsbronn_M%C3%BCnster_au%C3%9Fen3.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Heilsbronn_M%C3%BCnster_au%C3%9Fen3.jpg",
+      "urheber": "Photo: Andreas Praefcke",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Kloster Heilsbronn (Heilsbronn Münster außen3)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Kloster Heilsbronn",
+        "url": "https://de.wikipedia.org/wiki/Kloster_Heilsbronn"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-706",
+    "slug": "neuendettelsau-diakonie-und-mission",
+    "titel": "Neuendettelsau – Diakonie und Mission",
+    "schildtext": "Neuendettelsau · Diakonie und Mission",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 757.3
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 764.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Neuendettelsau",
+    "koordinaten_schild": {
+      "lat": 49.30492,
+      "lng": 10.79006,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.2858,
+      "lng": 10.7869
+    },
+    "beschreibung": "Neuendettelsau ist eine Gemeinde im Landkreis Ansbach. Bekannt wurde sie durch Wilhelm Löhe, der im 19. Jahrhundert hier Pfarrer war. Er gründete 1854 eine Diakonissenanstalt und schickte Missionare nach Nordamerika, Australien und später nach Neuguinea.\n\nAus diesen Anfängen sind große Einrichtungen entstanden: die Diakonie Neuendettelsau, heute ein bedeutender Träger von Krankenhäusern, Schulen und Pflegeeinrichtungen, und das Missionswerk der evangelischen Kirche in Bayern. Neuendettelsau ist außerdem Sitz der Augustana-Hochschule, einer kirchlichen Hochschule für Theologie.\n\nFür Besucher gibt es ein Museum zur Geschichte Löhes und der Diakonie sowie Ausstellungen zur Mission. Der Ort ist ruhig und hat einen kleinen Kern mit Kirchen und alten Anstaltsgebäuden. Für Reisende auf der A6 ist er ein Ziel für Interessierte an Kirchengeschichte.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Neuendettelsau – Diakonie und Mission“: bei Kilometer 757,3 in Fahrtrichtung Osten und bei Kilometer 764,8 in Fahrtrichtung Westen. Von der Autobahn bis Neuendettelsau sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 17,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Neuendettelsau_%28Osten%29.jpg/1920px-Neuendettelsau_%28Osten%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Neuendettelsau_(Osten).jpg",
+      "urheber": "Karl Gritschke (1923-1990), uploaded by: AlexanderRahm",
+      "lizenz": "Public domain",
+      "alt": "Foto: Neuendettelsau (Neuendettelsau (Osten))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Neuendettelsau",
+        "url": "https://de.wikipedia.org/wiki/Neuendettelsau"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-707",
+    "slug": "burgstadt-abenberg",
+    "titel": "Burgstadt Abenberg",
+    "schildtext": "Abenberg · Historische Burgstadt",
+    "autobahn": "A6",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 771.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "burg",
+    "ort": "Abenberg",
+    "koordinaten_schild": {
+      "lat": 49.30301,
+      "lng": 10.94813,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.2425,
+      "lng": 10.9611
+    },
+    "beschreibung": "Abenberg ist eine kleine Stadt im Landkreis Roth südwestlich von Nürnberg. Über der Stadt erhebt sich die Burg Abenberg, einst Stammsitz der Grafen von Abenberg, die im Mittelalter in Franken großen Einfluss hatten.\n\nDie Burg wurde im 19. Jahrhundert im Stil der Romantik umgebaut. Heute beherbergt sie das Haus fränkischer Geschichte und ein Klöppelmuseum, denn Abenberg ist seit Langem für seine Klöppelspitzen bekannt. In der Burg gibt es auch ein Restaurant und ein Hotel. Vom Burghof aus hat man einen weiten Blick über das Land.\n\nIn Abenberg wird außerdem die selige Stilla verehrt, eine Grafentochter aus dem 12. Jahrhundert, die im Kloster Marienburg bestattet ist. Für einen Abstecher eignen sich ein Besuch der Burg und ein Spaziergang durch das Städtchen.\n\nDie braune Tafel für „Burgstadt Abenberg“ steht laut unserer Quelle an der A6 bei Kilometer 771,4 in Fahrtrichtung Osten. Von der Autobahn bis Abenberg sind es nach unserer Schätzung rund 13 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 13,
+    "abstecher_min": 13,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Abenberg_0159.JPG/1920px-Abenberg_0159.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Abenberg_0159.JPG",
+      "urheber": "Moros",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Abenberg (Abenberg 0159)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Abenberg",
+        "url": "https://de.wikipedia.org/wiki/Abenberg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-708",
+    "slug": "spalter-hopfenland",
+    "titel": "Spalter Hopfenland",
+    "schildtext": "Spalter Hopfenland",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 773.2
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 784.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "natur",
+    "ort": "Spalt",
+    "koordinaten_schild": {
+      "lat": 49.30253,
+      "lng": 10.93421,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.1739,
+      "lng": 10.9275
+    },
+    "beschreibung": "Spalt ist eine kleine Stadt im Landkreis Roth am Rand des Fränkischen Seenlands. Die Umgebung ist eines der ältesten Hopfenanbaugebiete Deutschlands; der Spalter Hopfen ist für sein feines Aroma bekannt und wird von Brauereien weltweit geschätzt.\n\nDie Landschaft rund um Spalt ist von Hopfengärten mit ihren hohen Stangen und Drähten geprägt. In der Stadt stehen große Fachwerkhäuser mit mehreren Dachböden, in denen früher der Hopfen getrocknet wurde. Im historischen Kornhaus informiert das Museum HopfenBierGut über Anbau, Ernte und Brauen. Spalt hat eine eigene Stadtbrauerei.\n\nFür einen Abstecher eignen sich ein Bummel durch die Altstadt, ein Museumsbesuch und eine Brotzeit mit einem Bier aus der Region. Der Brombachsee und der Rothsee liegen ganz in der Nähe.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Spalter Hopfenland“: bei Kilometer 773,2 in Fahrtrichtung Osten und bei Kilometer 784,1 in Fahrtrichtung Westen. Von der Autobahn bis Spalt sind es nach unserer Schätzung rund 27 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 27,
+    "abstecher_min": 24,
+    "abstecher_index": 2,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/St._Nikolaus_%28Spalt%29_D-5-76-147-145_01.jpg/1920px-St._Nikolaus_%28Spalt%29_D-5-76-147-145_01.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:St._Nikolaus_(Spalt)_D-5-76-147-145_01.jpg",
+      "urheber": "Derzno",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Spalt (St. Nikolaus (Spalt) D 5 76 147 145 01)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Spalt",
+        "url": "https://de.wikipedia.org/wiki/Spalt"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-709",
+    "slug": "goldschlaegerstadt-schwabach",
+    "titel": "Goldschlägerstadt Schwabach",
+    "schildtext": "Goldschlägerstadt Schwabach",
+    "autobahn": "A6",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 773.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Schwabach",
+    "koordinaten_schild": {
+      "lat": 49.31016,
+      "lng": 11.00036,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.3292,
+      "lng": 11.0208
+    },
+    "beschreibung": "Schwabach ist eine kreisfreie Stadt südlich von Nürnberg. Den Beinamen Goldschlägerstadt verdankt sie einem besonderen Handwerk: Seit Jahrhunderten wird hier Blattgold hergestellt, indem Gold zu hauchdünnen Folien geschlagen wird. Schwabacher Blattgold wird für Vergoldungen in aller Welt verwendet.\n\nDie Altstadt ist gut erhalten. Am Marktplatz stehen das Rathaus, Bürgerhäuser und der Schöne Brunnen. Die Stadtkirche St. Johannes und St. Martin ist eine spätgotische Hallenkirche mit einem bedeutenden Hochaltar, an dem die Werkstatt von Michael Wolgemut mitgearbeitet hat. Im Stadtmuseum kann man mehr über das Goldschlägerhandwerk erfahren.\n\nIn Schwabach wurden außerdem 1529 die Schwabacher Artikel verfasst, ein frühes evangelisches Bekenntnis. Für einen Abstecher von der A6 eignen sich ein Bummel über den Marktplatz und ein Museumsbesuch.\n\nDie braune Tafel für „Goldschlägerstadt Schwabach“ steht laut unserer Quelle an der A6 bei Kilometer 773,5 in Fahrtrichtung Osten. Von der Autobahn bis Schwabach sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Schwabach_-_Marktplatz_1.jpg/1920px-Schwabach_-_Marktplatz_1.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schwabach_-_Marktplatz_1.jpg",
+      "urheber": "Wolfgang Sauber",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Schwabach (Schwabach   Marktplatz 1)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Schwabach",
+        "url": "https://de.wikipedia.org/wiki/Schwabach"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-710",
+    "slug": "sulzbach-rosenberg",
+    "titel": "Sulzbach-Rosenberg",
+    "schildtext": "Sulzbach-Rosenberg",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 826.8
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 831.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Sulzbach-Rosenberg",
+    "koordinaten_schild": {
+      "lat": 49.41809,
+      "lng": 11.72758,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.4956,
+      "lng": 11.7561
+    },
+    "beschreibung": "Sulzbach-Rosenberg liegt in der Oberpfalz, knapp 50 Kilometer östlich von Nürnberg. Die Stadt entstand 1934 aus der Zusammenlegung der alten Herzogsstadt Sulzbach mit dem Industrieort Rosenberg, und diese beiden Seiten prägen sie bis heute.\n\nSulzbach war im 17. und 18. Jahrhundert Residenz eines eigenen Herzogtums Pfalz-Sulzbach und ein Zentrum von Buchdruck und Gelehrsamkeit. Über der Altstadt steht das Schloss, darunter liegen der Marktplatz mit dem Rathaus und die Stadtpfarrkirche. Im Literaturarchiv Sulzbach-Rosenberg werden Nachlässe von Schriftstellern bewahrt.\n\nIn Rosenberg stand die Maxhütte, ein großes Eisen- und Stahlwerk, das die Region über ein Jahrhundert prägte und 2002 schloss. Sulzbach-Rosenberg liegt an der Bayerischen Eisenstraße. Für einen Abstecher eignet sich ein Rundgang durch die Altstadt.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Sulzbach-Rosenberg“: bei Kilometer 826,8 in Fahrtrichtung Osten und bei Kilometer 831,2 in Fahrtrichtung Westen. Von der Autobahn bis Sulzbach-Rosenberg sind es nach unserer Schätzung rund 19 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 19,
+    "abstecher_min": 16,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/08/2010.08.22.125626_Aussicht_Annaberg_Sulzbach-Rosenberg.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:2010.08.22.125626_Aussicht_Annaberg_Sulzbach-Rosenberg.jpg",
+      "urheber": "Hermann Luyken",
+      "lizenz": "Public domain",
+      "alt": "Foto: Sulzbach-Rosenberg (2010.08.22.125626 Aussicht Annaberg Sulzbach Rosenberg)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Sulzbach-Rosenberg",
+        "url": "https://de.wikipedia.org/wiki/Sulzbach-Rosenberg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-711",
+    "slug": "naturpark-hirschwald",
+    "titel": "Naturpark Hirschwald",
+    "schildtext": "Naturpark Hirschwald",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 834.2
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 851.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "natur",
+    "ort": "Landkreis Amberg-Sulzbach",
+    "koordinaten_schild": {
+      "lat": 49.40087,
+      "lng": 11.97977,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.3534,
+      "lng": 11.8709
+    },
+    "beschreibung": "Der Naturpark Hirschwald liegt im Landkreis Amberg-Sulzbach und im Gebiet der Stadt Amberg in der Oberpfalz. Er ist nach dem Hirschwald benannt, einem großen zusammenhängenden Waldgebiet südlich von Amberg, das früher ein Jagdgebiet der Kurfürsten war.\n\nDie Landschaft gehört zum Oberpfälzer Jura. Sie ist von Kiefern- und Mischwäldern, Wacholderheiden, Felsen und Tälern geprägt. In den Tälern von Lauterach und Vils fließen Bäche durch Wiesen, und dazwischen liegen kleine Dörfer, Burgen und Kirchen. Im Hirschwald gibt es Rotwild, das man mit etwas Glück beobachten kann.\n\nDer Naturpark ist ein ruhiges Wandergebiet mit ausgeschilderten Wegen und Radrouten. Für einen Abstecher eignen sich eine Wanderung durch den Wald oder ein Besuch der Klosterburg Kastl und der Altstadt von Amberg, die beide am Rand des Naturparks liegen.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Naturpark Hirschwald“: bei Kilometer 834,2 in Fahrtrichtung Osten und bei Kilometer 851,6 in Fahrtrichtung Westen. Von der Autobahn bis Landkreis Amberg-Sulzbach sind es nach unserer Schätzung rund 16 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 16,
+    "abstecher_min": 19,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Lauterachtal.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Lauterachtal.jpg",
+      "urheber": "Muscardinus",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Naturpark Hirschwald (Lauterachtal)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Naturpark Hirschwald",
+        "url": "https://de.wikipedia.org/wiki/Naturpark_Hirschwald"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-712",
+    "slug": "klosterburg-kastl",
+    "titel": "Klosterburg Kastl",
+    "schildtext": "Klosterburg Kastl",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 835
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 839.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "kirche",
+    "ort": "Kastl (Lauterachtal)",
+    "koordinaten_schild": {
+      "lat": 49.41973,
+      "lng": 11.71422,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.3692,
+      "lng": 11.6833
+    },
+    "beschreibung": "Die Klosterburg Kastl thront auf einer langgestreckten Dolomitkuppe hoch über dem Markt Kastl im Lauterachtal, im Landkreis Amberg-Sulzbach. Die Anlage war zuerst eine Burg und wurde Anfang des 12. Jahrhunderts in ein Benediktinerkloster umgewandelt.\n\nDas Kloster wurde zu einem wichtigen geistlichen Zentrum der Oberpfalz und gab einer eigenen Klosterreform seinen Namen. Die romanische Klosterkirche ist erhalten und eindrucksvoll. Später nutzten der Malteserorden und andere Einrichtungen die Gebäude, die heute noch weitgehend vollständig stehen.\n\nVon der Klosterburg aus hat man einen weiten Blick über das Lauterachtal, das zu den schönsten Tälern im Oberpfälzer Jura gehört. Der Markt Kastl unterhalb der Burg ist ein ruhiger Ort mit alten Häusern. Für einen kurzen Halt ist ein Besuch der Kirche und ein Blick ins Tal lohnend.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Klosterburg Kastl“: bei Kilometer 835 in Fahrtrichtung Osten und bei Kilometer 839,1 in Fahrtrichtung Westen. Von der Autobahn bis Kastl (Lauterachtal) sind es nach unserer Schätzung rund 13 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 13,
+    "abstecher_min": 12,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Kloster-kastl.jpg/1920px-Kloster-kastl.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Kloster-kastl.jpg",
+      "urheber": "Oxensepp",
+      "lizenz": "CC BY-SA 2.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "alt": "Foto: Klosterburg Kastl (Kloster kastl)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Klosterburg Kastl",
+        "url": "https://de.wikipedia.org/wiki/Klosterburg_Kastl"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-713",
+    "slug": "altstadt-amberg",
+    "titel": "Altstadt Amberg",
+    "schildtext": "Amberg · Historische Altstadt",
+    "autobahn": "A6",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 835.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Amberg",
+    "koordinaten_schild": {
+      "lat": 49.40804,
+      "lng": 11.76687,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.4452,
+      "lng": 11.858
+    },
+    "beschreibung": "Amberg ist eine kreisfreie Stadt in der Oberpfalz und hat eine der am besten erhaltenen mittelalterlichen Altstädte in Bayern. Die Altstadt ist fast vollständig von einer Stadtmauer mit Toren und Türmen umgeben. Im Mittelalter wurde Amberg durch Eisenerz und Eisenhandel reich und war später Hauptstadt der Oberpfalz.\n\nDas bekannteste Bauwerk ist die Stadtbrille, ein Bogen der Stadtmauer, der die Vils überspannt. Wenn sich die beiden Bögen im Wasser spiegeln, sehen sie aus wie eine Brille. Am Marktplatz stehen das gotische Rathaus und die Basilika St. Martin, eine große Hallenkirche. Sehenswert sind auch das kurfürstliche Schloss und die Schulkirche mit ihrer prächtigen Rokoko-Ausstattung.\n\nAmberg liegt an der Bayerischen Eisenstraße. Für einen Rundgang durch die Altstadt sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Altstadt Amberg“ steht laut unserer Quelle an der A6 bei Kilometer 835,5 in Fahrtrichtung Osten. Von der Autobahn bis Amberg sind es nach unserer Schätzung rund 10 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 10,
+    "abstecher_min": 11,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Amberg_Stadtbrille.JPG/1920px-Amberg_Stadtbrille.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Amberg_Stadtbrille.JPG",
+      "urheber": "RobRoskopp",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Amberg (Amberg Stadtbrille)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Amberg",
+        "url": "https://de.wikipedia.org/wiki/Amberg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-714",
+    "slug": "kultur-schloss-theuern",
+    "titel": "Kultur-Schloss Theuern",
+    "schildtext": "Kultur-Schloss Theuern",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 846.1
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 851.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "museum",
+    "ort": "Kümmersbruck-Theuern",
+    "koordinaten_schild": {
+      "lat": 49.40087,
+      "lng": 11.97977,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.3865,
+      "lng": 11.9107
+    },
+    "beschreibung": "Das Schloss Theuern liegt im Ortsteil Theuern der Gemeinde Kümmersbruck im Landkreis Amberg-Sulzbach, an der Vils. Es war früher ein Hammerschloss, also der Sitz eines Hammerherrn, der hier ein Eisenhammerwerk betrieb. Die Eisenverarbeitung prägte die Oberpfalz über viele Jahrhunderte.\n\nHeute beherbergt das barocke Schloss das Bergbau- und Industriemuseum Ostbayern. Es zeigt die Geschichte des Bergbaus und der Industrie in der Region, von Eisenerz über Glas bis zu Graphit und Porzellan. Auf dem Gelände stehen außerdem technische Denkmäler, etwa ein Hammerwerk, eine Schleif- und Polieranlage und eine Glasschleife, die teilweise noch funktionieren.\n\nUnter dem Namen Kultur-Schloss finden hier auch Ausstellungen und Veranstaltungen statt. Für Technik- und Geschichtsinteressierte ist Theuern ein lohnender Abstecher, für den man etwa zwei Stunden einplanen sollte.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Kultur-Schloss Theuern“: bei Kilometer 846,1 in Fahrtrichtung Osten und bei Kilometer 851,1 in Fahrtrichtung Westen. Von der Autobahn bis Kümmersbruck-Theuern sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Schloss_Theuern_003.JPG/1920px-Schloss_Theuern_003.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schloss_Theuern_003.JPG",
+      "urheber": "DALIBRI",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Hammerschloss Theuern (Schloss Theuern 003)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Hammerschloss Theuern",
+        "url": "https://de.wikipedia.org/wiki/Hammerschloss_Theuern"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-715",
+    "slug": "oberpfaelzer-wald",
+    "titel": "Oberpfälzer Wald",
+    "schildtext": "Oberpfälzer Wald",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 858.6
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 907.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "natur",
+    "ort": "Oberpfalz",
+    "koordinaten_schild": {
+      "lat": 49.63451,
+      "lng": 12.48732,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.62,
+      "lng": 12.5
+    },
+    "beschreibung": "Der Oberpfälzer Wald ist ein Mittelgebirge entlang der Grenze zwischen Bayern und Tschechien. Auf tschechischer Seite heißt er Český les, Böhmischer Wald. Im Norden schließen das Fichtelgebirge und der Steinwald an, im Süden der Bayerische Wald.\n\nDas Gebirge ist sanfter als seine Nachbarn und erreicht knapp 1000 Meter. Es ist geprägt von großen Wäldern, Granitkuppen, Wiesen, Teichen und kleinen Orten. Auf den Hügeln stehen zahlreiche Burgen und Burgruinen, etwa in Leuchtenberg, Flossenbürg und Waldmünchen, sowie Wallfahrtskirchen mit weitem Blick. Bis 1989 lag der Oberpfälzer Wald am Eisernen Vorhang; heute verbinden grenzüberschreitende Wander- und Radwege beide Seiten.\n\nDie A6 führt mitten durch das Gebirge bis zur Grenze bei Waidhaus. Für einen Abstecher eignen sich eine Wanderung, ein Burgbesuch oder ein Halt an einem der Aussichtspunkte.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Oberpfälzer Wald“: bei Kilometer 858,6 in Fahrtrichtung Osten und bei Kilometer 907,1 in Fahrtrichtung Westen. Von der Autobahn bis Oberpfalz sind es nach unserer Schätzung rund 2 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 2,
+    "abstecher_min": 3,
+    "abstecher_index": 4,
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/CHKO_%C4%8Cesk%C3%BD_les_%28CZE%29_-_typical_landscape.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:CHKO_%C4%8Cesk%C3%BD_les_(CZE)_-_typical_landscape.jpg",
+      "urheber": "David Paloch ( Caroig )",
+      "lizenz": "CC BY-SA 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt": "Foto: Oberpfälzer Wald (CHKO Český les (CZE)   typical landscape)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Oberpfälzer Wald",
+        "url": "https://de.wikipedia.org/wiki/Oberpf%C3%A4lzer_Wald"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-716",
+    "slug": "freilandmuseum-oberpfalz",
+    "titel": "Freilandmuseum Oberpfalz",
+    "schildtext": "Oberpfälzer Freilandmuseum",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 865.7
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 871.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "museum",
+    "ort": "Nabburg-Neusath",
+    "koordinaten_schild": {
+      "lat": 49.46728,
+      "lng": 12.13537,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.4658,
+      "lng": 12.2201
+    },
+    "beschreibung": "Das Freilandmuseum Oberpfalz liegt bei Nabburg im Landkreis Schwandorf und wird vom Bezirk Oberpfalz getragen. Es zeigt, wie die Menschen auf dem Land in der Oberpfalz früher lebten und arbeiteten.\n\nAuf dem weitläufigen Gelände stehen Bauernhöfe, Mühlen, Schmieden, Kapellen und Wohnhäuser aus verschiedenen Teilen der Oberpfalz, die an ihren alten Standorten abgebaut und hier wieder aufgebaut wurden. Zum Museum gehört auch ein Hofmarkschloss in Perschen. Auf Feldern und Weiden werden alte Nutzpflanzen angebaut und alte Haustierrassen gehalten.\n\nAn vielen Tagen werden Handwerk und landwirtschaftliche Arbeiten vorgeführt, und es gibt Feste rund ums Jahr. Für Familien mit Kindern ist das Museum ein lohnendes Ziel, für das man einen halben Tag einplanen sollte. Die historische Altstadt von Nabburg liegt ganz in der Nähe.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Freilandmuseum Oberpfalz“: bei Kilometer 865,7 in Fahrtrichtung Osten und bei Kilometer 871,1 in Fahrtrichtung Westen. Von der Autobahn bis Nabburg-Neusath sind es nach unserer Schätzung rund 10 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 10,
+    "abstecher_min": 16,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Perschen-Neusath-WJP-1.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Perschen-Neusath-WJP-1.jpg",
+      "urheber": "W.J.Pilsak",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Freilandmuseum Oberpfalz (Perschen Neusath WJP 1)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Freilandmuseum Oberpfalz",
+        "url": "https://de.wikipedia.org/wiki/Freilandmuseum_Oberpfalz"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-717",
+    "slug": "historisches-nabburg",
+    "titel": "Historisches Nabburg",
+    "schildtext": "Historisches Nabburg",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 866.1
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 870.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Nabburg",
+    "koordinaten_schild": {
+      "lat": 49.46242,
+      "lng": 12.13431,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.4533,
+      "lng": 12.1808
+    },
+    "beschreibung": "Nabburg im Landkreis Schwandorf liegt auf einem Bergsporn hoch über der Naab. Die Stadt gehört zu den ältesten in der Oberpfalz und hat ihr mittelalterliches Gesicht gut bewahrt.\n\nDie Altstadt ist fast vollständig von einer Stadtmauer mit Toren und Türmen umgeben. Am oberen Markt steht die gotische Stadtpfarrkirche St. Johannes Baptist, eine der bedeutendsten gotischen Kirchen der Oberpfalz. Durch enge Gassen gelangt man zu Bürgerhäusern und Aussichtspunkten mit Blick über das Naabtal. Unterhalb der Altstadt liegt die Vorstadt Venedig an der Naab.\n\nFür einen kurzen Halt nahe der A6 und der A93 ist ein Spaziergang über die Mauer und durch die Gassen lohnend. Wer mehr Zeit hat, besucht das Freilandmuseum Oberpfalz, das nur wenige Kilometer entfernt liegt.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Historisches Nabburg“: bei Kilometer 866,1 in Fahrtrichtung Osten und bei Kilometer 870,8 in Fahrtrichtung Westen. Von der Autobahn bis Nabburg sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Nabburg_06_09_2013_02.jpg/1920px-Nabburg_06_09_2013_02.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Nabburg_06_09_2013_02.jpg",
+      "urheber": "Alois Köppl, Gleiritsch",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Nabburg (Nabburg 06 09 2013 02)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Nabburg",
+        "url": "https://de.wikipedia.org/wiki/Nabburg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-718",
+    "slug": "schmuzerkirche-pfreimd",
+    "titel": "Schmuzerkirche Pfreimd",
+    "schildtext": "Barocke Schmuzerkirche · Landgrafenstadt Pfreimd",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 870.9
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 877.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "kirche",
+    "ort": "Pfreimd",
+    "koordinaten_schild": {
+      "lat": 49.50612,
+      "lng": 12.15891,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.494,
+      "lng": 12.1797
+    },
+    "beschreibung": "Pfreimd im Landkreis Schwandorf war im 16. Jahrhundert Residenz der Landgrafen von Leuchtenberg. Daran erinnert der Beiname Landgrafenstadt auf der Tafel. Wichtigstes Bauwerk der kleinen Stadt ist die katholische Pfarrkirche Mariä Himmelfahrt.\n\nDie ursprünglich gotische Kirche wurde in der Barockzeit umgebaut und prächtig ausgestattet. Den Stuck schufen Künstler aus der Familie Schmuzer, einer berühmten Stuckateurfamilie aus Wessobrunn in Oberbayern – daher der Name Schmuzerkirche. Das helle Innere mit seinen Stuckverzierungen gilt als einheitliches barockes Raumkunstwerk.\n\nPfreimd liegt an der Mündung der Pfreimd in die Naab. Neben der Kirche gibt es Reste der Landgrafenresidenz und ein Museum zur Stadtgeschichte. Für einen kurzen Halt nahe der A6 und der A93 ist ein Besuch der Kirche lohnend.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Schmuzerkirche Pfreimd“: bei Kilometer 870,9 in Fahrtrichtung Osten und bei Kilometer 877,6 in Fahrtrichtung Westen. Von der Autobahn bis Pfreimd sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Bild_Pfreimd_Marktplatz_2010.JPG/1920px-Bild_Pfreimd_Marktplatz_2010.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bild_Pfreimd_Marktplatz_2010.JPG",
+      "urheber": "Alois Köppl, Gleiritsch",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Mariä Himmelfahrt (Pfreimd) (Bild Pfreimd Marktplatz 2010)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Mariä Himmelfahrt (Pfreimd)",
+        "url": "https://de.wikipedia.org/wiki/Mari%C3%A4_Himmelfahrt_(Pfreimd)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-719",
+    "slug": "burg-wernberg",
+    "titel": "Burg Wernberg",
+    "schildtext": "Burg Wernberg",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 876.4
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 879.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "burg",
+    "ort": "Wernberg-Köblitz",
+    "koordinaten_schild": {
+      "lat": 49.52672,
+      "lng": 12.18218,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.5393,
+      "lng": 12.1655
+    },
+    "beschreibung": "Die Burg Wernberg steht auf einem Felssporn über dem Markt Wernberg-Köblitz im Landkreis Schwandorf, am Rand des Oberpfälzer Waldes. Sie wurde im Mittelalter errichtet und ist eine der am besten erhaltenen Burgen der Oberpfalz.\n\nDie Anlage hat einen mächtigen Bergfried, Wohnbauten und einen Burghof und wurde über die Jahrhunderte fast durchgehend genutzt. Bis 2019 war darin ein Hotel mit Restaurant untergebracht; seitdem wird sie anders genutzt, und Innenbesichtigungen sind nur eingeschränkt möglich.\n\nAuch von außen ist die Burg eindrucksvoll, vor allem mit ihrem Turm über dem Naabtal. Unterhalb liegt der Ort mit Kirche und Marktplatz. Für Reisende auf der A6 oder der A93 bietet sich ein kurzer Halt mit Blick auf die Burg an.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Burg Wernberg“: bei Kilometer 876,4 in Fahrtrichtung Osten und bei Kilometer 879,1 in Fahrtrichtung Westen. Von der Autobahn bis Wernberg-Köblitz sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Burg_Wernberg_2011_01.jpg/1920px-Burg_Wernberg_2011_01.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Burg_Wernberg_2011_01.jpg",
+      "urheber": "Alois Köppl, Gleiritsch",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Burg Wernberg (Burg Wernberg 2011 01)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Burg Wernberg",
+        "url": "https://de.wikipedia.org/wiki/Burg_Wernberg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-720",
+    "slug": "geologischer-lehrpfad-taennesberg",
+    "titel": "Geologischer Lehrpfad Tännesberg",
+    "schildtext": "Tännesberg · Geologischer Lehrpfad",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 883
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 889.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "natur",
+    "ort": "Tännesberg",
+    "koordinaten_schild": {
+      "lat": 49.57614,
+      "lng": 12.27221,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.5306,
+      "lng": 12.325
+    },
+    "beschreibung": "Tännesberg ist ein Markt im Landkreis Neustadt an der Waldnaab im Oberpfälzer Wald. Der Ort und sein Ortsteil Sankt Jodok sind staatlich anerkannte Erholungsorte. Die Tafel weist auf einen geologischen Lehrpfad hin.\n\nDer Oberpfälzer Wald gehört geologisch zur Böhmischen Masse, einem der ältesten Gebirge Mitteleuropas. Auf dem Lehrpfad erfährt man, wie Granit und Gneis entstanden, wie Felsen verwittern und welche Mineralien in der Gegend vorkommen. Tafeln an markanten Felsen und Aufschlüssen erklären die Erdgeschichte.\n\nRund um Tännesberg gibt es außerdem Wälder, Moore und Teiche, die zu einem Naturschutzgebiet gehören. Wanderwege verbinden den Lehrpfad mit Aussichtspunkten und dem Burgstall auf dem Schlossberg. Für Reisende, die sich nach der Fahrt bewegen möchten, ist eine Wanderung hier ein guter Ausgleich.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Geologischer Lehrpfad Tännesberg“: bei Kilometer 883 in Fahrtrichtung Osten und bei Kilometer 889,4 in Fahrtrichtung Westen. Von der Autobahn bis Tännesberg sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Blick_vom_Burgstall_T%C3%A4nnesberg.JPG/1920px-Blick_vom_Burgstall_T%C3%A4nnesberg.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Blick_vom_Burgstall_T%C3%A4nnesberg.JPG",
+      "urheber": "Alois Köppl, Gleiritsch",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Tännesberg (Blick vom Burgstall Tännesberg)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Tännesberg",
+        "url": "https://de.wikipedia.org/wiki/T%C3%A4nnesberg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-721",
+    "slug": "burg-leuchtenberg",
+    "titel": "Burg Leuchtenberg",
+    "schildtext": "Leuchtenberg · Burg und Festspiele",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 884.1
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 889
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "burg",
+    "ort": "Leuchtenberg",
+    "koordinaten_schild": {
+      "lat": 49.58524,
+      "lng": 12.28023,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.5973,
+      "lng": 12.2568
+    },
+    "beschreibung": "Leuchtenberg ist ein kleiner Markt im Landkreis Neustadt an der Waldnaab, im Naturpark Nördlicher Oberpfälzer Wald. Über dem Ort ragt die Ruine der Burg Leuchtenberg auf, Stammsitz der Landgrafen von Leuchtenberg, die im Mittelalter zu den mächtigsten Adelsgeschlechtern der Region gehörten.\n\nDie Burg gilt als eine der größten Burgruinen der Oberpfalz. Erhalten sind der Bergfried, Teile des Palas und die Ringmauern. Vom Turm hat man einen weiten Blick über den Oberpfälzer Wald bis nach Tschechien. Die Ruine ist in der Saison zugänglich.\n\nJeden Sommer finden im Burghof die Burgfestspiele Leuchtenberg statt, mit Theaterstücken unter freiem Himmel vor der Kulisse der Burgmauern. Für Reisende auf der A6 ist ein Besuch der Burg ein lohnender Abstecher, vor allem bei klarem Wetter.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Burg Leuchtenberg“: bei Kilometer 884,1 in Fahrtrichtung Osten und bei Kilometer 889 in Fahrtrichtung Westen. Von der Autobahn bis Leuchtenberg sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Leuchtenberg.JPG/1920px-Leuchtenberg.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Leuchtenberg.JPG",
+      "urheber": "Alois Köppl, Gleiritsch",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Leuchtenberg (Leuchtenberg)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Leuchtenberg",
+        "url": "https://de.wikipedia.org/wiki/Leuchtenberg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-722",
+    "slug": "wallfahrtskirche-fahrenberg",
+    "titel": "Wallfahrtskirche Fahrenberg",
+    "schildtext": "Wallfahrtskirche Fahrenberg",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 888.4
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 897.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "kirche",
+    "ort": "Waldthurn-Oberfahrenberg",
+    "koordinaten_schild": {
+      "lat": 49.61882,
+      "lng": 12.36459,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.6677,
+      "lng": 12.3659
+    },
+    "beschreibung": "Der Fahrenberg ist ein Berg von gut 800 Metern Höhe im Oberpfälzer Wald, in der Gemeinde Waldthurn. Auf seinem Gipfel liegt der kleine Wallfahrtsort Oberfahrenberg mit einer Wallfahrtskirche, die der Muttergottes geweiht ist. Der Ort hat nur wenige Einwohner.\n\nDie Wallfahrt auf den Fahrenberg hat eine lange Tradition. Die heutige Kirche ist barock ausgestattet und Ziel zahlreicher Pilger, besonders an Marienfesten. Neben der Kirche gibt es eine Gastwirtschaft, in der man einkehren kann.\n\nVom Gipfel aus hat man einen der schönsten Rundblicke im nördlichen Oberpfälzer Wald, über bewaldete Höhen bis nach Tschechien und bei guter Sicht zum Fichtelgebirge. Für Reisende auf der A6 ist der Fahrenberg ein ruhiger Ort für eine Pause mit Aussicht.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Wallfahrtskirche Fahrenberg“: bei Kilometer 888,4 in Fahrtrichtung Osten und bei Kilometer 897,5 in Fahrtrichtung Westen. Von der Autobahn bis Waldthurn-Oberfahrenberg sind es nach unserer Schätzung rund 13 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 13,
+    "abstecher_min": 12,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Oberfahrenberg",
+        "url": "https://de.wikipedia.org/wiki/Oberfahrenberg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-723",
+    "slug": "schloss-friedrichsburg",
+    "titel": "Schloss Friedrichsburg",
+    "schildtext": "Schloss Friedrichsburg",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 889.1
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 896.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "burg",
+    "ort": "Vohenstrauß",
+    "koordinaten_schild": {
+      "lat": 49.61483,
+      "lng": 12.345,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.6207,
+      "lng": 12.3431
+    },
+    "beschreibung": "Schloss Friedrichsburg ist das Wahrzeichen der Stadt Vohenstrauß im Landkreis Neustadt an der Waldnaab. Pfalzgraf Friedrich von Pfalz-Vohenstrauß ließ es Ende des 16. Jahrhunderts bauen, und nach ihm ist es benannt.\n\nDas Renaissanceschloss ist unverwechselbar: Es hat einen fast quadratischen Grundriss und sechs runde Türme mit Zwiebelhauben, die es schon von Weitem erkennbar machen. Es steht auf einer Anhöhe am Rand der Stadt und war früher von einem Wassergraben umgeben. Heute wird es für Veranstaltungen und Ausstellungen genutzt.\n\nVohenstrauß ist ein kleines Städtchen im Oberpfälzer Wald. Für Reisende auf der A6 ist ein Blick auf das ungewöhnliche Schloss ein schöner kurzer Halt, verbunden mit einem Spaziergang durch den Ort.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Schloss Friedrichsburg“: bei Kilometer 889,1 in Fahrtrichtung Osten und bei Kilometer 896,7 in Fahrtrichtung Westen. Von der Autobahn bis Vohenstrauß sind es nach unserer Schätzung rund 2 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 2,
+    "abstecher_min": 3,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Vohenstrauss_14_Juli_2013_04.jpg/1920px-Vohenstrauss_14_Juli_2013_04.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Vohenstrauss_14_Juli_2013_04.jpg",
+      "urheber": "A. Köppl",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Schloss Friedrichsburg (Vohenstrauss 14 Juli 2013 04)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Schloss Friedrichsburg",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Friedrichsburg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-724",
+    "slug": "wieskirche-moosbach-und-schloss-burgtreswitz",
+    "titel": "Wieskirche Moosbach und Schloss Burgtreswitz",
+    "schildtext": "Wieskirche Moosbach · Schloss Burgtreswitz",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 896.7
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 902.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "kirche",
+    "ort": "Moosbach (Oberpfalz)",
+    "koordinaten_schild": {
+      "lat": 49.61257,
+      "lng": 12.40446,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.5928,
+      "lng": 12.4148
+    },
+    "beschreibung": "Bei Moosbach im Landkreis Neustadt an der Waldnaab stehen zwei Sehenswürdigkeiten, auf die eine gemeinsame Tafel hinweist. Die Wieskirche Zum gegeißelten Heiland ist eine katholische Wallfahrtskirche am Ortsrand von Grub, etwa 200 Meter von Moosbach entfernt.\n\nWie die berühmte Wieskirche in Oberbayern ist sie dem gegeißelten Heiland geweiht, und die Wallfahrt geht auf eine ähnliche Verehrung zurück. Die Kirche ist barock ausgestattet und liegt ruhig zwischen Wiesen.\n\nSchloss Burgtreswitz, nicht weit entfernt, geht auf eine mittelalterliche Burg zurück und war Sitz einer Herrschaft. Die Anlage mit Turm und Mauern wird heute von einem Verein erhalten und für Veranstaltungen genutzt. Für Reisende auf der A6 nahe der Grenze zu Tschechien sind beide Ziele ein ruhiger Halt abseits der Autobahn.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Wieskirche Moosbach und Schloss Burgtreswitz“: bei Kilometer 896,7 in Fahrtrichtung Osten und bei Kilometer 902,4 in Fahrtrichtung Westen. Von der Autobahn bis Moosbach (Oberpfalz) sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Wieskirche_Moosbach.JPG/1920px-Wieskirche_Moosbach.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Wieskirche_Moosbach.JPG",
+      "urheber": "Konrad Lackerbeck",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Wieskirche (Grub) (Wieskirche Moosbach)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Wieskirche (Grub)",
+        "url": "https://de.wikipedia.org/wiki/Wieskirche_(Grub)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-725",
+    "slug": "rosenquarzstadt-pleystein",
+    "titel": "Rosenquarzstadt Pleystein",
+    "schildtext": "Pleystein · Rosenquarzstadt",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 897.2
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 901.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "natur",
+    "ort": "Pleystein",
+    "koordinaten_schild": {
+      "lat": 49.6246,
+      "lng": 12.42943,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.65,
+      "lng": 12.4167
+    },
+    "beschreibung": "Pleystein ist eine kleine Stadt im Landkreis Neustadt an der Waldnaab, nahe der Grenze zu Tschechien. Mitten im Ort ragt ein steiler Felsen auf, der aus Rosenquarz besteht – daher der Beiname Rosenquarzstadt.\n\nDer Kreuzberg gilt als einer der größten Rosenquarzfelsen Mitteleuropas. Auf seinem Gipfel steht die Wallfahrtskirche Heilig Kreuz, zu der ein Weg hinaufführt. Von oben hat man einen weiten Blick über die Stadt und den Oberpfälzer Wald. Der Quarz schimmert an manchen Stellen rosa, ist aber oft auch weißlich und grau.\n\nIn Pleystein gibt es außerdem ein Museum zu Mineralien und zur Stadtgeschichte. Der Ort liegt an Wander- und Radwegen durch den Oberpfälzer Wald. Für Reisende auf der A6 ist ein Aufstieg auf den Kreuzberg ein lohnender kurzer Halt.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Rosenquarzstadt Pleystein“: bei Kilometer 897,2 in Fahrtrichtung Osten und bei Kilometer 901,9 in Fahrtrichtung Westen. Von der Autobahn bis Pleystein sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Pleystein_04_Mai_2014_01.JPG/1920px-Pleystein_04_Mai_2014_01.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Pleystein_04_Mai_2014_01.JPG",
+      "urheber": "Alois Köppl, Gleiritsch (=Zusatz)",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Pleystein (Pleystein 04 Mai 2014 01)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Pleystein",
+        "url": "https://de.wikipedia.org/wiki/Pleystein"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-726",
+    "slug": "centrum-bavaria-bohemia-schoensee",
+    "titel": "Centrum Bavaria Bohemia Schönsee",
+    "schildtext": "Schönsee · Centrum Bavaria Bohemia",
+    "autobahn": "A6",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 901.2
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 907.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "museum",
+    "ort": "Schönsee",
+    "koordinaten_schild": {
+      "lat": 49.63451,
+      "lng": 12.48732,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.5106,
+      "lng": 12.5483
+    },
+    "beschreibung": "Schönsee ist eine kleine Stadt im Nordosten des Landkreises Schwandorf, direkt an der Grenze zu Tschechien. Hier hat das Centrum Bavaria Bohemia seinen Sitz, ein bayerisch-tschechisches Kulturzentrum, auf das die Tafel hinweist.\n\nDas Zentrum will die Menschen auf beiden Seiten der Grenze zusammenbringen, die bis 1989 durch den Eisernen Vorhang getrennt waren. Es organisiert Ausstellungen, Konzerte, Lesungen und Begegnungen und informiert über Kultur und Geschichte der Nachbarregionen. Ein Informationsbereich stellt Ausflugsziele beiderseits der Grenze vor.\n\nSchönsee liegt im Oberpfälzer Wald und ist ein Erholungsort mit Wanderwegen, Langlaufloipen und Aussichtspunkten. Für Reisende auf der A6 Richtung Prag ist das Kulturzentrum ein guter Ort, um mehr über die Grenzregion zu erfahren.\n\nAn der A6 gibt es laut unserer Quelle zwei Tafeln für „Centrum Bavaria Bohemia Schönsee“: bei Kilometer 901,2 in Fahrtrichtung Osten und bei Kilometer 907,7 in Fahrtrichtung Westen. Von der Autobahn bis Schönsee sind es nach unserer Schätzung rund 16 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 16,
+    "abstecher_min": 15,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Bild_Schoensee_2010_01.JPG/1920px-Bild_Schoensee_2010_01.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bild_Schoensee_2010_01.JPG",
+      "urheber": "Alois Köppl, Gleiritsch http://online-2000.de (Zusatz)",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Schönsee (Bild Schoensee 2010 01)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Schönsee",
+        "url": "https://de.wikipedia.org/wiki/Sch%C3%B6nsee"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
   }
 ]
