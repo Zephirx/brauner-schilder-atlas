@@ -26293,5 +26293,1811 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-469",
+    "slug": "muensterland",
+    "titel": "Münsterland",
+    "schildtext": "Münsterland",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 242.6
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 298.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "natur",
+    "ort": "Münsterland",
+    "koordinaten_schild": {
+      "lat": 51.9931,
+      "lng": 7.56386,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.9629,
+      "lng": 7.6287
+    },
+    "beschreibung": "Das Münsterland ist eine Region im nordwestlichen Westfalen mit der Großstadt Münster als Zentrum. Im Nordosten wird es vom Teutoburger Wald begrenzt, im Süden von der Lippe, im Westen reicht es bis an die Niederlande. Eine feste Abgrenzung gibt es nicht; je nach Blickwinkel wird es historisch, landschaftlich oder politisch unterschiedlich gefasst.\n\nDie Landschaft ist flach bis leicht hügelig und von Feldern, Wallhecken, Bauernhöfen und kleinen Wäldern geprägt. Bekannt ist das Münsterland für seine vielen Wasserburgen und Schlösser – über hundert sind erhalten, darunter Burg Vischering und Schloss Nordkirchen. Dazu kommt ein dichtes Netz an Radwegen, und das Fahrrad, im Münsterland Leeze genannt, ist hier fast ein Wahrzeichen.\n\nFür einen Abstecher eignet sich eine Radtour auf der 100-Schlösser-Route oder ein Bummel durch Münster mit Prinzipalmarkt und Dom.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Münsterland“: bei Kilometer 242,6 in Fahrtrichtung Süden und bei Kilometer 298,5 in Fahrtrichtung Norden. Von der Autobahn bis Münsterland sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 12,
+    "abstecher_index": 4,
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/D%C3%BClmen%2C_Kirchspiel%2C_B%C3%B6rnste%2C_Felder_und_B%C3%A4ume_--_2017_--_3238.jpg/1920px-D%C3%BClmen%2C_Kirchspiel%2C_B%C3%B6rnste%2C_Felder_und_B%C3%A4ume_--_2017_--_3238.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Kirchspiel,_B%C3%B6rnste,_Felder_und_B%C3%A4ume_--_2017_--_3238.jpg",
+      "urheber": "Dietmar Rabich",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Münsterland (Dülmen, Kirchspiel, Börnste, Felder und Bäume   2017   3238)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Münsterland",
+        "url": "https://de.wikipedia.org/wiki/M%C3%BCnsterland"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-470",
+    "slug": "burg-vischering",
+    "titel": "Burg Vischering",
+    "schildtext": "Burg Vischering",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 280.6
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 284.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "burg",
+    "ort": "Lüdinghausen",
+    "koordinaten_schild": {
+      "lat": 51.83662,
+      "lng": 7.59067,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.7761,
+      "lng": 7.4431
+    },
+    "beschreibung": "Burg Vischering am nördlichen Rand von Lüdinghausen ist eine der ältesten und am besten erhaltenen Wasserburgen des Münsterlandes. Der Bischof von Münster ließ sie in der zweiten Hälfte des 13. Jahrhunderts als Trutzburg errichten. Nach einem Brand wurde sie im 16. Jahrhundert fast vollständig neu gebaut, hat aber ihren wehrhaften Charakter bewahrt.\n\nDie Burg besteht aus einer Vorburg und einer Hauptburg, die jeweils auf eigenen Inseln liegen und von Gräften umgeben sind. Über Brücken gelangt man hinein. Im Inneren ist das Münsterland-Museum untergebracht, das die Geschichte der Burgen und Schlösser der Region und das Leben ihrer Bewohner zeigt.\n\nLüdinghausen hat neben Vischering noch zwei weitere Burgen, sodass sich ein kleiner Rundgang lohnt. Für die Burg mit Museum sollte man ein bis zwei Stunden einplanen.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Burg Vischering“: bei Kilometer 280,6 in Fahrtrichtung Süden und bei Kilometer 284,3 in Fahrtrichtung Norden. Von der Autobahn bis Lüdinghausen sind es nach unserer Schätzung rund 21 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 21,
+    "abstecher_min": 19,
+    "abstecher_index": 2,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/L%C3%BCdinghausen%2C_Burg_Vischering_--_2013_--_0293.jpg/1920px-L%C3%BCdinghausen%2C_Burg_Vischering_--_2013_--_0293.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:L%C3%BCdinghausen,_Burg_Vischering_--_2013_--_0293.jpg",
+      "urheber": "Dietmar Rabich",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Burg Vischering (Lüdinghausen, Burg Vischering   2013   0293)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Burg Vischering",
+        "url": "https://de.wikipedia.org/wiki/Burg_Vischering"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-471",
+    "slug": "schloss-nordkirchen",
+    "titel": "Schloss Nordkirchen",
+    "schildtext": "Schloss Nordkirchen · Westfälisches Versailles",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 291.5
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 296
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "burg",
+    "ort": "Nordkirchen",
+    "koordinaten_schild": {
+      "lat": 51.75061,
+      "lng": 7.64667,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.7326,
+      "lng": 7.5337
+    },
+    "beschreibung": "Schloss Nordkirchen wird das Westfälische Versailles genannt. Die barocke Dreiflügelanlage entstand von 1703 bis 1734 für den Fürstbischof Friedrich Christian von Plettenberg nach Entwürfen von Gottfried Laurenz Pictorius und Johann Conrad Schlaun. Sie gilt als größtes Wasserschloss Westfalens.\n\nDas rote Backsteinschloss liegt auf einer Insel, umgeben von Gräften und einem großen Park mit Skulpturen, Alleen, der Oranienburg und einer Orangerie. Im Inneren sind das Vestibül, der Festsaal und die Schlosskapelle besonders sehenswert. Heute ist im Schloss die Hochschule für Finanzen des Landes Nordrhein-Westfalen untergebracht, weshalb die Räume nur bei Führungen zugänglich sind.\n\nDer Park ist frei zugänglich und lädt zu einem langen Spaziergang ein. Nordkirchen liegt nur wenige Kilometer von der A1 entfernt und ist ein lohnender Halt zwischen Münster und Dortmund.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Schloss Nordkirchen“: bei Kilometer 291,5 in Fahrtrichtung Süden und bei Kilometer 296 in Fahrtrichtung Norden. Von der Autobahn bis Nordkirchen sind es nach unserer Schätzung rund 18 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 18,
+    "abstecher_min": 16,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Aerial_image_of_Schloss_Nordkirchen_%28view_from_the_southeast%29.jpg/1920px-Aerial_image_of_Schloss_Nordkirchen_%28view_from_the_southeast%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Schloss_Nordkirchen_(view_from_the_southeast).jpg",
+      "urheber": "Carsten Steger",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Schloss Nordkirchen (Aerial image of Schloss Nordkirchen (view from the southeast))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Schloss Nordkirchen",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Nordkirchen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-472",
+    "slug": "schloss-cappenberg",
+    "titel": "Schloss Cappenberg",
+    "schildtext": "Schloss Cappenberg",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 301.2
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 312.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "burg",
+    "ort": "Selm-Cappenberg",
+    "koordinaten_schild": {
+      "lat": 51.65619,
+      "lng": 7.68303,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.6508,
+      "lng": 7.539
+    },
+    "beschreibung": "Schloss Cappenberg liegt auf einer Anhöhe am nördlichen Rand von Lünen, umgeben von ausgedehnten Buchenwäldern. Früher war es ein Stift der Prämonstratenser-Chorherren, gegründet im 12. Jahrhundert von den Grafen von Cappenberg, die dafür ihre Burg stifteten. Es war das erste Prämonstratenserstift in Deutschland.\n\nVon der Anhöhe hat man einen weiten Blick über die Lippeauen bis ins östliche Ruhrgebiet. In der romanischen Stiftskirche wird der Cappenberger Kopf aufbewahrt, ein vergoldetes Kopfreliquiar aus dem 12. Jahrhundert, das als ältestes Porträt Kaiser Friedrich Barbarossas gilt. Im 19. Jahrhundert lebte der preußische Reformer Freiherr vom Stein auf dem Schloss, wo er 1831 starb.\n\nFür einen Abstecher eignen sich ein Besuch der Stiftskirche und ein Spaziergang im Wald. Das Schloss selbst wird für Ausstellungen genutzt.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Schloss Cappenberg“: bei Kilometer 301,2 in Fahrtrichtung Süden und bei Kilometer 312,6 in Fahrtrichtung Norden. Von der Autobahn bis Selm-Cappenberg sind es nach unserer Schätzung rund 16 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 16,
+    "abstecher_min": 16,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Aerial_image_of_Cappenberg_Castle_%28view_from_the_south%29.jpg/1920px-Aerial_image_of_Cappenberg_Castle_%28view_from_the_south%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Cappenberg_Castle_(view_from_the_south).jpg",
+      "urheber": "Carsten Steger",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Kloster Cappenberg (Aerial image of Cappenberg Castle (view from the south))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Kloster Cappenberg",
+        "url": "https://de.wikipedia.org/wiki/Kloster_Cappenberg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-473",
+    "slug": "historischer-stadtkern-werne",
+    "titel": "Historischer Stadtkern Werne",
+    "schildtext": "Historischer Stadtkern Werne",
+    "autobahn": "A1",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 303
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "stadt",
+    "ort": "Werne",
+    "koordinaten_schild": {
+      "lat": 51.66568,
+      "lng": 7.68219,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.6627,
+      "lng": 7.6355
+    },
+    "beschreibung": "Werne liegt an der Lippe im südlichen Münsterland und hat gut 30.000 Einwohner. Die Stadt gehört zum Kreis Unna und markiert den Übergang vom ländlichen Münsterland zum Ruhrgebiet.\n\nDer historische Stadtkern rund um den Marktplatz ist gut erhalten. Hier stehen das Alte Rathaus mit seinem Treppengiebel aus dem 16. Jahrhundert, Bürgerhäuser aus Fachwerk und Backstein sowie die Kirche St. Christophorus mit ihrem markanten Turm. Ein Kapuzinerkloster am Rand der Altstadt ist bis heute bewohnt. Werne ist außerdem ein Solebad: Im Natur-Solebad kann man in salzhaltigem Wasser schwimmen.\n\nFür eine kurze Pause von der A1 bietet sich ein Bummel über den Markt an. Jedes Jahr im Herbst findet die Sim-Jü statt, eine große Kirmes, die viele Besucher anzieht.\n\nDie braune Tafel für „Historischer Stadtkern Werne“ steht laut unserer Quelle an der A1 bei Kilometer 303 in Fahrtrichtung Süden. Von der Autobahn bis Werne sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 9,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Werne-Altes-Rathaus-DSC_0067.JPG/1920px-Werne-Altes-Rathaus-DSC_0067.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Werne-Altes-Rathaus-DSC_0067.JPG",
+      "urheber": "Mbdortmund",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Werne (Werne Altes Rathaus DSC 0067)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Werne",
+        "url": "https://de.wikipedia.org/wiki/Werne"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-474",
+    "slug": "lindenbrauerei-unna",
+    "titel": "Lindenbrauerei Unna",
+    "schildtext": "Industriekultur · Lindenbrauerei Unna",
+    "autobahn": "A1",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 331.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "industrie",
+    "ort": "Unna",
+    "koordinaten_schild": {
+      "lat": 51.53634,
+      "lng": 7.66115,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.5347,
+      "lng": 7.6853
+    },
+    "beschreibung": "Die Lindenbrauerei in Unna wurde ab 1859 in mehreren Bauabschnitten errichtet und braute bis 1979 die über die Grenzen der Stadt hinaus bekannten Linden-Biere. Zunächst hieß sie Rasche & Beckmann, ab 1880 trug sie den Namen Linden-Brauerei.\n\nNach dem Ende des Brauens blieben das Sudhaus, das Kesselhaus und weitere Gebäude erhalten und wurden zu einem Kulturzentrum umgebaut. Heute finden hier Konzerte, Theater und Ausstellungen statt. Im Keller ist das Zentrum für Internationale Lichtkunst untergebracht, ein weltweit einzigartiges Museum, das ausschließlich Kunstwerke aus Licht zeigt – in den alten Gärkellern wirken die Installationen besonders eindrucksvoll.\n\nDie Tafel steht für Industriekultur, die in der Region auf viele Arten weiterlebt. Für einen Abstecher lohnt sich vor allem eine Führung durch die Lichtkunst-Ausstellung; die Zeiten sollte man vorab prüfen.\n\nDie braune Tafel für „Lindenbrauerei Unna“ steht laut unserer Quelle an der A1 bei Kilometer 331,2 in Fahrtrichtung Norden. Von der Autobahn bis Unna sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Unna_lindenbrauerei_front.jpg/1920px-Unna_lindenbrauerei_front.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Unna_lindenbrauerei_front.jpg",
+      "urheber": "User smial",
+      "lizenz": "CC BY-SA 2.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "alt": "Foto: Lindenbrauerei (Unna lindenbrauerei front)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Lindenbrauerei",
+        "url": "https://de.wikipedia.org/wiki/Lindenbrauerei"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-475",
+    "slug": "schloss-hohenlimburg",
+    "titel": "Schloss Hohenlimburg",
+    "schildtext": "Schloss Hohenlimburg",
+    "autobahn": "A1",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 346.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "burg",
+    "ort": "Hagen-Hohenlimburg",
+    "koordinaten_schild": {
+      "lat": 51.3818,
+      "lng": 7.43619,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.3452,
+      "lng": 7.5706
+    },
+    "beschreibung": "Schloss Hohenlimburg ist die einzige weitgehend im mittelalterlichen Zustand erhaltene Höhenburg in Westfalen. Sie liegt auf dem Schlossberg über dem Hagener Stadtteil Hohenlimburg, und wegen der malerischen Lage nennt man das Ensemble aus Stadt und Schloss auch das Westfälische Heidelberg.\n\nDie Anlage reicht ins 13. Jahrhundert zurück und war bis zum frühen 19. Jahrhundert Mittelpunkt der kleinen Grafschaft Limburg. Ringmauer, Bergfried, Palas und Torhaus vermitteln einen guten Eindruck einer mittelalterlichen Burg. Heute beherbergt das Schloss ein Museum zur Geschichte der Burg und der Grafschaft sowie ein Kaltwalzmuseum, das an die örtliche Stahlindustrie erinnert.\n\nIm Sommer finden im Schlosshof Konzerte und Theater statt. Vom Schlossberg hat man einen schönen Blick ins Lennetal. Die A1 und die A45 liegen in unmittelbarer Nähe.\n\nDie braune Tafel für „Schloss Hohenlimburg“ steht laut unserer Quelle an der A1 bei Kilometer 346,5 in Fahrtrichtung Norden. Von der Autobahn bis Hagen-Hohenlimburg sind es nach unserer Schätzung rund 17 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 17,
+    "abstecher_min": 22,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Schloss_Hohenlimburg_-_Deutsches_Kaltwalzmuseum_05_ies.jpg/1920px-Schloss_Hohenlimburg_-_Deutsches_Kaltwalzmuseum_05_ies.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schloss_Hohenlimburg_-_Deutsches_Kaltwalzmuseum_05_ies.jpg",
+      "urheber": "Frank Vincentz",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Schloss Hohenlimburg (Schloss Hohenlimburg   Deutsches Kaltwalzmuseum 05 ies)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Schloss Hohenlimburg",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Hohenlimburg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-476",
+    "slug": "kluterthoehle",
+    "titel": "Kluterthöhle",
+    "schildtext": "Kluterthöhle · Nationales Naturmonument",
+    "autobahn": "A1",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 370.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "natur",
+    "ort": "Ennepetal",
+    "koordinaten_schild": {
+      "lat": 51.32845,
+      "lng": 7.31433,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.2992,
+      "lng": 7.3547
+    },
+    "beschreibung": "Die Kluterthöhle in Ennepetal südlich des Ruhrgebiets ist eine der größten Naturhöhlen Deutschlands und wurde als Nationales Naturmonument ausgezeichnet. Sie entstand in einer Schicht aus Riffkalk, die sich vor rund 370 Millionen Jahren im Devon in einem Meer gebildet hat.\n\nDie Höhle ist ein Labyrinth aus Gängen, in denen man Versteinerungen von Meerestieren an den Wänden erkennen kann. Die Temperatur liegt das ganze Jahr bei konstant zehn Grad. Wegen ihres besonderen Klimas mit sauberer, feuchter Luft wird die Höhle auch für Asthmatiker als Heilstätte genutzt. Im Zweiten Weltkrieg diente sie der Bevölkerung als Luftschutzraum.\n\nBei Führungen geht es durch einen Teil der Gänge; es gibt auch abenteuerlichere Touren. Eine Jacke gehört ins Gepäck. Die A1 führt nahe an Ennepetal vorbei.\n\nDie braune Tafel für „Kluterthöhle“ steht laut unserer Quelle an der A1 bei Kilometer 370,5 in Fahrtrichtung Norden. Von der Autobahn bis Ennepetal sind es nach unserer Schätzung rund 11 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 11,
+    "abstecher_min": 15,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Eingang_Kluterhoehle01.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Eingang_Kluterhoehle01.jpg",
+      "urheber": "Markus Schweiss",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Kluterthöhle (Eingang Kluterhoehle01)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Kluterthöhle",
+        "url": "https://de.wikipedia.org/wiki/Kluterth%C3%B6hle"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-477",
+    "slug": "deutsches-roentgen-museum-und-werkzeugmuseum",
+    "titel": "Deutsches Röntgen-Museum und Werkzeugmuseum",
+    "schildtext": "Deutsches Röntgen-Museum · Deutsches Werkzeugmuseum",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 374.5
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 381.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "museum",
+    "ort": "Remscheid",
+    "koordinaten_schild": {
+      "lat": 51.20046,
+      "lng": 7.24561,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.1937,
+      "lng": 7.2595
+    },
+    "beschreibung": "Remscheid hat gleich zwei Museen, die die Tafel nennt. Das Deutsche Röntgen-Museum liegt im Stadtteil Lennep, dem Geburtsort von Wilhelm Conrad Röntgen. Der Physiker entdeckte 1895 die nach ihm benannte Strahlung und erhielt dafür 1901 den ersten Nobelpreis für Physik.\n\nDas Museum erzählt Röntgens Leben und die Geschichte seiner Entdeckung und zeigt, wie Röntgenstrahlen bis heute in Medizin, Technik und Forschung genutzt werden. Viele Stationen laden zum Ausprobieren ein. In der Nähe steht Röntgens Geburtshaus. Lennep selbst hat eine hübsche Altstadt mit bergischen Schieferhäusern.\n\nDas Deutsche Werkzeugmuseum in Remscheid-Hasten zeigt die Geschichte der Werkzeugherstellung, für die Remscheid weltweit bekannt ist, von einfachen Handwerkzeugen bis zu Maschinen. Für beide Museen zusammen sollte man einen halben Tag einplanen.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Deutsches Röntgen-Museum und Werkzeugmuseum“: bei Kilometer 374,5 in Fahrtrichtung Süden und bei Kilometer 381,2 in Fahrtrichtung Norden. Von der Autobahn bis Remscheid sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Remscheid_Lennep_-_Deutsches_R%C3%B6ntgenmuseum_01_ies.jpg/1920px-Remscheid_Lennep_-_Deutsches_R%C3%B6ntgenmuseum_01_ies.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Remscheid_Lennep_-_Deutsches_R%C3%B6ntgenmuseum_01_ies.jpg",
+      "urheber": "Frank Vincentz",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Deutsches Röntgen-Museum (Remscheid Lennep   Deutsches Röntgenmuseum 01 ies)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Deutsches Röntgen-Museum",
+        "url": "https://de.wikipedia.org/wiki/Deutsches_R%C3%B6ntgen-Museum"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-478",
+    "slug": "schloss-stadt-hueckeswagen",
+    "titel": "Schloss-Stadt Hückeswagen",
+    "schildtext": "Hückeswagen · Historischer Stadtkern",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 377.3
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 389.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "stadt",
+    "ort": "Hückeswagen",
+    "koordinaten_schild": {
+      "lat": 51.16989,
+      "lng": 7.23717,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.1505,
+      "lng": 7.3408
+    },
+    "beschreibung": "Hückeswagen ist eine Kleinstadt im Oberbergischen Kreis, etwa 40 Kilometer von Köln entfernt. Seit 2012 trägt sie offiziell den Zusatz Schloss-Stadt, denn mitten im Ort steht auf einem Hügel das Schloss Hückeswagen, ein früherer Sitz der Grafen von Hückeswagen und später der Grafen von Berg.\n\nDer historische Stadtkern liegt rund um den Schlossberg. Er ist geprägt von den typischen bergischen Häusern mit Schieferfassaden, grünen Fensterläden und weißen Fensterrahmen. In engen Gassen und Treppen geht es hinauf zum Schloss, in dem heute die Stadtverwaltung und ein Heimatmuseum untergebracht sind.\n\nIn der Umgebung liegen die Bever- und die Wuppertalsperre, beliebte Ausflugsziele mit Wander- und Radwegen. Für einen kurzen Halt bietet sich ein Rundgang durch die Altstadt an.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Schloss-Stadt Hückeswagen“: bei Kilometer 377,3 in Fahrtrichtung Süden und bei Kilometer 389,9 in Fahrtrichtung Norden. Von der Autobahn bis Hückeswagen sind es nach unserer Schätzung rund 12 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 12,
+    "abstecher_min": 16,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Hückeswagen",
+        "url": "https://de.wikipedia.org/wiki/H%C3%BCckeswagen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-479",
+    "slug": "schloss-burg",
+    "titel": "Schloss Burg",
+    "schildtext": "Schloss Burg",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 383.3
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 388.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "burg",
+    "ort": "Solingen-Burg an der Wupper",
+    "koordinaten_schild": {
+      "lat": 51.12162,
+      "lng": 7.16354,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.1376,
+      "lng": 7.1528
+    },
+    "beschreibung": "Schloss Burg an der Wupper ist das Wahrzeichen des Bergischen Landes. Seit dem 12. Jahrhundert war die Höhenburg Stammsitz der Grafen und späteren Herzöge von Berg. Nach ihrem Verfall wurde sie ab dem späten 19. Jahrhundert rekonstruiert und ist heute die größte wiederaufgebaute Burganlage in Nordrhein-Westfalen.\n\nIm Inneren zeigt das Museum Räume mit historischer Ausstattung, Wandgemälde zur bergischen Geschichte, Waffen und Rüstungen. Der Rittersaal und die Kemenate sind besonders sehenswert. Im Burghof finden Mittelaltermärkte und andere Veranstaltungen statt.\n\nUnterhalb der Burg liegt der Ortsteil Unterburg an der Wupper mit Fachwerkhäusern. Eine Seilbahn verbindet Unterburg mit der Burg. Bekannt sind die Burger Brezeln, ein Gebäck, das man hier unbedingt probieren sollte. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Schloss Burg“: bei Kilometer 383,3 in Fahrtrichtung Süden und bei Kilometer 388,2 in Fahrtrichtung Norden. Von der Autobahn bis Solingen-Burg an der Wupper sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Schloss Burg",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Burg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-480",
+    "slug": "altenberger-dom",
+    "titel": "Altenberger Dom",
+    "schildtext": "Altenberger Dom",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 390
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 394.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "kirche",
+    "ort": "Odenthal-Altenberg",
+    "koordinaten_schild": {
+      "lat": 51.07587,
+      "lng": 7.11914,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.055,
+      "lng": 7.1328
+    },
+    "beschreibung": "Der Altenberger Dom, auch Bergischer Dom genannt, war die Klosterkirche der Zisterzienserabtei Altenberg, die 1133 gegründet wurde. Er liegt im Tal der Dhünn bei Odenthal und ist eines der bedeutendsten gotischen Bauwerke im Rheinland. Bis 1511 war er Grablege der Grafen und Herzöge von Berg.\n\nGetreu den Regeln der Zisterzienser hat die Kirche keinen Glockenturm, sondern nur einen Dachreiter. Berühmt ist das große Westfenster, eines der größten Kirchenfenster nördlich der Alpen, das bei Sonnenschein den Innenraum in farbiges Licht taucht. Nach der Auflösung der Abtei 1803 verfiel die Kirche teilweise und wurde später wiederhergestellt.\n\nSeit 1857 nutzen katholische und evangelische Christen den Dom gemeinsam als Simultankirche. Rund um den Dom liegen Gaststätten und Wanderwege im Dhünntal. Für einen Besuch genügen ein bis zwei Stunden.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Altenberger Dom“: bei Kilometer 390 in Fahrtrichtung Süden und bei Kilometer 394,9 in Fahrtrichtung Norden. Von der Autobahn bis Odenthal-Altenberg sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 11,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/V-P_08463_Altenberg_cathedral_exterior_-_seen_from_N.jpg/1920px-V-P_08463_Altenberg_cathedral_exterior_-_seen_from_N.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:V-P_08463_Altenberg_cathedral_exterior_-_seen_from_N.jpg",
+      "urheber": "Virtual-Pano",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Altenberger Dom (V P 08463 Altenberg cathedral exterior   seen from N)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Altenberger Dom",
+        "url": "https://de.wikipedia.org/wiki/Altenberger_Dom"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-481",
+    "slug": "schloesser-augustusburg-und-falkenlust",
+    "titel": "Schlösser Augustusburg und Falkenlust",
+    "schildtext": "UNESCO-Welterbe · Schlösser Brühl",
+    "autobahn": "A1",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 439.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "burg",
+    "ort": "Brühl",
+    "koordinaten_schild": {
+      "lat": 50.84611,
+      "lng": 6.8021,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.8274,
+      "lng": 6.9081
+    },
+    "beschreibung": "In Brühl zwischen Köln und Bonn stehen zwei Schlösser der Kölner Kurfürsten, die seit 1984 zum UNESCO-Welterbe gehören. Das große Sommerschloss Augustusburg entstand von 1725 bis 1768 für Clemens August von Bayern nach Entwürfen von Johann Conrad Schlaun, François de Cuvilliés und Balthasar Neumann.\n\nHöhepunkt ist das Treppenhaus von Balthasar Neumann, ein Meisterwerk des Rokoko mit Marmor, Stuck und einem großen Deckenfresko. Das Schloss diente der Bundesrepublik lange als Ort für Staatsempfänge. Im Park mit seinem barocken Garten führt eine Allee zum kleineren Jagdschloss Falkenlust, das Clemens August für die Falkenjagd bauen ließ.\n\nBeide Schlösser können bei Führungen besichtigt werden. Für Schlösser und Park sollte man zwei bis drei Stunden einplanen. Gleich neben dem Park liegt das Max Ernst Museum, das dem in Brühl geborenen Maler gewidmet ist.\n\nDie braune Tafel für „Schlösser Augustusburg und Falkenlust“ steht laut unserer Quelle an der A1 bei Kilometer 439,1 in Fahrtrichtung Süden. Von der Autobahn bis Brühl sind es nach unserer Schätzung rund 16 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 16,
+    "abstecher_min": 18,
+    "abstecher_index": 4,
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": true,
+    "unesco": true,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Schloss_Augustusburg%2C_Southern_Facade%2C_November_2017_-01.jpg/1920px-Schloss_Augustusburg%2C_Southern_Facade%2C_November_2017_-01.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schloss_Augustusburg,_Southern_Facade,_November_2017_-01.jpg",
+      "urheber": "Martin Falbisoner",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Schlösser Augustusburg und Falkenlust (Schloss Augustusburg, Southern Facade, November 2017  01)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Schlösser Augustusburg und Falkenlust",
+        "url": "https://de.wikipedia.org/wiki/Schl%C3%B6sser_Augustusburg_und_Falkenlust"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-482",
+    "slug": "roemerthermen-zuelpich",
+    "titel": "Römerthermen Zülpich",
+    "schildtext": "Römerthermen Zülpich – · Museum der Badekultur",
+    "autobahn": "A1",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 449.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "museum",
+    "ort": "Zülpich",
+    "koordinaten_schild": {
+      "lat": 50.66654,
+      "lng": 6.7282,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.6921,
+      "lng": 6.6471
+    },
+    "beschreibung": "Zülpich im Kreis Euskirchen war schon in römischer Zeit besiedelt und hieß damals Tolbiacum. Im 5. Jahrhundert fand hier die Schlacht von Zülpich statt, nach der der Frankenkönig Chlodwig zum Christentum übergetreten sein soll.\n\nIm Stadtzentrum wurden die Reste einer römischen Badeanlage ausgegraben, die zu den am besten erhaltenen nördlich der Alpen gehört. Über ihnen entstand das Museum der Badekultur, das die Römerthermen zeigt und die Geschichte des Badens von der Antike bis zur Gegenwart erzählt – von römischen Thermen über mittelalterliche Badestuben bis zu modernen Badezimmern.\n\nZülpich hat außerdem eine Stadtmauer mit Toren, eine Burg und einen Seepark, der für die Landesgartenschau 2014 angelegt wurde. Für einen Abstecher genügen ein bis zwei Stunden; die A1 liegt wenige Kilometer östlich.\n\nDie braune Tafel für „Römerthermen Zülpich“ steht laut unserer Quelle an der A1 bei Kilometer 449,3 in Fahrtrichtung Süden. Von der Autobahn bis Zülpich sind es nach unserer Schätzung rund 12 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 12,
+    "abstecher_min": 11,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Z%C3%BClpich_003x.jpg/1920px-Z%C3%BClpich_003x.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Z%C3%BClpich_003x.jpg",
+      "urheber": "Wolkenkratzer",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Zülpich (Zülpich 003x)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Zülpich",
+        "url": "https://de.wikipedia.org/wiki/Z%C3%BClpich"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-483",
+    "slug": "tuchfabrik-mueller-euskirchen",
+    "titel": "Tuchfabrik Müller Euskirchen",
+    "schildtext": "Industriekultur · Industriemuseum Euskirchen",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 450.5
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 457.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "industrie",
+    "ort": "Euskirchen-Kuchenheim",
+    "koordinaten_schild": {
+      "lat": 50.6866,
+      "lng": 6.75817,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.6491,
+      "lng": 6.8233
+    },
+    "beschreibung": "Die Tuchfabrik Müller in Euskirchen-Kuchenheim ist ein Standort des LVR-Industriemuseums – und ein besonderer Glücksfall für die Industriegeschichte. Als die Fabrik 1961 stillgelegt wurde, blieb alles an seinem Platz: Maschinen, Werkzeuge, Rohstoffe und sogar halbfertige Stoffe. Erst Jahrzehnte später wurde der Zustand entdeckt.\n\nHeute zeigt das Museum eine vollständig erhaltene Volltuchfabrik mit einem Maschinenpark aus dem frühen 20. Jahrhundert. Bei Führungen werden die wichtigsten Arbeitsschritte an den historischen Maschinen vorgeführt, vom Krempeln der Wolle über das Spinnen und Weben bis zur Appretur. Die Dampfmaschine, die die Fabrik einst antrieb, ist ebenfalls zu sehen.\n\nDie Tuchfabrik ist Ankerpunkt der Europäischen Route der Industriekultur. Für einen Besuch mit Führung sollte man ein bis zwei Stunden einplanen.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Tuchfabrik Müller Euskirchen“: bei Kilometer 450,5 in Fahrtrichtung Süden und bei Kilometer 457,6 in Fahrtrichtung Norden. Von der Autobahn bis Euskirchen-Kuchenheim sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 11,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Tuchfabrik_Mueller_Gesamtansicht_Hauptgebauede.jpg/1920px-Tuchfabrik_Mueller_Gesamtansicht_Hauptgebauede.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Tuchfabrik_Mueller_Gesamtansicht_Hauptgebauede.jpg",
+      "urheber": "Imus Eus",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Tuchfabrik Müller (Tuchfabrik Mueller Gesamtansicht Hauptgebauede)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Tuchfabrik Müller",
+        "url": "https://de.wikipedia.org/wiki/Tuchfabrik_M%C3%BCller"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-484",
+    "slug": "lvr-freilichtmuseum-kommern",
+    "titel": "LVR-Freilichtmuseum Kommern",
+    "schildtext": "Freilichtmuseum Kommern",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 455.9
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 460.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "museum",
+    "ort": "Mechernich-Kommern",
+    "koordinaten_schild": {
+      "lat": 50.59348,
+      "lng": 6.69967,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.6114,
+      "lng": 6.6297
+    },
+    "beschreibung": "Das LVR-Freilichtmuseum Kommern in der Eifel gehört nach eigenen Angaben mit rund 110 Hektar zu den größten Freilichtmuseen Europas. Es ist zugleich das Rheinische Landesmuseum für Volkskunde und wird vom Landschaftsverband Rheinland getragen.\n\nAuf dem Gelände stehen 79 historische Gebäude aus der früheren preußischen Rheinprovinz: Bauernhöfe, Mühlen, eine Kapelle, eine Schule, Handwerkerhäuser und Gasthöfe. Sie sind in Baugruppen nach Regionen geordnet, etwa Eifel, Westerwald, Niederrhein und Bergisches Land. Ein neuerer Bereich, der Marktplatz Rheinland, zeigt Gebäude aus dem 20. Jahrhundert bis in die Nachkriegszeit.\n\nEs gibt Gärten, Felder und Tiere sowie regelmäßige Vorführungen alter Handwerke. Für den Besuch sollte man mindestens einen halben Tag einplanen. Kommern liegt nur wenige Minuten von der A1 entfernt.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „LVR-Freilichtmuseum Kommern“: bei Kilometer 455,9 in Fahrtrichtung Süden und bei Kilometer 460,7 in Fahrtrichtung Norden. Von der Autobahn bis Mechernich-Kommern sind es nach unserer Schätzung rund 12 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 12,
+    "abstecher_min": 17,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Freilichtmuseum_Kommern_-_Haus_aus_Rhinschenschmidthausen%2C_Bergisches_Land_%2812903341704%29.jpg/1920px-Freilichtmuseum_Kommern_-_Haus_aus_Rhinschenschmidthausen%2C_Bergisches_Land_%2812903341704%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Freilichtmuseum_Kommern_-_Haus_aus_Rhinschenschmidthausen,_Bergisches_Land_(12903341704).jpg",
+      "urheber": "Heribert Pohl --- Thanks for half a million clicks! from Germering bei München, Bayern",
+      "lizenz": "CC BY-SA 2.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt": "Foto: LVR-Freilichtmuseum Kommern (Freilichtmuseum Kommern   Haus aus Rhinschenschmidthausen, Bergisches Land (12903341704))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: LVR-Freilichtmuseum Kommern",
+        "url": "https://de.wikipedia.org/wiki/LVR-Freilichtmuseum_Kommern"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-485",
+    "slug": "kloster-steinfeld",
+    "titel": "Kloster Steinfeld",
+    "schildtext": "Kloster Steinfeld",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 470.4
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 475.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "kirche",
+    "ort": "Kall-Steinfeld",
+    "koordinaten_schild": {
+      "lat": 50.50706,
+      "lng": 6.6635,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.5025,
+      "lng": 6.5639
+    },
+    "beschreibung": "Kloster Steinfeld liegt weithin sichtbar auf einer Anhöhe in der Eifel, im Süden der Gemeinde Kall. Die frühere Prämonstratenserabtei besitzt eine bedeutende romanische Basilika aus dem frühen 12. Jahrhundert. Seit 1923 gehört die Anlage den Salvatorianern, die dort eine Niederlassung haben.\n\nDie Basilika ist innen mit Wandmalereien aus dem 16. Jahrhundert ausgemalt und besitzt eine bekannte Orgel des Orgelbauers Balthasar König. In der Kirche ist der heilige Hermann-Josef begraben, ein Mystiker des Mittelalters, dessen Grab ein Wallfahrtsziel ist. Die Klostergebäude werden heute als Gymnasium, Bildungshaus und Gästehaus genutzt.\n\nDas Eifelkloster ist ein ruhiger Ort für eine Pause. Rund um Steinfeld führen Wanderwege durch die Eifellandschaft. Die A1 endet nicht weit von hier bei Blankenheim.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Kloster Steinfeld“: bei Kilometer 470,4 in Fahrtrichtung Süden und bei Kilometer 475,1 in Fahrtrichtung Norden. Von der Autobahn bis Kall-Steinfeld sind es nach unserer Schätzung rund 13 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 13,
+    "abstecher_min": 12,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Klooster_Steinfeld%2C_toegangspoort.jpg/1920px-Klooster_Steinfeld%2C_toegangspoort.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Klooster_Steinfeld,_toegangspoort.jpg",
+      "urheber": "RomkeHoekstra",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Kloster Steinfeld (Klooster Steinfeld, toegangspoort)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Kloster Steinfeld",
+        "url": "https://de.wikipedia.org/wiki/Kloster_Steinfeld"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-486",
+    "slug": "manderscheider-burgen",
+    "titel": "Manderscheider Burgen",
+    "schildtext": "Manderscheider Burgen",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 85.9
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 91.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "burg",
+    "ort": "Manderscheid",
+    "koordinaten_schild": {
+      "lat": 50.10765,
+      "lng": 6.85743,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.0922,
+      "lng": 6.8183
+    },
+    "beschreibung": "Bei Manderscheid in der Vulkaneifel stehen auf zwei benachbarten Felsrücken die Ruinen zweier Burgen. Ihre Lage spiegelt einen mittelalterlichen Konflikt wider: Die Oberburg gehörte dem Kurfürstentum Trier, die Niederburg den Herren von Manderscheid, die dem Herzogtum Luxemburg verbunden waren.\n\nDie Niederburg liegt auf einem schmalen Bergsporn über der Lieser und ist die besser erhaltene der beiden. Ihre Mauern und Türme sind begehbar, und vom Bergfried aus hat man einen eindrucksvollen Blick auf das Tal und die gegenüberliegende Oberburg. Im Sommer finden hier Burgfeste statt.\n\nEin Wanderweg verbindet beide Burgen und den Ort, teils steil durch das Liesertal. Manderscheid ist ein Luftkurort und guter Ausgangspunkt für Wanderungen zu den Eifelmaaren. Für die Burgen sollte man etwa zwei Stunden einplanen.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Manderscheider Burgen“: bei Kilometer 85,9 in Fahrtrichtung Süden und bei Kilometer 91,8 in Fahrtrichtung Norden. Von der Autobahn bis Manderscheid sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/0e/BurgManderscheid.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:BurgManderscheid.jpg",
+      "urheber": "Túrelio",
+      "lizenz": "CC BY-SA 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt": "Foto: Manderscheider Burgen (BurgManderscheid)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Manderscheider Burgen",
+        "url": "https://de.wikipedia.org/wiki/Manderscheider_Burgen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-487",
+    "slug": "wallfahrtskirche-klausen",
+    "titel": "Wallfahrtskirche Klausen",
+    "schildtext": "Wallfahrtskirche Klausen",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 111.7
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 118.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "kirche",
+    "ort": "Klausen (Eifel)",
+    "koordinaten_schild": {
+      "lat": 49.90618,
+      "lng": 6.85378,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.905,
+      "lng": 6.8834
+    },
+    "beschreibung": "Die Wallfahrtskirche Maria Heimsuchung in Klausen, auch Eberhardsklausen genannt, gilt als bedeutendster Bau der Spätgotik in der Südeifel und im Moseltal. Jedes Jahr kommen über 100.000 Pilger hierher.\n\nDie Wallfahrt geht auf das späte 15. Jahrhundert zurück, als der Tagelöhner Eberhard ein Gnadenbild der Muttergottes in einer kleinen Klause aufstellte. Daraus entstand ein Stift der Augustiner-Chorherren mit einer großen Kirche. Im Inneren sind ein geschnitzter Antwerpener Flügelaltar und das Gnadenbild zu sehen. Eine besondere Kostbarkeit ist die Klosterbibliothek mit alten Handschriften und Drucken.\n\nKlausen liegt auf einer Hochfläche zwischen Mosel und Eifel, wenige Kilometer von der A1 entfernt. Für Reisende ist die Kirche ein ruhiger, kurzer Halt.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Wallfahrtskirche Klausen“: bei Kilometer 111,7 in Fahrtrichtung Süden und bei Kilometer 118,8 in Fahrtrichtung Norden. Von der Autobahn bis Klausen (Eifel) sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 4,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Klausen_Maria_Heimsuchung_Wallfahrtskirche.jpg/1920px-Klausen_Maria_Heimsuchung_Wallfahrtskirche.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Klausen_Maria_Heimsuchung_Wallfahrtskirche.jpg",
+      "urheber": "Palauenc05",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Wallfahrtskirche Maria Heimsuchung (Klausen) (Klausen Maria Heimsuchung Wallfahrtskirche)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Wallfahrtskirche Maria Heimsuchung (Klausen)",
+        "url": "https://de.wikipedia.org/wiki/Wallfahrtskirche_Maria_Heimsuchung_(Klausen)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-488",
+    "slug": "porta-nigra-trier",
+    "titel": "Porta Nigra Trier",
+    "schildtext": "Porta Nigra Trier · Weltkulturerbe",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 128.2
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 132.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "stadt",
+    "ort": "Trier",
+    "koordinaten_schild": {
+      "lat": 49.81385,
+      "lng": 6.75771,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.7597,
+      "lng": 6.644
+    },
+    "beschreibung": "Die Porta Nigra ist das Wahrzeichen von Trier und das besterhaltene römische Stadttor nördlich der Alpen. Es wurde ab etwa 170 nach Christus aus großen Sandsteinblöcken errichtet, die ohne Mörtel, nur mit Eisenklammern verbunden waren. Den Namen Schwarzes Tor erhielt es im Mittelalter wegen der dunklen Verwitterung des Steins.\n\nDass das Tor erhalten blieb, verdankt es einem Mönch: Im 11. Jahrhundert ließ sich der Einsiedler Simeon darin einmauern, und nach seinem Tod wurde das Tor zu einer Kirche umgebaut. Erst unter Napoleon wurden die kirchlichen Einbauten weitgehend entfernt. Seit 1986 gehört die Porta Nigra mit anderen Römerbauten Triers zum UNESCO-Welterbe.\n\nTrier hat weitere Bauten aus der Antike, darunter die Konstantinbasilika, die Kaiserthermen und das Amphitheater, dazu den Dom. Für einen Abstecher sollte man einen halben Tag einplanen.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Porta Nigra Trier“: bei Kilometer 128,2 in Fahrtrichtung Süden und bei Kilometer 132,9 in Fahrtrichtung Norden. Von der Autobahn bis Trier sind es nach unserer Schätzung rund 13 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 13,
+    "abstecher_min": 13,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": true,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Porta_Nigra_morgens_%28100MP%29.jpg/1920px-Porta_Nigra_morgens_%28100MP%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Porta_Nigra_morgens_(100MP).jpg",
+      "urheber": "Thomas Wolf , www.foto-tw.de",
+      "lizenz": "CC BY-SA 3.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "alt": "Foto: Porta Nigra (Porta Nigra morgens (100MP))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Porta Nigra",
+        "url": "https://de.wikipedia.org/wiki/Porta_Nigra"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-489",
+    "slug": "erbeskopf",
+    "titel": "Erbeskopf",
+    "schildtext": "Erbeskopf/Hunsrück",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 133.3
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 154.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "natur",
+    "ort": "Thalfang/Deuselbach",
+    "koordinaten_schild": {
+      "lat": 49.67116,
+      "lng": 6.92125,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.7304,
+      "lng": 7.0906
+    },
+    "beschreibung": "Der Erbeskopf ist mit gut 816 Metern der höchste Berg im Hunsrück und in Rheinland-Pfalz. Zugleich ist er die höchste Erhebung Deutschlands links des Rheins. Er liegt im Naturpark Saar-Hunsrück am nördlichen Rand des Nationalparks Hunsrück-Hochwald.\n\nAuf dem Gipfel steht ein Aussichtsturm, von dem man über die bewaldeten Höhen des Hunsrücks blickt. Daneben ist die Skulptur Windklang ein auffälliges Kunstwerk. Im Winter ist der Erbeskopf ein kleines Wintersportgebiet mit Liften und Loipen, im Sommer ein Ziel für Wanderer und Mountainbiker.\n\nAm Fuß des Berges liegt das Nationalparktor Erbeskopf, ein Besucherzentrum mit Ausstellung zum Nationalpark. Für einen Abstecher mit kurzer Wanderung zum Gipfel sollte man etwa zwei Stunden einplanen.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Erbeskopf“: bei Kilometer 133,3 in Fahrtrichtung Süden und bei Kilometer 154,4 in Fahrtrichtung Norden. Von der Autobahn bis Thalfang/Deuselbach sind es nach unserer Schätzung rund 23 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 23,
+    "abstecher_min": 23,
+    "abstecher_index": 2,
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Erbeskopf_von_Westen.jpg/1920px-Erbeskopf_von_Westen.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Erbeskopf_von_Westen.jpg",
+      "urheber": "Jörg Braukmann",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Erbeskopf (Erbeskopf von Westen)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Erbeskopf",
+        "url": "https://de.wikipedia.org/wiki/Erbeskopf"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-490",
+    "slug": "villa-rustica-mehring",
+    "titel": "Villa Rustica Mehring",
+    "schildtext": "Villa Rustica Mehring",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 134.3
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 139.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "museum",
+    "ort": "Mehring (Mosel)",
+    "koordinaten_schild": {
+      "lat": 49.81385,
+      "lng": 6.75771,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.7939,
+      "lng": 6.8344
+    },
+    "beschreibung": "In Mehring an der Mosel wurden die Reste eines römischen Gutshofs ausgegraben, einer sogenannten Villa rustica. Die Anlage liegt an der Römischen Weinstraße, die Orte mit römischen Funden an der Mosel verbindet.\n\nDas Hauptgebäude wurde teilweise rekonstruiert, sodass man eine Vorstellung davon bekommt, wie ein großer landwirtschaftlicher Betrieb im römischen Trierer Land aussah. Zu sehen sind Mauern und Räume des Hauptgebäudes. Solche Güter versorgten die römische Großstadt Trier mit Lebensmitteln und Wein.\n\nDie Villa liegt in den Weinbergen am Ortsrand von Mehring, wenige Kilometer von der A1 entfernt. Für einen kurzen Halt mit Blick auf die Mosel ist sie gut geeignet. Wer mehr Römerzeit erleben möchte, besucht die Villa Urbana im nahen Longuich.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Villa Rustica Mehring“: bei Kilometer 134,3 in Fahrtrichtung Süden und bei Kilometer 139,6 in Fahrtrichtung Norden. Von der Autobahn bis Mehring (Mosel) sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 11,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Villa_Rustica_in_Mehring.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Villa_Rustica_in_Mehring.JPG",
+      "urheber": "Areks",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Villa Rustica (Mehring) (Villa Rustica in Mehring)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Villa Rustica (Mehring)",
+        "url": "https://de.wikipedia.org/wiki/Villa_Rustica_(Mehring)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-491",
+    "slug": "villa-urbana-longuich",
+    "titel": "Villa Urbana Longuich",
+    "schildtext": "Villa Urbana Longuich",
+    "autobahn": "A1",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 135.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "museum",
+    "ort": "Longuich",
+    "koordinaten_schild": {
+      "lat": 49.81385,
+      "lng": 6.75771,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.8033,
+      "lng": 6.7663
+    },
+    "beschreibung": "In Longuich an der Mosel wurden Teile einer römischen Villa ausgegraben und rekonstruiert. Die Villa Urbana entstand im 2. Jahrhundert nach Christus an der Stelle eines älteren Gutshofs und war mit 110 mal 28 Metern ein stattliches Anwesen.\n\nWegen ihrer Größe und Ausstattung nehmen Archäologen an, dass sie als Alterssitz eines höheren Beamten aus der nahen Stadt Augusta Treverorum, dem heutigen Trier, diente. Rekonstruiert sind unter anderem das Badehaus mit seinen Becken und Räumen sowie Teile der Mauern, die einen Eindruck von der einstigen Pracht vermitteln.\n\nDie Villa liegt an der Römischen Weinstraße direkt an der Mosel. Für einen kurzen Halt ist sie ideal, und die Weinorte Longuich und Schweich laden anschließend zu einer Weinprobe oder einem Spaziergang am Fluss ein.\n\nDie braune Tafel für „Villa Urbana Longuich“ steht laut unserer Quelle an der A1 bei Kilometer 135,3 in Fahrtrichtung Norden. Von der Autobahn bis Longuich sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Villa_Urbana_in_Longuich.JPG/1920px-Villa_Urbana_in_Longuich.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Villa_Urbana_in_Longuich.JPG",
+      "urheber": "Areks",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Villa Urbana (Longuich) (Villa Urbana in Longuich)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Villa Urbana (Longuich)",
+        "url": "https://de.wikipedia.org/wiki/Villa_Urbana_(Longuich)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-492",
+    "slug": "naturpark-saar-hunsrueck",
+    "titel": "Naturpark Saar-Hunsrück",
+    "schildtext": "Naturpark Saar-Hunsrück · Erbeskopf 818 m ü. NN",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 140.1
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 156.7
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 189.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "natur",
+    "ort": "Hermeskeil",
+    "koordinaten_schild": {
+      "lat": 49.62944,
+      "lng": 6.92414,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.56,
+      "lng": 6.76
+    },
+    "beschreibung": "Der Naturpark Saar-Hunsrück wurde 1980 eingerichtet und umfasst rund 2055 Quadratkilometer in Rheinland-Pfalz und im Saarland. Innerhalb seiner Grenzen liegt auch der Nationalpark Hunsrück-Hochwald. Getragen wird er von einem Verein mit Sitz in Hermeskeil.\n\nDie Landschaft ist von Wäldern, Höhenzügen, Bachtälern und kleinen Dörfern geprägt. Höchster Punkt ist der Erbeskopf, den eine der Tafeln mit Höhenangabe nennt. Zu den bekannten Zielen gehören der keltische Ringwall bei Otzenhausen, die Saarschleife bei Mettlach und der Wild- und Wanderpark Weiskirchen. Informationszentren in Hermeskeil und Weiskirchen helfen bei der Planung.\n\nEine der Tafeln ist zweisprachig, denn der Naturpark liegt nahe der französischen und luxemburgischen Grenze. Für einen Abstecher eignen sich Wanderungen auf dem Saar-Hunsrück-Steig, einem der bekanntesten Fernwanderwege Deutschlands.\n\nAn der A1 gibt es laut unserer Quelle drei Tafeln für „Naturpark Saar-Hunsrück“: bei Kilometer 140,1 in Fahrtrichtung Süden, bei Kilometer 156,7 in Fahrtrichtung Norden und bei Kilometer 189,5 in Fahrtrichtung Norden. Von der Autobahn bis Hermeskeil sind es nach unserer Schätzung rund 25 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 25,
+    "abstecher_min": 34,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Moerschieder_Burr%2C_Aussichtspunkt-2.jpg/1920px-Moerschieder_Burr%2C_Aussichtspunkt-2.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Moerschieder_Burr,_Aussichtspunkt-2.jpg",
+      "urheber": "Jbndr",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Naturpark Saar-Hunsrück (Moerschieder Burr, Aussichtspunkt 2)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Naturpark Saar-Hunsrück",
+        "url": "https://de.wikipedia.org/wiki/Naturpark_Saar-Hunsr%C3%BCck"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-493",
+    "slug": "gedenkstaette-kz-hinzert",
+    "titel": "Gedenkstätte KZ Hinzert",
+    "schildtext": "Gedenkstätte KZ Hinzert",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 149.8
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 152
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "museum",
+    "ort": "Hinzert-Pölert",
+    "koordinaten_schild": {
+      "lat": 49.67378,
+      "lng": 6.91833,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.6989,
+      "lng": 6.8928
+    },
+    "beschreibung": "Bei Hinzert im Hunsrück, östlich von Trier, bestand von 1939 bis Anfang März 1945 das SS-Sonderlager Hinzert, ein Haft- und Konzentrationslager. Zunächst diente es als Lager für Arbeiter des Westwalls, später wurden hier vor allem Häftlinge aus Luxemburg, Frankreich und anderen besetzten Ländern festgehalten.\n\nDie Gefangenen litten unter Gewalt, Hunger und Zwangsarbeit; viele kamen ums Leben oder wurden in andere Lager deportiert. An die Opfer erinnert die Gedenkstätte mit einem Dokumentationshaus, das 2005 eröffnet wurde. Seine moderne Architektur aus Stahlplatten fällt in der Landschaft auf. Die Ausstellung erzählt die Geschichte des Lagers und das Schicksal der Häftlinge.\n\nAuf dem Gelände gibt es außerdem einen Ehrenfriedhof und eine Sühnekapelle. Ein Besuch ist kein gewöhnlicher Ausflug, sondern eine Gelegenheit zum Innehalten. Hinzert liegt wenige Kilometer von der A1 entfernt.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Gedenkstätte KZ Hinzert“: bei Kilometer 149,8 in Fahrtrichtung Süden und bei Kilometer 152 in Fahrtrichtung Norden. Von der Autobahn bis Hinzert-Pölert sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/HIN_Plang.jpg/1920px-HIN_Plang.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:HIN_Plang.jpg",
+      "urheber": "Langec in der Wikipedia auf Deutsch",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: SS-Sonderlager Hinzert (HIN Plang)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: SS-Sonderlager Hinzert",
+        "url": "https://de.wikipedia.org/wiki/SS-Sonderlager_Hinzert"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-494",
+    "slug": "nationalpark-hunsrueck-hochwald",
+    "titel": "Nationalpark Hunsrück-Hochwald",
+    "schildtext": "Nationalpark Hunsrück-Hochwald",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 156.2
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 164.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "natur",
+    "ort": "Hunsrück-Hochwald",
+    "koordinaten_schild": {
+      "lat": 49.66955,
+      "lng": 6.92227,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.7057,
+      "lng": 7.1037
+    },
+    "beschreibung": "Der Nationalpark Hunsrück-Hochwald wurde 2015 als 16. Nationalpark Deutschlands gegründet. Er liegt im Westen des Landes im Hunsrück und erstreckt sich über Rheinland-Pfalz und das Saarland – es ist der erste Nationalpark, den zwei Bundesländer gemeinsam tragen.\n\nKern des Schutzgebiets sind ausgedehnte Buchen- und Fichtenwälder, Hangbrücher, also Moore an den Hängen, und Blockschutthalden aus Quarzit, die Rosseln genannt werden. Auf einem großen Teil der Fläche soll sich die Natur wieder ohne menschliche Eingriffe entwickeln. Hier leben Wildkatzen, Schwarzstörche und viele seltene Pflanzen.\n\nFür einen Abstecher eignen sich Wanderungen, etwa auf dem Traumschleifen-Netz oder zum Erbeskopf. Das Nationalparktor am Erbeskopf und weitere Besucherzentren informieren über den Park. Eine der Tafeln ist zweisprachig, wegen der Nähe zu Frankreich und Luxemburg.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Nationalpark Hunsrück-Hochwald“: bei Kilometer 156,2 in Fahrtrichtung Süden und bei Kilometer 164,7 in Fahrtrichtung Norden. Von der Autobahn bis Hunsrück-Hochwald sind es nach unserer Schätzung rund 20 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 20,
+    "abstecher_min": 24,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Blick_von_der_Moerschieder_Burr-2.jpg/1920px-Blick_von_der_Moerschieder_Burr-2.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Blick_von_der_Moerschieder_Burr-2.jpg",
+      "urheber": "Jbndr",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Nationalpark Hunsrück-Hochwald (Blick von der Moerschieder Burr 2)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Nationalpark Hunsrück-Hochwald",
+        "url": "https://de.wikipedia.org/wiki/Nationalpark_Hunsr%C3%BCck-Hochwald"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-495",
+    "slug": "keltischer-ringwall-otzenhausen",
+    "titel": "Keltischer Ringwall Otzenhausen",
+    "schildtext": "Otzenhausen · Keltischer Ringwall · Rempart celte",
+    "autobahn": "A1",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 160.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Saarland",
+    "kategorie": "burg",
+    "ort": "Nonnweiler-Otzenhausen",
+    "koordinaten_schild": {
+      "lat": 49.59648,
+      "lng": 6.98615,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.6043,
+      "lng": 6.9948
+    },
+    "beschreibung": "Auf dem Dollberg bei Otzenhausen im Saarland liegt eine der eindrucksvollsten keltischen Befestigungsanlagen in Europa. Der Ringwall, auch Hunnenring genannt, umschloss im ersten vorchristlichen Jahrhundert eine Fläche von rund 18 Hektar. Seine Mauern aus Steinen waren an manchen Stellen bis zu 40 Meter breit und über zehn Meter hoch.\n\nErbaut wurde die Anlage vom keltischen Stamm der Treverer, die ihr Siedlungsgebiet zwischen Rhein und Maas hatten. Heute sind die Reste als lang gestreckte Steinwälle im Wald zu sehen. Unterhalb des Berges entstand ein Keltenpark mit einem rekonstruierten keltischen Dorf, in dem das Leben der Kelten anschaulich gezeigt wird.\n\nEin Rundweg führt über den Wall und durch das Innere der Anlage. Für Wanderung und Keltenpark sollte man etwa zwei Stunden einplanen. Otzenhausen liegt direkt an der A1.\n\nDie braune Tafel für „Keltischer Ringwall Otzenhausen“ steht laut unserer Quelle an der A1 bei Kilometer 160,5 in Fahrtrichtung Süden. Von der Autobahn bis Nonnweiler-Otzenhausen sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Ringwall_Otzenhausen.jpg/1920px-Ringwall_Otzenhausen.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Ringwall_Otzenhausen.jpg",
+      "urheber": "Leiflive",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Otzenhausen (Ringwall Otzenhausen)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Otzenhausen",
+        "url": "https://de.wikipedia.org/wiki/Otzenhausen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-496",
+    "slug": "benediktinerabtei-tholey",
+    "titel": "Benediktinerabtei Tholey",
+    "schildtext": "Tholey Benediktinerabtei · Abbaye bénédictine · 9e siècle",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 177.7
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 182.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Saarland",
+    "kategorie": "kirche",
+    "ort": "Tholey",
+    "koordinaten_schild": {
+      "lat": 49.48434,
+      "lng": 6.98874,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.4839,
+      "lng": 7.0375
+    },
+    "beschreibung": "Tholey im Landkreis St. Wendel hat das älteste Kloster Deutschlands, das noch besteht: Die Benediktinerabtei St. Mauritius geht auf eine Gründung zurück, die in einem Testament aus dem Jahr 634 erstmals erwähnt wurde. Die Tafel nennt das 9. Jahrhundert, in dem die Abtei unter benediktinische Regel kam.\n\nBekannt wurde die Abteikirche in jüngerer Zeit durch ihre neuen Kirchenfenster. Der Künstler Gerhard Richter entwarf 2020 drei Chorfenster, die farbenprächtig und abstrakt gestaltet sind. Weitere Fenster stammen von der afghanischen Künstlerin Mahbuba Maqsoodi. Seitdem kommen viele Besucher, um die Fenster zu sehen.\n\nOberhalb von Tholey erhebt sich der Schaumberg mit einem Aussichtsturm, von dem man weit über das Saarland blickt. Für einen Abstecher eignen sich ein Besuch der Abteikirche und ein Spaziergang auf den Schaumberg. Die A1 liegt nur wenige Minuten entfernt.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Benediktinerabtei Tholey“: bei Kilometer 177,7 in Fahrtrichtung Süden und bei Kilometer 182,3 in Fahrtrichtung Norden. Von der Autobahn bis Tholey sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Tholey2.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Tholey2.jpg",
+      "urheber": "{ Xocolatl",
+      "lizenz": "Public domain",
+      "alt": "Foto: Tholey (Tholey2)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Tholey",
+        "url": "https://de.wikipedia.org/wiki/Tholey"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-497",
+    "slug": "schloss-saarbruecken",
+    "titel": "Schloss Saarbrücken",
+    "schildtext": "Schloss Saarbrücken · Château de Sarrebruck",
+    "autobahn": "A1",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 206.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Saarland",
+    "kategorie": "burg",
+    "ort": "Saarbrücken",
+    "koordinaten_schild": {
+      "lat": 49.29882,
+      "lng": 6.96161,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.2301,
+      "lng": 6.9925
+    },
+    "beschreibung": "Das Saarbrücker Schloss steht im Stadtteil Alt-Saarbrücken am linken Ufer der Saar. Vorgänger war ein Renaissanceschloss, das aus einer mittelalterlichen Burg hervorgegangen war. Im 18. Jahrhundert ließ Fürst Wilhelm Heinrich von Nassau-Saarbrücken an seiner Stelle ein Barockschloss nach Plänen von Friedrich Joachim Stengel errichten.\n\nDas Schloss wurde mehrfach zerstört und umgebaut. In den 1980er-Jahren erhielt es einen markanten gläsernen Mittelbau des Architekten Gottfried Böhm, der Alt und Neu verbindet. Heute ist es Sitz des Regionalverbands Saarbrücken. Im Gewölbekeller und einem Anbau ist das Historische Museum Saar untergebracht, das die Geschichte der Region erzählt, auch die wechselvolle Zeit zwischen Deutschland und Frankreich.\n\nRund um den Schlossplatz liegen Barockbauten wie die Ludwigskirche. Die Tafel ist zweisprachig, denn Frankreich beginnt nur wenige Kilometer weiter.\n\nDie braune Tafel für „Schloss Saarbrücken“ steht laut unserer Quelle an der A1 bei Kilometer 206,7 in Fahrtrichtung Süden. Von der Autobahn bis Saarbrücken sind es nach unserer Schätzung rund 10 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 10,
+    "abstecher_min": 15,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Saarbr%C3%BCcken_Schloss_kurz_vor_drei.jpg/1920px-Saarbr%C3%BCcken_Schloss_kurz_vor_drei.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Saarbr%C3%BCcken_Schloss_kurz_vor_drei.jpg",
+      "urheber": "LoKiLeCh",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Schloss Saarbrücken (Saarbrücken Schloss kurz vor drei)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Schloss Saarbrücken",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Saarbr%C3%BCcken"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-498",
+    "slug": "bergisches-staedtedreieck",
+    "titel": "Bergisches Städtedreieck",
+    "schildtext": "Industrieland NRW · Metallverarbeitung im · Bergischen Städtedreieck",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 371.2
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 375.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "industrie",
+    "ort": "Wuppertal, Remscheid, Solingen",
+    "koordinaten_schild": {
+      "lat": 51.13931,
+      "lng": 7.19174,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.163,
+      "lng": 7.135
+    },
+    "beschreibung": "Wuppertal, Remscheid und Solingen bilden zusammen das Bergische Städtedreieck. Die Tafel weist auf die Metallverarbeitung hin, die die Region seit Jahrhunderten prägt. Wasserkraft aus den Bächen trieb früh Hammerwerke und Schleifkotten an, und daraus entstand eine Industrie, die bis heute weltweit bekannt ist.\n\nSolingen ist die Klingenstadt: Messer, Scheren und Schneidwaren aus Solingen genießen einen besonderen Ruf. Remscheid ist das Zentrum der Werkzeugherstellung, und Wuppertal war eine Wiege der Textil- und chemischen Industrie in Deutschland. Hier wurde Friedrich Engels geboren, und die Schwebebahn über der Wupper ist das Wahrzeichen der Stadt.\n\nFür einen Abstecher bieten sich das Deutsche Klingenmuseum in Solingen, das Deutsche Werkzeugmuseum in Remscheid oder eine Fahrt mit der Schwebebahn an. Die Müngstener Brücke, die höchste Eisenbahnbrücke Deutschlands, verbindet Remscheid und Solingen.\n\nAn der A1 gibt es laut unserer Quelle zwei Tafeln für „Bergisches Städtedreieck“: bei Kilometer 371,2 in Fahrtrichtung Süden und bei Kilometer 375,2 in Fahrtrichtung Norden. Von der Autobahn bis Wuppertal, Remscheid, Solingen sind es nach unserer Schätzung rund 12 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 12,
+    "abstecher_min": 23,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Bergisches Städtedreieck",
+        "url": "https://de.wikipedia.org/wiki/Bergisches_St%C3%A4dtedreieck"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Zielpunkt an der Müngstener Brücke zwischen Solingen und Remscheid gesetzt; Ziel ist eine Städteregion. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-499",
+    "slug": "vulkaneifel",
+    "titel": "Vulkaneifel",
+    "schildtext": "Vulkaneifel",
+    "autobahn": "A1",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 100.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "natur",
+    "ort": "Vulkaneifel",
+    "koordinaten_schild": {
+      "lat": 50.20516,
+      "lng": 6.88544,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.2833,
+      "lng": 7
+    },
+    "beschreibung": "Die Vulkaneifel in Rheinland-Pfalz ist eine Region der Eifel, deren Landschaft vom Vulkanismus geprägt ist. Typisch sind die Maare, kreisrunde Seen in Vulkankratern, die durch Wasserdampfexplosionen entstanden sind, als aufsteigendes Magma auf Grundwasser traf. Die Region erreicht knapp 700 Meter Höhe.\n\nNeben den Maaren gibt es Vulkankegel, Lavaströme, Schlackenkegel und Mineralquellen. Bekannt sind die drei Dauner Maare, das Pulvermaar bei Gillenfeld und das Weinfelder Maar, das auch Totenmaar genannt wird. Die Vulkaneifel ist als UNESCO Global Geopark ausgezeichnet, und Museen in Daun und Gerolstein erklären die Geologie.\n\nFür einen Abstecher sollte man einen ganzen Tag einplanen, etwa für eine Wanderung auf dem Eifelsteig oder dem Maare-Mosel-Radweg. Im Sommer kann man in einigen Maaren baden.\n\nDie braune Tafel für „Vulkaneifel“ steht laut unserer Quelle an der A1 bei Kilometer 100,7 in Fahrtrichtung Norden. Von der Autobahn bis Vulkaneifel sind es nach unserer Schätzung rund 20 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 20,
+    "abstecher_min": 22,
+    "abstecher_index": 3,
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/HoheachtRassberg.jpg/1920px-HoheachtRassberg.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:HoheachtRassberg.jpg",
+      "urheber": "Mabol!",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Vulkaneifel (HoheachtRassberg)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Vulkaneifel",
+        "url": "https://de.wikipedia.org/wiki/Vulkaneifel"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-500",
+    "slug": "moseltal",
+    "titel": "Moseltal",
+    "schildtext": "Moseltal",
+    "autobahn": "A1",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 103
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 107.5
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 123.5
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 141.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "natur",
+    "ort": "Moseltal",
+    "koordinaten_schild": {
+      "lat": 50.02385,
+      "lng": 6.93696,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.1,
+      "lng": 7.1
+    },
+    "beschreibung": "Das Moseltal zieht sich in Deutschland von der Saarmündung bei Konz bis nach Koblenz. Die A1 überquert es bei Trier und Schweich. In engen Schleifen windet sich der Fluss durch das Rheinische Schiefergebirge, und an den steilen Hängen wachsen Weinreben – die Mosel ist eines der bekanntesten Weinbaugebiete Deutschlands, vor allem für ihren Riesling.\n\nAn den Ufern liegen Weinorte mit Fachwerkhäusern, Burgen und Klöstern. Trier, die älteste Stadt Deutschlands, hat zahlreiche Bauten aus der Römerzeit. Weiter flussabwärts folgen Orte wie Bernkastel-Kues, Traben-Trarbach und Cochem mit seiner Reichsburg.\n\nFür einen Abstecher eignen sich eine Fahrt auf der Moselweinstraße, eine Schifffahrt oder eine Weinprobe in einem der Orte. Der Mosel-Radweg folgt dem Fluss auf ganzer Länge.\n\nAn der A1 gibt es laut unserer Quelle vier Tafeln für „Moseltal“: bei Kilometer 103 in Fahrtrichtung Süden, bei Kilometer 107,5 in Fahrtrichtung Norden, bei Kilometer 123,5 in Fahrtrichtung Süden und bei Kilometer 141,5 in Fahrtrichtung Norden. Von der Autobahn bis Moseltal sind es nach unserer Schätzung rund 29 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 29,
+    "abstecher_min": 27,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/38/Moseltal_bei_Cochem_-_panoramio.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Moseltal_bei_Cochem_-_panoramio.jpg",
+      "urheber": "© CANONIER",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Moseltal (Moseltal bei Cochem   panoramio)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Moseltal",
+        "url": "https://de.wikipedia.org/wiki/Moseltal"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
   }
 ]

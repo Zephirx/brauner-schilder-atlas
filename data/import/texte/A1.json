@@ -333,5 +333,376 @@
     "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
     "beschreibung": "Das Tecklenburger Land liegt im nordwestlichen Nordrhein-Westfalen und ist ein Teil des Kreises Steinfurt. Es wird vom Teutoburger Wald durchzogen und ist vom Münsterland, dem Emsland und dem Osnabrücker Land umgeben. Der Name geht auf die früheren Grafen von Tecklenburg zurück.\n\nDie Landschaft ist abwechslungsreich: bewaldete Höhenzüge, Täler, Heideflächen und kleine Orte. Der namensgebende Ort Tecklenburg liegt auf einem Bergrücken und hat eine malerische Altstadt mit Fachwerkhäusern und den Resten einer Burg. In der Burgruine finden jeden Sommer Freilichtspiele statt, die zu den größten in Deutschland zählen.\n\nFür einen Abstecher eignen sich ein Bummel durch Tecklenburg oder eine Wanderung auf dem Hermannsweg über den Kamm des Teutoburger Waldes. Von der A1 aus ist die Region schnell erreichbar.",
     "bundesland": "Nordrhein-Westfalen"
+  },
+  {
+    "kandidaten": [
+      "muensterland"
+    ],
+    "titel": "Münsterland",
+    "kategorie": "natur",
+    "ort": "Münsterland",
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Das Münsterland ist eine Region im nordwestlichen Westfalen mit der Großstadt Münster als Zentrum. Im Nordosten wird es vom Teutoburger Wald begrenzt, im Süden von der Lippe, im Westen reicht es bis an die Niederlande. Eine feste Abgrenzung gibt es nicht; je nach Blickwinkel wird es historisch, landschaftlich oder politisch unterschiedlich gefasst.\n\nDie Landschaft ist flach bis leicht hügelig und von Feldern, Wallhecken, Bauernhöfen und kleinen Wäldern geprägt. Bekannt ist das Münsterland für seine vielen Wasserburgen und Schlösser – über hundert sind erhalten, darunter Burg Vischering und Schloss Nordkirchen. Dazu kommt ein dichtes Netz an Radwegen, und das Fahrrad, im Münsterland Leeze genannt, ist hier fast ein Wahrzeichen.\n\nFür einen Abstecher eignet sich eine Radtour auf der 100-Schlösser-Route oder ein Bummel durch Münster mit Prinzipalmarkt und Dom."
+  },
+  {
+    "kandidaten": [
+      "burg-vischering"
+    ],
+    "titel": "Burg Vischering",
+    "kategorie": "burg",
+    "ort": "Lüdinghausen",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Burg Vischering am nördlichen Rand von Lüdinghausen ist eine der ältesten und am besten erhaltenen Wasserburgen des Münsterlandes. Der Bischof von Münster ließ sie in der zweiten Hälfte des 13. Jahrhunderts als Trutzburg errichten. Nach einem Brand wurde sie im 16. Jahrhundert fast vollständig neu gebaut, hat aber ihren wehrhaften Charakter bewahrt.\n\nDie Burg besteht aus einer Vorburg und einer Hauptburg, die jeweils auf eigenen Inseln liegen und von Gräften umgeben sind. Über Brücken gelangt man hinein. Im Inneren ist das Münsterland-Museum untergebracht, das die Geschichte der Burgen und Schlösser der Region und das Leben ihrer Bewohner zeigt.\n\nLüdinghausen hat neben Vischering noch zwei weitere Burgen, sodass sich ein kleiner Rundgang lohnt. Für die Burg mit Museum sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "schloss-nordkirchen-westfaelisches-versailles"
+    ],
+    "titel": "Schloss Nordkirchen",
+    "kategorie": "burg",
+    "ort": "Nordkirchen",
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "beschreibung": "Schloss Nordkirchen wird das Westfälische Versailles genannt. Die barocke Dreiflügelanlage entstand von 1703 bis 1734 für den Fürstbischof Friedrich Christian von Plettenberg nach Entwürfen von Gottfried Laurenz Pictorius und Johann Conrad Schlaun. Sie gilt als größtes Wasserschloss Westfalens.\n\nDas rote Backsteinschloss liegt auf einer Insel, umgeben von Gräften und einem großen Park mit Skulpturen, Alleen, der Oranienburg und einer Orangerie. Im Inneren sind das Vestibül, der Festsaal und die Schlosskapelle besonders sehenswert. Heute ist im Schloss die Hochschule für Finanzen des Landes Nordrhein-Westfalen untergebracht, weshalb die Räume nur bei Führungen zugänglich sind.\n\nDer Park ist frei zugänglich und lädt zu einem langen Spaziergang ein. Nordkirchen liegt nur wenige Kilometer von der A1 entfernt und ist ein lohnender Halt zwischen Münster und Dortmund."
+  },
+  {
+    "kandidaten": [
+      "schloss-cappenberg"
+    ],
+    "titel": "Schloss Cappenberg",
+    "kategorie": "burg",
+    "ort": "Selm-Cappenberg",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "Schloss Cappenberg liegt auf einer Anhöhe am nördlichen Rand von Lünen, umgeben von ausgedehnten Buchenwäldern. Früher war es ein Stift der Prämonstratenser-Chorherren, gegründet im 12. Jahrhundert von den Grafen von Cappenberg, die dafür ihre Burg stifteten. Es war das erste Prämonstratenserstift in Deutschland.\n\nVon der Anhöhe hat man einen weiten Blick über die Lippeauen bis ins östliche Ruhrgebiet. In der romanischen Stiftskirche wird der Cappenberger Kopf aufbewahrt, ein vergoldetes Kopfreliquiar aus dem 12. Jahrhundert, das als ältestes Porträt Kaiser Friedrich Barbarossas gilt. Im 19. Jahrhundert lebte der preußische Reformer Freiherr vom Stein auf dem Schloss, wo er 1831 starb.\n\nFür einen Abstecher eignen sich ein Besuch der Stiftskirche und ein Spaziergang im Wald. Das Schloss selbst wird für Ausstellungen genutzt."
+  },
+  {
+    "kandidaten": [
+      "historischer-stadtkern-werne"
+    ],
+    "titel": "Historischer Stadtkern Werne",
+    "kategorie": "stadt",
+    "ort": "Werne",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Werne liegt an der Lippe im südlichen Münsterland und hat gut 30.000 Einwohner. Die Stadt gehört zum Kreis Unna und markiert den Übergang vom ländlichen Münsterland zum Ruhrgebiet.\n\nDer historische Stadtkern rund um den Marktplatz ist gut erhalten. Hier stehen das Alte Rathaus mit seinem Treppengiebel aus dem 16. Jahrhundert, Bürgerhäuser aus Fachwerk und Backstein sowie die Kirche St. Christophorus mit ihrem markanten Turm. Ein Kapuzinerkloster am Rand der Altstadt ist bis heute bewohnt. Werne ist außerdem ein Solebad: Im Natur-Solebad kann man in salzhaltigem Wasser schwimmen.\n\nFür eine kurze Pause von der A1 bietet sich ein Bummel über den Markt an. Jedes Jahr im Herbst findet die Sim-Jü statt, eine große Kirmes, die viele Besucher anzieht."
+  },
+  {
+    "kandidaten": [
+      "industriekultur-lindenbrauerei-unna"
+    ],
+    "titel": "Lindenbrauerei Unna",
+    "kategorie": "industrie",
+    "ort": "Unna",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "Die Lindenbrauerei in Unna wurde ab 1859 in mehreren Bauabschnitten errichtet und braute bis 1979 die über die Grenzen der Stadt hinaus bekannten Linden-Biere. Zunächst hieß sie Rasche & Beckmann, ab 1880 trug sie den Namen Linden-Brauerei.\n\nNach dem Ende des Brauens blieben das Sudhaus, das Kesselhaus und weitere Gebäude erhalten und wurden zu einem Kulturzentrum umgebaut. Heute finden hier Konzerte, Theater und Ausstellungen statt. Im Keller ist das Zentrum für Internationale Lichtkunst untergebracht, ein weltweit einzigartiges Museum, das ausschließlich Kunstwerke aus Licht zeigt – in den alten Gärkellern wirken die Installationen besonders eindrucksvoll.\n\nDie Tafel steht für Industriekultur, die in der Region auf viele Arten weiterlebt. Für einen Abstecher lohnt sich vor allem eine Führung durch die Lichtkunst-Ausstellung; die Zeiten sollte man vorab prüfen."
+  },
+  {
+    "kandidaten": [
+      "schloss-hohenlimburg"
+    ],
+    "titel": "Schloss Hohenlimburg",
+    "kategorie": "burg",
+    "ort": "Hagen-Hohenlimburg",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Schloss Hohenlimburg ist die einzige weitgehend im mittelalterlichen Zustand erhaltene Höhenburg in Westfalen. Sie liegt auf dem Schlossberg über dem Hagener Stadtteil Hohenlimburg, und wegen der malerischen Lage nennt man das Ensemble aus Stadt und Schloss auch das Westfälische Heidelberg.\n\nDie Anlage reicht ins 13. Jahrhundert zurück und war bis zum frühen 19. Jahrhundert Mittelpunkt der kleinen Grafschaft Limburg. Ringmauer, Bergfried, Palas und Torhaus vermitteln einen guten Eindruck einer mittelalterlichen Burg. Heute beherbergt das Schloss ein Museum zur Geschichte der Burg und der Grafschaft sowie ein Kaltwalzmuseum, das an die örtliche Stahlindustrie erinnert.\n\nIm Sommer finden im Schlosshof Konzerte und Theater statt. Vom Schlossberg hat man einen schönen Blick ins Lennetal. Die A1 und die A45 liegen in unmittelbarer Nähe."
+  },
+  {
+    "kandidaten": [
+      "kluterthoehle-nationales-naturmonument"
+    ],
+    "titel": "Kluterthöhle",
+    "kategorie": "natur",
+    "ort": "Ennepetal",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Die Kluterthöhle in Ennepetal südlich des Ruhrgebiets ist eine der größten Naturhöhlen Deutschlands und wurde als Nationales Naturmonument ausgezeichnet. Sie entstand in einer Schicht aus Riffkalk, die sich vor rund 370 Millionen Jahren im Devon in einem Meer gebildet hat.\n\nDie Höhle ist ein Labyrinth aus Gängen, in denen man Versteinerungen von Meerestieren an den Wänden erkennen kann. Die Temperatur liegt das ganze Jahr bei konstant zehn Grad. Wegen ihres besonderen Klimas mit sauberer, feuchter Luft wird die Höhle auch für Asthmatiker als Heilstätte genutzt. Im Zweiten Weltkrieg diente sie der Bevölkerung als Luftschutzraum.\n\nBei Führungen geht es durch einen Teil der Gänge; es gibt auch abenteuerlichere Touren. Eine Jacke gehört ins Gepäck. Die A1 führt nahe an Ennepetal vorbei."
+  },
+  {
+    "kandidaten": [
+      "bergisches-staedtedreieck"
+    ],
+    "titel": "Bergisches Städtedreieck",
+    "kategorie": "industrie",
+    "ort": "Wuppertal, Remscheid, Solingen",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "hinweis": "Zielpunkt an der Müngstener Brücke zwischen Solingen und Remscheid gesetzt; Ziel ist eine Städteregion. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Wuppertal, Remscheid und Solingen bilden zusammen das Bergische Städtedreieck. Die Tafel weist auf die Metallverarbeitung hin, die die Region seit Jahrhunderten prägt. Wasserkraft aus den Bächen trieb früh Hammerwerke und Schleifkotten an, und daraus entstand eine Industrie, die bis heute weltweit bekannt ist.\n\nSolingen ist die Klingenstadt: Messer, Scheren und Schneidwaren aus Solingen genießen einen besonderen Ruf. Remscheid ist das Zentrum der Werkzeugherstellung, und Wuppertal war eine Wiege der Textil- und chemischen Industrie in Deutschland. Hier wurde Friedrich Engels geboren, und die Schwebebahn über der Wupper ist das Wahrzeichen der Stadt.\n\nFür einen Abstecher bieten sich das Deutsche Klingenmuseum in Solingen, das Deutsche Werkzeugmuseum in Remscheid oder eine Fahrt mit der Schwebebahn an. Die Müngstener Brücke, die höchste Eisenbahnbrücke Deutschlands, verbindet Remscheid und Solingen.",
+    "koordinaten_ziel": {
+      "lat": 51.163,
+      "lng": 7.135
+    },
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  {
+    "kandidaten": [
+      "deutsches-roentgen-museum-deutsches-werkzeugmuseum"
+    ],
+    "titel": "Deutsches Röntgen-Museum und Werkzeugmuseum",
+    "kategorie": "museum",
+    "ort": "Remscheid",
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": true,
+    "beschreibung": "Remscheid hat gleich zwei Museen, die die Tafel nennt. Das Deutsche Röntgen-Museum liegt im Stadtteil Lennep, dem Geburtsort von Wilhelm Conrad Röntgen. Der Physiker entdeckte 1895 die nach ihm benannte Strahlung und erhielt dafür 1901 den ersten Nobelpreis für Physik.\n\nDas Museum erzählt Röntgens Leben und die Geschichte seiner Entdeckung und zeigt, wie Röntgenstrahlen bis heute in Medizin, Technik und Forschung genutzt werden. Viele Stationen laden zum Ausprobieren ein. In der Nähe steht Röntgens Geburtshaus. Lennep selbst hat eine hübsche Altstadt mit bergischen Schieferhäusern.\n\nDas Deutsche Werkzeugmuseum in Remscheid-Hasten zeigt die Geschichte der Werkzeugherstellung, für die Remscheid weltweit bekannt ist, von einfachen Handwerkzeugen bis zu Maschinen. Für beide Museen zusammen sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "hueckeswagen-historischer-stadtkern"
+    ],
+    "titel": "Schloss-Stadt Hückeswagen",
+    "kategorie": "stadt",
+    "ort": "Hückeswagen",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Hückeswagen ist eine Kleinstadt im Oberbergischen Kreis, etwa 40 Kilometer von Köln entfernt. Seit 2012 trägt sie offiziell den Zusatz Schloss-Stadt, denn mitten im Ort steht auf einem Hügel das Schloss Hückeswagen, ein früherer Sitz der Grafen von Hückeswagen und später der Grafen von Berg.\n\nDer historische Stadtkern liegt rund um den Schlossberg. Er ist geprägt von den typischen bergischen Häusern mit Schieferfassaden, grünen Fensterläden und weißen Fensterrahmen. In engen Gassen und Treppen geht es hinauf zum Schloss, in dem heute die Stadtverwaltung und ein Heimatmuseum untergebracht sind.\n\nIn der Umgebung liegen die Bever- und die Wuppertalsperre, beliebte Ausflugsziele mit Wander- und Radwegen. Für einen kurzen Halt bietet sich ein Rundgang durch die Altstadt an."
+  },
+  {
+    "kandidaten": [
+      "schloss-burg"
+    ],
+    "titel": "Schloss Burg",
+    "kategorie": "burg",
+    "ort": "Solingen-Burg an der Wupper",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Schloss Burg an der Wupper ist das Wahrzeichen des Bergischen Landes. Seit dem 12. Jahrhundert war die Höhenburg Stammsitz der Grafen und späteren Herzöge von Berg. Nach ihrem Verfall wurde sie ab dem späten 19. Jahrhundert rekonstruiert und ist heute die größte wiederaufgebaute Burganlage in Nordrhein-Westfalen.\n\nIm Inneren zeigt das Museum Räume mit historischer Ausstattung, Wandgemälde zur bergischen Geschichte, Waffen und Rüstungen. Der Rittersaal und die Kemenate sind besonders sehenswert. Im Burghof finden Mittelaltermärkte und andere Veranstaltungen statt.\n\nUnterhalb der Burg liegt der Ortsteil Unterburg an der Wupper mit Fachwerkhäusern. Eine Seilbahn verbindet Unterburg mit der Burg. Bekannt sind die Burger Brezeln, ein Gebäck, das man hier unbedingt probieren sollte. Für den Besuch sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "altenberger-dom"
+    ],
+    "titel": "Altenberger Dom",
+    "kategorie": "kirche",
+    "ort": "Odenthal-Altenberg",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Der Altenberger Dom, auch Bergischer Dom genannt, war die Klosterkirche der Zisterzienserabtei Altenberg, die 1133 gegründet wurde. Er liegt im Tal der Dhünn bei Odenthal und ist eines der bedeutendsten gotischen Bauwerke im Rheinland. Bis 1511 war er Grablege der Grafen und Herzöge von Berg.\n\nGetreu den Regeln der Zisterzienser hat die Kirche keinen Glockenturm, sondern nur einen Dachreiter. Berühmt ist das große Westfenster, eines der größten Kirchenfenster nördlich der Alpen, das bei Sonnenschein den Innenraum in farbiges Licht taucht. Nach der Auflösung der Abtei 1803 verfiel die Kirche teilweise und wurde später wiederhergestellt.\n\nSeit 1857 nutzen katholische und evangelische Christen den Dom gemeinsam als Simultankirche. Rund um den Dom liegen Gaststätten und Wanderwege im Dhünntal. Für einen Besuch genügen ein bis zwei Stunden."
+  },
+  {
+    "kandidaten": [
+      "unesco-welterbe-schloesser-bruehl"
+    ],
+    "titel": "Schlösser Augustusburg und Falkenlust",
+    "kategorie": "burg",
+    "ort": "Brühl",
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": true,
+    "unesco": true,
+    "beschreibung": "In Brühl zwischen Köln und Bonn stehen zwei Schlösser der Kölner Kurfürsten, die seit 1984 zum UNESCO-Welterbe gehören. Das große Sommerschloss Augustusburg entstand von 1725 bis 1768 für Clemens August von Bayern nach Entwürfen von Johann Conrad Schlaun, François de Cuvilliés und Balthasar Neumann.\n\nHöhepunkt ist das Treppenhaus von Balthasar Neumann, ein Meisterwerk des Rokoko mit Marmor, Stuck und einem großen Deckenfresko. Das Schloss diente der Bundesrepublik lange als Ort für Staatsempfänge. Im Park mit seinem barocken Garten führt eine Allee zum kleineren Jagdschloss Falkenlust, das Clemens August für die Falkenjagd bauen ließ.\n\nBeide Schlösser können bei Führungen besichtigt werden. Für Schlösser und Park sollte man zwei bis drei Stunden einplanen. Gleich neben dem Park liegt das Max Ernst Museum, das dem in Brühl geborenen Maler gewidmet ist."
+  },
+  {
+    "kandidaten": [
+      "roemerthermen-zuelpich-museum-der-badekultur"
+    ],
+    "titel": "Römerthermen Zülpich",
+    "kategorie": "museum",
+    "ort": "Zülpich",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Zülpich im Kreis Euskirchen war schon in römischer Zeit besiedelt und hieß damals Tolbiacum. Im 5. Jahrhundert fand hier die Schlacht von Zülpich statt, nach der der Frankenkönig Chlodwig zum Christentum übergetreten sein soll.\n\nIm Stadtzentrum wurden die Reste einer römischen Badeanlage ausgegraben, die zu den am besten erhaltenen nördlich der Alpen gehört. Über ihnen entstand das Museum der Badekultur, das die Römerthermen zeigt und die Geschichte des Badens von der Antike bis zur Gegenwart erzählt – von römischen Thermen über mittelalterliche Badestuben bis zu modernen Badezimmern.\n\nZülpich hat außerdem eine Stadtmauer mit Toren, eine Burg und einen Seepark, der für die Landesgartenschau 2014 angelegt wurde. Für einen Abstecher genügen ein bis zwei Stunden; die A1 liegt wenige Kilometer östlich."
+  },
+  {
+    "kandidaten": [
+      "industriekultur-industriemuseum-euskirchen"
+    ],
+    "titel": "Tuchfabrik Müller Euskirchen",
+    "kategorie": "industrie",
+    "ort": "Euskirchen-Kuchenheim",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Die Tuchfabrik Müller in Euskirchen-Kuchenheim ist ein Standort des LVR-Industriemuseums – und ein besonderer Glücksfall für die Industriegeschichte. Als die Fabrik 1961 stillgelegt wurde, blieb alles an seinem Platz: Maschinen, Werkzeuge, Rohstoffe und sogar halbfertige Stoffe. Erst Jahrzehnte später wurde der Zustand entdeckt.\n\nHeute zeigt das Museum eine vollständig erhaltene Volltuchfabrik mit einem Maschinenpark aus dem frühen 20. Jahrhundert. Bei Führungen werden die wichtigsten Arbeitsschritte an den historischen Maschinen vorgeführt, vom Krempeln der Wolle über das Spinnen und Weben bis zur Appretur. Die Dampfmaschine, die die Fabrik einst antrieb, ist ebenfalls zu sehen.\n\nDie Tuchfabrik ist Ankerpunkt der Europäischen Route der Industriekultur. Für einen Besuch mit Führung sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "freilichtmuseum-kommern"
+    ],
+    "titel": "LVR-Freilichtmuseum Kommern",
+    "kategorie": "museum",
+    "ort": "Mechernich-Kommern",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "beschreibung": "Das LVR-Freilichtmuseum Kommern in der Eifel gehört nach eigenen Angaben mit rund 110 Hektar zu den größten Freilichtmuseen Europas. Es ist zugleich das Rheinische Landesmuseum für Volkskunde und wird vom Landschaftsverband Rheinland getragen.\n\nAuf dem Gelände stehen 79 historische Gebäude aus der früheren preußischen Rheinprovinz: Bauernhöfe, Mühlen, eine Kapelle, eine Schule, Handwerkerhäuser und Gasthöfe. Sie sind in Baugruppen nach Regionen geordnet, etwa Eifel, Westerwald, Niederrhein und Bergisches Land. Ein neuerer Bereich, der Marktplatz Rheinland, zeigt Gebäude aus dem 20. Jahrhundert bis in die Nachkriegszeit.\n\nEs gibt Gärten, Felder und Tiere sowie regelmäßige Vorführungen alter Handwerke. Für den Besuch sollte man mindestens einen halben Tag einplanen. Kommern liegt nur wenige Minuten von der A1 entfernt."
+  },
+  {
+    "kandidaten": [
+      "kloster-steinfeld"
+    ],
+    "titel": "Kloster Steinfeld",
+    "kategorie": "kirche",
+    "ort": "Kall-Steinfeld",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Kloster Steinfeld liegt weithin sichtbar auf einer Anhöhe in der Eifel, im Süden der Gemeinde Kall. Die frühere Prämonstratenserabtei besitzt eine bedeutende romanische Basilika aus dem frühen 12. Jahrhundert. Seit 1923 gehört die Anlage den Salvatorianern, die dort eine Niederlassung haben.\n\nDie Basilika ist innen mit Wandmalereien aus dem 16. Jahrhundert ausgemalt und besitzt eine bekannte Orgel des Orgelbauers Balthasar König. In der Kirche ist der heilige Hermann-Josef begraben, ein Mystiker des Mittelalters, dessen Grab ein Wallfahrtsziel ist. Die Klostergebäude werden heute als Gymnasium, Bildungshaus und Gästehaus genutzt.\n\nDas Eifelkloster ist ein ruhiger Ort für eine Pause. Rund um Steinfeld führen Wanderwege durch die Eifellandschaft. Die A1 endet nicht weit von hier bei Blankenheim."
+  },
+  {
+    "kandidaten": [
+      "manderscheider-burgen"
+    ],
+    "titel": "Manderscheider Burgen",
+    "kategorie": "burg",
+    "ort": "Manderscheid",
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "beschreibung": "Bei Manderscheid in der Vulkaneifel stehen auf zwei benachbarten Felsrücken die Ruinen zweier Burgen. Ihre Lage spiegelt einen mittelalterlichen Konflikt wider: Die Oberburg gehörte dem Kurfürstentum Trier, die Niederburg den Herren von Manderscheid, die dem Herzogtum Luxemburg verbunden waren.\n\nDie Niederburg liegt auf einem schmalen Bergsporn über der Lieser und ist die besser erhaltene der beiden. Ihre Mauern und Türme sind begehbar, und vom Bergfried aus hat man einen eindrucksvollen Blick auf das Tal und die gegenüberliegende Oberburg. Im Sommer finden hier Burgfeste statt.\n\nEin Wanderweg verbindet beide Burgen und den Ort, teils steil durch das Liesertal. Manderscheid ist ein Luftkurort und guter Ausgangspunkt für Wanderungen zu den Eifelmaaren. Für die Burgen sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "vulkaneifel"
+    ],
+    "titel": "Vulkaneifel",
+    "kategorie": "natur",
+    "ort": "Vulkaneifel",
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Die Vulkaneifel in Rheinland-Pfalz ist eine Region der Eifel, deren Landschaft vom Vulkanismus geprägt ist. Typisch sind die Maare, kreisrunde Seen in Vulkankratern, die durch Wasserdampfexplosionen entstanden sind, als aufsteigendes Magma auf Grundwasser traf. Die Region erreicht knapp 700 Meter Höhe.\n\nNeben den Maaren gibt es Vulkankegel, Lavaströme, Schlackenkegel und Mineralquellen. Bekannt sind die drei Dauner Maare, das Pulvermaar bei Gillenfeld und das Weinfelder Maar, das auch Totenmaar genannt wird. Die Vulkaneifel ist als UNESCO Global Geopark ausgezeichnet, und Museen in Daun und Gerolstein erklären die Geologie.\n\nFür einen Abstecher sollte man einen ganzen Tag einplanen, etwa für eine Wanderung auf dem Eifelsteig oder dem Maare-Mosel-Radweg. Im Sommer kann man in einigen Maaren baden.",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  {
+    "kandidaten": [
+      "moseltal"
+    ],
+    "titel": "Moseltal",
+    "kategorie": "natur",
+    "ort": "Moseltal",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Das Moseltal zieht sich in Deutschland von der Saarmündung bei Konz bis nach Koblenz. Die A1 überquert es bei Trier und Schweich. In engen Schleifen windet sich der Fluss durch das Rheinische Schiefergebirge, und an den steilen Hängen wachsen Weinreben – die Mosel ist eines der bekanntesten Weinbaugebiete Deutschlands, vor allem für ihren Riesling.\n\nAn den Ufern liegen Weinorte mit Fachwerkhäusern, Burgen und Klöstern. Trier, die älteste Stadt Deutschlands, hat zahlreiche Bauten aus der Römerzeit. Weiter flussabwärts folgen Orte wie Bernkastel-Kues, Traben-Trarbach und Cochem mit seiner Reichsburg.\n\nFür einen Abstecher eignen sich eine Fahrt auf der Moselweinstraße, eine Schifffahrt oder eine Weinprobe in einem der Orte. Der Mosel-Radweg folgt dem Fluss auf ganzer Länge.",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  {
+    "kandidaten": [
+      "wallfahrtskirche-klausen"
+    ],
+    "titel": "Wallfahrtskirche Klausen",
+    "kategorie": "kirche",
+    "ort": "Klausen (Eifel)",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Die Wallfahrtskirche Maria Heimsuchung in Klausen, auch Eberhardsklausen genannt, gilt als bedeutendster Bau der Spätgotik in der Südeifel und im Moseltal. Jedes Jahr kommen über 100.000 Pilger hierher.\n\nDie Wallfahrt geht auf das späte 15. Jahrhundert zurück, als der Tagelöhner Eberhard ein Gnadenbild der Muttergottes in einer kleinen Klause aufstellte. Daraus entstand ein Stift der Augustiner-Chorherren mit einer großen Kirche. Im Inneren sind ein geschnitzter Antwerpener Flügelaltar und das Gnadenbild zu sehen. Eine besondere Kostbarkeit ist die Klosterbibliothek mit alten Handschriften und Drucken.\n\nKlausen liegt auf einer Hochfläche zwischen Mosel und Eifel, wenige Kilometer von der A1 entfernt. Für Reisende ist die Kirche ein ruhiger, kurzer Halt."
+  },
+  {
+    "kandidaten": [
+      "porta-nigra-trier-weltkulturerbe"
+    ],
+    "titel": "Porta Nigra Trier",
+    "kategorie": "stadt",
+    "ort": "Trier",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": true,
+    "beschreibung": "Die Porta Nigra ist das Wahrzeichen von Trier und das besterhaltene römische Stadttor nördlich der Alpen. Es wurde ab etwa 170 nach Christus aus großen Sandsteinblöcken errichtet, die ohne Mörtel, nur mit Eisenklammern verbunden waren. Den Namen Schwarzes Tor erhielt es im Mittelalter wegen der dunklen Verwitterung des Steins.\n\nDass das Tor erhalten blieb, verdankt es einem Mönch: Im 11. Jahrhundert ließ sich der Einsiedler Simeon darin einmauern, und nach seinem Tod wurde das Tor zu einer Kirche umgebaut. Erst unter Napoleon wurden die kirchlichen Einbauten weitgehend entfernt. Seit 1986 gehört die Porta Nigra mit anderen Römerbauten Triers zum UNESCO-Welterbe.\n\nTrier hat weitere Bauten aus der Antike, darunter die Konstantinbasilika, die Kaiserthermen und das Amphitheater, dazu den Dom. Für einen Abstecher sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "erbeskopf-hunsrueck"
+    ],
+    "titel": "Erbeskopf",
+    "kategorie": "natur",
+    "ort": "Thalfang/Deuselbach",
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "beschreibung": "Der Erbeskopf ist mit gut 816 Metern der höchste Berg im Hunsrück und in Rheinland-Pfalz. Zugleich ist er die höchste Erhebung Deutschlands links des Rheins. Er liegt im Naturpark Saar-Hunsrück am nördlichen Rand des Nationalparks Hunsrück-Hochwald.\n\nAuf dem Gipfel steht ein Aussichtsturm, von dem man über die bewaldeten Höhen des Hunsrücks blickt. Daneben ist die Skulptur Windklang ein auffälliges Kunstwerk. Im Winter ist der Erbeskopf ein kleines Wintersportgebiet mit Liften und Loipen, im Sommer ein Ziel für Wanderer und Mountainbiker.\n\nAm Fuß des Berges liegt das Nationalparktor Erbeskopf, ein Besucherzentrum mit Ausstellung zum Nationalpark. Für einen Abstecher mit kurzer Wanderung zum Gipfel sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "villa-rustica-mehring"
+    ],
+    "titel": "Villa Rustica Mehring",
+    "kategorie": "museum",
+    "ort": "Mehring (Mosel)",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "In Mehring an der Mosel wurden die Reste eines römischen Gutshofs ausgegraben, einer sogenannten Villa rustica. Die Anlage liegt an der Römischen Weinstraße, die Orte mit römischen Funden an der Mosel verbindet.\n\nDas Hauptgebäude wurde teilweise rekonstruiert, sodass man eine Vorstellung davon bekommt, wie ein großer landwirtschaftlicher Betrieb im römischen Trierer Land aussah. Zu sehen sind Mauern und Räume des Hauptgebäudes. Solche Güter versorgten die römische Großstadt Trier mit Lebensmitteln und Wein.\n\nDie Villa liegt in den Weinbergen am Ortsrand von Mehring, wenige Kilometer von der A1 entfernt. Für einen kurzen Halt mit Blick auf die Mosel ist sie gut geeignet. Wer mehr Römerzeit erleben möchte, besucht die Villa Urbana im nahen Longuich."
+  },
+  {
+    "kandidaten": [
+      "villa-urbana-longuich"
+    ],
+    "titel": "Villa Urbana Longuich",
+    "kategorie": "museum",
+    "ort": "Longuich",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "In Longuich an der Mosel wurden Teile einer römischen Villa ausgegraben und rekonstruiert. Die Villa Urbana entstand im 2. Jahrhundert nach Christus an der Stelle eines älteren Gutshofs und war mit 110 mal 28 Metern ein stattliches Anwesen.\n\nWegen ihrer Größe und Ausstattung nehmen Archäologen an, dass sie als Alterssitz eines höheren Beamten aus der nahen Stadt Augusta Treverorum, dem heutigen Trier, diente. Rekonstruiert sind unter anderem das Badehaus mit seinen Becken und Räumen sowie Teile der Mauern, die einen Eindruck von der einstigen Pracht vermitteln.\n\nDie Villa liegt an der Römischen Weinstraße direkt an der Mosel. Für einen kurzen Halt ist sie ideal, und die Weinorte Longuich und Schweich laden anschließend zu einer Weinprobe oder einem Spaziergang am Fluss ein."
+  },
+  {
+    "kandidaten": [
+      "naturpark-saar-hunsrueck-erbeskopf-818-m-ue-nn",
+      "naturpark-saar-hunsrueck-parc-naturel-de-sarre-hunsrueck"
+    ],
+    "slug": "naturpark-saar-hunsrueck",
+    "titel": "Naturpark Saar-Hunsrück",
+    "kategorie": "natur",
+    "ort": "Hermeskeil",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Der Naturpark Saar-Hunsrück wurde 1980 eingerichtet und umfasst rund 2055 Quadratkilometer in Rheinland-Pfalz und im Saarland. Innerhalb seiner Grenzen liegt auch der Nationalpark Hunsrück-Hochwald. Getragen wird er von einem Verein mit Sitz in Hermeskeil.\n\nDie Landschaft ist von Wäldern, Höhenzügen, Bachtälern und kleinen Dörfern geprägt. Höchster Punkt ist der Erbeskopf, den eine der Tafeln mit Höhenangabe nennt. Zu den bekannten Zielen gehören der keltische Ringwall bei Otzenhausen, die Saarschleife bei Mettlach und der Wild- und Wanderpark Weiskirchen. Informationszentren in Hermeskeil und Weiskirchen helfen bei der Planung.\n\nEine der Tafeln ist zweisprachig, denn der Naturpark liegt nahe der französischen und luxemburgischen Grenze. Für einen Abstecher eignen sich Wanderungen auf dem Saar-Hunsrück-Steig, einem der bekanntesten Fernwanderwege Deutschlands."
+  },
+  {
+    "kandidaten": [
+      "gedenkstaette-kz-hinzert"
+    ],
+    "titel": "Gedenkstätte KZ Hinzert",
+    "kategorie": "museum",
+    "ort": "Hinzert-Pölert",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Bei Hinzert im Hunsrück, östlich von Trier, bestand von 1939 bis Anfang März 1945 das SS-Sonderlager Hinzert, ein Haft- und Konzentrationslager. Zunächst diente es als Lager für Arbeiter des Westwalls, später wurden hier vor allem Häftlinge aus Luxemburg, Frankreich und anderen besetzten Ländern festgehalten.\n\nDie Gefangenen litten unter Gewalt, Hunger und Zwangsarbeit; viele kamen ums Leben oder wurden in andere Lager deportiert. An die Opfer erinnert die Gedenkstätte mit einem Dokumentationshaus, das 2005 eröffnet wurde. Seine moderne Architektur aus Stahlplatten fällt in der Landschaft auf. Die Ausstellung erzählt die Geschichte des Lagers und das Schicksal der Häftlinge.\n\nAuf dem Gelände gibt es außerdem einen Ehrenfriedhof und eine Sühnekapelle. Ein Besuch ist kein gewöhnlicher Ausflug, sondern eine Gelegenheit zum Innehalten. Hinzert liegt wenige Kilometer von der A1 entfernt."
+  },
+  {
+    "kandidaten": [
+      "nationalpark-hunsrueck-hochwald",
+      "nationalpark-hunsrueck-hochwald-parc-national"
+    ],
+    "slug": "nationalpark-hunsrueck-hochwald",
+    "titel": "Nationalpark Hunsrück-Hochwald",
+    "kategorie": "natur",
+    "ort": "Hunsrück-Hochwald",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Der Nationalpark Hunsrück-Hochwald wurde 2015 als 16. Nationalpark Deutschlands gegründet. Er liegt im Westen des Landes im Hunsrück und erstreckt sich über Rheinland-Pfalz und das Saarland – es ist der erste Nationalpark, den zwei Bundesländer gemeinsam tragen.\n\nKern des Schutzgebiets sind ausgedehnte Buchen- und Fichtenwälder, Hangbrücher, also Moore an den Hängen, und Blockschutthalden aus Quarzit, die Rosseln genannt werden. Auf einem großen Teil der Fläche soll sich die Natur wieder ohne menschliche Eingriffe entwickeln. Hier leben Wildkatzen, Schwarzstörche und viele seltene Pflanzen.\n\nFür einen Abstecher eignen sich Wanderungen, etwa auf dem Traumschleifen-Netz oder zum Erbeskopf. Das Nationalparktor am Erbeskopf und weitere Besucherzentren informieren über den Park. Eine der Tafeln ist zweisprachig, wegen der Nähe zu Frankreich und Luxemburg."
+  },
+  {
+    "kandidaten": [
+      "otzenhausen-keltischer-ringwall-rempart-celte"
+    ],
+    "titel": "Keltischer Ringwall Otzenhausen",
+    "kategorie": "burg",
+    "ort": "Nonnweiler-Otzenhausen",
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "beschreibung": "Auf dem Dollberg bei Otzenhausen im Saarland liegt eine der eindrucksvollsten keltischen Befestigungsanlagen in Europa. Der Ringwall, auch Hunnenring genannt, umschloss im ersten vorchristlichen Jahrhundert eine Fläche von rund 18 Hektar. Seine Mauern aus Steinen waren an manchen Stellen bis zu 40 Meter breit und über zehn Meter hoch.\n\nErbaut wurde die Anlage vom keltischen Stamm der Treverer, die ihr Siedlungsgebiet zwischen Rhein und Maas hatten. Heute sind die Reste als lang gestreckte Steinwälle im Wald zu sehen. Unterhalb des Berges entstand ein Keltenpark mit einem rekonstruierten keltischen Dorf, in dem das Leben der Kelten anschaulich gezeigt wird.\n\nEin Rundweg führt über den Wall und durch das Innere der Anlage. Für Wanderung und Keltenpark sollte man etwa zwei Stunden einplanen. Otzenhausen liegt direkt an der A1."
+  },
+  {
+    "kandidaten": [
+      "tholey-benediktinerabtei-abbaye-benedictine-9e-siecle"
+    ],
+    "titel": "Benediktinerabtei Tholey",
+    "kategorie": "kirche",
+    "ort": "Tholey",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Tholey im Landkreis St. Wendel hat das älteste Kloster Deutschlands, das noch besteht: Die Benediktinerabtei St. Mauritius geht auf eine Gründung zurück, die in einem Testament aus dem Jahr 634 erstmals erwähnt wurde. Die Tafel nennt das 9. Jahrhundert, in dem die Abtei unter benediktinische Regel kam.\n\nBekannt wurde die Abteikirche in jüngerer Zeit durch ihre neuen Kirchenfenster. Der Künstler Gerhard Richter entwarf 2020 drei Chorfenster, die farbenprächtig und abstrakt gestaltet sind. Weitere Fenster stammen von der afghanischen Künstlerin Mahbuba Maqsoodi. Seitdem kommen viele Besucher, um die Fenster zu sehen.\n\nOberhalb von Tholey erhebt sich der Schaumberg mit einem Aussichtsturm, von dem man weit über das Saarland blickt. Für einen Abstecher eignen sich ein Besuch der Abteikirche und ein Spaziergang auf den Schaumberg. Die A1 liegt nur wenige Minuten entfernt."
+  },
+  {
+    "kandidaten": [
+      "schloss-saarbruecken-chateau-de-sarrebruck"
+    ],
+    "titel": "Schloss Saarbrücken",
+    "kategorie": "burg",
+    "ort": "Saarbrücken",
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "beschreibung": "Das Saarbrücker Schloss steht im Stadtteil Alt-Saarbrücken am linken Ufer der Saar. Vorgänger war ein Renaissanceschloss, das aus einer mittelalterlichen Burg hervorgegangen war. Im 18. Jahrhundert ließ Fürst Wilhelm Heinrich von Nassau-Saarbrücken an seiner Stelle ein Barockschloss nach Plänen von Friedrich Joachim Stengel errichten.\n\nDas Schloss wurde mehrfach zerstört und umgebaut. In den 1980er-Jahren erhielt es einen markanten gläsernen Mittelbau des Architekten Gottfried Böhm, der Alt und Neu verbindet. Heute ist es Sitz des Regionalverbands Saarbrücken. Im Gewölbekeller und einem Anbau ist das Historische Museum Saar untergebracht, das die Geschichte der Region erzählt, auch die wechselvolle Zeit zwischen Deutschland und Frankreich.\n\nRund um den Schlossplatz liegen Barockbauten wie die Ludwigskirche. Die Tafel ist zweisprachig, denn Frankreich beginnt nur wenige Kilometer weiter."
   }
 ]
