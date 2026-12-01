@@ -15,20 +15,23 @@ const abfrage = (q) => holen(ENDPOINT, {
   headers: { "Content-Type": "application/x-www-form-urlencoded" },
 });
 
-const DE = `area["ISO3166-1"="DE"][admin_level=2]->.de;`;
+// Bounding Box statt Länderfläche: für die Server deutlich günstiger
+const DE = "";
+const BBOX = "(47.2,5.8,55.1,15.1)";
 
 const tafelnQ = `[out:json][timeout:300];${DE}
-nwr["traffic_sign"~"DE:386\\\\.3"](area.de);
+nwr["traffic_sign"~"DE:386\\\\.3"]${BBOX};
 out center tags;`;
 
 // Anschlussstellen je Autobahn (kleine Abfragen, damit auch langsame Server antworten)
 const asQ = (nr) => `[out:json][timeout:180];${DE}
-way[highway=motorway][ref~"(^|;)A ?${nr}($|;)"](area.de)->.mw;
+way[highway=motorway][ref~"(^|;)A ?${nr}($|;)"]${BBOX}->.mw;
 node(w.mw)[highway=motorway_junction];
 out;`;
 const AUTOBAHNEN = [...new Set(lesen("data/schilder.json", []).map((s) => s.autobahn))];
 
-const tafelnRoh = await abfrage(tafelnQ);
+let tafelnRoh = { elements: [] };
+try { tafelnRoh = await abfrage(tafelnQ); } catch (e) { console.warn(`! Tafel-Abfrage fehlgeschlagen (${e.message}) – weiter mit Anschlussstellen`); }
 const tafeln = tafelnRoh.elements.map((e) => ({
   osm: `${e.type}/${e.id}`,
   lat: e.lat ?? e.center?.lat, lng: e.lon ?? e.center?.lon,
@@ -41,7 +44,8 @@ console.log(`✓ ${tafeln.length} Tafeln (DE:386.3)`);
 
 const anschlussstellen = [];
 for (const ab of AUTOBAHNEN) {
-  const r = await abfrage(asQ(ab.slice(1)));
+  let r;
+  try { r = await abfrage(asQ(ab.slice(1))); } catch (e) { console.warn(`  ! ${ab}: ${e.message}`); continue; }
   for (const e of r.elements) {
     const vorhanden = anschlussstellen.find((a) => a.osm === `node/${e.id}`);
     if (vorhanden) { if (!vorhanden.autobahnen.includes(ab)) vorhanden.autobahnen.push(ab); continue; }
