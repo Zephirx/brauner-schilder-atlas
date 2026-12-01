@@ -7352,5 +7352,2097 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-131",
+    "slug": "gedenkstaette-breitenau",
+    "titel": "Gedenkstätte Breitenau",
+    "schildtext": "Gedenkstätte Breitenau",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 316.5
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 325.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "museum",
+    "ort": "Guxhagen",
+    "koordinaten_schild": {
+      "lat": 51.1995,
+      "lng": 9.46689,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.2006,
+      "lng": 9.4757
+    },
+    "beschreibung": "In Guxhagen an der Fulda, südlich von Kassel, steht die Klosteranlage Breitenau. Sie wurde im Mittelalter als Benediktinerkloster gegründet, ihre romanische Kirche ist bis heute erhalten. Die Gedenkstätte erinnert jedoch an ein dunkles Kapitel ihrer späteren Nutzung.\n\nNach der Machtübernahme der Nationalsozialisten diente Breitenau 1933 und 1934 als eines der frühen Konzentrationslager. Ab 1940 nutzte die Gestapo Kassel die Gebäude als sogenanntes Arbeitserziehungslager. Tausende Menschen, darunter viele Zwangsarbeiterinnen und Zwangsarbeiter aus besetzten Ländern, wurden hier inhaftiert, viele von ihnen später in Konzentrationslager weiterverschleppt.\n\nDie Gedenkstätte dokumentiert diese Geschichte mit einer Ausstellung und Bildungsangeboten. Ein Besuch ist kein Ausflug im üblichen Sinn, sondern eine Gelegenheit, innezuhalten. Guxhagen liegt nur wenige Minuten von der A7 entfernt.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Gedenkstätte Breitenau“: bei Kilometer 316,5 in Fahrtrichtung Süden und bei Kilometer 325,9 in Fahrtrichtung Norden. Von der Autobahn bis Guxhagen sind es nach unserer Schätzung rund 2 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 2,
+    "abstecher_min": 2,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Zielkoordinate ungefähr (Klosteranlage Breitenau in Guxhagen), da die Tafel in der Wikipedia-Liste nicht verlinkt ist. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-132",
+    "slug": "schloss-spangenberg",
+    "titel": "Schloss Spangenberg",
+    "schildtext": "Schloss Spangenberg",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 326.3
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 338
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "burg",
+    "ort": "Spangenberg",
+    "koordinaten_schild": {
+      "lat": 51.11621,
+      "lng": 9.48462,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.1194,
+      "lng": 9.662
+    },
+    "beschreibung": "Hoch über der Kleinstadt Spangenberg im Schwalm-Eder-Kreis thront Schloss Spangenberg. Die Anlage ist schon von Weitem zu sehen und hat eine bewegte Geschichte hinter sich: Sie begann als gotische Burg und war später Festung, Jagdschloss der Landgrafen von Hessen, Gefängnis und Forstschule.\n\nHeute befinden sich in dem Schloss ein Hotel und ein Restaurant. Der Weg hinauf lohnt sich auch ohne Übernachtung, denn vom Burgberg aus hat man einen weiten Blick über das Nordhessische Bergland. Die Mauern, Gräben und die Brücke vermitteln einen guten Eindruck davon, wie wehrhaft die Anlage einmal war.\n\nUnten im Tal liegt die Altstadt von Spangenberg mit Fachwerkhäusern rund um den Marktplatz. Wer eine Pause von der A7 einlegen möchte, kann Stadt und Schloss gut zu einem kurzen Ausflug verbinden.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Schloss Spangenberg“: bei Kilometer 326,3 in Fahrtrichtung Süden und bei Kilometer 338 in Fahrtrichtung Norden. Von der Autobahn bis Spangenberg sind es nach unserer Schätzung rund 18 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 18,
+    "abstecher_min": 22,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Aerial_image_of_the_Spangenberg_Castle_%28view_from_the_southwest%29.jpg/1920px-Aerial_image_of_the_Spangenberg_Castle_%28view_from_the_southwest%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Spangenberg_Castle_(view_from_the_southwest).jpg",
+      "urheber": "Carsten Steger",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Schloss Spangenberg (Aerial image of the Spangenberg Castle (view from the southwest))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Schloss Spangenberg",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Spangenberg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-133",
+    "slug": "fachwerkstadt-melsungen",
+    "titel": "Fachwerkstadt Melsungen",
+    "schildtext": "Fachwerkstadt Melsungen",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 326.7
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 332.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "stadt",
+    "ort": "Melsungen",
+    "koordinaten_schild": {
+      "lat": 51.11913,
+      "lng": 9.48378,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.1311,
+      "lng": 9.5439
+    },
+    "beschreibung": "Melsungen im Fuldatal ist eine Kleinstadt mit mittelalterlichem Kern und staatlich anerkannter Luftkurort. Bekannt ist sie vor allem für ihre Fachwerkhäuser, die die Altstadt fast lückenlos prägen.\n\nMittelpunkt ist das Rathaus aus dem 16. Jahrhundert, ein besonders schmuckvoller Fachwerkbau mit vier kleinen Ecktürmchen. Von dort führen Gassen zu weiteren Fachwerkhäusern, zur Stadtkirche und hinunter zur Fulda. Über den Fluss spannt sich die alte steinerne Bartenwetzerbrücke, deren Name an die Zeit erinnert, als Holzfäller dort angeblich ihre Äxte schärften.\n\nFür eine Pause von der A7 ist Melsungen gut geeignet: Die Wege in der Altstadt sind kurz, und am Marktplatz gibt es Cafés. Wer weiterfahren möchte, findet in der Umgebung mit Spangenberg und Kloster Haydau weitere Ziele.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Fachwerkstadt Melsungen“: bei Kilometer 326,7 in Fahrtrichtung Süden und bei Kilometer 332,8 in Fahrtrichtung Norden. Von der Autobahn bis Melsungen sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Melsungen_rathaus.jpg/1920px-Melsungen_rathaus.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Melsungen_rathaus.jpg",
+      "urheber": "Varus111",
+      "lizenz": "Public domain",
+      "alt": "Foto: Melsungen (Melsungen rathaus)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Melsungen",
+        "url": "https://de.wikipedia.org/wiki/Melsungen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-134",
+    "slug": "kloster-haydau",
+    "titel": "Kloster Haydau",
+    "schildtext": "Kloster Haydau",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 331.6
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 337.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "kirche",
+    "ort": "Morschen-Altmorschen",
+    "koordinaten_schild": {
+      "lat": 51.05605,
+      "lng": 9.49563,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.0662,
+      "lng": 9.6178
+    },
+    "beschreibung": "Kloster Haydau in Altmorschen an der Fulda ist eine frühere Abtei der Zisterzienserinnen. Es gilt als das am besten erhaltene Zisterzienserinnenkloster in Hessen und ist ein ruhiger Ort direkt im Fuldatal.\n\nGegründet wurde das Kloster im Mittelalter. Nach der Reformation wurde es aufgelöst; die Landgrafen von Hessen nutzten und veränderten die Gebäude danach für weltliche Zwecke. Erhalten sind die Klosterkirche, der Kreuzgang und die Klausurgebäude, die in den vergangenen Jahrzehnten aufwendig restauriert wurden.\n\nHeute dienen die Gebäude als Kultur- und Tagungsort, in dem Ausstellungen, Konzerte und Veranstaltungen stattfinden. Für Reisende ist das Kloster eine Gelegenheit, abseits der Autobahn ein mittelalterliches Ensemble zu entdecken. Öffnungszeiten und Führungen sollte man vorher erfragen.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Kloster Haydau“: bei Kilometer 331,6 in Fahrtrichtung Süden und bei Kilometer 337,4 in Fahrtrichtung Norden. Von der Autobahn bis Morschen-Altmorschen sind es nach unserer Schätzung rund 20 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 20,
+    "abstecher_min": 17,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/50/Haydau.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Haydau.jpg",
+      "urheber": "Rainer Wittich",
+      "lizenz": "Public domain",
+      "alt": "Foto: Kloster Haydau (Haydau)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Kloster Haydau",
+        "url": "https://de.wikipedia.org/wiki/Kloster_Haydau"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-135",
+    "slug": "wildpark-knuell-im-rotkaeppchenland",
+    "titel": "Wildpark Knüll",
+    "schildtext": "Wildpark Knüll · im Rotkäppchenland",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 341.5
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 350
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "natur",
+    "ort": "Homberg (Efze)",
+    "koordinaten_schild": {
+      "lat": 50.98736,
+      "lng": 9.47162,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.9883,
+      "lng": 9.4331
+    },
+    "beschreibung": "Der Wildpark Knüll liegt am Rand des Knüllgebirges im Schwalm-Eder-Kreis. Er wurde 1968 eröffnet und umfasst rund 50 Hektar Wald und Wiesen. Betrieben wird er vom Landkreis.\n\nGezeigt werden vor allem Tiere, die in Mitteleuropa heimisch sind oder waren: Rot- und Damwild, Wildschweine, Luchse, Wölfe, Greifvögel und Haustierrassen. Die Gehege sind großzügig in die Landschaft eingebettet, sodass man auf Rundwegen durch den Wald spaziert und die Tiere dabei beobachtet.\n\nDie Tafel spricht vom Rotkäppchenland, dem touristischen Namen der Schwalm – jener Region, in der der Legende nach das Märchen vom Rotkäppchen spielt. Für Familien mit Kindern ist der Wildpark eine gute Möglichkeit, auf der langen Fahrt durch Hessen eine Pause in der Natur einzulegen.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Wildpark Knüll“: bei Kilometer 341,5 in Fahrtrichtung Süden und bei Kilometer 350 in Fahrtrichtung Norden. Von der Autobahn bis Homberg (Efze) sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 11,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Streuflingskopf_02.jpg/1920px-Streuflingskopf_02.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Streuflingskopf_02.jpg",
+      "urheber": "Jkü",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Wildpark Knüll (Streuflingskopf 02)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Wildpark Knüll",
+        "url": "https://de.wikipedia.org/wiki/Wildpark_Kn%C3%BCll"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-136",
+    "slug": "homberg-efze-knuell",
+    "titel": "Reformationsstadt Homberg (Efze)",
+    "schildtext": "Homberg (Efze) · Knüll",
+    "autobahn": "A7",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 342.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "stadt",
+    "ort": "Homberg (Efze)",
+    "koordinaten_schild": {
+      "lat": 51.03075,
+      "lng": 9.48443,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.0339,
+      "lng": 9.4056
+    },
+    "beschreibung": "Homberg an der Efze ist die Kreisstadt des Schwalm-Eder-Kreises und hat rund 14.000 Einwohner. Ihren Namen verdankt sie der Hohenburg, deren Reste auf einem Basaltkegel über der Stadt stehen.\n\nSeit 2014 trägt Homberg offiziell den Zusatz Reformationsstadt. Hier fand 1526 die Homberger Synode statt, auf der die Einführung der Reformation in der Landgrafschaft Hessen beschlossen wurde. Schauplatz war die Marienkirche, die bis heute das Stadtbild prägt. Rund um den Marktplatz stehen gut erhaltene Fachwerkhäuser.\n\nFür einen Abstecher bietet sich ein Bummel über den Marktplatz an, verbunden mit einem Blick in die Marienkirche. Wer gut zu Fuß ist, steigt zum Burgberg hinauf; von dort reicht der Blick weit über das Knüllgebirge.\n\nDie braune Tafel für „Reformationsstadt Homberg (Efze)“ steht laut unserer Quelle an der A7 bei Kilometer 342,6 in Fahrtrichtung Süden. Von der Autobahn bis Homberg (Efze) sind es nach unserer Schätzung rund 12 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 12,
+    "abstecher_min": 12,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Panorama_homberg_fullsize.jpg/1920px-Panorama_homberg_fullsize.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Panorama_homberg_fullsize.jpg",
+      "urheber": "Oliver Deisenroth",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Homberg (Efze) (Panorama homberg fullsize)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Homberg (Efze)",
+        "url": "https://de.wikipedia.org/wiki/Homberg_(Efze)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-137",
+    "slug": "festspiele-stiftsruine-bad-hersfeld",
+    "titel": "Bad Hersfelder Festspiele",
+    "schildtext": "Festspiele Stiftsruine · Bad Hersfeld",
+    "autobahn": "A7",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 350
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "kirche",
+    "ort": "Bad Hersfeld",
+    "koordinaten_schild": {
+      "lat": 50.87648,
+      "lng": 9.60064,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.8667,
+      "lng": 9.7028
+    },
+    "beschreibung": "Die Stiftsruine in Bad Hersfeld ist die Ruine einer großen romanischen Abteikirche – und zugleich eine der eindrucksvollsten Theaterkulissen Deutschlands. Jeden Sommer finden hier die Bad Hersfelder Festspiele statt.\n\nAuf einer rund 1400 Quadratmeter großen Bühne zwischen den alten Mauern werden Schauspiel, Musical und Stücke für Familien gezeigt. Etwa 1300 Zuschauer finden Platz, und ein bewegliches Dach über dem Zuschauerraum macht Vorstellungen bei jedem Wetter möglich. Eine zweite Spielstätte liegt im Innenhof von Schloss Eichhof.\n\nAuch außerhalb der Festspielzeit lohnt sich der Abstecher, um die gewaltige Ruine zu sehen. Gleich daneben liegt die Altstadt von Bad Hersfeld mit Fachwerkhäusern, Rathaus und Stadtkirche. Die Stadt ist zudem ein Kurort mit Heilquellen.\n\nDie braune Tafel für „Bad Hersfelder Festspiele“ steht laut unserer Quelle an der A7 bei Kilometer 350 in Fahrtrichtung Süden. Von der Autobahn bis Bad Hersfeld sind es nach unserer Schätzung rund 17 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 17,
+    "abstecher_min": 17,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Festspiele_buehne_hersfeld.jpg/1920px-Festspiele_buehne_hersfeld.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Festspiele_buehne_hersfeld.jpg",
+      "urheber": "2micha",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Bad Hersfelder Festspiele (Festspiele buehne hersfeld)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Bad Hersfelder Festspiele",
+        "url": "https://de.wikipedia.org/wiki/Bad_Hersfelder_Festspiele"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-138",
+    "slug": "schloss-neuenstein",
+    "titel": "Burg Neuenstein",
+    "schildtext": "Schloß Neuenstein",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 355.2
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 360
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "burg",
+    "ort": "Neuenstein-Saasen",
+    "koordinaten_schild": {
+      "lat": 50.92149,
+      "lng": 9.55654,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.9203,
+      "lng": 9.555
+    },
+    "beschreibung": "Die Burg Neuenstein, auf der Tafel als Schloss bezeichnet und auch Neuwallenstein genannt, ist eine hochmittelalterliche Burg im Landkreis Hersfeld-Rotenburg. Nach ihr ist die Gemeinde Neuenstein benannt, in deren Ortsteil Saasen sie steht.\n\nDie Anlage liegt auf einer Anhöhe und war über Jahrhunderte Sitz von Adelsfamilien, die die umliegenden Dörfer verwalteten. Im Laufe der Zeit wurde die Burg mehrfach umgebaut und erhielt Züge eines Schlosses, was die unterschiedlichen Bezeichnungen erklärt.\n\nDie Burg liegt nur wenige Minuten von der A7 entfernt in ruhiger Landschaft. Ob und in welchem Umfang sie von innen besichtigt werden kann, sollte man vor dem Besuch klären. Für einen kurzen Blick auf eine nordhessische Burg und einen Spaziergang in der Umgebung reicht aber schon eine kleine Pause.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Burg Neuenstein“: bei Kilometer 355,2 in Fahrtrichtung Süden und bei Kilometer 360 in Fahrtrichtung Norden. Von der Autobahn bis Neuenstein-Saasen sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Burg Neuenstein (Saasen)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Neuenstein_(Saasen)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-139",
+    "slug": "konrad-zuse-museum-huenfeld",
+    "titel": "Konrad-Zuse-Museum Hünfeld",
+    "schildtext": "Erfinder des Computers · Konrad-Zuse-Museum · Hünfeld im Hessischen Kegelspiel",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 536.4
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 557.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "museum",
+    "ort": "Hünfeld",
+    "koordinaten_schild": {
+      "lat": 50.68264,
+      "lng": 9.68255,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.6719,
+      "lng": 9.7657
+    },
+    "beschreibung": "„Erfinder des Computers“ steht auf der Tafel – gemeint ist Konrad Zuse, der den ersten funktionsfähigen programmgesteuerten Rechner der Welt baute. Er lebte und arbeitete den größten Teil seines Lebens in Hünfeld bei Fulda, und das Museum der Stadt widmet ihm einen eigenen Schwerpunkt.\n\nGezeigt werden Nachbauten und Originale aus Zuses Arbeit, Dokumente zu seinem Leben und Beispiele seiner Malerei, denn Zuse war auch ein begeisterter Maler. Der zweite Teil des Museums behandelt die Geschichte und Natur des früheren Landkreises Hünfeld sowie die Stadtgeschichte.\n\nDas Museum wird von einer Stiftung finanziert und ehrenamtlich betrieben. Für technikinteressierte Reisende ist es ein ungewöhnlicher und lohnender Halt. Die Tafel nennt außerdem das „Hessische Kegelspiel“, eine Gruppe kegelförmiger Vulkanberge rund um Hünfeld.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Konrad-Zuse-Museum Hünfeld“: bei Kilometer 536,4 in Fahrtrichtung Süden und bei Kilometer 557,8 in Fahrtrichtung Norden. Von der Autobahn bis Hünfeld sind es nach unserer Schätzung rund 11 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 11,
+    "abstecher_min": 12,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Aussenansicht_Konrad-Zuse-Museum_H%C3%BCnfeld.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Aussenansicht_Konrad-Zuse-Museum_H%C3%BCnfeld.jpg",
+      "urheber": "Konrad-Zuse-Museum",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Konrad-Zuse-Museum Hünfeld (Aussenansicht Konrad Zuse Museum Hünfeld)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Konrad-Zuse-Museum Hünfeld",
+        "url": "https://de.wikipedia.org/wiki/Konrad-Zuse-Museum_H%C3%BCnfeld"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-140",
+    "slug": "landesmusikakademie-burgenstadt-schlitz",
+    "titel": "Burgenstadt Schlitz",
+    "schildtext": "Landesmusikakademie · Burgenstadt Schlitz",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 543.8
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 552.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "stadt",
+    "ort": "Schlitz",
+    "koordinaten_schild": {
+      "lat": 50.71757,
+      "lng": 9.65384,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.6736,
+      "lng": 9.5607
+    },
+    "beschreibung": "Schlitz im Osten des Vogelsbergkreises hat gleich fünf Burgen – deshalb nennt sich die Kleinstadt Romantische Burgenstadt. Die Burgen liegen dicht beieinander auf dem Hügel der Altstadt und bilden zusammen mit Fachwerkhäusern und der Stadtkirche ein geschlossenes Ensemble.\n\nDie Burgen stammen aus verschiedenen Jahrhunderten und gehörten den Herren von Schlitz, genannt von Görtz. Heute werden sie unterschiedlich genutzt, unter anderem als Museum, Hotel und Veranstaltungsort. In einer der Anlagen ist die Landesmusikakademie Hessen untergebracht, auf die die Tafel ebenfalls hinweist.\n\nEin Spaziergang durch Schlitz dauert nicht lange, bietet aber viele Blickwinkel auf Türme und Mauern. Bekannt ist auch die riesige Kerze, die in der Adventszeit auf einem der Türme brennt. Von der A7 aus erreicht man Schlitz über Niederaula oder Hünfeld.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Burgenstadt Schlitz“: bei Kilometer 543,8 in Fahrtrichtung Süden und bei Kilometer 552,3 in Fahrtrichtung Norden. Von der Autobahn bis Schlitz sind es nach unserer Schätzung rund 18 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 18,
+    "abstecher_min": 17,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/29/Stadt_schlitz_01.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Stadt_schlitz_01.jpg",
+      "urheber": "Paul Odörfer",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Schlitz (Vogelsbergkreis) (Stadt schlitz 01)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Schlitz (Vogelsbergkreis)",
+        "url": "https://de.wikipedia.org/wiki/Schlitz_(Vogelsbergkreis)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-141",
+    "slug": "gedenkstaette-point-alpha-rasdorf-geisa",
+    "titel": "Gedenkstätte Point Alpha",
+    "schildtext": "Gedenkstätte Point Alpha · Rasdorf/Geisa",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 547.2
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 551.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "museum",
+    "ort": "Rasdorf/Geisa",
+    "koordinaten_schild": {
+      "lat": 50.6944,
+      "lng": 9.68242,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.7239,
+      "lng": 9.9319
+    },
+    "beschreibung": "Point Alpha war einer von vier Beobachtungsposten der US-Armee an der innerdeutschen Grenze in Hessen. Von hier aus blickten amerikanische Soldaten während des Kalten Krieges in das sogenannte Fulda Gap, einen Korridor, in dem die NATO einen möglichen Angriff des Warschauer Pakts erwartete.\n\nHeute ist Point Alpha eine Mahn-, Gedenk- und Begegnungsstätte zwischen Rasdorf in Hessen und Geisa in Thüringen. Erhalten sind das US-Camp mit Wachturm und Unterkünften sowie ein Abschnitt der früheren Grenzanlagen mit Zaun, Kolonnenweg und DDR-Wachturm. Ein Museum, das Haus auf der Grenze, erklärt Geschichte und Folgen der Teilung.\n\nDer Ort liegt am Iron Curtain Trail, einem Radweg entlang des früheren Eisernen Vorhangs. Nicht zu verwechseln ist Point Alpha mit dem Checkpoint Alpha bei Helmstedt. Für den Besuch sollte man einige Stunden einplanen.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Gedenkstätte Point Alpha“: bei Kilometer 547,2 in Fahrtrichtung Süden und bei Kilometer 551,4 in Fahrtrichtung Norden. Von der Autobahn bis Rasdorf/Geisa sind es nach unserer Schätzung rund 29 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 29,
+    "abstecher_min": 24,
+    "abstecher_index": 2,
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/64/Wachturm_DDR_PA.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Wachturm_DDR_PA.JPG",
+      "urheber": "Michael Sander",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Point Alpha (Wachturm DDR PA)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Point Alpha",
+        "url": "https://de.wikipedia.org/wiki/Point_Alpha"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-142",
+    "slug": "deutsches-feuerwehr-museum",
+    "titel": "Deutsches Feuerwehr-Museum",
+    "schildtext": "Deutsches Feuerwehr-Museum",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 552.8
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 566.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "museum",
+    "ort": "Fulda",
+    "koordinaten_schild": {
+      "lat": 50.58502,
+      "lng": 9.70286,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.545,
+      "lng": 9.665
+    },
+    "beschreibung": "Im Fuldaer Stadtteil Neuenberg zeigt das Deutsche Feuerwehr-Museum auf 1600 Quadratmetern die Geschichte der Brandbekämpfung in Deutschland. Träger ist ein Verein, und jedes Jahr kommen im Schnitt rund 25.000 Besucher.\n\nDie Ausstellung reicht von Ledereimern und Handdruckspritzen früherer Jahrhunderte über pferdegezogene Löschwagen bis zu motorisierten Feuerwehrfahrzeugen des 20. Jahrhunderts. Uniformen, Helme, Alarmanlagen und Atemschutzgeräte zeigen, wie sich die Arbeit der Feuerwehr verändert hat.\n\nFür Familien mit Kindern ist das Museum besonders anschaulich, denn viele Fahrzeuge sind groß, rot und glänzend. Fulda liegt direkt an der A7, und das Museum lässt sich gut mit einem Besuch der barocken Innenstadt verbinden.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Deutsches Feuerwehr-Museum“: bei Kilometer 552,8 in Fahrtrichtung Süden und bei Kilometer 566,7 in Fahrtrichtung Norden. Von der Autobahn bis Fulda sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 11,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Deutsches_Feuerwehrmuseum_Fulda_-_Au%C3%9Fenansicht_vorn.JPG/1920px-Deutsches_Feuerwehrmuseum_Fulda_-_Au%C3%9Fenansicht_vorn.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Deutsches_Feuerwehrmuseum_Fulda_-_Au%C3%9Fenansicht_vorn.JPG",
+      "urheber": "self-work",
+      "lizenz": "Public domain",
+      "alt": "Foto: Deutsches Feuerwehr-Museum (Deutsches Feuerwehrmuseum Fulda   Außenansicht vorn)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Deutsches Feuerwehr-Museum",
+        "url": "https://de.wikipedia.org/wiki/Deutsches_Feuerwehr-Museum"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-143",
+    "slug": "kinder-akademie-fulda-das-begehbare-herz",
+    "titel": "Kinder-Akademie Fulda",
+    "schildtext": "Kinder-Akademie Fulda · Das Begehbare Herz",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 553.3
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 576
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "museum",
+    "ort": "Fulda",
+    "koordinaten_schild": {
+      "lat": 50.58502,
+      "lng": 9.70286,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.553,
+      "lng": 9.679
+    },
+    "beschreibung": "Die Kinder-Akademie Fulda ist ein Museum, das sich ganz an Kinder und Jugendliche richtet. Hier wird nicht nur geschaut, sondern ausprobiert, angefasst und experimentiert. Sie gilt als eines der ersten Kindermuseen in Deutschland.\n\nBekanntestes Ausstellungsstück ist das begehbare Herz, auf das auch die Tafel hinweist: ein stark vergrößertes Modell eines menschlichen Herzens, durch das man hindurchgehen kann. Dabei hört man den Herzschlag und erfährt, wie Blut durch Kammern und Klappen fließt. Weitere Bereiche widmen sich Naturwissenschaften und Technik.\n\nFür Familien auf Reisen ist die Kinder-Akademie eine gute Gelegenheit, die Fahrt zu unterbrechen und Kindern etwas Besonderes zu bieten. Die Fuldaer Innenstadt mit Dom und Stadtschloss liegt in der Nähe; Öffnungszeiten sollte man vorher prüfen.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Kinder-Akademie Fulda“: bei Kilometer 553,3 in Fahrtrichtung Süden und bei Kilometer 576 in Fahrtrichtung Norden. Von der Autobahn bis Fulda sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Zielkoordinate ungefähr (Innenstadt Fulda), da die Tafel in der Wikipedia-Liste nicht verlinkt ist. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-144",
+    "slug": "grabeskirche-der-hl-lioba-petersberg",
+    "titel": "Liobakirche auf dem Petersberg",
+    "schildtext": "Grabeskirche der · hl. Lioba – Petersberg",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 553.7
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 565.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "kirche",
+    "ort": "Petersberg bei Fulda",
+    "koordinaten_schild": {
+      "lat": 50.58502,
+      "lng": 9.70286,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.5615,
+      "lng": 9.7114
+    },
+    "beschreibung": "Auf dem Petersberg bei Fulda steht eine Kirche, die zu den ältesten Bauwerken ihrer Art in Deutschland gehört. St. Peter wurde zwischen 836 und 838 geweiht und gehörte zu einem Benediktinerkloster, das vom Kloster Fulda aus gegründet wurde.\n\nDie Gewölbe der Krypta zählen zu den ältesten oberirdischen Kirchenbauten Deutschlands. Sie enthalten Wandmalereien aus der Bauzeit, die als die ältesten erhaltenen ihrer Art im Land gelten. In der Krypta war die heilige Lioba bestattet, eine Gefährtin des Bonifatius – deshalb heißt der Bau auch Liobakirche. Seit 1995 befindet sich ihr Schädelreliquiar wieder hier.\n\nVom Petersberg aus hat man zudem einen schönen Blick auf Fulda und die Rhön. Ein kurzer Abstecher lohnt sich vor allem für Menschen, die sich für frühe Kirchengeschichte und mittelalterliche Kunst interessieren.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Liobakirche auf dem Petersberg“: bei Kilometer 553,7 in Fahrtrichtung Süden und bei Kilometer 565,3 in Fahrtrichtung Norden. Von der Autobahn bis Petersberg bei Fulda sind es nach unserer Schätzung rund 4 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 4,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/St_Peter_Liobakirche.jpg/1920px-St_Peter_Liobakirche.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:St_Peter_Liobakirche.jpg",
+      "urheber": "Marius.auth",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: St. Peter (Petersberg) (St Peter Liobakirche)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: St. Peter (Petersberg)",
+        "url": "https://de.wikipedia.org/wiki/St._Peter_(Petersberg)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-145",
+    "slug": "wasserkuppe-berg-der-flieger",
+    "titel": "Wasserkuppe",
+    "schildtext": "Wasserkuppe · Berg der Flieger",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 560.7
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 566.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "natur",
+    "ort": "Gersfeld (Rhön)",
+    "koordinaten_schild": {
+      "lat": 50.44379,
+      "lng": 9.74238,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.4981,
+      "lng": 9.9378
+    },
+    "beschreibung": "Die Wasserkuppe ist mit 950 Metern der höchste Berg der Rhön und zugleich die höchste Erhebung Hessens. Die Tafel nennt sie „Berg der Flieger“, denn hier liegt die sogenannte Wiege des Segelflugs: Schon in den 1920er-Jahren erprobten Flugpioniere an den Hängen ihre Gleitflugzeuge.\n\nBis heute starten auf der Wasserkuppe Segelflugzeuge, Gleitschirme und Drachen. Das Deutsche Segelflugmuseum erzählt die Geschichte des motorlosen Fliegens. Auf dem Gipfel entspringt außerdem die Fulda, und rund 30 weitere Bäche haben hier ihren Ursprung.\n\nBei klarer Sicht reicht der Blick weit über die Rhön bis zum Hohen Meißner, zum Rothaargebirge und zum Taunus. Neben Wanderwegen gibt es eine Sommerrodelbahn und im Winter Skilifte. Für den Abstecher von der A7 sollte man einen halben Tag einplanen.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Wasserkuppe“: bei Kilometer 560,7 in Fahrtrichtung Süden und bei Kilometer 566,5 in Fahrtrichtung Norden. Von der Autobahn bis Gersfeld (Rhön) sind es nach unserer Schätzung rund 30 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 30,
+    "abstecher_min": 32,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Wasserkuppe_von_S%C3%BCden.jpg/1920px-Wasserkuppe_von_S%C3%BCden.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Wasserkuppe_von_S%C3%BCden.jpg",
+      "urheber": "Jörg Braukmann",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Wasserkuppe (Wasserkuppe von Süden)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Wasserkuppe",
+        "url": "https://de.wikipedia.org/wiki/Wasserkuppe"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-146",
+    "slug": "schloss-fasanerie-eichenzell",
+    "titel": "Schloss Fasanerie",
+    "schildtext": "Schloss Fasanerie · Eichenzell",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 565.9
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 576.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "burg",
+    "ort": "Eichenzell",
+    "koordinaten_schild": {
+      "lat": 50.48606,
+      "lng": 9.71407,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.5077,
+      "lng": 9.7079
+    },
+    "beschreibung": "Schloss Fasanerie in Eichenzell bei Fulda wird von seinen Betreibern als Hessens schönstes Barockschloss bezeichnet. Ursprünglich hieß es nach dem Fuldaer Fürstabt Adolph von Dalberg Schloss Adolphseck. Im 18. Jahrhundert wurde es zu einer prächtigen Sommerresidenz der Fürstäbte und späteren Fürstbischöfe von Fulda ausgebaut.\n\nDas Schloss ist heute im Besitz der Hessischen Hausstiftung und für Besucher geöffnet. Bei Führungen sieht man reich ausgestattete Räume mit Möbeln, Gemälden und einer bedeutenden Porzellansammlung. Ein Teil der Anlage zeigt zudem antike Skulpturen.\n\nRund um das Schloss liegt ein weitläufiger Park, der zum Spazierengehen einlädt. Da Eichenzell nur wenige Minuten von der A7 entfernt ist, eignet sich der Besuch gut für eine längere Pause. Öffnungszeiten sind saisonal begrenzt.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Schloss Fasanerie“: bei Kilometer 565,9 in Fahrtrichtung Süden und bei Kilometer 576,3 in Fahrtrichtung Norden. Von der Autobahn bis Eichenzell sind es nach unserer Schätzung rund 19 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 19,
+    "abstecher_min": 18,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Eichenzell-14-Schloss_Fasanerie-2019-gje.jpg/1920px-Eichenzell-14-Schloss_Fasanerie-2019-gje.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Eichenzell-14-Schloss_Fasanerie-2019-gje.jpg",
+      "urheber": "Gerd Eichmann",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Schloss Fasanerie (Eichenzell) (Eichenzell 14 Schloss Fasanerie 2019 gje)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Schloss Fasanerie (Eichenzell)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Fasanerie_(Eichenzell)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-147",
+    "slug": "bayerisches-staatsbad-bad-brueckenau",
+    "titel": "Staatsbad Bad Brückenau",
+    "schildtext": "Bayerisches Staatsbad · Bad Brückenau",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 587.6
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 601
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Bad Brückenau",
+    "koordinaten_schild": {
+      "lat": 50.32316,
+      "lng": 9.79548,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.3094,
+      "lng": 9.7906
+    },
+    "beschreibung": "Bad Brückenau liegt am Fuß der Rhön im unterfränkischen Landkreis Bad Kissingen. Neben der Stadt gibt es das Staatsbad, einen eigenen Ortsteil, in dem seit 1747 ein Kurbetrieb besteht. Betreiber ist heute eine staatliche Kurverwaltung des Freistaats Bayern.\n\nDas Staatsbad besteht aus einem Ensemble historischer Kurgebäude, die sich um einen großen Schlosspark gruppieren. Bekannt wurde es im 19. Jahrhundert, als König Ludwig I. von Bayern hier regelmäßig zur Kur weilte und die Anlage ausbauen ließ. Die klassizistischen Bauten und der Park wirken bis heute elegant und ruhig.\n\nFür einen Abstecher eignet sich ein Spaziergang durch den Park, vorbei an Brunnen und Wandelhallen. Die A7 liegt nur wenige Kilometer entfernt, und die Rhön mit ihren Wanderwegen beginnt direkt hinter dem Ort.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Staatsbad Bad Brückenau“: bei Kilometer 587,6 in Fahrtrichtung Süden und bei Kilometer 601 in Fahrtrichtung Norden. Von der Autobahn bis Bad Brückenau sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Kursaal_Bad_Br%C3%BCckenau.JPG/1920px-Kursaal_Bad_Br%C3%BCckenau.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Kursaal_Bad_Br%C3%BCckenau.JPG",
+      "urheber": "Manfi.B.",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Bad Brückenau (Kursaal Bad Brückenau)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Bad Brückenau",
+        "url": "https://de.wikipedia.org/wiki/Bad_Br%C3%BCckenau"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-148",
+    "slug": "volkersberg-wallfahrt-und-bildung",
+    "titel": "Volkersberg",
+    "schildtext": "Volkersberg · Wallfahrt und Bildung",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 588.3
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 592.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "kirche",
+    "ort": "Bad Brückenau-Volkersberg",
+    "koordinaten_schild": {
+      "lat": 50.33245,
+      "lng": 9.77578,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.3292,
+      "lng": 9.7676
+    },
+    "beschreibung": "Der Volkersberg bei Bad Brückenau ist ein Wallfahrtsort mit langer Tradition. Auf dem Berg steht ein früheres Kloster der Franziskaner, zu dem eine Wallfahrtskirche gehört. Er gehört zum Bistum Würzburg.\n\nHeute wird die Anlage als Bildungsstätte genutzt: Unter dem gemeinsamen Namen Haus Volkersberg arbeiten hier eine katholische Jugendbildungsstätte und eine Landvolkshochschule. Darauf verweist die Tafel mit dem Doppelbegriff „Wallfahrt und Bildung“.\n\nVom Volkersberg hat man einen schönen Blick über die Südrhön. Für Reisende ist er ein ruhiger Ort für eine kurze Pause mit Spaziergang zur Kirche. Wer mehr Zeit hat, kann den Besuch mit dem Staatsbad Bad Brückenau im Tal verbinden.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Volkersberg“: bei Kilometer 588,3 in Fahrtrichtung Süden und bei Kilometer 592,6 in Fahrtrichtung Norden. Von der Autobahn bis Bad Brückenau-Volkersberg sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 4,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Flug_-Nordholz-Hammelburg_2015_by-RaBoe_1122_-_Kloster_Volkersberg.jpg/1920px-Flug_-Nordholz-Hammelburg_2015_by-RaBoe_1122_-_Kloster_Volkersberg.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Flug_-Nordholz-Hammelburg_2015_by-RaBoe_1122_-_Kloster_Volkersberg.jpg",
+      "urheber": "© Ra Boe / Wikipedia",
+      "lizenz": "CC BY-SA 3.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "alt": "Foto: Kloster Volkersberg (Flug  Nordholz Hammelburg 2015 by RaBoe 1122   Kloster Volkersberg)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Kloster Volkersberg",
+        "url": "https://de.wikipedia.org/wiki/Kloster_Volkersberg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-149",
+    "slug": "erlebnispark-steinau",
+    "titel": "Erlebnispark Steinau",
+    "schildtext": "Erlebnispark Steinau",
+    "autobahn": "A7",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 593
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "natur",
+    "ort": "Steinau an der Straße",
+    "koordinaten_schild": {
+      "lat": 50.35821,
+      "lng": 9.73545,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.2961,
+      "lng": 9.4861
+    },
+    "beschreibung": "Der Erlebnispark Steinau liegt im Naturpark Hessischer Spessart bei Steinau an der Straße. Auf etwa 25 Hektar, einschließlich Parkplatz und Tierkoppeln, gibt es rund 60 Fahrgeschäfte, Spielgeräte und Attraktionen sowie ein kleines Museum.\n\nDer Park richtet sich vor allem an Familien mit jüngeren Kindern. Neben Fahrgeschäften gibt es Rutschen, Spielplätze und Tiere. Von Ende Oktober bis Ende März ist der Park geschlossen; wer ihn besuchen möchte, sollte die Saison im Blick behalten.\n\nSteinau an der Straße ist außerdem als Kindheitsort der Brüder Grimm bekannt; das Brüder-Grimm-Haus und das Schloss liegen in der Altstadt. Damit lässt sich der Ausflug gut zu einem Familientag erweitern. Die Tafel steht an der A7, der Park liegt allerdings ein gutes Stück entfernt nahe der A66.\n\nDie braune Tafel für „Erlebnispark Steinau“ steht laut unserer Quelle an der A7 bei Kilometer 593 in Fahrtrichtung Norden. Von der Autobahn bis Steinau an der Straße sind es nach unserer Schätzung rund 38 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 38,
+    "abstecher_min": 38,
+    "abstecher_index": 1,
+    "besuchsdauer": "ein Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Sommerrodelbahn_%22Spessart-Flitzer%22_%E2%80%94_Erlebnispark_Steinau_an_der_Stra%C3%9Fe_%E2%80%94_2010.jpg/1920px-Sommerrodelbahn_%22Spessart-Flitzer%22_%E2%80%94_Erlebnispark_Steinau_an_der_Stra%C3%9Fe_%E2%80%94_2010.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Sommerrodelbahn_%22Spessart-Flitzer%22_%E2%80%94_Erlebnispark_Steinau_an_der_Stra%C3%9Fe_%E2%80%94_2010.jpg",
+      "urheber": "Erlebnispark Steinau an der Straße GmbH",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Erlebnispark Steinau an der Straße (Sommerrodelbahn \"Spessart Flitzer\" — Erlebnispark Steinau an der Straße — 2010)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Erlebnispark Steinau an der Straße",
+        "url": "https://de.wikipedia.org/wiki/Erlebnispark_Steinau_an_der_Stra%C3%9Fe"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-150",
+    "slug": "schloss-aschach-museen-bad-bocklet",
+    "titel": "Schloss Aschach",
+    "schildtext": "Schloss Aschach · Museen · Bad Bocklet",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 607.8
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 615.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "museum",
+    "ort": "Bad Bocklet-Aschach",
+    "koordinaten_schild": {
+      "lat": 50.20357,
+      "lng": 9.93517,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.2543,
+      "lng": 10.062
+    },
+    "beschreibung": "Schloss Aschach liegt im Tal der Fränkischen Saale im Ortsteil Aschach von Bad Bocklet. Es gilt als eines der interessantesten Baudenkmäler Unterfrankens – vor allem wegen der drei Museen, die heute in seinen Räumen untergebracht sind.\n\nDas Graf-Luxburg-Museum zeigt die Wohnräume und Sammlungen der Grafen von Luxburg, die das Schloss bis ins 20. Jahrhundert bewohnten, darunter Möbel, Gemälde und Ostasiatika. Im Volkskundemuseum geht es um das ländliche Leben in der Region, und das Schulmuseum zeigt, wie Unterricht früher aussah.\n\nZum Schloss gehören ein kleiner Park und ein Restaurant. Für Familien und für Reisende, die sich für Alltagsgeschichte interessieren, ist es ein abwechslungsreicher Halt. Bad Kissingen liegt nur wenige Kilometer entfernt.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Schloss Aschach“: bei Kilometer 607,8 in Fahrtrichtung Süden und bei Kilometer 615,4 in Fahrtrichtung Norden. Von der Autobahn bis Bad Bocklet-Aschach sind es nach unserer Schätzung rund 19 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 19,
+    "abstecher_min": 19,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Schloss_Aschach_02.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schloss_Aschach_02.jpg",
+      "urheber": "Michael Fries",
+      "lizenz": "CC BY-SA 2.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "alt": "Foto: Schloss Aschach (Bad Bocklet) (Schloss Aschach 02)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Schloss Aschach (Bad Bocklet)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Aschach_(Bad_Bocklet)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-151",
+    "slug": "bad-kissingen-bayerisches-staatsbad-casino-therme",
+    "titel": "Bad Kissingen",
+    "schildtext": "Bad Kissingen · Bayerisches Staatsbad • Casino • Therme",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 608.3
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 627.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Bad Kissingen",
+    "koordinaten_schild": {
+      "lat": 50.17275,
+      "lng": 9.96192,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.1994,
+      "lng": 10.0764
+    },
+    "beschreibung": "Bad Kissingen im Tal der Fränkischen Saale ist das bekannteste Heilbad Bayerns. Seit 2021 gehört die Stadt zur länderübergreifenden UNESCO-Welterbestätte der bedeutenden Kurstädte Europas. Die Tafel nennt das Staatsbad, das Casino und die Therme.\n\nIm 19. Jahrhundert kamen Kaiser, Könige und Politiker zur Kur nach Kissingen, darunter Kaiserin Elisabeth von Österreich und Otto von Bismarck. Aus dieser Zeit stammen die prächtigen Kurbauten: der Regentenbau mit seinen Konzertsälen, die Wandelhalle, der Arkadenbau und der Kurgarten mit den Heilquellen.\n\nFür einen Abstecher eignet sich ein Spaziergang durch den Kurgarten und an der Saale entlang. Wer Zeit hat, probiert das Wasser einer der Quellen oder besucht die KissSalis Therme. Von der A7 aus erreicht man die Stadt in etwa einer Viertelstunde.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Bad Kissingen“: bei Kilometer 608,3 in Fahrtrichtung Süden und bei Kilometer 627,7 in Fahrtrichtung Norden. Von der Autobahn bis Bad Kissingen sind es nach unserer Schätzung rund 15 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 15,
+    "abstecher_min": 14,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": true,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/37/Badkissingen.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Badkissingen.jpg",
+      "urheber": "Michael Fischlein",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Bad Kissingen (Badkissingen)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Bad Kissingen",
+        "url": "https://de.wikipedia.org/wiki/Bad_Kissingen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-152",
+    "slug": "hammelburg-aelteste-weinstadt-frankens",
+    "titel": "Hammelburg",
+    "schildtext": "Hammelburg · Älteste Weinstadt Frankens",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 618.6
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 624.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Hammelburg",
+    "koordinaten_schild": {
+      "lat": 50.11507,
+      "lng": 9.95756,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.1167,
+      "lng": 9.9
+    },
+    "beschreibung": "Hammelburg an der Fränkischen Saale nennt sich älteste Weinstadt Frankens. Die Stadt wurde im Jahr 716 erstmals urkundlich erwähnt und gehört damit zu den ältesten Städten Deutschlands. Schon damals wurde hier Wein angebaut.\n\nWahrzeichen sind das Rathaus mit dem Marktbrunnen im Zentrum, das Kellereischloss mit seinem Schlossweiher und Schloss Saaleck, das hoch über der Stadt auf einem Weinberg steht. In den Hängen ringsum wachsen Silvaner und Müller-Thurgau, und in der Altstadt gibt es Weinstuben und Heckenwirtschaften.\n\nHammelburg ist außerdem Garnisonsstadt; im Lager Hammelburg sind Ausbildungseinrichtungen der Bundeswehr untergebracht. Für Reisende lohnt sich ein kurzer Bummel über den Marktplatz oder ein Abstecher zum Schloss Saaleck mit Blick ins Saaletal.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Hammelburg“: bei Kilometer 618,6 in Fahrtrichtung Süden und bei Kilometer 624,4 in Fahrtrichtung Norden. Von der Autobahn bis Hammelburg sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Flug_-Nordholz-Hammelburg_2015_by-RaBoe_1185_-_Hammelburg.jpg/1920px-Flug_-Nordholz-Hammelburg_2015_by-RaBoe_1185_-_Hammelburg.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Flug_-Nordholz-Hammelburg_2015_by-RaBoe_1185_-_Hammelburg.jpg",
+      "urheber": "© Ra Boe / Wikipedia",
+      "lizenz": "CC BY-SA 3.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "alt": "Foto: Hammelburg (Flug  Nordholz Hammelburg 2015 by RaBoe 1185   Hammelburg)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Hammelburg",
+        "url": "https://de.wikipedia.org/wiki/Hammelburg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-153",
+    "slug": "passionsspielort-soemmersdorf",
+    "titel": "Passionsspiele Sömmersdorf",
+    "schildtext": "Passionsspielort Sömmersdorf",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 626.3
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 634.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "kirche",
+    "ort": "Euerbach-Sömmersdorf",
+    "koordinaten_schild": {
+      "lat": 50.04524,
+      "lng": 10.06243,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.0697,
+      "lng": 10.115
+    },
+    "beschreibung": "Sömmersdorf ist ein kleines Dorf westlich von Schweinfurt – und alle fünf Jahre Schauplatz der Fränkischen Passionsspiele. Unter den Passionsspielorten in Franken hat Sömmersdorf die längste Tradition.\n\nGespielt wird die Leidensgeschichte Jesu, von Laien aus dem Dorf und der Umgebung. Hunderte Menschen wirken als Darstellerinnen, Musiker und Helfer mit. Die Aufführungen finden auf einer Freilichtbühne statt und ziehen in den Spieljahren Besucher aus ganz Deutschland an. Sömmersdorf gehört zu Europassion, einem Zusammenschluss der meisten europäischen Passionsspielorte.\n\nAußerhalb der Spielzeit ist das Dorf ein ruhiger Ort auf dem Land. Wer sich für die Passionsspiele interessiert, sollte vorab nachsehen, wann die nächste Spielzeit stattfindet, und Karten rechtzeitig reservieren.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Passionsspiele Sömmersdorf“: bei Kilometer 626,3 in Fahrtrichtung Süden und bei Kilometer 634,3 in Fahrtrichtung Norden. Von der Autobahn bis Euerbach-Sömmersdorf sind es nach unserer Schätzung rund 10 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 10,
+    "abstecher_min": 13,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std. (außerhalb der Spielzeit)",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/S%C3%B6mmersdorf_Passionsspiele_Buehne.jpg/1920px-S%C3%B6mmersdorf_Passionsspiele_Buehne.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:S%C3%B6mmersdorf_Passionsspiele_Buehne.jpg",
+      "urheber": "User:HAH",
+      "lizenz": "CC BY 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by/2.5",
+      "alt": "Foto: Fränkische Passionsspiele Sömmersdorf (Sömmersdorf Passionsspiele Buehne)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Fränkische Passionsspiele Sömmersdorf",
+        "url": "https://de.wikipedia.org/wiki/Fr%C3%A4nkische_Passionsspiele_S%C3%B6mmersdorf"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Zielkoordinate ungefähr (Ortsmitte Sömmersdorf). Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-154",
+    "slug": "balthasar-neumann-schlossanlage-werneck",
+    "titel": "Schloss Werneck",
+    "schildtext": "Balthasar-Neumann · Schlossanlage Werneck",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 634
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 643.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "burg",
+    "ort": "Werneck",
+    "koordinaten_schild": {
+      "lat": 49.99417,
+      "lng": 10.07486,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.9807,
+      "lng": 10.101
+    },
+    "beschreibung": "Schloss Werneck war die Sommerresidenz der Würzburger Fürstbischöfe. Die barocke Dreiflügelanlage entstand von 1731 bis 1747 im Auftrag von Friedrich Karl von Schönborn nach Plänen von Balthasar Neumann – demselben Baumeister, der auch die Würzburger Residenz schuf.\n\nAb 1853 wurde das Schloss zu einem Krankenhaus umgebaut. Dabei gingen fast alle Innenräume verloren; nur die Schlosskirche blieb erhalten. Bis heute wird das Schloss als Klinik genutzt, die Fassaden und die Gesamtanlage geben aber einen guten Eindruck von der barocken Planung.\n\nZum Schloss gehört ein großer Park im englischen Stil, der öffentlich zugänglich ist und zum Spazierengehen einlädt. Werneck liegt direkt an der A7, sodass der Abstecher kurz ist. Für eine Pause mit Bewegung an der frischen Luft ist er gut geeignet.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Schloss Werneck“: bei Kilometer 634 in Fahrtrichtung Süden und bei Kilometer 643,6 in Fahrtrichtung Norden. Von der Autobahn bis Werneck sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 10,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Schloss_Werneck%2C_3.jpeg/1920px-Schloss_Werneck%2C_3.jpeg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schloss_Werneck,_3.jpeg",
+      "urheber": "Rainer Lippert",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Schloss Werneck (Schloss Werneck, 3)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Schloss Werneck",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Werneck"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-155",
+    "slug": "schweinfurt-industrie-und-kunst",
+    "titel": "Schweinfurt",
+    "schildtext": "Schweinfurt · Industrie und Kunst",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 635.3
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 642.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Schweinfurt",
+    "koordinaten_schild": {
+      "lat": 50.03317,
+      "lng": 10.06984,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.045,
+      "lng": 10.2342
+    },
+    "beschreibung": "Schweinfurt am Main ist eine Industriestadt mit großer Tradition: Kugellager, Antriebe und Maschinen aus Schweinfurt werden weltweit verkauft, und gemessen an der Wirtschaftsleistung pro Kopf zählt die Stadt zu den stärksten in Deutschland. Die Tafel verbindet das bewusst mit einem zweiten Schwerpunkt: Kunst.\n\nIm Museum Georg Schäfer ist eine der bedeutendsten privaten Sammlungen deutscher Malerei des 19. Jahrhunderts zu sehen, mit vielen Werken von Carl Spitzweg und Adolph Menzel. Die Kunsthalle Schweinfurt in einem früheren Hallenbad zeigt Kunst des 20. und 21. Jahrhunderts.\n\nDie Altstadt mit dem Renaissance-Rathaus am Marktplatz ist kompakt. Für einen Abstecher bietet sich ein Museumsbesuch mit anschließendem Spaziergang zum Mainufer an. Von der A7 aus ist Schweinfurt in wenigen Minuten erreichbar.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Schweinfurt“: bei Kilometer 635,3 in Fahrtrichtung Süden und bei Kilometer 642,8 in Fahrtrichtung Norden. Von der Autobahn bis Schweinfurt sind es nach unserer Schätzung rund 20 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 20,
+    "abstecher_min": 17,
+    "abstecher_index": 3,
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Schweinfurt-017.jpg/1920px-Schweinfurt-017.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schweinfurt-017.jpg",
+      "urheber": "Tilman2007",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Schweinfurt (Schweinfurt 017)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Schweinfurt",
+        "url": "https://de.wikipedia.org/wiki/Schweinfurt"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-156",
+    "slug": "residenz-wuerzburg-unesco-weltkulturerbe",
+    "titel": "Residenz Würzburg",
+    "schildtext": "Residenz Würzburg · UNESCO – Weltkulturerbe",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 641.9
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 655.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "burg",
+    "ort": "Würzburg",
+    "koordinaten_schild": {
+      "lat": 49.80872,
+      "lng": 10.0441,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.7928,
+      "lng": 9.9389
+    },
+    "beschreibung": "Die Würzburger Residenz war der Sitz der Würzburger Fürstbischöfe und ist eines der Hauptwerke des europäischen Barocks. Gebaut wurde sie von 1720 bis 1780 nach Entwürfen von Balthasar Neumann im Auftrag der Fürstbischöfe aus dem Haus Schönborn. Seit 1981 gehört sie mit Hofgarten und Residenzplatz zum UNESCO-Welterbe.\n\nBerühmt ist vor allem das Treppenhaus mit seinem frei tragenden Gewölbe. Darüber spannt sich ein riesiges Deckenfresko von Giovanni Battista Tiepolo, das die vier damals bekannten Erdteile darstellt. Weitere Höhepunkte sind der Weiße Saal, der Kaisersaal und die Hofkirche.\n\nHinter dem Schloss liegt der Hofgarten mit Terrassen, Brunnen und Skulpturen, der frei zugänglich ist. Für die Residenz sollte man mindestens zwei Stunden einplanen. Von der A7 aus führt der Weg durch die Stadt; die Anfahrt ist gut ausgeschildert.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Residenz Würzburg“: bei Kilometer 641,9 in Fahrtrichtung Norden und bei Kilometer 655,9 in Fahrtrichtung Süden. Von der Autobahn bis Würzburg sind es nach unserer Schätzung rund 14 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 14,
+    "abstecher_min": 13,
+    "abstecher_index": 4,
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": true,
+    "unesco": true,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Wuerzburger_Residenz_vom_Hofgarten.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Wuerzburger_Residenz_vom_Hofgarten.jpg",
+      "urheber": "Wolfram Esser",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Würzburger Residenz (Wuerzburger Residenz vom Hofgarten)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Würzburger Residenz",
+        "url": "https://de.wikipedia.org/wiki/W%C3%BCrzburger_Residenz"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-157",
+    "slug": "volkacher-mainschleife",
+    "titel": "Volkacher Mainschleife",
+    "schildtext": "Volkacher Mainschleife",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 654
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 664.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "natur",
+    "ort": "Volkach",
+    "koordinaten_schild": {
+      "lat": 49.82875,
+      "lng": 10.04084,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.866,
+      "lng": 10.1781
+    },
+    "beschreibung": "Bei Volkach beschreibt der Main eine große Schlinge – die Volkacher Mainschleife ist die größte Flussmäanderlandschaft Bayerns. Sie ist Teil des Maindreiecks und wurde als Landschaftsschutzgebiet und Geotop ausgewiesen.\n\nDie Landschaft ist das Herz des fränkischen Weinbaus. An den Hängen wachsen Silvaner, Müller-Thurgau und andere Rebsorten, und der Bereich trägt sogar einen eigenen Namen im Weinanbaugebiet Franken. Bekannt ist die Wallfahrtskirche Maria im Weingarten auf dem Kirchberg, von dem man einen weiten Blick über die Schleife hat.\n\nDie Städtchen Volkach und Sommerach mit ihren Weinstuben, Höfen und Fachwerkhäusern laden zu einem Bummel ein. Mit der Fähre kann man den Main an mehreren Stellen überqueren. Für den Abstecher von der A7 sollte man einen halben Tag einplanen.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Volkacher Mainschleife“: bei Kilometer 654 in Fahrtrichtung Süden und bei Kilometer 664,6 in Fahrtrichtung Norden. Von der Autobahn bis Volkach sind es nach unserer Schätzung rund 18 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 18,
+    "abstecher_min": 17,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/2016_Weininsel_01.jpg/1920px-2016_Weininsel_01.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:2016_Weininsel_01.jpg",
+      "urheber": "Derzno",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Mainschleife (Volkach) (2016 Weininsel 01)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Mainschleife (Volkach)",
+        "url": "https://de.wikipedia.org/wiki/Mainschleife_(Volkach)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-158",
+    "slug": "festung-marienberg-museum-fuer-franken",
+    "titel": "Festung Marienberg",
+    "schildtext": "Festung Marienberg · Museum für Franken",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 655.4
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 663.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "burg",
+    "ort": "Würzburg",
+    "koordinaten_schild": {
+      "lat": 49.84973,
+      "lng": 10.00384,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.7897,
+      "lng": 9.9214
+    },
+    "beschreibung": "Hoch über dem Main, rund 100 Meter oberhalb des Flusses, liegt die Festung Marienberg. Sie ist das Wahrzeichen Würzburgs und war bis ins 18. Jahrhundert Sitz der Fürstbischöfe, bevor diese in die neu gebaute Residenz umzogen.\n\nDie Anlage vereint Bauteile aus vielen Jahrhunderten: eine frühmittelalterliche Marienkirche, einen mächtigen Bergfried, Renaissanceflügel und barocke Bastionen. In der Festung ist das Museum für Franken untergebracht, das Kunst und Kulturgeschichte der Region zeigt, darunter eine bedeutende Sammlung von Skulpturen Tilman Riemenschneiders.\n\nVom Fürstengarten und den Mauern aus hat man einen der schönsten Blicke auf die Altstadt mit ihren Türmen und auf die Alte Mainbrücke. Der Weg hinauf führt durch Weinberge. Wer nur wenig Zeit hat, genießt einfach die Aussicht.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Festung Marienberg“: bei Kilometer 655,4 in Fahrtrichtung Süden und bei Kilometer 663,5 in Fahrtrichtung Norden. Von der Autobahn bis Würzburg sind es nach unserer Schätzung rund 12 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 12,
+    "abstecher_min": 17,
+    "abstecher_index": 3,
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Festung_Marienberg%2C_7.jpg/1920px-Festung_Marienberg%2C_7.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Festung_Marienberg,_7.jpg",
+      "urheber": "Rainer Lippert Diese Grafik wurde mit Hugin erstellt.",
+      "lizenz": "CC0",
+      "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt": "Foto: Festung Marienberg (Festung Marienberg, 7)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Festung Marienberg",
+        "url": "https://de.wikipedia.org/wiki/Festung_Marienberg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-159",
+    "slug": "kitzingen-weinhandel-deutsches-fastnachtsmuseum",
+    "titel": "Kitzingen",
+    "schildtext": "Kitzingen · Weinhandel · Deutsches Fastnachtsmuseum",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 670.5
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 674.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Kitzingen",
+    "koordinaten_schild": {
+      "lat": 49.74136,
+      "lng": 10.10653,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.7369,
+      "lng": 10.1611
+    },
+    "beschreibung": "Kitzingen am Main war über Jahrhunderte ein wichtiger Umschlagplatz für fränkischen Wein, und die Tafel erinnert an diese Tradition als Weinhandelsstadt. Mit knapp 23.000 Einwohnern ist Kitzingen heute eine der größeren Städte Unterfrankens.\n\nBekanntestes Wahrzeichen ist der Falterturm mit seinem schiefen Turmhelm, der schon von Weitem auffällt. In ihm ist das Deutsche Fastnachtmuseum untergebracht, das 1966 eröffnete. Es zeigt Masken, Kostüme und Bräuche der närrischen Zeit aus ganz Deutschland. Über den Main führt die Alte Mainbrücke, eine der ältesten Brücken am Fluss.\n\nFür einen Abstecher bietet sich ein Spaziergang am Mainufer und durch die Altstadt an. Das Fastnachtmuseum ist vor allem für Familien und Brauchtumsinteressierte einen Besuch wert.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Kitzingen“: bei Kilometer 670,5 in Fahrtrichtung Süden und bei Kilometer 674,2 in Fahrtrichtung Norden. Von der Autobahn bis Kitzingen sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Kitzingen_Alte_Mainbr%C3%BCcke.JPG/1920px-Kitzingen_Alte_Mainbr%C3%BCcke.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Kitzingen_Alte_Mainbr%C3%BCcke.JPG",
+      "urheber": "Benreis",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Kitzingen (Kitzingen Alte Mainbrücke)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Kitzingen",
+        "url": "https://de.wikipedia.org/wiki/Kitzingen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-160",
+    "slug": "ochsenfurt-historische-altstadt",
+    "titel": "Ochsenfurt",
+    "schildtext": "Ochsenfurt · Historische Altstadt",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 680.6
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 689.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Ochsenfurt",
+    "koordinaten_schild": {
+      "lat": 49.67291,
+      "lng": 10.12654,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.6647,
+      "lng": 10.0792
+    },
+    "beschreibung": "Ochsenfurt liegt im südlichen Maindreieck und gehörte früher dem Würzburger Domkapitel. Die Altstadt hat sich ihr mittelalterliches Gesicht bewahrt: Die Stadtbefestigung ist weitgehend erhalten, mit zahlreichen Türmen und Toren, die den Ort umgeben.\n\nMittelpunkt ist das Neue Rathaus aus dem 15. Jahrhundert mit seinem Uhrturm, an dem zu jeder vollen Stunde Figuren erscheinen. Ringsum stehen Fachwerkhäuser, Höfe und Kirchen. Über den Main führt eine Brücke, von der aus man einen schönen Blick auf die Stadtsilhouette hat.\n\nOchsenfurt ist klein genug, um es in einer Stunde zu Fuß zu erkunden. Für Reisende auf der A7 ist es ein ruhiger Halt abseits der großen Städte. Wer mehr Zeit hat, fährt weiter nach Marktbreit oder Sommerhausen, die ebenfalls am Main liegen.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Ochsenfurt“: bei Kilometer 680,6 in Fahrtrichtung Süden und bei Kilometer 689,2 in Fahrtrichtung Norden. Von der Autobahn bis Ochsenfurt sind es nach unserer Schätzung rund 10 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 10,
+    "abstecher_min": 9,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/16.1.2019._Ein_Fr%C3%BChlingsspaziergang_durch_Ochsenfurt._03.jpg/1920px-16.1.2019._Ein_Fr%C3%BChlingsspaziergang_durch_Ochsenfurt._03.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:16.1.2019._Ein_Fr%C3%BChlingsspaziergang_durch_Ochsenfurt._03.jpg",
+      "urheber": "Holger Uwe Schmitt",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Ochsenfurt (16.1.2019. Ein Frühlingsspaziergang durch Ochsenfurt. 03)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Ochsenfurt",
+        "url": "https://de.wikipedia.org/wiki/Ochsenfurt"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-161",
+    "slug": "marktbreit-romantische-stadt",
+    "titel": "Marktbreit",
+    "schildtext": "Marktbreit · Romantische Stadt",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 681.3
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 687.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Marktbreit",
+    "koordinaten_schild": {
+      "lat": 49.66485,
+      "lng": 10.12936,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.6669,
+      "lng": 10.1436
+    },
+    "beschreibung": "Marktbreit am Main ist eine kleine Stadt im Landkreis Kitzingen, die sich auf der Tafel als romantische Stadt vorstellt. Ihre Blütezeit erlebte sie als Handelsort am Fluss, wo Waren zwischen Schiff und Fuhrwerk umgeladen wurden.\n\nAus dieser Zeit stammen das Renaissance-Rathaus und das Maintor, die zusammen ein bekanntes Ensemble bilden. In der Nähe steht der Alte Kranen am Mainufer, ein historischer Hafenkran. Bürgerhäuser und Handelshöfe zeugen vom einstigen Wohlstand. Marktbreit ist außerdem Geburtsort des Arztes Alois Alzheimer; sein Geburtshaus ist heute eine Gedenkstätte.\n\nDie Altstadt ist überschaubar und lässt sich in einer Stunde erkunden. Für Reisende ist Marktbreit ein ruhiger Halt mit schönem Blick auf den Main.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Marktbreit“: bei Kilometer 681,3 in Fahrtrichtung Süden und bei Kilometer 687,7 in Fahrtrichtung Norden. Von der Autobahn bis Marktbreit sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Marktbreit_BW_9.jpg/1920px-Marktbreit_BW_9.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Marktbreit_BW_9.jpg",
+      "urheber": "Berthold Werner",
+      "lizenz": "Public domain",
+      "alt": "Foto: Marktbreit (Marktbreit BW 9)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Marktbreit",
+        "url": "https://de.wikipedia.org/wiki/Marktbreit"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-162",
+    "slug": "steigerwald",
+    "titel": "Steigerwald",
+    "schildtext": "Steigerwald",
+    "autobahn": "A7",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 690.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "natur",
+    "ort": "Steigerwald",
+    "koordinaten_schild": {
+      "lat": 49.63764,
+      "lng": 10.17298,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.7583,
+      "lng": 10.5361
+    },
+    "beschreibung": "Der Steigerwald ist ein Mittelgebirge in Franken, das sich zwischen Würzburg, Schweinfurt, Bamberg und Nürnberg erstreckt. Seinen Namen hat er von der Keuperstufe, die im Westen deutlich ansteigt. Er erreicht knapp 500 Meter Höhe.\n\nTypisch sind ausgedehnte Laubwälder, vor allem Buchenwälder, die im nördlichen Steigerwald zu den wertvollsten in Bayern zählen. Am Westrand liegen Weinorte, deren Hänge zum Anbaugebiet Franken gehören. Im Norden grenzt der Steigerwald an die Haßberge, im Südosten an die Frankenhöhe.\n\nEin Abstecher eignet sich für eine Wanderung oder eine Fahrt durch die Weindörfer, etwa nach Castell, Iphofen oder Abtswind. In Ebrach steht ein früheres Zisterzienserkloster mit einer großen Abteikirche. Der Steigerwald ist eher ein Ziel für einen halben oder ganzen Tag.\n\nDie braune Tafel für „Steigerwald“ steht laut unserer Quelle an der A7 bei Kilometer 690,9 in Fahrtrichtung Süden. Von der Autobahn bis Steigerwald sind es nach unserer Schätzung rund 54 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 54,
+    "abstecher_min": 37,
+    "abstecher_index": 1,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/151011-154548_Bene-Pano.jpg/1920px-151011-154548_Bene-Pano.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:151011-154548_Bene-Pano.jpg",
+      "urheber": "BeneFoto",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Steigerwald (151011 154548 Bene Pano)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Steigerwald",
+        "url": "https://de.wikipedia.org/wiki/Steigerwald"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-163",
+    "slug": "uffenheim-markgrafenstadt",
+    "titel": "Markgrafenstadt Uffenheim",
+    "schildtext": "Uffenheim · Markgrafenstadt",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 698
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 708.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Uffenheim",
+    "koordinaten_schild": {
+      "lat": 49.52894,
+      "lng": 10.18989,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.5458,
+      "lng": 10.2317
+    },
+    "beschreibung": "Uffenheim im Landkreis Neustadt an der Aisch-Bad Windsheim nennt sich Markgrafenstadt. Über Jahrhunderte gehörte der Ort zum Fürstentum Ansbach, das von den Markgrafen aus dem Haus Hohenzollern regiert wurde, und diese Zugehörigkeit hat das Stadtbild geprägt.\n\nErhalten sind Teile der Stadtbefestigung mit Toren und Türmen, ein Schloss der Markgrafen sowie stattliche Bürgerhäuser rund um den Marktplatz. Uffenheim liegt im Ochsenfurter Gau, einer fruchtbaren Gegend, die von Landwirtschaft geprägt ist.\n\nDer Ort ist klein und ruhig. Für einen kurzen Halt bietet sich ein Rundgang über den Marktplatz an, bei dem man einen Eindruck vom fränkischen Kleinstadtleben bekommt. Die A7 verläuft nur wenige Kilometer entfernt, sodass der Abstecher wenig Zeit kostet.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Markgrafenstadt Uffenheim“: bei Kilometer 698 in Fahrtrichtung Süden und bei Kilometer 708,4 in Fahrtrichtung Norden. Von der Autobahn bis Uffenheim sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Uffenheim%2C_Schloss-001.jpg/1920px-Uffenheim%2C_Schloss-001.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Uffenheim,_Schloss-001.jpg",
+      "urheber": "Tilman2007",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Uffenheim (Uffenheim, Schloss 001)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Uffenheim",
+        "url": "https://de.wikipedia.org/wiki/Uffenheim"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-164",
+    "slug": "naturpark-frankenhoehe",
+    "titel": "Naturpark Frankenhöhe",
+    "schildtext": "Naturpark Frankenhöhe",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 707.5
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 748.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "natur",
+    "ort": "Frankenhöhe",
+    "koordinaten_schild": {
+      "lat": 49.42647,
+      "lng": 10.25839,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.3757,
+      "lng": 10.4837
+    },
+    "beschreibung": "Der Naturpark Frankenhöhe umfasst rund 1100 Quadratkilometer und liegt südlich, östlich und nordöstlich von Rothenburg ob der Tauber. Die A7 führt mitten durch ihn hindurch, weshalb die Tafel gleich an zwei Stellen steht.\n\nDie Frankenhöhe ist eine Keuperstufe mit sanften Höhen, Mischwäldern, Bachtälern, Trockenrasen und an manchen Hängen auch Weinbau. Der Naturpark gilt als eine der sonnenreichsten Gegenden Süddeutschlands. An der Frankenhöhe entspringen die Altmühl und die Tauber.\n\nEin Abstecher eignet sich für eine Wanderung oder eine Radtour durch stille Landschaft. Ausgangspunkte sind Orte wie Schillingsfürst, Colmberg oder Burgbernheim. Wer Rothenburg besucht, ist ohnehin schon mitten im Naturpark.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Naturpark Frankenhöhe“: bei Kilometer 707,5 in Fahrtrichtung Süden und bei Kilometer 748,5 in Fahrtrichtung Norden. Von der Autobahn bis Frankenhöhe sind es nach unserer Schätzung rund 27 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 27,
+    "abstecher_min": 23,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/93/Gerolfingen_vo_4.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Gerolfingen_vo_4.jpg",
+      "urheber": "by Oswald Engelhardt = Osi",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Naturpark Frankenhöhe (Gerolfingen vo 4)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Naturpark Frankenhöhe",
+        "url": "https://de.wikipedia.org/wiki/Naturpark_Frankenh%C3%B6he"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-165",
+    "slug": "burgbernheim-streuobst-landschaft",
+    "titel": "Burgbernheim",
+    "schildtext": "Burgbernheim · Streuobst-Landschaft",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 708
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 715.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "natur",
+    "ort": "Burgbernheim",
+    "koordinaten_schild": {
+      "lat": 49.43676,
+      "lng": 10.25812,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.45,
+      "lng": 10.3211
+    },
+    "beschreibung": "Burgbernheim liegt am Westrand der Frankenhöhe im Landkreis Neustadt an der Aisch-Bad Windsheim. Die Tafel wirbt mit der Streuobstlandschaft, die den Ort umgibt: Wiesen mit alten, hochstämmigen Obstbäumen, die im Frühjahr weiß und rosa blühen.\n\nStreuobstwiesen gehören zu den artenreichsten Lebensräumen in Mitteleuropa. Sie bieten Vögeln, Insekten und Kleinsäugern Nahrung und Unterschlupf und sind zugleich ein Stück traditioneller Kulturlandschaft. Rund um Burgbernheim werden sie gepflegt und genutzt, unter anderem für Säfte und Brände.\n\nDer Ort selbst ist größtenteils staatlich anerkannter Erholungsort. Für eine Pause bietet sich ein Spaziergang durch die Obstwiesen an, besonders zur Blütezeit im April und Mai. Bad Windsheim mit Therme und Freilandmuseum liegt gleich nebenan.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Burgbernheim“: bei Kilometer 708 in Fahrtrichtung Süden und bei Kilometer 715,9 in Fahrtrichtung Norden. Von der Autobahn bis Burgbernheim sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Burgbernheim%2C_Am_Seilersturm_1-001.jpg/1920px-Burgbernheim%2C_Am_Seilersturm_1-001.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Burgbernheim,_Am_Seilersturm_1-001.jpg",
+      "urheber": "Tilman2007",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Burgbernheim (Burgbernheim, Am Seilersturm 1 001)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Burgbernheim",
+        "url": "https://de.wikipedia.org/wiki/Burgbernheim"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-166",
+    "slug": "franken-therme-bad-windsheim",
+    "titel": "Franken-Therme Bad Windsheim",
+    "schildtext": "Franken-Therme · Bad Windsheim",
+    "autobahn": "A7",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 708.8
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 713.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "natur",
+    "ort": "Bad Windsheim",
+    "koordinaten_schild": {
+      "lat": 49.44742,
+      "lng": 10.25038,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.5133,
+      "lng": 10.4144
+    },
+    "beschreibung": "Die Franken-Therme in Bad Windsheim wurde im Dezember 2005 eröffnet. Ihre Besonderheit ist ein künstlich angelegter Salzsee, in dem man im stark salzhaltigen Wasser fast schwerelos treibt – ein ähnliches Gefühl wie im Toten Meer.\n\nNeben dem Salzsee gibt es Thermalbecken innen und außen, einen Saunabereich und Wellness-Angebote. Die Anlage wurde nach der Eröffnung erweitert. Das Thermalwasser stammt aus Quellen, die Bad Windsheim schon lange zu einem Kurort machen.\n\nFür Reisende, die eine längere Pause einlegen möchten, ist die Therme ein entspannender Halt. Badesachen sollte man griffbereit haben. In unmittelbarer Nähe liegt das Fränkische Freilandmuseum, sodass sich Kultur und Erholung gut verbinden lassen.\n\nAn der A7 gibt es laut unserer Quelle zwei Tafeln für „Franken-Therme Bad Windsheim“: bei Kilometer 708,8 in Fahrtrichtung Süden und bei Kilometer 713,7 in Fahrtrichtung Norden. Von der Autobahn bis Bad Windsheim sind es nach unserer Schätzung rund 16 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 16,
+    "abstecher_min": 16,
+    "abstecher_index": 3,
+    "besuchsdauer": "2–4 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/45/Eingang_der_Franken-Therme.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Eingang_der_Franken-Therme.jpg",
+      "urheber": "Andreas Wolf 01",
+      "lizenz": "CC0",
+      "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt": "Foto: Franken-Therme (Eingang der Franken Therme)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Franken-Therme",
+        "url": "https://de.wikipedia.org/wiki/Franken-Therme"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-167",
+    "slug": "fraenkisches-freilandmuseum",
+    "titel": "Fränkisches Freilandmuseum",
+    "schildtext": "Fränkisches Freilandmuseum",
+    "autobahn": "A7",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 713.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "museum",
+    "ort": "Bad Windsheim",
+    "koordinaten_schild": {
+      "lat": 49.44286,
+      "lng": 10.25434,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.4972,
+      "lng": 10.4222
+    },
+    "beschreibung": "Am Südrand der Altstadt von Bad Windsheim liegt eines der großen Freilichtmuseen Deutschlands. Das Fränkische Freilandmuseum umfasst 45 Hektar und gehört dem Bezirk Mittelfranken. Gegründet wurde es 1976, die ersten Gebäude wurden ab 1979 aufgebaut.\n\nInzwischen stehen über 120 Gebäude auf dem Gelände. Sie wurden an ihren ursprünglichen Standorten in Franken abgebaut und hier möglichst originalgetreu wieder errichtet. Bauernhöfe, Mühlen, Handwerkerhäuser, eine Brauerei und ein mittelalterliches Bauernhaus zeigen, wie Menschen in Franken über viele Jahrhunderte gelebt und gearbeitet haben. Die Häuser sind in Baugruppen nach Regionen geordnet.\n\nZum Museum gehören Gärten, Felder und alte Haustierrassen. Für den Besuch sollte man mindestens einen halben Tag einplanen; gutes Schuhwerk ist sinnvoll, denn die Wege sind lang.\n\nDie braune Tafel für „Fränkisches Freilandmuseum“ steht laut unserer Quelle an der A7 bei Kilometer 713,9 in Fahrtrichtung Norden. Von der Autobahn bis Bad Windsheim sind es nach unserer Schätzung rund 16 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 16,
+    "abstecher_min": 16,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Bad_Windsheim_Fraenkisches_Freilandmuseum_008.JPG/1920px-Bad_Windsheim_Fraenkisches_Freilandmuseum_008.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bad_Windsheim_Fraenkisches_Freilandmuseum_008.JPG",
+      "urheber": "Janericloebe",
+      "lizenz": "Public domain",
+      "alt": "Foto: Fränkisches Freilandmuseum Bad Windsheim (Bad Windsheim Fraenkisches Freilandmuseum 008)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Fränkisches Freilandmuseum Bad Windsheim",
+        "url": "https://de.wikipedia.org/wiki/Fr%C3%A4nkisches_Freilandmuseum_Bad_Windsheim"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
   }
 ]
