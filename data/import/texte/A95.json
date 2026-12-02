@@ -1,0 +1,234 @@
+[
+  {
+    "kandidaten": [
+      "abtei-schaeftlarn"
+    ],
+    "titel": "Abtei Schäftlarn",
+    "kategorie": "kirche",
+    "ort": "Schäftlarn",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Kloster Schäftlarn ist eine Benediktinerabtei im Isartal südlich von München. Das Kloster wurde schon im 8. Jahrhundert gegründet und gehört heute zur Bayerischen Benediktinerkongregation. Die Mönche betreiben ein Gymnasium mit Internat.\n\nDie Klosterkirche wurde im 18. Jahrhundert neu gebaut und gehört zu den schönsten Rokokokirchen im Münchner Umland. Der helle Innenraum ist mit zartem Stuck, Deckengemälden in leuchtenden Farben und prächtigen Altären ausgestattet, an denen bedeutende Künstler der Zeit mitwirkten. Rund um die Kirche gruppieren sich die Klostergebäude in einer ruhigen Lage am Waldrand.\n\nNeben dem Kloster gibt es einen Klosterbiergarten, der bei Ausflüglern und Radfahrern auf dem Isarradweg beliebt ist. Wanderwege führen durch das Isartal mit seinen Hängen und Auwäldern. Für Kirche und Einkehr sollte man etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "wolfratshausen-die-floesserstadt"
+    ],
+    "titel": "Flößerstadt Wolfratshausen",
+    "kategorie": "stadt",
+    "ort": "Wolfratshausen",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "Wolfratshausen liegt im Landkreis Bad Tölz-Wolfratshausen am Zusammenfluss von Loisach und Isar. Über Jahrhunderte war die Stadt ein Zentrum der Flößerei: Auf großen Holzflößen wurden Baumstämme, Waren und Reisende auf der Isar bis nach München und weiter zur Donau gebracht. Daran erinnert der Beiname Flößerstadt.\n\nDie Altstadt hat eine lange Marktstraße mit bunt bemalten Häusern, Erkern und Laubengängen. Darüber ragt die Stadtpfarrkirche St. Andreas, und der Bergwald hinter der Stadt lädt zu Spaziergängen mit Aussicht ein. Im Museum der Stadt erfährt man mehr über die Geschichte der Flößerei.\n\nHeute fahren im Sommer Floße mit Gästen von Wolfratshausen die Isar hinunter nach München, mit Blasmusik und Brotzeit an Bord. Die Fahrt dauert mehrere Stunden und ist ein besonderes Erlebnis. Für einen Bummel durch die Altstadt sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "toelzer-land"
+    ],
+    "titel": "Tölzer Land",
+    "kategorie": "natur",
+    "ort": "Bad Tölz",
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 47.76,
+      "lng": 11.56
+    },
+    "bundesland": "Bayern",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "artikel": null,
+    "beschreibung": "Das Tölzer Land ist die Region rund um Bad Tölz im Landkreis Bad Tölz-Wolfratshausen, südlich von München. Sie reicht vom Voralpenland mit Hügeln, Mooren und Seen bis in die Bayerischen Alpen.\n\nMittelpunkt ist Bad Tölz, ein Kurort an der Isar mit einer prächtigen Marktstraße voller bemalter Häuser, die sich den Hang hinaufzieht. Am Kalvarienberg über der Stadt steht eine Leonhardikapelle, zu der jedes Jahr im November die Leonhardifahrt mit geschmückten Pferdewagen führt. Weiter südlich liegen der Sylvensteinsee, der Walchensee, die Jachenau und das Isartal mit seinen Kiesbänken.\n\nFür einen Abstecher eignen sich ein Bummel durch Bad Tölz, eine Wanderung auf das Brauneck oder den Blomberg, eine Radtour an der Isar oder ein Bad in einem der Seen. Man sollte mindestens einen ganzen Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "freizeitpark-maerchenwald"
+    ],
+    "titel": "Freizeitpark Märchenwald Wolfratshausen",
+    "kategorie": "natur",
+    "ort": "Wolfratshausen",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "koordinaten_ziel": {
+      "lat": 47.9205,
+      "lng": 11.429
+    },
+    "bundesland": "Bayern",
+    "artikel": null,
+    "beschreibung": "Der Freizeitpark Märchenwald liegt bei Wolfratshausen im Isartal, südlich von München. Er ist ein kleiner, familiär geführter Park, der sich vor allem an Familien mit jüngeren Kindern richtet und seit Jahrzehnten Besucher aus der Region anzieht.\n\nIm Wald stehen kleine Häuschen, in denen Szenen aus bekannten Märchen mit Figuren nachgestellt sind, etwa Hänsel und Gretel oder Schneewittchen. Dazu kommen Fahrgeschäfte, die für Kinder geeignet sind, Spielplätze, Rutschen und Tiergehege. Der schattige Wald macht den Besuch auch an heißen Tagen angenehm.\n\nDer Park ist überschaubar und ruhiger als große Freizeitparks, was ihn für kleine Kinder besonders geeignet macht. Öffnungszeiten und Saison sollte man vorher prüfen. Für den Besuch sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "buchheim-museum"
+    ],
+    "titel": "Buchheim Museum der Phantasie",
+    "kategorie": "museum",
+    "ort": "Bernried am Starnberger See",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Das Buchheim Museum, auch Museum der Phantasie genannt, liegt am Westufer des Starnberger Sees in Bernried. Es wurde 2001 eröffnet. Gründer war Lothar-Günther Buchheim, ein Maler, Fotograf und Verleger, der als Autor des Romans Das Boot weltbekannt wurde.\n\nBuchheim war ein leidenschaftlicher Sammler. Herzstück des Museums ist seine bedeutende Sammlung von Werken des Expressionismus, besonders der Künstlergruppe Brücke mit Gemälden, Aquarellen und Grafiken von Ernst Ludwig Kirchner, Erich Heckel, Max Pechstein und anderen. Daneben zeigt das Museum Volkskunst, Masken, Spielzeug und Kuriositäten aus aller Welt, die Buchheim auf Reisen sammelte.\n\nDas moderne Gebäude ragt mit einem langen Steg bis an den See, und vom Museumspark hat man einen schönen Blick über das Wasser. Für den Besuch sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "pfaffenwinkel-fuenf-seen-land"
+    ],
+    "titel": "Pfaffenwinkel und Fünf-Seen-Land",
+    "kategorie": "natur",
+    "ort": "Pfaffenwinkel",
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 47.8,
+      "lng": 11.15
+    },
+    "bundesland": "Bayern",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Die Tafel weist auf zwei Landschaften südwestlich von München hin. Der Pfaffenwinkel liegt zwischen Lech und Loisach und hat seinen Namen von den vielen Klöstern und Kirchen, die hier seit dem Mittelalter entstanden. Bekannt sind die Wieskirche, die zum UNESCO-Welterbe gehört, die Klöster Rottenbuch, Polling und Steingaden sowie zahlreiche barocke Dorfkirchen.\n\nDas Fünf-Seen-Land liegt nördlich davon. Es umfasst den Starnberger See, den Ammersee, den Wörthsee, den Pilsensee und den Weßlinger See. Die Seen sind beliebte Ausflugsziele mit Badestellen, Schifffahrten, Seglern und Uferpromenaden. Am Starnberger See starb König Ludwig II. auf geheimnisvolle Weise, und auf dem Heiligen Berg über dem Ammersee liegt das Kloster Andechs.\n\nFür einen Abstecher eignen sich eine Schifffahrt, ein Klosterbesuch oder eine Radtour. Man sollte einen ganzen Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "museum-penzberg-sammlung-campendonk"
+    ],
+    "titel": "Museum Penzberg – Sammlung Campendonk",
+    "kategorie": "museum",
+    "ort": "Penzberg",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Das Museum Penzberg im Landkreis Weilheim-Schongau beherbergt die weltweit größte Sammlung von Werken des Malers Heinrich Campendonk. Bis 2016 hieß es Stadtmuseum Penzberg und zeigte vor allem die Geschichte der Bergbaustadt; dann wurde es um einen modernen Neubau für die Kunst erweitert.\n\nCampendonk gehörte zum Kreis des Blauen Reiters, der Künstlergruppe um Wassily Kandinsky und Franz Marc, und lebte einige Jahre in Penzberg. Seine Bilder sind farbenfroh, traumhaft und voller Tiere, Menschen und Landschaften. Besonders bekannt sind auch seine Hinterglasbilder, eine traditionelle Technik, die die Blauen Reiter in der Region entdeckten. Das Museum zeigt Gemälde, Grafiken und Glasfenster.\n\nDaneben erzählt das Museum die Geschichte Penzbergs, wo bis 1966 Pechkohle abgebaut wurde. Für den Besuch sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "erlebniskraftwerk-walchensee"
+    ],
+    "titel": "Walchenseekraftwerk",
+    "kategorie": "industrie",
+    "ort": "Kochel am See",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Das Walchenseekraftwerk in Kochel am See wurde 1924 in Betrieb genommen und gehört bis heute zu den größten Wasserkraftwerken in Deutschland. Es nutzt einen besonderen Höhenunterschied: Der Walchensee liegt rund 200 Meter höher als der Kochelsee, und dazwischen steht nur ein Bergrücken.\n\nDas Wasser des Walchensees fließt durch einen Stollen im Berg und dann durch sechs große Rohre, die man von außen sieht, steil hinunter zum Kraftwerk am Kochelsee. Dort treibt es Turbinen an und erzeugt Strom. Der Bau war in den 1920er-Jahren ein technisches Meisterwerk und half, die Bahnstrecken in Bayern zu elektrifizieren.\n\nIm Informationszentrum, dem Erlebniskraftwerk, erfährt man, wie Wasserkraft funktioniert, und kann einen Blick in die Maschinenhalle werfen. Der Walchensee mit seinem türkisfarbenen Wasser und der Herzogstand liegen gleich darüber. Für den Besuch sollte man etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "das-blaue-land"
+    ],
+    "titel": "Das Blaue Land",
+    "kategorie": "natur",
+    "ort": "Murnau am Staffelsee",
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 47.68,
+      "lng": 11.2
+    },
+    "bundesland": "Bayern",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "artikel": null,
+    "beschreibung": "Das Blaue Land ist die Landschaft rund um Murnau und den Staffelsee im Alpenvorland Oberbayerns. Den Namen gab ihm der Maler Wassily Kandinsky, der hier Anfang des 20. Jahrhunderts mit Gabriele Münter lebte und malte. Das besondere Licht und die blauen Töne der Berge in der Ferne inspirierten die Künstler.\n\nAus diesem Kreis ging die Künstlergruppe Der Blaue Reiter hervor, zu der auch Franz Marc, August Macke und andere gehörten. Ihre Bilder veränderten die Malerei. An die Künstler erinnern das Münter-Haus und das Schlossmuseum in Murnau, das Franz Marc Museum in Kochel und das Museum Penzberg.\n\nDie Landschaft selbst ist reizvoll: Moore wie das Murnauer Moos, der Staffelsee mit seinen Inseln, Wiesen, kleine Dörfer und dahinter die Gipfel der Alpen. Für einen Abstecher sollte man einen ganzen Tag einplanen, etwa für Museen und eine Wanderung."
+  },
+  {
+    "kandidaten": [
+      "kloster-benediktbeuern"
+    ],
+    "titel": "Kloster Benediktbeuern",
+    "kategorie": "kirche",
+    "ort": "Benediktbeuern",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Das Kloster Benediktbeuern liegt am Fuß der Alpen unweit des Kochelsees. Es wurde im 8. Jahrhundert gegründet und gilt als eines der ältesten Klöster in Oberbayern. Über Jahrhunderte lebten hier Benediktiner; heute ist es eine Niederlassung der Salesianer Don Boscos, die hier eine Hochschule und Bildungseinrichtungen betreiben.\n\nBerühmt wurde das Kloster durch eine Handschrift, die hier im 19. Jahrhundert gefunden wurde: die Carmina Burana, eine Sammlung mittelalterlicher Lieder über Liebe, Trinken und das Glück, die Carl Orff später vertonte. Die barocke Basilika ist mit prächtigen Stuckaturen und Fresken ausgestattet, und die Anastasiakapelle gilt als Juwel des Rokoko.\n\nDie Klosteranlage ist weitläufig, mit Höfen und einem Fraunhofer-Glashüttenmuseum. Im Zentrum für Umwelt und Kultur gibt es Ausstellungen und einen Naturlehrpfad im Moor. Für den Besuch sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "staffelsee-motorschifffahrt"
+    ],
+    "titel": "Staffelsee",
+    "kategorie": "natur",
+    "ort": "Murnau-Seehausen",
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "beschreibung": "Der Staffelsee liegt im Landkreis Garmisch-Partenkirchen im Alpenvorland, westlich von Murnau. Er ist gut viereinhalb Kilometer lang, fast vier Kilometer breit und knapp acht Quadratkilometer groß. Mit seinen sieben Inseln und den Bergen im Hintergrund ist er einer der schönsten Seen Oberbayerns.\n\nDie Tafel weist auf die Motorschifffahrt hin: Ausflugsschiffe fahren über den See und verbinden die Orte Murnau, Uffing und Seehausen. Von Bord aus hat man einen weiten Blick auf das Wettersteingebirge mit der Zugspitze. Auf der größten Insel, dem Wörth, wurden Reste eines frühmittelalterlichen Klosters gefunden.\n\nDer Staffelsee ist ein beliebter Badesee, denn er erwärmt sich im Sommer gut. Es gibt mehrere Strandbäder, Bootsverleihe und einen Rundweg. Für eine Schifffahrt oder einen Badetag sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "murnau-schlossmuseum-muenter-haus"
+    ],
+    "titel": "Murnau: Schlossmuseum und Münter-Haus",
+    "kategorie": "museum",
+    "ort": "Murnau am Staffelsee",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "beschreibung": "Murnau am Staffelsee ist ein Markt im Landkreis Garmisch-Partenkirchen, der um eine Burg aus dem 12. Jahrhundert entstand. Der Ort hat eine schöne Hauptstraße mit bunten Fassaden und ist eng mit der Kunst des Blauen Reiters verbunden. Die Tafel nennt zwei Museen.\n\nIm Münter-Haus lebte die Malerin Gabriele Münter ab 1909, zeitweise mit Wassily Kandinsky. Weil hier viele russische Freunde Kandinskys zu Gast waren, nannten die Murnauer es Russenhaus. Das Haus ist mit von den Künstlern bemalten Möbeln eingerichtet und vermittelt einen lebendigen Eindruck ihres Lebens. Münter rettete später viele Werke des Blauen Reiters vor den Nationalsozialisten.\n\nIm Schlossmuseum in der früheren Burg sind Gemälde von Münter, Kandinsky und anderen Künstlern zu sehen, dazu Hinterglasbilder und eine Ausstellung über den Schriftsteller Ödön von Horváth, der in Murnau lebte. Für beide Museen sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "franz-marc-museum-kochel-am-see"
+    ],
+    "titel": "Franz Marc Museum Kochel",
+    "kategorie": "museum",
+    "ort": "Kochel am See",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Das Franz Marc Museum in Kochel am See zeigt Meisterwerke des expressionistischen Malers Franz Marc in Verbindung mit Werken seiner Zeitgenossen und Künstlern späterer Jahrzehnte. Marc lebte in Kochel und Ried und ist in Kochel begraben.\n\nFranz Marc gehörte mit Wassily Kandinsky zu den Gründern des Blauen Reiters. Berühmt sind seine leuchtend farbigen Tierbilder, etwa blaue Pferde, gelbe Kühe und rote Rehe, mit denen er eine neue, geistige Sicht auf die Natur ausdrücken wollte. Er fiel 1916 im Ersten Weltkrieg. Das Museum zeigt Gemälde, Zeichnungen und Skizzenbücher, dazu Werke von Kandinsky, Macke, Münter, Klee und Künstlern der Brücke.\n\nDer moderne Museumsbau liegt auf einem Hügel über dem Kochelsee, und von der Terrasse hat man einen herrlichen Blick über den See und die Berge. Für den Besuch sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "freilichtmuseum-glentleiten"
+    ],
+    "titel": "Freilichtmuseum Glentleiten",
+    "kategorie": "museum",
+    "ort": "Großweil",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "beschreibung": "Das Freilichtmuseum Glentleiten ist das Museum des Bezirks Oberbayern für das ländliche Leben, Wohnen und Wirtschaften vergangener Jahrhunderte. Es liegt auf einem Hang oberhalb von Großweil im Voralpenland, mit weitem Blick über den Kochelsee und die Alpen.\n\nAuf dem weitläufigen Gelände stehen über sechzig historische Gebäude aus ganz Oberbayern, die an ihren ursprünglichen Orten abgebaut und hier wieder aufgebaut wurden: Bauernhöfe, Almhütten, Mühlen, Schmieden, eine Kapelle und Handwerkerhäuser. Sie zeigen, wie die Menschen in den Bergen und im Voralpenland früher lebten. Gärten, Felder und alte Haustierrassen gehören dazu.\n\nAn vielen Tagen führen Handwerker ihre Arbeit vor, etwa Weben, Schmieden oder Brotbacken, und es finden Märkte und Feste statt. Für den Besuch sollte man einen halben Tag einplanen; der Weg durch das Gelände ist teils steil."
+  },
+  {
+    "kandidaten": [
+      "zugspitzland",
+      "werdenfelser-land"
+    ],
+    "slug": "werdenfelser-land-zugspitzland",
+    "titel": "Werdenfelser Land und Zugspitzland",
+    "kategorie": "natur",
+    "ort": "Garmisch-Partenkirchen",
+    "besuchsdauer": "ein Tag",
+    "eintritt": null,
+    "koordinaten_ziel": {
+      "lat": 47.49,
+      "lng": 11.1
+    },
+    "bundesland": "Bayern",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Das Werdenfelser Land ist eine Region im Süden Oberbayerns, die sich von Farchant über Garmisch-Partenkirchen bis nach Mittenwald erstreckt. Benannt ist sie nach der Burg Werdenfels, deren Ruine über dem Loisachtal liegt. Eine zweite Tafel nennt das Zugspitzland, die Orte im Loisachtal am Fuß der Zugspitze.\n\nDie Zugspitze ist mit fast 3000 Metern der höchste Berg Deutschlands. Zahnradbahn und Seilbahnen bringen Besucher bis zum Gipfel, von dem man über vier Länder blickt. Garmisch-Partenkirchen ist ein bekannter Wintersportort mit der Olympiaschanze. Die Partnachklamm, eine wilde Schlucht, ist ein beliebtes Wanderziel. In Mittenwald werden seit Jahrhunderten Geigen gebaut, und die bemalten Häuser sind sehenswert.\n\nFür einen Abstecher eignen sich eine Fahrt auf die Zugspitze, eine Wanderung oder ein Bummel durch die Orte. Man sollte mindestens einen ganzen Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "kristall-therme-trimini-kochel-am-see"
+    ],
+    "titel": "Kristall Therme trimini Kochel",
+    "kategorie": "stadt",
+    "ort": "Kochel am See",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Kochel am See ist eine Gemeinde im Landkreis Bad Tölz-Wolfratshausen am Nordufer des Kochelsees, am Fuß der Alpen. Direkt am See liegt die Kristall Therme trimini, ein Freizeit- und Thermalbad, auf das die Tafel hinweist.\n\nDie Therme hat Becken innen und außen mit warmem Wasser, Rutschen und eine Saunalandschaft. Das Besondere ist die Lage: Aus dem Außenbecken blickt man direkt auf den Kochelsee und die Berge wie den Herzogstand und den Jochberg. Im Sommer kann man auch im See selbst baden.\n\nKochel ist außerdem ein Ort der Kunst: Das Franz Marc Museum liegt über dem See, und das Walchenseekraftwerk ist ganz in der Nähe. Nach einer Wanderung in den Bergen oder einem Museumsbesuch ist ein Bad in der Therme eine willkommene Erholung. Man sollte etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "passionsspielort-oberammergau"
+    ],
+    "titel": "Passionsspielort Oberammergau",
+    "kategorie": "stadt",
+    "ort": "Oberammergau",
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "beschreibung": "Oberammergau im Ammertal ist weltbekannt für seine Passionsspiele. 1633 gelobten die Bewohner während einer Pestepidemie, alle zehn Jahre das Leiden, Sterben und die Auferstehung Jesu aufzuführen, wenn sie verschont blieben. Seit 1634 halten sie dieses Versprechen. Die Spiele dauern mehrere Stunden, und Hunderte Dorfbewohner wirken mit.\n\nGespielt wird im Passionstheater, dessen Bühne unter freiem Himmel vor der Kulisse der Berge liegt. Auch zwischen den Spieljahren kann man das Theater bei Führungen besichtigen, und es finden Aufführungen anderer Stücke statt.\n\nOberammergau ist außerdem für seine Lüftlmalerei bekannt, prächtige Fassadenmalereien mit religiösen Szenen und Märchenmotiven. Im Ort arbeiten viele Holzschnitzer, deren Krippen und Figuren man in Werkstätten und Läden sieht. Schloss Linderhof und Kloster Ettal liegen in der Nähe. Für den Ort sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "schloss-linderhof"
+    ],
+    "titel": "Schloss Linderhof",
+    "kategorie": "burg",
+    "ort": "Ettal-Linderhof",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "beschreibung": "Schloss Linderhof liegt in einem abgelegenen Tal in den Ammergauer Alpen in der Gemeinde Ettal. König Ludwig II. von Bayern ließ es von 1870 bis 1886 von Georg Dollmann im Stil des Neurokoko erbauen. Es ist das kleinste seiner Schlösser und das einzige, das zu seinen Lebzeiten fertiggestellt wurde und in dem er längere Zeit lebte.\n\nDas Schloss ist eine Huldigung an den französischen König Ludwig XIV. Die Räume sind überreich mit Gold, Spiegeln, Stuck und Kristall ausgestattet. Berühmt ist das Tischleindeckdich, ein Tisch, der aus der Küche darunter gedeckt nach oben fahren konnte, damit der König allein speisen konnte.\n\nDer Schlosspark ist mit Terrassen, Kaskaden und Brunnen gestaltet. Darin liegen Bauten wie die Venusgrotte, eine künstliche Tropfsteinhöhle mit See, der Maurische Kiosk und das Marokkanische Haus. Für Schloss und Park sollte man einen halben Tag einplanen."
+  }
+]
