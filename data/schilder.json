@@ -6339,7 +6339,14 @@
     "besuchsdauer": "1–2 Std.",
     "eintritt": true,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Bohr-_und_F%C3%B6rderanlage_im_Erd%C3%B6lmuseum_Wietze_IMG_4026.jpg/1920px-Bohr-_und_F%C3%B6rderanlage_im_Erd%C3%B6lmuseum_Wietze_IMG_4026.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bohr-_und_F%C3%B6rderanlage_im_Erd%C3%B6lmuseum_Wietze_IMG_4026.jpg",
+      "urheber": "Losch",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Deutsches Erdölmuseum Wietze (Bohr  und Förderanlage im Erdölmuseum Wietze IMG 4026)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
@@ -62728,7 +62735,14 @@
     "besuchsdauer": "2 Std.",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Hannoversch_M%C3%BCnden_-_panoramio.jpg/1920px-Hannoversch_M%C3%BCnden_-_panoramio.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Hannoversch_M%C3%BCnden_-_panoramio.jpg",
+      "urheber": "Georg Denda",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Werra, Fulda und Weser in Hann. Münden (Hannoversch Münden   panoramio)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
@@ -63406,7 +63420,14 @@
     "besuchsdauer": "2 Std.",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/KZ_Dora_Mittelbau_-_panoramio.jpg/1920px-KZ_Dora_Mittelbau_-_panoramio.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:KZ_Dora_Mittelbau_-_panoramio.jpg",
+      "urheber": "Cor2701",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: KZ-Gedenkstätte Mittelbau-Dora (KZ Dora Mittelbau   panoramio)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
@@ -64207,7 +64228,14 @@
     "besuchsdauer": "1 Std.",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/GroitzschRundkapelle1.JPG/1920px-GroitzschRundkapelle1.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:GroitzschRundkapelle1.JPG",
+      "urheber": "Jwaller",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Wiprechtsburg Groitzsch (GroitzschRundkapelle1)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
@@ -80606,7 +80634,14 @@
     "besuchsdauer": "1–2 Std.",
     "eintritt": true,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Senderhaus_3_funkerberg_2020-07-25_3.jpg/1920px-Senderhaus_3_funkerberg_2020-07-25_3.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Senderhaus_3_funkerberg_2020-07-25_3.jpg",
+      "urheber": "Z thomas",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Funkerberg Königs Wusterhausen (Senderhaus 3 funkerberg 2020 07 25 3)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
@@ -85845,7 +85880,14 @@
     "besuchsdauer": "2 Std.",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9e/19144-Pirna-1915-Blick_auf_Pirna%2C_Schlo%C3%9F_Sonnenstein%2C_Elbe_mit_Dampfer-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:19144-Pirna-1915-Blick_auf_Pirna,_Schlo%C3%9F_Sonnenstein,_Elbe_mit_Dampfer-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg",
+      "urheber": "Brück & Sohn Kunstverlag Meißen",
+      "lizenz": "CC0",
+      "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt": "Foto: Pirna (19144 Pirna 1915 Blick auf Pirna, Schloß Sonnenstein, Elbe mit Dampfer Brück & Sohn Kunstverlag)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
@@ -86724,7 +86766,14 @@
     "besuchsdauer": "2–3 Std.",
     "eintritt": true,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Albersdorf_Steingrab_Brutkamp-02.jpg/1920px-Albersdorf_Steingrab_Brutkamp-02.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Albersdorf_Steingrab_Brutkamp-02.jpg",
+      "urheber": "Radler59 ( Diskussion )",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Steinzeitpark Albersdorf (Albersdorf Steingrab Brutkamp 02)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
@@ -93961,7 +94010,14 @@
     "besuchsdauer": "1 Std.",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Doppelkirche_St._Clemens_Glockenturm.jpg/1920px-Doppelkirche_St._Clemens_Glockenturm.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Doppelkirche_St._Clemens_Glockenturm.jpg",
+      "urheber": "Martin van Baal",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Doppelkirche Schwarzrheindorf (Doppelkirche St. Clemens Glockenturm)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
