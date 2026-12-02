@@ -91965,5 +91965,708 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1653",
+    "slug": "halde-rheinpreussen",
+    "titel": "Halde Rheinpreußen",
+    "schildtext": "Industriekultur · Halde Rheinpreußen",
+    "autobahn": "A42",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 1.7
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 6.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "industrie",
+    "ort": "Moers",
+    "koordinaten_schild": {
+      "lat": 51.48699,
+      "lng": 6.65983,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.4785,
+      "lng": 6.6502
+    },
+    "beschreibung": "Die Halde Rheinpreußen in Moers-Meerbeck ist eine Bergehalde, die aus dem Gestein aufgeschüttet wurde, das beim Steinkohlenbergbau der Zeche Rheinpreußen mit nach oben kam. Sie erhebt sich rund 74 Meter über die flache Umgebung am linken Niederrhein und ist heute ein Landschaftspark und Aussichtspunkt.\n\nAuf dem Gipfel steht das Geleucht, eine riesige Grubenlampe aus Stahl, die der Künstler Otto Piene entworfen hat. Sie ist rund 30 Meter hoch und erinnert an die Lampen, mit denen Bergleute unter Tage arbeiteten. Nachts leuchtet sie rot und ist weithin sichtbar. Im Inneren kann man zu einer Aussichtsplattform hinaufsteigen.\n\nVon oben reicht der Blick über das westliche Ruhrgebiet, den Rhein und den Niederrhein bis zu den Fördertürmen und Hochöfen der Umgebung. Wege führen in Serpentinen hinauf. Für Aufstieg und Aussicht sollte man ein bis zwei Stunden einplanen.\n\nAn der A42 gibt es laut unserer Quelle zwei Tafeln für „Halde Rheinpreußen“: bei Kilometer 1,7 in Fahrtrichtung Westen und bei Kilometer 6,2 in Fahrtrichtung Osten. Von der Autobahn bis Moers sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Halde_Norddeutschland%2C_Halde_Rheinpreu%C3%9Fen.jpg/1920px-Halde_Norddeutschland%2C_Halde_Rheinpreu%C3%9Fen.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Halde_Norddeutschland,_Halde_Rheinpreu%C3%9Fen.jpg",
+      "urheber": "kaʁstn Disk / Cat",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Halde Rheinpreußen (Halde Norddeutschland, Halde Rheinpreußen)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Halde Rheinpreußen",
+        "url": "https://de.wikipedia.org/wiki/Halde_Rheinpreu%C3%9Fen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1654",
+    "slug": "landschaftspark-duisburg-nord",
+    "titel": "Landschaftspark Duisburg-Nord",
+    "schildtext": "Industriekultur · Landschaftspark Duisburg-Nord",
+    "autobahn": "A42",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "industrie",
+    "ort": "Duisburg-Meiderich",
+    "koordinaten_schild": {
+      "lat": 51.48221,
+      "lng": 6.77257,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.4803,
+      "lng": 6.78
+    },
+    "beschreibung": "Der Landschaftspark Duisburg-Nord ist ein rund 180 Hektar großer Park rund um ein stillgelegtes Hüttenwerk im Duisburger Norden. Das Hüttenwerk Meiderich produzierte bis 1985 Roheisen. Statt die Anlagen abzureißen, verwandelte man das Gelände in einen Park, in dem Industrie und Natur miteinander verbunden sind. Er gilt als Vorbild für den Umgang mit Industriebrachen.\n\nDie Hochöfen, Gasbehälter, Bunker und Gleisanlagen sind erhalten. Den Hochofen 5 kann man auf Treppen bis auf rund 70 Meter Höhe besteigen und über das Ruhrgebiet blicken. Im ehemaligen Gasometer ist ein Tauchbecken eingerichtet, an den Bunkerwänden gibt es Klettergärten, und in den Hallen finden Konzerte und Feste statt. Zwischen den Anlagen wachsen Bäume und Gärten.\n\nAm Abend wird das Hüttenwerk mit einer farbigen Lichtinstallation beleuchtet, ein besonderer Anblick. Der Park ist frei zugänglich. Für einen Rundgang sollte man einen halben Tag einplanen.\n\nDie braune Tafel für „Landschaftspark Duisburg-Nord“ steht laut unserer Quelle an der A42 bei Kilometer 5 in Fahrtrichtung Westen. Von der Autobahn bis Duisburg-Meiderich sind es nach unserer Schätzung rund 2 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 2,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Duisburg%2C_Landschaftspark_Duisburg-Nord%2C_Hochofen_2_--_2016_--_1115.jpg/1920px-Duisburg%2C_Landschaftspark_Duisburg-Nord%2C_Hochofen_2_--_2016_--_1115.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Duisburg,_Landschaftspark_Duisburg-Nord,_Hochofen_2_--_2016_--_1115.jpg",
+      "urheber": "Dietmar Rabich",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Landschaftspark Duisburg-Nord (Duisburg, Landschaftspark Duisburg Nord, Hochofen 2   2016   1115)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Landschaftspark Duisburg-Nord",
+        "url": "https://de.wikipedia.org/wiki/Landschaftspark_Duisburg-Nord"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1655",
+    "slug": "gasometer-oberhausen",
+    "titel": "Gasometer Oberhausen",
+    "schildtext": "Industriekultur · Gasometer",
+    "autobahn": "A42",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 25.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "industrie",
+    "ort": "Oberhausen",
+    "koordinaten_schild": {
+      "lat": 51.49654,
+      "lng": 6.86404,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.4941,
+      "lng": 6.8705
+    },
+    "beschreibung": "Der Gasometer Oberhausen ist ein Industriedenkmal und die höchste Ausstellungs- und Veranstaltungshalle Europas. Der riesige Gasbehälter wurde 1929 gebaut, um Gichtgas aus den Hochöfen zu speichern, das als Brennstoff diente. Er ist rund 117 Meter hoch und hat einen Durchmesser von etwa 68 Metern.\n\nNach der Stilllegung sollte der Gasometer abgerissen werden, doch er wurde in den 1990er-Jahren zu einer Ausstellungshalle umgebaut. Seitdem finden hier große, oft spektakuläre Ausstellungen statt, etwa zu Natur, Erde und Weltall, bei denen der riesige, dunkle Innenraum mit Projektionen und Installationen bespielt wird. Die Ausstellungen wechseln etwa alle ein bis zwei Jahre.\n\nEin gläserner Aufzug fährt im Inneren nach oben, und vom Dach hat man einen weiten Blick über das Ruhrgebiet. Gleich nebenan liegen das Einkaufszentrum Centro und der Rhein-Herne-Kanal. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Gasometer Oberhausen“ steht laut unserer Quelle an der A42 bei Kilometer 25,6 in Fahrtrichtung Osten. Von der Autobahn bis Oberhausen sind es nach unserer Schätzung rund 1 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 1,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/NRW%2C_Oberhausen%2C_Gasometer_02.jpg/1920px-NRW%2C_Oberhausen%2C_Gasometer_02.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:NRW,_Oberhausen,_Gasometer_02.jpg",
+      "urheber": "Островский Александр, Киев",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Gasometer Oberhausen (NRW, Oberhausen, Gasometer 02)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Gasometer Oberhausen",
+        "url": "https://de.wikipedia.org/wiki/Gasometer_Oberhausen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1656",
+    "slug": "ludwiggalerie-schloss-oberhausen",
+    "titel": "Ludwiggalerie Schloss Oberhausen",
+    "schildtext": "Ludwig Galerie · Schloss Oberhausen",
+    "autobahn": "A42",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 26
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "museum",
+    "ort": "Oberhausen",
+    "koordinaten_schild": {
+      "lat": 51.49562,
+      "lng": 6.86069,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.4921,
+      "lng": 6.8607
+    },
+    "beschreibung": "Die Ludwiggalerie Schloss Oberhausen ist ein Kunstmuseum im klassizistischen Schloss Oberhausen, das im frühen 19. Jahrhundert für die Grafen von Westerholt erbaut wurde. Nach dem Schloss wurde später die ganze Stadt benannt. Das Museum trägt den Namen des Sammlerehepaars Peter und Irene Ludwig, mit deren Stiftung es eng verbunden ist.\n\nDie Galerie zeigt wechselnde Ausstellungen mit einem breiten Spektrum: Werke aus der Sammlung Ludwig von der Antike bis zur Gegenwart, Fotografie, Pop Art, Comics und Karikaturen. Besonders bekannt ist sie für Ausstellungen zu populärer Kunst und Bildgeschichten, die auch ein jüngeres Publikum ansprechen.\n\nDas Schloss liegt im Kaisergarten, einem Park mit altem Baumbestand, Teichen und einem kleinen Tiergehege. Er lädt nach dem Museumsbesuch zum Spazieren ein, und über eine Brücke gelangt man zum Rhein-Herne-Kanal. Für den Besuch sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Ludwiggalerie Schloss Oberhausen“ steht laut unserer Quelle an der A42 bei Kilometer 26 in Fahrtrichtung Osten. Von der Autobahn bis Oberhausen sind es nach unserer Schätzung rund 1 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 1,
+    "abstecher_min": 1,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Oberhausen_-_Kaisergarten_-_Schloss_18_ies.jpg/1920px-Oberhausen_-_Kaisergarten_-_Schloss_18_ies.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Oberhausen_-_Kaisergarten_-_Schloss_18_ies.jpg",
+      "urheber": "Frank Vincentz",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Ludwiggalerie Schloss Oberhausen (Oberhausen   Kaisergarten   Schloss 18 ies)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Ludwiggalerie Schloss Oberhausen",
+        "url": "https://de.wikipedia.org/wiki/Ludwiggalerie_Schloss_Oberhausen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1657",
+    "slug": "tetraeder-bottrop",
+    "titel": "Tetraeder Bottrop",
+    "schildtext": "Industriekultur · Tetraeder",
+    "autobahn": "A42",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 28
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 28.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "industrie",
+    "ort": "Bottrop",
+    "koordinaten_schild": {
+      "lat": 51.50799,
+      "lng": 6.95782,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.5275,
+      "lng": 6.9599
+    },
+    "beschreibung": "Der Tetraeder in Bottrop, offiziell Haldenereignis Emscherblick, ist eine begehbare Aussichtsterrasse in Form einer dreiseitigen Pyramide. Er steht auf der Halde an der Beckstraße und wurde 1995 errichtet. Die Konstruktion aus Stahlrohren ist rund 60 Meter hoch und ruht auf vier Betonsäulen.\n\nIm Inneren der Pyramide hängen drei Aussichtsplattformen, die über Treppen erreichbar sind. Die oberste Plattform schwankt leicht im Wind, was den Aufstieg zu einem kleinen Abenteuer macht. Von oben blickt man weit über das Ruhrgebiet mit seinen Halden, Fördertürmen, Kraftwerken und Städten, bis zur Skihalle in Bottrop und zum Gasometer in Oberhausen.\n\nAm Abend wird der Tetraeder beleuchtet und ist dann ein markantes Zeichen in der Landschaft. Er gehört zur Route der Industriekultur. Der Weg vom Parkplatz auf die Halde ist kurz, aber steil. Für den Besuch sollte man etwa eine Stunde einplanen.\n\nAn der A42 gibt es laut unserer Quelle zwei Tafeln für „Tetraeder Bottrop“: bei Kilometer 28 in Fahrtrichtung Westen und bei Kilometer 28,9 in Fahrtrichtung Osten. Von der Autobahn bis Bottrop sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 14,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Bottrop%2C_Tetraeder_--_2019_--_0242.jpg/1920px-Bottrop%2C_Tetraeder_--_2019_--_0242.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bottrop,_Tetraeder_--_2019_--_0242.jpg",
+      "urheber": "Dietmar Rabich",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Tetraeder (Bottrop) (Bottrop, Tetraeder   2019   0242)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Tetraeder (Bottrop)",
+        "url": "https://de.wikipedia.org/wiki/Tetraeder_(Bottrop)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1658",
+    "slug": "welterbe-zollverein",
+    "titel": "Welterbe Zollverein",
+    "schildtext": "Industriekultur · Welterbe Zollverein",
+    "autobahn": "A42",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 33.2
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 38.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "industrie",
+    "ort": "Essen-Katernberg",
+    "koordinaten_schild": {
+      "lat": 51.50971,
+      "lng": 7.01979,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.4865,
+      "lng": 7.0441
+    },
+    "beschreibung": "Die Zeche Zollverein in Essen war von 1851 bis 1986 ein Steinkohlenbergwerk, zeitweise eines der größten und modernsten der Welt. Benannt ist sie nach dem Deutschen Zollverein von 1834. Gemeinsam mit der benachbarten Kokerei gehört sie seit 2001 zum UNESCO-Welterbe.\n\nBerühmt ist der Schacht 12, der 1932 im Stil der Neuen Sachlichkeit nach Entwürfen von Fritz Schupp und Martin Kremmer gebaut wurde. Sein Doppelbock-Fördergerüst ist zum Wahrzeichen des Ruhrgebiets geworden. Die klare, kubische Architektur brachte der Zeche den Beinamen schönste Zeche der Welt ein.\n\nIn der ehemaligen Kohlenwäsche befindet sich heute das Ruhr Museum, das Natur, Kultur und Geschichte des Ruhrgebiets zeigt. Das Red Dot Design Museum ist im früheren Kesselhaus untergebracht. Führungen erklären den Weg der Kohle, und im Winter gibt es auf der Kokerei eine Eisbahn. Für das Gelände sollte man einen halben Tag einplanen.\n\nAn der A42 gibt es laut unserer Quelle zwei Tafeln für „Welterbe Zollverein“: bei Kilometer 33,2 in Fahrtrichtung Westen und bei Kilometer 38,5 in Fahrtrichtung Osten. Von der Autobahn bis Essen-Katernberg sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 10,
+    "abstecher_index": 5,
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "unesco": true,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Zeche_Zollverein_abends.jpg/1920px-Zeche_Zollverein_abends.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Zeche_Zollverein_abends.jpg",
+      "urheber": "Thomas Wolf , www.foto-tw.de",
+      "lizenz": "CC BY-SA 3.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "alt": "Foto: Zeche Zollverein (Zeche Zollverein abends)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Zeche Zollverein",
+        "url": "https://de.wikipedia.org/wiki/Zeche_Zollverein"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1659",
+    "slug": "waldkraiburg-vom-bunker-zur-stadt",
+    "titel": "Waldkraiburg – vom Bunker zur Stadt",
+    "schildtext": "Waldkraiburg · Vom Bunker zur Erlebnisstadt",
+    "autobahn": "A94",
+    "richtung": null,
+    "tafeln": [],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Waldkraiburg",
+    "koordinaten_schild": {
+      "lat": 48.24662,
+      "lng": 12.41035,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.2167,
+      "lng": 12.4
+    },
+    "beschreibung": "Waldkraiburg ist die größte Stadt im Landkreis Mühldorf am Inn und eine der jüngsten Städte Bayerns. Ihre Geschichte ist ungewöhnlich: Während des Zweiten Weltkriegs entstand hier im Wald ein großes Pulverwerk, in dem Sprengstoff für die Rüstung hergestellt wurde. Die Gebäude waren zur Tarnung zwischen den Bäumen verteilt.\n\nNach dem Krieg siedelten sich auf dem Gelände Heimatvertriebene aus dem Sudetenland, Schlesien und anderen Gebieten an. Sie bauten die Bunker und Fabrikhallen zu Wohnungen und Werkstätten um und gründeten Betriebe. Daraus entstand in wenigen Jahrzehnten eine Industriestadt, die 1960 Stadtrecht erhielt. Darauf spielt der Titel der Tafel an.\n\nIm Stadtmuseum und auf einem Rundweg erfährt man, wie aus dem Rüstungswerk eine Stadt wurde. Manche Bunker sind noch zu sehen. Waldkraiburg hat heute Freizeitangebote wie ein Erlebnisbad. Für einen Besuch sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Waldkraiburg – vom Bunker zur Stadt“ steht laut unserer Quelle an der A94; Kilometer und Fahrtrichtung haben wir noch nicht erfasst. Von der Autobahn bis Waldkraiburg sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 9,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Waldkraiburg.JPG/1920px-Waldkraiburg.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Waldkraiburg.JPG",
+      "urheber": "Neustädtler",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Waldkraiburg (Waldkraiburg)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Waldkraiburg",
+        "url": "https://de.wikipedia.org/wiki/Waldkraiburg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1660",
+    "slug": "massing-freilichtmuseum-und-berta-hummel-museum",
+    "titel": "Massing: Freilichtmuseum und Berta-Hummel-Museum",
+    "schildtext": "Massing · Freilicht- und Berta-Hummel-Museum",
+    "autobahn": "A94",
+    "richtung": null,
+    "tafeln": [],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "museum",
+    "ort": "Massing",
+    "koordinaten_schild": {
+      "lat": 48.2735,
+      "lng": 12.57833,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.3911,
+      "lng": 12.61
+    },
+    "beschreibung": "Massing ist ein Markt im niederbayerischen Landkreis Rottal-Inn. Die Tafel nennt zwei Museen. Das Freilichtmuseum Massing gehört zu den Niederbayerischen Freilichtmuseen. Auf dem Gelände stehen historische Bauernhöfe aus dem Rottal mit Wohnhäusern, Ställen, Scheunen und Backhäusern, die zeigen, wie die Menschen auf dem Land früher lebten und wirtschafteten. Gärten und Felder gehören dazu.\n\nDas Berta-Hummel-Museum ist der Künstlerin Berta Hummel gewidmet, die 1909 in Massing geboren wurde. Als Ordensschwester Maria Innocentia zeichnete sie Kinderbilder, nach deren Vorlagen die weltweit bekannten Hummel-Figuren aus Porzellan entstanden. Das Museum zeigt Zeichnungen, Gemälde und Figuren aus ihrem Leben und Werk. Sie starb bereits 1946.\n\nMassing liegt im ruhigen Rottal, einer hügeligen Landschaft mit Bauernhöfen und Kirchen. Für beide Museen sollte man einen halben Tag einplanen.\n\nDie braune Tafel für „Massing: Freilichtmuseum und Berta-Hummel-Museum“ steht laut unserer Quelle an der A94; Kilometer und Fahrtrichtung haben wir noch nicht erfasst. Von der Autobahn bis Massing sind es nach unserer Schätzung rund 21 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 21,
+    "abstecher_min": 20,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Marktplatz_Massing.JPG/1920px-Marktplatz_Massing.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Marktplatz_Massing.JPG",
+      "urheber": "Konrad Lackerbeck",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Massing (Marktplatz Massing)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Massing",
+        "url": "https://de.wikipedia.org/wiki/Massing"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1661",
+    "slug": "muehldorf-am-inn",
+    "titel": "Mühldorf am Inn",
+    "schildtext": "Mühldorf am Inn · Historische Einkaufsstadt",
+    "autobahn": "A94",
+    "richtung": null,
+    "tafeln": [],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Mühldorf am Inn",
+    "koordinaten_schild": {
+      "lat": 48.24057,
+      "lng": 12.52065,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.2456,
+      "lng": 12.5228
+    },
+    "beschreibung": "Mühldorf am Inn ist die Kreisstadt des gleichnamigen Landkreises in Oberbayern. Über Jahrhunderte gehörte die Stadt zum Erzbistum Salzburg und war eine Salzburger Insel inmitten Bayerns. Erst 1802 kam sie zu Bayern. Daran erinnert noch der Name Mildorf aus der Salzburger Zeit.\n\nDie Altstadt hat einen der schönsten Stadtplätze im Inn-Salzach-Stil. Er ist lang und breit und gesäumt von bunt gestrichenen Bürgerhäusern mit Laubengängen und Grabendächern, deren Vorschussmauern die Dächer verdecken. Am Ende des Platzes stehen zwei Stadttore. Das Rathaus und die Stadtpfarrkirche St. Nikolaus sind weitere Sehenswürdigkeiten. In den Laubengängen und Gassen gibt es zahlreiche Geschäfte und Cafés.\n\nAm Inn entlang führen Spazier- und Radwege. Bekannt ist Mühldorf auch für die Schlacht von 1322, in der Ludwig der Bayer über Friedrich den Schönen siegte. Für einen Bummel sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Mühldorf am Inn“ steht laut unserer Quelle an der A94; Kilometer und Fahrtrichtung haben wir noch nicht erfasst. Von der Autobahn bis Mühldorf am Inn sind es nach unserer Schätzung rund 1 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 1,
+    "abstecher_min": 2,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/0e/MuehldorfOldTown2.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:MuehldorfOldTown2.jpg",
+      "urheber": "Alexander Z.",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Mühldorf am Inn (MuehldorfOldTown2)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Mühldorf am Inn",
+        "url": "https://de.wikipedia.org/wiki/M%C3%BChldorf_am_Inn"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1662",
+    "slug": "wallfahrtsstadt-altoetting",
+    "titel": "Wallfahrtsstadt Altötting",
+    "schildtext": "Wallfahrtsstadt · Shrine of Europe Altötting",
+    "autobahn": "A94",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 81.7
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 93.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "kirche",
+    "ort": "Altötting",
+    "koordinaten_schild": {
+      "lat": 48.2403,
+      "lng": 12.67686,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.2263,
+      "lng": 12.6765
+    },
+    "beschreibung": "Altötting im Landkreis Altötting ist der bedeutendste Marienwallfahrtsort Deutschlands und wird als Herz Bayerns bezeichnet. Jedes Jahr kommen rund eine Million Pilger hierher. Die Stadt gehört zu den Shrines of Europe, einem Verbund großer Marienwallfahrtsorte in Europa, zu dem auch Lourdes und Fátima zählen.\n\nMittelpunkt ist die Gnadenkapelle auf dem Kapellplatz, ein kleiner achteckiger Bau, dessen Kern auf die Zeit der Agilolfinger zurückgeht. In ihr steht die Schwarze Madonna, ein Gnadenbild aus Holz. Der Umgang der Kapelle ist mit Tausenden Votivtafeln bedeckt, mit denen Gläubige für Hilfe danken. In Silberurnen werden hier die Herzen bayerischer Könige und Kurfürsten aufbewahrt.\n\nRund um den Kapellplatz stehen die Stiftspfarrkirche mit der Schatzkammer, in der das Goldene Rössl ausgestellt ist, und die große Basilika St. Anna. Das Panorama zeigt ein riesiges Rundgemälde der Kreuzigung. Für einen Besuch sollte man etwa zwei Stunden einplanen.\n\nAn der A94 gibt es laut unserer Quelle zwei Tafeln für „Wallfahrtsstadt Altötting“: bei Kilometer 81,7 in Fahrtrichtung Osten und bei Kilometer 93,7 in Fahrtrichtung Westen. Von der Autobahn bis Altötting sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/00_7668_2_Alt%C3%B6tting_-_Gnadenkapelle_und_St._Magdalena.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:00_7668_2_Alt%C3%B6tting_-_Gnadenkapelle_und_St._Magdalena.jpg",
+      "urheber": "W. Bulach",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Gnadenkapelle (Altötting) (00 7668 2 Altötting   Gnadenkapelle und St. Magdalena)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Gnadenkapelle (Altötting)",
+        "url": "https://de.wikipedia.org/wiki/Gnadenkapelle_(Alt%C3%B6tting)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1663",
+    "slug": "historische-altstadt-neuoetting",
+    "titel": "Historische Altstadt Neuötting",
+    "schildtext": "Historische Altstadt Neuötting",
+    "autobahn": "A94",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 94.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Neuötting",
+    "koordinaten_schild": {
+      "lat": 48.24116,
+      "lng": 12.68137,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.2411,
+      "lng": 12.685
+    },
+    "beschreibung": "Neuötting ist eine Stadt im Landkreis Altötting, die auf einer Anhöhe über dem Inn liegt, nur wenige Kilometer von Altötting entfernt. Sie wurde im 13. Jahrhundert von den bayerischen Herzögen als Handelsstadt am Inn gegründet und war lange ein wichtiger Umschlagplatz für Salz und Waren.\n\nDie Altstadt besteht im Wesentlichen aus einem langen, breiten Stadtplatz, der zu den schönsten Plätzen im Inn-Salzach-Stil gehört. Die Häuser mit ihren bunten Fassaden und hohen Vorschussmauern, die die Dächer verbergen, reihen sich lückenlos aneinander. An beiden Enden steht ein Stadttor. Die Stadtpfarrkirche St. Nikolaus ist eine große spätgotische Backsteinkirche mit einem hohen Turm, die das Stadtbild prägt.\n\nUnterhalb der Stadt fließt der Inn, an dessen Ufer Radwege verlaufen. Neuötting lässt sich gut mit einem Besuch in Altötting verbinden. Für einen Spaziergang über den Stadtplatz sollte man etwa eine Stunde einplanen.\n\nDie braune Tafel für „Historische Altstadt Neuötting“ steht laut unserer Quelle an der A94 bei Kilometer 94,2 in Fahrtrichtung Westen. Von der Autobahn bis Neuötting sind es nach unserer Schätzung rund 1 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 1,
+    "abstecher_min": 1,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Pfarrkirche_Neu%C3%B6tting.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Pfarrkirche_Neu%C3%B6tting.JPG",
+      "urheber": "Konrad Lackerbeck",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Neuötting (Pfarrkirche Neuötting)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Neuötting",
+        "url": "https://de.wikipedia.org/wiki/Neu%C3%B6tting"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1664",
+    "slug": "marktl-geburtsort-von-papst-benedikt-xvi",
+    "titel": "Marktl – Geburtsort von Papst Benedikt XVI.",
+    "schildtext": "Marktl am Inn · Geburtsort Papst Benedikt XVI.",
+    "autobahn": "A94",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 94.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "museum",
+    "ort": "Marktl",
+    "koordinaten_schild": {
+      "lat": 48.24479,
+      "lng": 12.83423,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.2533,
+      "lng": 12.8431
+    },
+    "beschreibung": "Marktl ist ein kleiner Markt im Landkreis Altötting am Inn, nahe der österreichischen Grenze. Hier wurde 1927 Joseph Ratzinger geboren, der 2005 zum Papst gewählt wurde und den Namen Benedikt XVI. annahm. Er war der erste deutsche Papst seit fast 500 Jahren und trat 2013 zurück. Er starb 2022.\n\nDas Geburtshaus am Marktplatz ist heute ein Museum. Es zeigt die Wohnräume, in denen die Familie Ratzinger lebte, als der Vater hier Gendarm war, und erzählt vom Leben und Wirken Benedikts XVI. Ausgestellt sind Fotos, Dokumente und persönliche Gegenstände. Die Familie zog allerdings schon kurz nach der Geburt weg.\n\nIn der Pfarrkirche St. Oswald steht das Taufbecken, an dem Joseph Ratzinger getauft wurde. Marktl ist ein ruhiger Ort, der seit der Papstwahl viele Besucher anzieht. Altötting und Burghausen sind nicht weit. Für den Besuch sollte man etwa eine Stunde einplanen.\n\nDie braune Tafel für „Marktl – Geburtsort von Papst Benedikt XVI.“ steht laut unserer Quelle an der A94 bei Kilometer 94,5 in Fahrtrichtung Osten. Von der Autobahn bis Marktl sind es nach unserer Schätzung rund 2 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 2,
+    "abstecher_min": 2,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/64/MarktlamInn.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:MarktlamInn.jpg",
+      "urheber": "Alexander Z.",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Marktl (MarktlamInn)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Marktl",
+        "url": "https://de.wikipedia.org/wiki/Marktl"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1665",
+    "slug": "burg-zu-burghausen",
+    "titel": "Burg zu Burghausen",
+    "schildtext": "Burg Burghausen",
+    "autobahn": "A94",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 95.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "burg",
+    "ort": "Burghausen",
+    "koordinaten_schild": {
+      "lat": 48.24479,
+      "lng": 12.83423,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.1561,
+      "lng": 12.829
+    },
+    "beschreibung": "Die Burg zu Burghausen liegt auf einem langen Bergrücken hoch über der Altstadt von Burghausen und der Salzach, die hier die Grenze zu Österreich bildet. Mit einer Länge von 1051 Metern gilt sie als längste Burg der Welt; so ist sie im Guinness-Buch der Rekorde verzeichnet.\n\nDie Burg wurde vor allem im 15. Jahrhundert von den Herzögen von Bayern-Landshut ausgebaut. Sie besteht aus einer Hauptburg und fünf Vorburgen, die hintereinander auf dem Grat liegen, getrennt durch Gräben und Tore. In den Höfen stehen Wohnhäuser, Kapellen, Türme und Wirtschaftsgebäude. In der Hauptburg zeigt ein Museum Räume und Kunst aus dem Mittelalter, und ein Stadtmuseum erzählt von der Geschichte Burghausens.\n\nUnterhalb der Burg liegt der Wöhrsee, ein beliebter Badesee. Die Altstadt am Salzachufer hat einen prächtigen Stadtplatz mit bunten Häusern im Inn-Salzach-Stil. Für Burg und Altstadt sollte man einen halben Tag einplanen.\n\nDie braune Tafel für „Burg zu Burghausen“ steht laut unserer Quelle an der A94 bei Kilometer 95,1 in Fahrtrichtung Osten. Von der Autobahn bis Burghausen sind es nach unserer Schätzung rund 11 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 11,
+    "abstecher_min": 13,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Burghausen_-_Hauptburg_%281%29.JPG/1920px-Burghausen_-_Hauptburg_%281%29.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Burghausen_-_Hauptburg_(1).JPG",
+      "urheber": "C.Stadler/Bwag",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Burg zu Burghausen (Burghausen   Hauptburg (1))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Burg zu Burghausen",
+        "url": "https://de.wikipedia.org/wiki/Burg_zu_Burghausen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
   }
 ]
