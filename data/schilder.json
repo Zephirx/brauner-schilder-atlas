@@ -87177,5 +87177,406 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1566",
+    "slug": "burg-bentheim",
+    "titel": "Burg Bentheim",
+    "schildtext": "Burg Bentheim",
+    "autobahn": "A30",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 5.5
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 10.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "burg",
+    "ort": "Bad Bentheim",
+    "koordinaten_schild": {
+      "lat": 52.33769,
+      "lng": 7.14561,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.3025,
+      "lng": 7.1561
+    },
+    "beschreibung": "Burg Bentheim ist das Wahrzeichen der Stadt Bad Bentheim in der Grafschaft Bentheim, nahe der niederländischen Grenze. Sie steht auf einem Sandsteinfelsen, der sich deutlich aus dem flachen Land erhebt, und gilt als eine der größten und schönsten Burganlagen Nordwestdeutschlands. Ihr Bau begann im frühen Mittelalter.\n\nDie Burg war Sitz der Grafen von Bentheim und ist bis heute im Besitz der fürstlichen Familie zu Bentheim und Steinfurt. Sie wurde über die Jahrhunderte ausgebaut und vereint Bauten aus verschiedenen Epochen, darunter den mächtigen Pulverturm und die Katharinenkirche. Bei einem Rundgang sieht man Wohnräume, eine Waffenkammer, Gefängniszellen und eine Ausstellung zur Geschichte der Grafen. Vom Turm reicht der Blick weit in die Niederlande.\n\nAus dem Bentheimer Sandstein wurden einst viele Bauten in Nordwesteuropa errichtet, etwa in den Niederlanden. Bad Bentheim ist zudem Kurort mit Schwefelquellen. Für die Burg sollte man ein bis zwei Stunden einplanen.\n\nAn der A30 gibt es laut unserer Quelle zwei Tafeln für „Burg Bentheim“: bei Kilometer 5,5 in Fahrtrichtung Osten und bei Kilometer 10,5 in Fahrtrichtung Westen. Von der Autobahn bis Bad Bentheim sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Panorama_gate_burg_bentheim.JPG/1920px-Panorama_gate_burg_bentheim.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Panorama_gate_burg_bentheim.JPG",
+      "urheber": "Arch",
+      "lizenz": "Public domain",
+      "alt": "Foto: Burg Bentheim (Panorama gate burg bentheim)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Burg Bentheim",
+        "url": "https://de.wikipedia.org/wiki/Burg_Bentheim"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1567",
+    "slug": "kloster-bentlage",
+    "titel": "Kloster Bentlage",
+    "schildtext": "Kloster Bentlage",
+    "autobahn": "A30",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 26.3
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 30.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "museum",
+    "ort": "Rheine",
+    "koordinaten_schild": {
+      "lat": 52.32158,
+      "lng": 7.43057,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.3019,
+      "lng": 7.4292
+    },
+    "beschreibung": "Kloster Bentlage liegt am Ufer der Ems nördlich der Stadt Rheine im Münsterland. Es war von 1437 bis 1803 ein Kloster der Kreuzherren, eines Ordens regulierter Chorherren. Nach der Aufhebung im Zuge der Säkularisation wurde es zum Schloss der Fürsten von Looz-Corswarem umgebaut.\n\nHeute ist das ehemalige Kloster ein Kulturzentrum. Zu sehen sind unter anderem Reliquiengärten, kunstvoll gestaltete Reliquienschreine aus dem späten Mittelalter, die mit Stoffblumen, Perlen und Pergament verziert sind und zu den seltenen erhaltenen Beispielen ihrer Art zählen. Außerdem zeigt das Kloster Kunstausstellungen, und in der Galerie werden Werke westfälischer Künstler präsentiert.\n\nRund um das Kloster liegt der Bentlager Wald mit dem Naturzoo Rheine und der Saline Gottesgabe, einem historischen Gradierwerk, an dem man spazieren gehen kann. Die Ems lädt zu Radtouren ein. Für Kloster und Umgebung sollte man ein bis zwei Stunden einplanen.\n\nAn der A30 gibt es laut unserer Quelle zwei Tafeln für „Kloster Bentlage“: bei Kilometer 26,3 in Fahrtrichtung Osten und bei Kilometer 30,9 in Fahrtrichtung Westen. Von der Autobahn bis Rheine sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Kloster_Bentlage.jpg/1920px-Kloster_Bentlage.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Kloster_Bentlage.jpg",
+      "urheber": "Sharps",
+      "lizenz": "CC BY-SA 2.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "alt": "Foto: Kloster Bentlage (Kloster Bentlage)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Kloster Bentlage",
+        "url": "https://de.wikipedia.org/wiki/Kloster_Bentlage"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1568",
+    "slug": "zoo-osnabrueck-mit-unterirdischem-zoo",
+    "titel": "Zoo Osnabrück mit unterirdischem Zoo",
+    "schildtext": "Unterirdischer Zoo Osnabrück",
+    "autobahn": "A30",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 70.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "natur",
+    "ort": "Osnabrück",
+    "koordinaten_schild": {
+      "lat": 52.24612,
+      "lng": 8.07294,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.25,
+      "lng": 8.0703
+    },
+    "beschreibung": "Der Zoo Osnabrück liegt im Süden der Stadt an den Hängen des Schölerbergs mitten in einem Wald, weshalb er auch Waldzoo genannt wird. Er wurde 1935 als Heimattiergarten gegründet und ist seitdem stark gewachsen. Heute leben hier Tausende Tiere aus allen Kontinenten.\n\nDer Zoo ist in Themenwelten gegliedert, etwa eine afrikanische Savanne, Samburu, eine nordamerikanische Landschaft, Kajanaland mit Tieren Skandinaviens und eine Tempelanlage mit Tieren aus Asien. Bekannt sind die Elefanten, Löwen, Nashörner und Schimpansen.\n\nEine Besonderheit, auf die die Tafel hinweist, ist der unterirdische Zoo. In unterirdischen Gängen, die an einen Bau erinnern, kann man Tiere beobachten, die unter der Erde leben, wie Nacktmulle, Präriehunde, Erdmännchen, Füchse und Dachse, und sieht in ihre Höhlen und Gänge hinein. Für den Besuch sollte man mindestens einen halben Tag einplanen.\n\nDie braune Tafel für „Zoo Osnabrück mit unterirdischem Zoo“ steht laut unserer Quelle an der A30 bei Kilometer 70,5 in Fahrtrichtung Osten. Von der Autobahn bis Osnabrück sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/OS-zoo-eingang.jpg/1920px-OS-zoo-eingang.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:OS-zoo-eingang.jpg",
+      "urheber": "A.Savin",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Zoo Osnabrück (OS zoo eingang)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Zoo Osnabrück",
+        "url": "https://de.wikipedia.org/wiki/Zoo_Osnabr%C3%BCck"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1569",
+    "slug": "osnabruecker-land",
+    "titel": "Osnabrücker Land",
+    "schildtext": "Osnabrücker Land",
+    "autobahn": "A30",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 88
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 101.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "natur",
+    "ort": "Osnabrück",
+    "koordinaten_schild": {
+      "lat": 52.24673,
+      "lng": 8.08425,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.28,
+      "lng": 8.1
+    },
+    "beschreibung": "Das Osnabrücker Land ist eine Region im Südwesten Niedersachsens, die in nordrhein-westfälisches Gebiet hineinragt. Mittelpunkt ist die Stadt Osnabrück. Die Region umfasst den Landkreis Osnabrück und wird vom Teutoburger Wald und vom Wiehengebirge durchzogen, die eine abwechslungsreiche Landschaft mit Höhen, Tälern und Wäldern bilden.\n\nIm Norden liegen flachere Gebiete mit Mooren und dem Dümmer, einem großen Flachsee. Typisch sind Bauernhöfe, Wassermühlen, Schlösser und Kirchen. Bad Iburg mit seinem Schloss, Bad Essen mit seinen Fachwerkhäusern, Bad Rothenfelde mit seinen Gradierwerken und Bramsche mit dem Museum und Park Kalkriese, wo die Varusschlacht stattgefunden haben soll, gehören zu den Ausflugszielen.\n\nDer Natur- und Geopark TERRA.vita lädt zum Wandern und Radfahren ein, mit Dinosaurierspuren und Aussichtstürmen. Für einen Abstecher sollte man einen ganzen Tag einplanen.\n\nAn der A30 gibt es laut unserer Quelle zwei Tafeln für „Osnabrücker Land“: bei Kilometer 88 in Fahrtrichtung Osten und bei Kilometer 101,9 in Fahrtrichtung Westen. Von der Autobahn bis Osnabrück sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 11,
+    "abstecher_index": 4,
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Osnabr%C3%BCck_Hasewehr_2011.jpg/1920px-Osnabr%C3%BCck_Hasewehr_2011.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Osnabr%C3%BCck_Hasewehr_2011.jpg",
+      "urheber": "Hrz29vv",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Osnabrücker Land (Osnabrück Hasewehr 2011)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Osnabrücker Land",
+        "url": "https://de.wikipedia.org/wiki/Osnabr%C3%BCcker_Land"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1570",
+    "slug": "automuseum-melle",
+    "titel": "Automuseum Melle",
+    "schildtext": "Automuseum Melle",
+    "autobahn": "A30",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 91.9
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 98.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "museum",
+    "ort": "Melle",
+    "koordinaten_schild": {
+      "lat": 52.20152,
+      "lng": 8.35203,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.2097,
+      "lng": 8.3377
+    },
+    "beschreibung": "Das Automuseum Melle hat seinen Sitz in Melle im Landkreis Osnabrück, zwischen Osnabrück und Bielefeld. Es ist in den denkmalgeschützten Hallen einer alten Möbelfabrik untergebracht und zeigt auf drei Etagen eine große Sammlung von Fahrzeugen.\n\nAusgestellt sind Hunderte Autos und Motorräder aus über hundert Jahren, von frühen Wagen aus den Anfängen der Motorisierung bis zu bekannten Modellen der Nachkriegszeit und Sportwagen. Viele Besucher entdecken Fahrzeuge wieder, mit denen sie selbst oder ihre Eltern unterwegs waren, etwa Kleinwagen der Wirtschaftswunderzeit. Dazu kommen Traktoren, Fahrräder, Motorroller und Kleinkrafträder.\n\nNeben den Fahrzeugen zeigt das Museum Spielzeug, Werbeschilder, Zapfsäulen und Werkstatteinrichtungen, die die Atmosphäre früherer Jahrzehnte lebendig machen. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nAn der A30 gibt es laut unserer Quelle zwei Tafeln für „Automuseum Melle“: bei Kilometer 91,9 in Fahrtrichtung Osten und bei Kilometer 98,6 in Fahrtrichtung Westen. Von der Autobahn bis Melle sind es nach unserer Schätzung rund 2 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 2,
+    "abstecher_min": 4,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/05/Automuseum_Melle_-_au%C3%9Fen_03.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Automuseum_Melle_-_au%C3%9Fen_03.JPG",
+      "urheber": "Tetris L",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Automuseum Melle (Automuseum Melle   außen 03)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Automuseum Melle",
+        "url": "https://de.wikipedia.org/wiki/Automuseum_Melle"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1571",
+    "slug": "wiehengebirge",
+    "titel": "Wiehengebirge",
+    "schildtext": "Wiehengebirge",
+    "autobahn": "A30",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 106.8
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 121
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "natur",
+    "ort": "Bad Essen",
+    "koordinaten_schild": {
+      "lat": 52.19441,
+      "lng": 8.54618,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.29,
+      "lng": 8.55
+    },
+    "beschreibung": "Das Wiehengebirge ist ein schmaler, bis 320 Meter hoher Höhenzug im Südwesten Niedersachsens und im Nordosten Nordrhein-Westfalens. Es erstreckt sich über etwa 95 Kilometer von Bramsche bei Osnabrück bis zur Porta Westfalica, wo die Weser es durchbricht. Es gehört zu den nördlichsten Ausläufern der deutschen Mittelgebirge.\n\nDer Kamm ist dicht bewaldet, vor allem mit Buchen. Ein Kammweg, der Wittekindsweg, führt über die ganze Länge, mit Aussichtspunkten in die norddeutsche Tiefebene im Norden und das Ravensberger Hügelland im Süden. Im Wiehengebirge finden sich Saurierfährten, alte Steinbrüche, Burgruinen und Schutzhütten.\n\nAm Fuß des Gebirges liegen Orte wie Bad Essen, Preußisch Oldendorf und Lübbecke. An der Porta Westfalica steht das Kaiser-Wilhelm-Denkmal hoch über der Weser. Für eine Wanderung sollte man einen halben Tag einplanen.\n\nAn der A30 gibt es laut unserer Quelle zwei Tafeln für „Wiehengebirge“: bei Kilometer 106,8 in Fahrtrichtung Osten und bei Kilometer 121 in Fahrtrichtung Westen. Von der Autobahn bis Bad Essen sind es nach unserer Schätzung rund 22 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 22,
+    "abstecher_min": 25,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Falk_Oberdorf_Ansicht_Lubbecke.JPG/1920px-Falk_Oberdorf_Ansicht_Lubbecke.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Falk_Oberdorf_Ansicht_Lubbecke.JPG",
+      "urheber": "FalkOberdorf in der Wikipedia auf Deutsch",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Wiehengebirge (Falk Oberdorf Ansicht Lubbecke)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Wiehengebirge",
+        "url": "https://de.wikipedia.org/wiki/Wiehengebirge"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1572",
+    "slug": "moebelregion-ostwestfalen-lippe",
+    "titel": "Möbelregion Ostwestfalen-Lippe",
+    "schildtext": "Industrieland NRW · Möbelregion Ostwestfalen-Lippe",
+    "autobahn": "A30",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 116.5
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 117.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "industrie",
+    "ort": "Ostwestfalen-Lippe",
+    "koordinaten_schild": {
+      "lat": 52.18719,
+      "lng": 8.64742,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.15,
+      "lng": 8.65
+    },
+    "beschreibung": "Ostwestfalen-Lippe, kurz OWL, ist eine Region im Nordosten Nordrhein-Westfalens mit Städten wie Bielefeld, Paderborn, Herford, Minden, Gütersloh und Detmold. Die Tafel weist auf ihre Bedeutung als Industrieregion hin, besonders für die Möbelherstellung.\n\nEin großer Teil der in Deutschland produzierten Möbel stammt aus Ostwestfalen-Lippe. Vor allem rund um Herford, Löhne, Bünde und Rahden haben sich viele Hersteller von Küchen, Polstermöbeln und Schlafzimmern angesiedelt. Die Tradition geht auf Tischlereien und Holzverarbeitung im 19. Jahrhundert zurück. Bünde war außerdem lange ein Zentrum der Zigarrenherstellung, woran das Deutsche Tabak- und Zigarrenmuseum erinnert.\n\nWer mehr erfahren will, findet Museen zur Industriegeschichte, etwa das Möbelmuseum oder Fabrikverkäufe. Daneben bietet die Region Natur mit dem Teutoburger Wald und Kurorte wie Bad Oeynhausen. Für einen Abstecher sollte man einen halben Tag einplanen.\n\nAn der A30 gibt es laut unserer Quelle zwei Tafeln für „Möbelregion Ostwestfalen-Lippe“: bei Kilometer 116,5 in Fahrtrichtung Osten und bei Kilometer 117,5 in Fahrtrichtung Westen. Von der Autobahn bis Ostwestfalen-Lippe sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/57/Hermannsdenkmal_095.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Hermannsdenkmal_095.jpg",
+      "urheber": "Poema66",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Ostwestfalen-Lippe (Hermannsdenkmal 095)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Ostwestfalen-Lippe",
+        "url": "https://de.wikipedia.org/wiki/Ostwestfalen-Lippe"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
   }
 ]
