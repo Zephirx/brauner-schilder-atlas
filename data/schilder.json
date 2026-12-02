@@ -63618,5 +63618,797 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1140",
+    "slug": "burg-und-schloss-allstedt",
+    "titel": "Burg und Schloss Allstedt",
+    "schildtext": "Burg & Schloss Allstedt",
+    "autobahn": "A38",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 117.8
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 121.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen-Anhalt",
+    "kategorie": "burg",
+    "ort": "Allstedt",
+    "koordinaten_schild": {
+      "lat": 51.42934,
+      "lng": 11.3977,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.4082,
+      "lng": 11.4011
+    },
+    "beschreibung": "Burg und Schloss Allstedt liegen auf einem Höhenzug über der kleinen Stadt Allstedt im Landkreis Mansfeld-Südharz. Hier stand im 10. Jahrhundert eine Königspfalz der Ottonen, in der die Kaiser auf ihren Reisen Hof hielten. Aus der Pfalz entwickelte sich später eine Burg, die im 16. und 17. Jahrhundert zu einem Schloss ausgebaut wurde.\n\nBekannt ist Allstedt durch Thomas Müntzer, der hier 1523 und 1524 als Prediger wirkte. Er führte als einer der Ersten den Gottesdienst in deutscher Sprache ein und hielt 1524 im Schloss seine berühmte Fürstenpredigt vor den sächsischen Herzögen, in der er sie zu einer radikalen Reformation aufforderte. Später gehörte Allstedt zum Herzogtum Sachsen-Weimar, und auch Goethe hielt sich hier auf.\n\nIm Schloss zeigt ein Museum die Geschichte der Pfalz, der Burg und Müntzers. Eine historische Burgküche ist erhalten. Für den Besuch sollte man ein bis zwei Stunden einplanen.\n\nAn der A38 gibt es laut unserer Quelle zwei Tafeln für „Burg und Schloss Allstedt“: bei Kilometer 117,8 in Fahrtrichtung Osten und bei Kilometer 121,6 in Fahrtrichtung Westen. Von der Autobahn bis Allstedt sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/19881004120NR_Allstedt_Schlo%C3%9F_Allstedt.jpg/1920px-19881004120NR_Allstedt_Schlo%C3%9F_Allstedt.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:19881004120NR_Allstedt_Schlo%C3%9F_Allstedt.jpg",
+      "urheber": "Jörg Blobelt",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Pfalz Allstedt (19881004120NR Allstedt Schloß Allstedt)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Pfalz Allstedt",
+        "url": "https://de.wikipedia.org/wiki/Pfalz_Allstedt"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1141",
+    "slug": "lutherstadt-eisleben",
+    "titel": "Lutherstadt Eisleben",
+    "schildtext": "Lutherstadt Eisleben · Unesco Welterbe",
+    "autobahn": "A38",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 127.4
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 132.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen-Anhalt",
+    "kategorie": "museum",
+    "ort": "Lutherstadt Eisleben",
+    "koordinaten_schild": {
+      "lat": 51.4454,
+      "lng": 11.56249,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.5281,
+      "lng": 11.5458
+    },
+    "beschreibung": "Eisleben im östlichen Harzvorland ist die Stadt, in der Martin Luther 1483 geboren wurde und 1546 starb. Zwei Häuser erinnern an diese Lebensstationen, und beide gehören seit 1996 zusammen mit den Lutherstätten in Wittenberg zum UNESCO-Welterbe.\n\nDas Geburtshaus ist eines der ältesten Museen Deutschlands; schon im 17. Jahrhundert wurde es als Gedenkstätte eingerichtet. Eine Ausstellung erzählt von Luthers Familie, seiner Kindheit und der Welt um 1500. Im Sterbehaus wird gezeigt, wie Luther seine letzten Tage verbrachte, als er zu Verhandlungen in seine Geburtsstadt gekommen war. In der Kirche St. Petri und Pauli wurde er getauft, und in St. Andreas hielt er seine letzten Predigten.\n\nEisleben war lange vom Kupferbergbau im Mansfelder Land geprägt, an den Halden in der Umgebung erinnern. Für die Lutherstätten sollte man einen halben Tag einplanen.\n\nAn der A38 gibt es laut unserer Quelle zwei Tafeln für „Lutherstadt Eisleben“: bei Kilometer 127,4 in Fahrtrichtung Osten und bei Kilometer 132,5 in Fahrtrichtung Westen. Von der Autobahn bis Lutherstadt Eisleben sind es nach unserer Schätzung rund 15 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 15,
+    "abstecher_min": 15,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": true,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Lutherstadt_Eisleben%2C_town_square_with_the_town_hall%2C_Luther_memorial_and_St._Andreas_church.jpg/1920px-Lutherstadt_Eisleben%2C_town_square_with_the_town_hall%2C_Luther_memorial_and_St._Andreas_church.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Lutherstadt_Eisleben,_town_square_with_the_town_hall,_Luther_memorial_and_St._Andreas_church.jpg",
+      "urheber": "Dguendel",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Lutherstadt Eisleben (Lutherstadt Eisleben, town square with the town hall, Luther memorial and St. Andreas church)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Lutherstadt Eisleben",
+        "url": "https://de.wikipedia.org/wiki/Lutherstadt_Eisleben"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1142",
+    "slug": "seegebiet-suesser-see",
+    "titel": "Seegebiet Süßer See",
+    "schildtext": "Seegebiet Süßer See",
+    "autobahn": "A38",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 142.5
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 151.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen-Anhalt",
+    "kategorie": "natur",
+    "ort": "Seegebiet Mansfelder Land",
+    "koordinaten_schild": {
+      "lat": 51.44199,
+      "lng": 11.60774,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.4953,
+      "lng": 11.6728
+    },
+    "beschreibung": "Der Süße See liegt im Landkreis Mansfeld-Südharz zwischen Eisleben und Halle. Er ist einer der größten natürlichen Seen in Sachsen-Anhalt und wird von einem kleinen Fluss mit dem eindrucksvollen Namen Böse Sieben gespeist. Früher gab es in der Nähe noch einen zweiten See, den Salzigen See, der im 19. Jahrhundert durch den Bergbau trockenfiel.\n\nRund um den Süßen See liegen Weinberge, Obstwiesen und kleine Orte wie Seeburg mit seinem Schloss am Ufer. Die sonnigen Hänge gehören zu den nördlichsten Weinbaulagen in Deutschland. Am See gibt es Badestellen, einen Campingplatz und Bootsverleihe, und ein Rundweg lädt zum Wandern und Radfahren ein.\n\nFür Reisende auf der A38 ist der Süße See im Sommer ein Ziel für ein Bad, zu jeder Jahreszeit für einen Spaziergang am Ufer. Man sollte einen halben Tag einplanen, wenn man baden möchte.\n\nAn der A38 gibt es laut unserer Quelle zwei Tafeln für „Seegebiet Süßer See“: bei Kilometer 142,5 in Fahrtrichtung Osten und bei Kilometer 151,4 in Fahrtrichtung Westen. Von der Autobahn bis Seegebiet Mansfelder Land sind es nach unserer Schätzung rund 14 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 14,
+    "abstecher_min": 16,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Seeburg_der_S%C3%BC%C3%9Fe_See_Mansfelder_Land_Foto_2007_Wolfgang_Pehlemann_Wiesbaden_DSCN3445.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Seeburg_der_S%C3%BC%C3%9Fe_See_Mansfelder_Land_Foto_2007_Wolfgang_Pehlemann_Wiesbaden_DSCN3445.jpg",
+      "urheber": "Wolfgang Pehlemann Wiesbaden Germany. Wolfgang Pehlemann at de.wikipedia",
+      "lizenz": "CC BY-SA 3.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "alt": "Foto: Süßer See (Seeburg der Süße See Mansfelder Land Foto 2007 Wolfgang Pehlemann Wiesbaden DSCN3445)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Süßer See",
+        "url": "https://de.wikipedia.org/wiki/S%C3%BC%C3%9Fer_See"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1143",
+    "slug": "goethe-theater-bad-lauchstaedt",
+    "titel": "Goethe-Theater Bad Lauchstädt",
+    "schildtext": "Goethe-Theater Bad Lauchstädt",
+    "autobahn": "A38",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 149.4
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 162.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen-Anhalt",
+    "kategorie": "museum",
+    "ort": "Bad Lauchstädt",
+    "koordinaten_schild": {
+      "lat": 51.40345,
+      "lng": 11.86715,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.3882,
+      "lng": 11.8641
+    },
+    "beschreibung": "Das Goethe-Theater in Bad Lauchstädt im Saalekreis ist das einzige original erhaltene Theatergebäude aus der Goethezeit. Es wurde 1802 nach Plänen eröffnet, an denen Johann Wolfgang von Goethe selbst mitwirkte. Damals war Lauchstädt ein beliebter Kurort, und das Weimarer Hoftheater unter Goethes Leitung spielte hier jeden Sommer.\n\nDas Theater ist ein schlichter Holzbau mit einem Zuschauerraum, der von einem Zeltdach überspannt wird. Erhalten ist auch die alte Bühnentechnik mit Holzwellen und Seilzügen, mit der Kulissen gewechselt und Wolken bewegt wurden. Bis heute wird in dem Theater gespielt, vor allem Opern und Schauspiele, die zu dem historischen Raum passen.\n\nZum Ensemble gehören die historischen Kuranlagen mit Kursaal, Brunnen und einem Park. Bei Führungen erfährt man mehr über Goethe, Schiller und das Theater ihrer Zeit. Für einen Besuch sollte man ein bis zwei Stunden einplanen.\n\nAn der A38 gibt es laut unserer Quelle zwei Tafeln für „Goethe-Theater Bad Lauchstädt“: bei Kilometer 149,4 in Fahrtrichtung Osten und bei Kilometer 162,3 in Fahrtrichtung Westen. Von der Autobahn bis Bad Lauchstädt sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/BadLauchst%C3%A4dtTheater01.jpg/1920px-BadLauchst%C3%A4dtTheater01.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:BadLauchst%C3%A4dtTheater01.jpg",
+      "urheber": "Dundak",
+      "lizenz": "CC BY-SA 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt": "Foto: Goethe-Theater Bad Lauchstädt (BadLauchstädtTheater01)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Goethe-Theater Bad Lauchstädt",
+        "url": "https://de.wikipedia.org/wiki/Goethe-Theater_Bad_Lauchst%C3%A4dt"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1144",
+    "slug": "geiseltalsee",
+    "titel": "Geiseltalsee",
+    "schildtext": "Braunsbedra · am Geiseltalsee",
+    "autobahn": "A38",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 145.4
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 150.4
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 165
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 171.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen-Anhalt",
+    "kategorie": "natur",
+    "ort": "Braunsbedra",
+    "koordinaten_schild": {
+      "lat": 51.31548,
+      "lng": 11.94588,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.3,
+      "lng": 11.88
+    },
+    "beschreibung": "Der Geiseltalsee liegt im Saalekreis südwestlich von Halle und gilt als größter künstlicher See Deutschlands. Er entstand in einem früheren Braunkohletagebau, in dem über hundert Jahre lang Kohle abgebaut wurde. Nach dem Ende des Bergbaus füllte man die Grube mit Wasser; die Flutung war Anfang der 2010er-Jahre abgeschlossen. Zwei Tafeln weisen auf den See hin, eine auf Braunsbedra, die andere auf die Marina Mücheln.\n\nHeute ist der See ein Freizeitgebiet. An der Marina in Mücheln liegen Segel- und Motorboote, es gibt eine Promenade, Gastronomie und Ferienwohnungen. Rund um den See führt ein Radweg, und an mehreren Stellen kann man baden. An den sonnigen Hängen wird Wein angebaut. Bei Ausgrabungen im Tagebau wurden bedeutende Fossilien gefunden, die im Geiseltalmuseum in Halle zu sehen sind.\n\nFür einen Abstecher eignen sich eine Radtour um den See, eine Einkehr an der Marina oder ein Bad im Sommer.\n\nAn der A38 gibt es laut unserer Quelle vier Tafeln für „Geiseltalsee“: bei Kilometer 145,4 in Fahrtrichtung Osten, bei Kilometer 150,4 in Fahrtrichtung Westen, bei Kilometer 165 in Fahrtrichtung Osten und bei Kilometer 171,5 in Fahrtrichtung Westen. Von der Autobahn bis Braunsbedra sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 13,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/BraunsdorfHauptstr.JPG/1920px-BraunsdorfHauptstr.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:BraunsdorfHauptstr.JPG",
+      "urheber": "Jwaller",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Braunsbedra (BraunsdorfHauptstr)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Braunsbedra",
+        "url": "https://de.wikipedia.org/wiki/Braunsbedra"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1145",
+    "slug": "heinrich-schuetz-haus-weissenfels",
+    "titel": "Heinrich-Schütz-Haus Weißenfels",
+    "schildtext": "Heinrich-Schütz-Haus Weißenfels",
+    "autobahn": "A38",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 169.8
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 176.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen-Anhalt",
+    "kategorie": "museum",
+    "ort": "Weißenfels",
+    "koordinaten_schild": {
+      "lat": 51.24182,
+      "lng": 12.02849,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.1996,
+      "lng": 11.9709
+    },
+    "beschreibung": "Heinrich Schütz gilt als bedeutendster deutscher Komponist des 17. Jahrhunderts, rund hundert Jahre vor Bach. Er war über Jahrzehnte Hofkapellmeister in Dresden und brachte die italienische Musik nach Deutschland. Seine letzten Lebensjahre verbrachte er in Weißenfels, wo er von 1651 bis kurz vor seinem Tod in einem Haus in der Altstadt lebte. Zwei Tafeln weisen darauf hin.\n\nDas Heinrich-Schütz-Haus ist das einzige erhaltene Wohnhaus des Komponisten. Hier entstanden wichtige Alterswerke, etwa Passionen und Psalmvertonungen. Bei der Sanierung wurden Notenblätter mit einer bis dahin unbekannten Komposition entdeckt. Heute ist das Haus ein Museum, das Leben und Werk von Schütz mit Hörstationen, Instrumenten und Dokumenten vorstellt. Regelmäßig finden Konzerte statt.\n\nWeißenfels war Residenz der Herzöge von Sachsen-Weißenfels; über der Stadt steht das Schloss Neu-Augustusburg. Für das Museum sollte man etwa eine Stunde einplanen.\n\nAn der A38 gibt es laut unserer Quelle zwei Tafeln für „Heinrich-Schütz-Haus Weißenfels“: bei Kilometer 169,8 in Fahrtrichtung Osten und bei Kilometer 176,6 in Fahrtrichtung Westen. Von der Autobahn bis Weißenfels sind es nach unserer Schätzung rund 13 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 13,
+    "abstecher_min": 12,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/2015_Heinrich-Sch%C3%BCtz-Haus_Wei%C3%9Fenfels.jpg/1920px-2015_Heinrich-Sch%C3%BCtz-Haus_Wei%C3%9Fenfels.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:2015_Heinrich-Sch%C3%BCtz-Haus_Wei%C3%9Fenfels.jpg",
+      "urheber": "Kreuzschnabel",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Heinrich-Schütz-Haus (Weißenfels) (2015 Heinrich Schütz Haus Weißenfels)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Heinrich-Schütz-Haus (Weißenfels)",
+        "url": "https://de.wikipedia.org/wiki/Heinrich-Sch%C3%BCtz-Haus_(Wei%C3%9Fenfels)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1146",
+    "slug": "sonnenobservatorium-goseck",
+    "titel": "Sonnenobservatorium Goseck",
+    "schildtext": "Sonnenobservatorium Goseck · Himmelswege",
+    "autobahn": "A38",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 170.5
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 178.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen-Anhalt",
+    "kategorie": "museum",
+    "ort": "Goseck",
+    "koordinaten_schild": {
+      "lat": 51.2635,
+      "lng": 11.98204,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.1983,
+      "lng": 11.8646
+    },
+    "beschreibung": "Am Ortsrand von Goseck im Burgenlandkreis liegt eine Kreisgrabenanlage aus der Jungsteinzeit, die vor fast 7000 Jahren angelegt wurde. Sie gilt als eines der ältesten bekannten Sonnenobservatorien der Welt und gehört zu den Himmelswegen, einer Route archäologischer Stätten in Sachsen-Anhalt.\n\nDie Anlage bestand aus einem kreisförmigen Graben, Wällen und zwei Ringen aus Holzpalisaden. Durch Tore konnte man zur Wintersonnenwende den Sonnenauf- und -untergang beobachten. So dienten die Menschen der Anlage wahrscheinlich als Kalender, um Aussaat und Feste zu bestimmen, und als Ort für Rituale.\n\nNach den Ausgrabungen wurde die Anlage 2005 an ihrem ursprünglichen Ort rekonstruiert, mit Palisaden aus Eichenholz. Besucher können durch die Tore gehen und sich die Ausrichtung erklären lassen. Im nahen Schloss Goseck gibt es eine Ausstellung zur Anlage. Für den Besuch sollte man etwa eine Stunde einplanen.\n\nAn der A38 gibt es laut unserer Quelle zwei Tafeln für „Sonnenobservatorium Goseck“: bei Kilometer 170,5 in Fahrtrichtung Osten und bei Kilometer 178,3 in Fahrtrichtung Westen. Von der Autobahn bis Goseck sind es nach unserer Schätzung rund 17 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 17,
+    "abstecher_min": 16,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/WoodHenge-Goseck-Germany-Ringwalk.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:WoodHenge-Goseck-Germany-Ringwalk.jpg",
+      "urheber": "Wikipedia-ce",
+      "lizenz": "Public domain",
+      "alt": "Foto: Kreisgrabenanlage von Goseck (WoodHenge Goseck Germany Ringwalk)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Kreisgrabenanlage von Goseck",
+        "url": "https://de.wikipedia.org/wiki/Kreisgrabenanlage_von_Goseck"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1147",
+    "slug": "mendelssohn-haus-leipzig",
+    "titel": "Mendelssohn-Haus Leipzig",
+    "schildtext": "Leipzig · Mendelssohn-Haus",
+    "autobahn": "A38",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 192.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "museum",
+    "ort": "Leipzig",
+    "koordinaten_schild": {
+      "lat": 51.26289,
+      "lng": 12.26576,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.3361,
+      "lng": 12.3833
+    },
+    "beschreibung": "Das Mendelssohn-Haus in Leipzig ist die letzte Wohnung des Komponisten Felix Mendelssohn Bartholdy und die einzige erhaltene Privatwohnung von ihm. Er lebte hier mit seiner Familie von 1845 bis zu seinem Tod 1847. Als Gewandhauskapellmeister machte Mendelssohn Leipzig zu einer Musikhauptstadt Europas, und er gründete das erste Konservatorium in Deutschland.\n\nDie Wohnung ist im Stil des Biedermeier eingerichtet, mit Möbeln, Bildern und Gegenständen aus Mendelssohns Besitz. Man sieht sein Arbeitszimmer und den Musiksalon, in dem bis heute sonntags Konzerte stattfinden. Mendelssohn war auch ein begabter Maler; einige seiner Aquarelle sind ausgestellt.\n\nEine Besonderheit ist das Effektorium, ein interaktiver Raum, in dem Besucher ein virtuelles Orchester selbst dirigieren können. Das Haus liegt am Rand der Leipziger Innenstadt, nicht weit vom Gewandhaus. Für den Besuch sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Mendelssohn-Haus Leipzig“ steht laut unserer Quelle an der A38 bei Kilometer 192,2 in Fahrtrichtung Osten. Von der Autobahn bis Leipzig sind es nach unserer Schätzung rund 21 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 21,
+    "abstecher_min": 18,
+    "abstecher_index": 2,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Mendelssohn-Haus (Leipzig)",
+        "url": "https://de.wikipedia.org/wiki/Mendelssohn-Haus_(Leipzig)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1148",
+    "slug": "wiprechtsburg-groitzsch",
+    "titel": "Wiprechtsburg Groitzsch",
+    "schildtext": "Wiprecht von Groitzsch",
+    "autobahn": "A38",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 194.1
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 197.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "burg",
+    "ort": "Groitzsch",
+    "koordinaten_schild": {
+      "lat": 51.23726,
+      "lng": 12.20617,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.1596,
+      "lng": 12.275
+    },
+    "beschreibung": "Groitzsch ist eine Kleinstadt im Landkreis Leipzig. Auf einem Hügel am Stadtrand liegen die Reste der Wiprechtsburg, eines der bedeutendsten Bodendenkmäler in Sachsen. Hier fand man die ältesten bislang bekannten Steinbauten des Landes.\n\nDie Burg war im späten 11. und frühen 12. Jahrhundert Sitz von Wiprecht von Groitzsch, einem der mächtigsten Fürsten seiner Zeit in Mitteldeutschland. Er war ein Gefolgsmann Kaiser Heinrichs IV., wurde reich und einflussreich, geriet später in Gefangenschaft und wurde schließlich Markgraf. Sein abenteuerliches Leben ist in einer mittelalterlichen Chronik beschrieben.\n\nBei Ausgrabungen wurden die Grundmauern einer Rundkapelle und eines Wohnturms freigelegt, die heute zu sehen sind. Infotafeln erklären die Geschichte. Vom Burgberg hat man einen Blick über die Stadt und das Tal der Weißen Elster. Für den Besuch sollte man etwa eine Stunde einplanen.\n\nAn der A38 gibt es laut unserer Quelle zwei Tafeln für „Wiprechtsburg Groitzsch“: bei Kilometer 194,1 in Fahrtrichtung Osten und bei Kilometer 197,5 in Fahrtrichtung Westen. Von der Autobahn bis Groitzsch sind es nach unserer Schätzung rund 22 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 22,
+    "abstecher_min": 20,
+    "abstecher_index": 2,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Burg Groitzsch",
+        "url": "https://de.wikipedia.org/wiki/Burg_Groitzsch"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1149",
+    "slug": "belantis",
+    "titel": "Belantis",
+    "schildtext": "Belantis · Familien-Freizeitpark",
+    "autobahn": "A38",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 201.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "natur",
+    "ort": "Leipzig-Zwenkau",
+    "koordinaten_schild": {
+      "lat": 51.26289,
+      "lng": 12.26576,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.2518,
+      "lng": 12.3153
+    },
+    "beschreibung": "Belantis ist der größte Freizeitpark in Mitteldeutschland. Er wurde 2003 eröffnet und liegt südlich von Leipzig an der Grenze der Städte Zwenkau und Leipzig, auf dem Gelände eines früheren Braunkohletagebaus im Leipziger Neuseenland.\n\nDer Park ist in Themenwelten gegliedert, etwa ein altes Ägypten mit einer großen Pyramide, eine Burg, ein Piratenland und eine Prärie. Es gibt Achterbahnen, Wasserbahnen, Fahrgeschäfte für kleinere Kinder und Shows. Zu den Höhepunkten gehören eine Holzachterbahn und eine Wildwasserbahn, bei der man nass wird. Viele Attraktionen richten sich an Familien mit Kindern im Grundschulalter.\n\nWer mit Kindern auf der A38 unterwegs ist, findet hier eine willkommene Unterbrechung der Fahrt. Die Seen des Neuseenlands liegen gleich nebenan. Für Belantis sollte man einen ganzen Tag einplanen.\n\nDie braune Tafel für „Belantis“ steht laut unserer Quelle an der A38 bei Kilometer 201,7 in Fahrtrichtung Westen. Von der Autobahn bis Leipzig-Zwenkau sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "ein Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Belantis_008.jpg/1920px-Belantis_008.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Belantis_008.jpg",
+      "urheber": "Wolkenkratzer",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Belantis (Belantis 008)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Belantis",
+        "url": "https://de.wikipedia.org/wiki/Belantis"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1150",
+    "slug": "bergbau-technik-park",
+    "titel": "Bergbau-Technik-Park",
+    "schildtext": "Bergbau-Technik-Park",
+    "autobahn": "A38",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 201.7
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 207.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "industrie",
+    "ort": "Großpösna",
+    "koordinaten_schild": {
+      "lat": 51.26289,
+      "lng": 12.26576,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.2465,
+      "lng": 12.4212
+    },
+    "beschreibung": "Der Bergbau-Technik-Park ist ein Freilichtmuseum im Leipziger Neuseenland, zwischen Markkleeberg und Großpösna. Er widmet sich dem Braunkohlebergbau im Leipziger Südraum, der die Region über ein Jahrhundert lang prägte.\n\nHerzstück sind zwei riesige Tagebaugeräte: ein Schaufelradbagger und ein Absetzer, mehrere Stockwerke hoch und viele Tausend Tonnen schwer. Mit solchen Maschinen wurde die Erde über der Kohle abgetragen und an anderer Stelle wieder aufgeschüttet. Man kann auf die Geräte steigen und von oben über das Gelände blicken. Dazu kommen kleinere Maschinen, eine Ausstellung und ein Lehrpfad, der die Geschichte des Bergbaus und der Dörfer erzählt, die ihm weichen mussten.\n\nFür Technikinteressierte und Familien ist der Park ein eindrucksvolles Ziel. Er liegt am Rand des Markkleeberger und des Störmthaler Sees. Für den Besuch sollte man ein bis zwei Stunden einplanen.\n\nAn der A38 gibt es laut unserer Quelle zwei Tafeln für „Bergbau-Technik-Park“: bei Kilometer 201,7 in Fahrtrichtung Osten und bei Kilometer 207,9 in Fahrtrichtung Westen. Von der Autobahn bis Großpösna sind es nach unserer Schätzung rund 18 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 18,
+    "abstecher_min": 20,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Bergbau-Technik-Park_002.jpg/1920px-Bergbau-Technik-Park_002.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bergbau-Technik-Park_002.jpg",
+      "urheber": "Wolkenkratzer",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Bergbau-Technik-Park (Bergbau Technik Park 002)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Bergbau-Technik-Park",
+        "url": "https://de.wikipedia.org/wiki/Bergbau-Technik-Park"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1151",
+    "slug": "kanupark-markkleeberg",
+    "titel": "Kanupark Markkleeberg",
+    "schildtext": "Kanupark am Markkleeberger See",
+    "autobahn": "A38",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 207.5
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 212.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "natur",
+    "ort": "Markkleeberg",
+    "koordinaten_schild": {
+      "lat": 51.26289,
+      "lng": 12.26576,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.2581,
+      "lng": 12.4279
+    },
+    "beschreibung": "Der Kanupark Markkleeberg liegt am Markkleeberger See im Leipziger Neuseenland. Er ist neben dem Augsburger Eiskanal die zweite künstliche Wildwasseranlage in Deutschland, auf der Weltcups und internationale Wettkämpfe im Kanuslalom ausgetragen werden können.\n\nPumpen leiten Wasser aus dem See in zwei Kanäle mit Hindernissen, die wilde Wellen und Strudel erzeugen. Hier trainieren Spitzensportler, aber auch Besucher können das Wildwasser erleben: Beim Rafting fährt man in einem Schlauchboot mit einem Guide durch die Wellen, und es gibt Kurse im Kajak. Vom Ufer aus kann man den Booten zusehen.\n\nRund um den Markkleeberger See gibt es Strände, Rad- und Wanderwege und Gastronomie. Für Familien und Abenteuerlustige ist der Kanupark ein besonderes Ziel. Für eine Raftingtour sollte man etwa zwei Stunden einplanen und vorher buchen.\n\nAn der A38 gibt es laut unserer Quelle zwei Tafeln für „Kanupark Markkleeberg“: bei Kilometer 207,5 in Fahrtrichtung Osten und bei Kilometer 212,8 in Fahrtrichtung Westen. Von der Autobahn bis Markkleeberg sind es nach unserer Schätzung rund 19 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 19,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Markkleeberger_See_Kanupark.jpg/1920px-Markkleeberger_See_Kanupark.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Markkleeberger_See_Kanupark.jpg",
+      "urheber": "Joeb07",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Kanupark Markkleeberg (Markkleeberger See Kanupark)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Kanupark Markkleeberg",
+        "url": "https://de.wikipedia.org/wiki/Kanupark_Markkleeberg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1152",
+    "slug": "bergkirche-beucha",
+    "titel": "Bergkirche Beucha",
+    "schildtext": "Wehrkirche Beucha",
+    "autobahn": "A38",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 216.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "kirche",
+    "ort": "Brandis-Beucha",
+    "koordinaten_schild": {
+      "lat": 51.26289,
+      "lng": 12.26576,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.3241,
+      "lng": 12.5664
+    },
+    "beschreibung": "Die Bergkirche in Beucha, einem Ortsteil von Brandis östlich von Leipzig, steht auf einem Porphyrfelsen, dem Kirchberg. Sie entstand im 13. Jahrhundert als romanische Kirche und wurde 1848 erweitert. Wegen ihrer wehrhaften Lage und ihrer dicken Mauern wird sie als Wehrkirche bezeichnet.\n\nDas Besondere ist ihre Lage: Rund um den Kirchberg wurde über Jahrhunderte Porphyr abgebaut, ein harter Stein, der für Bauwerke in Leipzig und anderswo verwendet wurde, etwa für das Völkerschlachtdenkmal. Dadurch steht die Kirche heute auf einem Felsen über einem tiefen, mit Wasser gefüllten Steinbruch. Der Anblick der Kirche über dem See ist eindrucksvoll.\n\nEin Weg führt rund um den Steinbruch, von dem aus man die Kirche aus verschiedenen Blickwinkeln sieht. Die Kirche wird von der evangelischen Gemeinde genutzt und ist zu bestimmten Zeiten geöffnet. Für den Besuch sollte man etwa eine Stunde einplanen.\n\nDie braune Tafel für „Bergkirche Beucha“ steht laut unserer Quelle an der A38 bei Kilometer 216,8 in Fahrtrichtung Osten. Von der Autobahn bis Brandis-Beucha sind es nach unserer Schätzung rund 30 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 30,
+    "abstecher_min": 20,
+    "abstecher_index": 2,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Beucha_Kirchberg_2006.jpg/1920px-Beucha_Kirchberg_2006.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Beucha_Kirchberg_2006.jpg",
+      "urheber": "Nino Schramm (Kontakt: Dorlmich )",
+      "lizenz": "Public domain",
+      "alt": "Foto: Bergkirche Beucha (Beucha Kirchberg 2006)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Bergkirche Beucha",
+        "url": "https://de.wikipedia.org/wiki/Bergkirche_Beucha"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1153",
+    "slug": "leipziger-neuseenland",
+    "titel": "Leipziger Neuseenland",
+    "schildtext": "Leipziger Neuseenland",
+    "autobahn": "A38",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 197.2
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 200.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "natur",
+    "ort": "Markkleeberg",
+    "koordinaten_schild": {
+      "lat": 51.26289,
+      "lng": 12.26576,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.26,
+      "lng": 12.4
+    },
+    "beschreibung": "Das Leipziger Neuseenland ist eine neue Seenlandschaft südlich von Leipzig, die aus früheren Braunkohletagebauen entstanden ist. Über Jahrzehnte wurde hier Kohle abgebaut, ganze Dörfer mussten weichen. Nach dem Ende des Bergbaus wurden die Gruben geflutet, und seitdem entsteht eine Landschaft mit mehr als einem Dutzend Seen.\n\nDie bekanntesten sind der Cospudener See, der Markkleeberger See und der Zwenkauer See. Sie haben Sandstrände, Häfen, Promenaden und Radwege, und einige sind durch Kanäle miteinander verbunden, auf denen man mit dem Boot fahren kann. Wassersport wie Segeln, Surfen und Kanufahren ist beliebt; am Markkleeberger See gibt es sogar eine Wildwasserstrecke.\n\nFür einen Abstecher eignen sich ein Bad an einem der Strände, eine Radtour um die Seen oder eine Bootsfahrt. Die Seen sind von der Leipziger Innenstadt aus schnell erreichbar.\n\nAn der A38 gibt es laut unserer Quelle zwei Tafeln für „Leipziger Neuseenland“: bei Kilometer 197,2 in Fahrtrichtung Osten und bei Kilometer 200,7 in Fahrtrichtung Westen. Von der Autobahn bis Markkleeberg sind es nach unserer Schätzung rund 19 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 19,
+    "abstecher_min": 30,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/29/Cospudener_see.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Cospudener_see.jpg",
+      "urheber": "Andreas Hannusch .",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Leipziger Neuseenland (Cospudener see)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Leipziger Neuseenland",
+        "url": "https://de.wikipedia.org/wiki/Leipziger_Neuseenland"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
   }
 ]
