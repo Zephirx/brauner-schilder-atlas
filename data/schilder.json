@@ -65227,5 +65227,793 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1169",
+    "slug": "schloss-und-wildpark-tambach",
+    "titel": "Schloss und Wildpark Tambach",
+    "schildtext": "Schloss Tambach · Wildpark",
+    "autobahn": "A73",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 56.1
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 61
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "natur",
+    "ort": "Weitramsdorf-Tambach",
+    "koordinaten_schild": {
+      "lat": 50.29374,
+      "lng": 10.96625,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.2331,
+      "lng": 10.8656
+    },
+    "beschreibung": "Schloss Tambach liegt im Landkreis Coburg, westlich von Coburg. Das barocke Schloss wurde Ende des 17. Jahrhunderts als Sommerresidenz der Äbte des Klosters Langheim errichtet. Heute ist es der Wohnsitz der Grafen zu Ortenburg und kann nur von außen betrachtet werden.\n\nZum Schloss gehört der Wildpark Tambach, ein weitläufiges Gelände mit Wald, Wiesen und Teichen, auf dem heimische Tiere in großen Gehegen leben: Rot- und Damwild, Wildschweine, Luchse, Wölfe, Bären und viele andere. Ein Höhepunkt sind die Flugvorführungen der Falknerei, bei denen Greifvögel und Eulen über die Köpfe der Zuschauer hinwegfliegen. Für Kinder gibt es Spielplätze und Streichelgehege.\n\nDer Wildpark ist ein beliebtes Ausflugsziel für Familien im Coburger Land. Für den Rundgang mit Flugvorführung sollte man einen halben Tag einplanen.\n\nAn der A73 gibt es laut unserer Quelle zwei Tafeln für „Schloss und Wildpark Tambach“: bei Kilometer 56,1 in Fahrtrichtung Süden und bei Kilometer 61 in Fahrtrichtung Norden. Von der Autobahn bis Weitramsdorf-Tambach sind es nach unserer Schätzung rund 14 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 14,
+    "abstecher_min": 16,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Gesamtansicht_Schlo%C3%9F_Tambach_vom_Ehrenhof.JPG/1920px-Gesamtansicht_Schlo%C3%9F_Tambach_vom_Ehrenhof.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Gesamtansicht_Schlo%C3%9F_Tambach_vom_Ehrenhof.JPG",
+      "urheber": "DJM 19:31, 1 September 2010 (UTC)",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Schloss Tambach (Gesamtansicht Schloß Tambach vom Ehrenhof)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Schloss Tambach",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Tambach"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1170",
+    "slug": "ahorn-und-schlosspark-hohenstein",
+    "titel": "Ahorn und Schlosspark Hohenstein",
+    "schildtext": "Ahorn · Schlosspark Hohenstein",
+    "autobahn": "A73",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 60
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "natur",
+    "ort": "Ahorn (Landkreis Coburg)",
+    "koordinaten_schild": {
+      "lat": 50.25991,
+      "lng": 11.01967,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.2367,
+      "lng": 10.9517
+    },
+    "beschreibung": "Ahorn ist eine Gemeinde am südlichen Stadtrand von Coburg. Ihr Name geht auf die Ahornbäume zurück, die früher auf dem Gemeindegebiet standen. Die Tafel weist auf den Schlosspark Hohenstein hin.\n\nSchloss Hohenstein liegt auf einer Anhöhe über dem Itzgrund und geht auf eine mittelalterliche Burg zurück. Im 19. Jahrhundert wurde es im romantischen Stil umgebaut und mit einem Landschaftspark umgeben. Das Schloss wird heute als Hotel und für Veranstaltungen genutzt; der Park mit alten Bäumen, Wegen und Aussichtspunkten lädt zu einem Spaziergang ein. Von hier hat man einen schönen Blick über das Coburger Land.\n\nIn Ahorn gibt es außerdem ein Schloss im Ort und ein Gerätemuseum, das landwirtschaftliche Geräte und Handwerk der Region zeigt. Für Reisende auf der A73 ist ein Spaziergang im Schlosspark eine ruhige Pause nahe Coburg.\n\nDie braune Tafel für „Ahorn und Schlosspark Hohenstein“ steht laut unserer Quelle an der A73 bei Kilometer 60 in Fahrtrichtung Norden. Von der Autobahn bis Ahorn (Landkreis Coburg) sind es nach unserer Schätzung rund 14 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 14,
+    "abstecher_min": 13,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Schloss-Ahorn.jpg/1920px-Schloss-Ahorn.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schloss-Ahorn.jpg",
+      "urheber": "Störfix",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Ahorn (Landkreis Coburg) (Schloss Ahorn)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Ahorn (Landkreis Coburg)",
+        "url": "https://de.wikipedia.org/wiki/Ahorn_(Landkreis_Coburg)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1171",
+    "slug": "historische-altstadt-sesslach",
+    "titel": "Historische Altstadt Seßlach",
+    "schildtext": "Seßlach · Historische Altstadt",
+    "autobahn": "A73",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 62.5
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 67.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Seßlach",
+    "koordinaten_schild": {
+      "lat": 50.16955,
+      "lng": 11.00725,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.1878,
+      "lng": 10.8433
+    },
+    "beschreibung": "Seßlach ist eine kleine Stadt im Landkreis Coburg. Sie hat ein außergewöhnlich gut erhaltenes mittelalterliches Stadtbild und ist vollständig von ihrer Stadtmauer umgeben. Drei Tortürme führen in die Altstadt.\n\nInnerhalb der Mauer stehen Fachwerkhäuser, eine Kirche und ein Rathaus. Kaum moderne Bauten stören das Bild, und so wirkt Seßlach wie aus einer anderen Zeit. Deshalb wurde die Stadt als Filmkulisse bekannt; mehrfach wurden hier historische Filme und Fernsehserien gedreht. Ein Rundweg führt außen an der Stadtmauer entlang, mit schönen Blicken auf Türme und Dächer.\n\nRund um Seßlach liegen Felder und Wälder des Coburger Landes. Für Reisende auf der A73 ist ein Spaziergang durch die Altstadt und um die Mauer ein angenehmer kurzer Halt, für den man etwa eine Stunde einplanen sollte.\n\nAn der A73 gibt es laut unserer Quelle zwei Tafeln für „Historische Altstadt Seßlach“: bei Kilometer 62,5 in Fahrtrichtung Süden und bei Kilometer 67,2 in Fahrtrichtung Norden. Von der Autobahn bis Seßlach sind es nach unserer Schätzung rund 17 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 17,
+    "abstecher_min": 16,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Sesslachmai08_47.jpg/1920px-Sesslachmai08_47.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Sesslachmai08_47.jpg",
+      "urheber": "Ich, - Mike aus dem Bayerwald",
+      "lizenz": "CC BY-SA 2.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "alt": "Foto: Seßlach (Sesslachmai08 47)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Seßlach",
+        "url": "https://de.wikipedia.org/wiki/Se%C3%9Flach"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1172",
+    "slug": "gottesgarten-kloster-banz-und-vierzehnheiligen",
+    "titel": "Gottesgarten: Kloster Banz und Vierzehnheiligen",
+    "schildtext": "Gottesgarten · Kloster Banz · Vierzehnheiligen",
+    "autobahn": "A73",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 70.7
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 77.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "kirche",
+    "ort": "Bad Staffelstein",
+    "koordinaten_schild": {
+      "lat": 50.12112,
+      "lng": 11.0232,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.1329,
+      "lng": 11.0007
+    },
+    "beschreibung": "Im Maintal bei Bad Staffelstein stehen auf gegenüberliegenden Anhöhen zwei der bedeutendsten Barockbauten Frankens. Die Landschaft dazwischen wird Gottesgarten genannt, und die Tafel weist auf beide hin.\n\nKloster Banz war eine Benediktinerabtei, die im 18. Jahrhundert prächtig im Barock ausgebaut wurde. Die Klosterkirche von Johann Dientzenhofer hat einen kunstvoll geschwungenen Innenraum. Heute ist Banz ein Bildungszentrum einer politischen Stiftung; die Kirche kann besichtigt werden.\n\nAuf der anderen Talseite steht die Basilika Vierzehnheiligen, ein Meisterwerk von Balthasar Neumann aus der Mitte des 18. Jahrhunderts. Die Wallfahrtskirche ist den vierzehn Nothelfern geweiht. Ihr heller, festlicher Innenraum mit dem Gnadenaltar in der Mitte gehört zu den schönsten Kirchenräumen des Rokoko. Für beide sollte man einen halben Tag einplanen.\n\nAn der A73 gibt es laut unserer Quelle zwei Tafeln für „Gottesgarten: Kloster Banz und Vierzehnheiligen“: bei Kilometer 70,7 in Fahrtrichtung Süden und bei Kilometer 77,2 in Fahrtrichtung Norden. Von der Autobahn bis Bad Staffelstein sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Kloster_Banz_Luftbild_Winter-20240120-RM-160353.jpg/1920px-Kloster_Banz_Luftbild_Winter-20240120-RM-160353.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Kloster_Banz_Luftbild_Winter-20240120-RM-160353.jpg",
+      "urheber": "Reinhold Möller Ermell",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Kloster Banz (Kloster Banz Luftbild Winter 20240120 RM 160353)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Kloster Banz",
+        "url": "https://de.wikipedia.org/wiki/Kloster_Banz"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1173",
+    "slug": "obermain-therme-bad-staffelstein",
+    "titel": "Obermain Therme Bad Staffelstein",
+    "schildtext": "Obermain Therme",
+    "autobahn": "A73",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 70.9
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 73.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Bad Staffelstein",
+    "koordinaten_schild": {
+      "lat": 50.09807,
+      "lng": 11.00737,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.0996,
+      "lng": 11.0005
+    },
+    "beschreibung": "Bad Staffelstein im Landkreis Lichtenfels liegt im Gottesgarten am Obermain, zwischen Kloster Banz, Vierzehnheiligen und dem Staffelberg. Die Stadt ist ein Heilbad, und ihr Mittelpunkt für Gäste ist die Obermain Therme.\n\nDie Therme wird aus einer Quelle gespeist, die als wärmste und stärkste Thermalsole Bayerns gilt. Das Wasser kommt aus über tausend Metern Tiefe und ist sehr salzhaltig, sodass man darin fast schwebt wie im Meer. Es gibt zahlreiche Becken innen und außen mit unterschiedlichem Salzgehalt, eine große Saunalandschaft und Angebote für Gesundheit und Entspannung.\n\nBad Staffelstein hat außerdem eine hübsche Altstadt mit einem Fachwerkrathaus. Der Rechenmeister Adam Ries wurde hier geboren. Nach einer Wanderung auf den Staffelberg oder einem Besuch in Vierzehnheiligen ist ein Bad in der Therme eine willkommene Erholung. Man sollte einen halben Tag einplanen.\n\nAn der A73 gibt es laut unserer Quelle zwei Tafeln für „Obermain Therme Bad Staffelstein“: bei Kilometer 70,9 in Fahrtrichtung Süden und bei Kilometer 73,8 in Fahrtrichtung Norden. Von der Autobahn bis Bad Staffelstein sind es nach unserer Schätzung rund 1 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 1,
+    "abstecher_min": 1,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Bad Staffelstein",
+        "url": "https://de.wikipedia.org/wiki/Bad_Staffelstein"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1174",
+    "slug": "festung-rosenberg-und-cranach-stadt-kronach",
+    "titel": "Festung Rosenberg und Cranach-Stadt Kronach",
+    "schildtext": "Festung Rosenberg · Cranach-Stadt Kronach",
+    "autobahn": "A73",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 71.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "burg",
+    "ort": "Kronach",
+    "koordinaten_schild": {
+      "lat": 50.23173,
+      "lng": 11.05052,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.2449,
+      "lng": 11.328
+    },
+    "beschreibung": "Kronach im Norden Oberfrankens wird von der Festung Rosenberg überragt, einer Höhenburg, die von einer barocken Festungsanlage umgeben ist. Sie gehört zu den am besten erhaltenen Festungen in Bayern und wurde in ihrer Geschichte nie eingenommen.\n\nAuf dem Gelände kann man die mächtigen Bastionen, Gräben und Kasematten erkunden. In der Festung ist die Fränkische Galerie untergebracht, eine Zweigstelle des Bayerischen Nationalmuseums, die Malerei und Skulptur aus Franken vom Mittelalter bis zur Renaissance zeigt. Dazu gehören Werke von Lucas Cranach dem Älteren, der um 1472 in Kronach geboren wurde und nach dem sich die Stadt Cranach-Stadt nennt.\n\nDie Altstadt von Kronach mit ihrer Stadtmauer, Toren und Fachwerkhäusern liegt unterhalb der Festung und gehört zu den schönsten in Oberfranken. Für Festung und Altstadt sollte man einen halben Tag einplanen.\n\nDie braune Tafel für „Festung Rosenberg und Cranach-Stadt Kronach“ steht laut unserer Quelle an der A73 bei Kilometer 71,7 in Fahrtrichtung Norden. Von der Autobahn bis Kronach sind es nach unserer Schätzung rund 26 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 26,
+    "abstecher_min": 26,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Aerial_image_of_Rosenberg_Fortress_%28view_from_the_southeast%29.jpg/1920px-Aerial_image_of_Rosenberg_Fortress_%28view_from_the_southeast%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Rosenberg_Fortress_(view_from_the_southeast).jpg",
+      "urheber": "Carsten Steger",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Festung Rosenberg (Aerial image of Rosenberg Fortress (view from the southeast))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Festung Rosenberg",
+        "url": "https://de.wikipedia.org/wiki/Festung_Rosenberg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1175",
+    "slug": "deutsche-korbstadt-lichtenfels",
+    "titel": "Deutsche Korbstadt Lichtenfels",
+    "schildtext": "Lichtenfels · Die Deutsche Korbstadt",
+    "autobahn": "A73",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 72
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Lichtenfels",
+    "koordinaten_schild": {
+      "lat": 50.14204,
+      "lng": 11.03366,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.1469,
+      "lng": 11.0683
+    },
+    "beschreibung": "Lichtenfels ist die Kreisstadt des Landkreises Lichtenfels am Obermain. Die Stadt ist seit Langem das Zentrum der Korbflechterei in Deutschland und trägt deshalb den Beinamen Deutsche Korbstadt. Im 19. Jahrhundert lebten in der Region Tausende Menschen vom Flechten von Körben, Möbeln und anderen Waren aus Weiden.\n\nBis heute gibt es in Lichtenfels die einzige staatliche Fachschule für Flechtwerkgestaltung in Deutschland. Jedes Jahr im September findet der Korbmarkt statt, bei dem Flechter aus vielen Ländern ihre Arbeiten zeigen und verkaufen. Im nahen Michelau zeigt das Deutsche Korbmuseum die Geschichte und Vielfalt des Handwerks.\n\nDie Altstadt von Lichtenfels hat Reste der Stadtmauer, Tore und einen Marktplatz. Die Basilika Vierzehnheiligen und Kloster Banz liegen nur wenige Kilometer entfernt. Für einen Besuch sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Deutsche Korbstadt Lichtenfels“ steht laut unserer Quelle an der A73 bei Kilometer 72 in Fahrtrichtung Norden. Von der Autobahn bis Lichtenfels sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/Blick_auf_Lichtenfels.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Blick_auf_Lichtenfels.jpg",
+      "urheber": "Schubbay",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Lichtenfels (Oberfranken) (Blick auf Lichtenfels)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Lichtenfels (Oberfranken)",
+        "url": "https://de.wikipedia.org/wiki/Lichtenfels_(Oberfranken)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1176",
+    "slug": "staffelberg",
+    "titel": "Staffelberg",
+    "schildtext": "Staffelberg",
+    "autobahn": "A73",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 72.6
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 76.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "natur",
+    "ort": "Bad Staffelstein",
+    "koordinaten_schild": {
+      "lat": 50.09671,
+      "lng": 11.00656,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.0922,
+      "lng": 11.0247
+    },
+    "beschreibung": "Der Staffelberg ist ein gut 530 Meter hoher Zeugenberg bei Bad Staffelstein, der der Fränkischen Alb vorgelagert ist. Er ist der Hausberg der Stadt und mit seinem flachen Plateau und den steilen Flanken schon von Weitem zu erkennen.\n\nAuf dem Plateau lag in keltischer Zeit eine große befestigte Siedlung, die von Wällen geschützt war und als Menosgada gedeutet wird. Heute steht dort die kleine Adelgundiskapelle, und eine Gaststätte lädt zur Einkehr ein. Von oben hat man einen der schönsten Ausblicke Frankens: über den Gottesgarten am Main, auf Kloster Banz und die Basilika Vierzehnheiligen und weit ins Land.\n\nDer Staffelberg wurde durch das Frankenlied von Joseph Victor von Scheffel berühmt, das hier spielt und bis heute gesungen wird. Ein Wanderweg führt von Bad Staffelstein hinauf. Für den Aufstieg mit Pause sollte man etwa zwei Stunden einplanen.\n\nAn der A73 gibt es laut unserer Quelle zwei Tafeln für „Staffelberg“: bei Kilometer 72,6 in Fahrtrichtung Süden und bei Kilometer 76,7 in Fahrtrichtung Norden. Von der Autobahn bis Bad Staffelstein sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 37,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Staffelberg_Franken.jpg/1920px-Staffelberg_Franken.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Staffelberg_Franken.jpg",
+      "urheber": "Presse03 at de.wikipedia",
+      "lizenz": "Public domain",
+      "alt": "Foto: Staffelberg (Staffelberg Franken)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Staffelberg",
+        "url": "https://de.wikipedia.org/wiki/Staffelberg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1177",
+    "slug": "veitsberg-bei-ebensfeld",
+    "titel": "Veitsberg bei Ebensfeld",
+    "schildtext": "Veitsberg · Markt Ebensfeld",
+    "autobahn": "A73",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 76.2
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 81.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "kirche",
+    "ort": "Ebensfeld",
+    "koordinaten_schild": {
+      "lat": 50.07069,
+      "lng": 10.98987,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.0635,
+      "lng": 11.0009
+    },
+    "beschreibung": "Der Veitsberg, eigentlich Ansberg, ist eine Anhöhe bei Ebensfeld im Landkreis Lichtenfels, oberhalb des Maintals. Auf seinem Gipfel steht die St.-Veit-Kapelle an der Stelle einer mittelalterlichen Burg, von der nur noch Reste erhalten sind.\n\nDie Kapelle ist ein beliebtes Wallfahrts- und Ausflugsziel. Vom Gipfel hat man einen weiten Blick über das Maintal mit seinen Dörfern, auf den Staffelberg, Kloster Banz und die Basilika Vierzehnheiligen. An klaren Tagen reicht die Sicht bis zum Thüringer Wald. Rund um den Berg führen Wanderwege durch Wiesen und Wälder.\n\nEbensfeld selbst ist ein Markt am Main mit einer Kirche und einigen alten Häusern. Für Reisende auf der A73 ist ein Spaziergang auf den Veitsberg eine schöne Pause mit Aussicht, für die man ein bis zwei Stunden einplanen sollte.\n\nAn der A73 gibt es laut unserer Quelle zwei Tafeln für „Veitsberg bei Ebensfeld“: bei Kilometer 76,2 in Fahrtrichtung Süden und bei Kilometer 81,3 in Fahrtrichtung Norden. Von der Autobahn bis Ebensfeld sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Ansberg_Veitskapelle_1060027-PSD.jpg/1920px-Ansberg_Veitskapelle_1060027-PSD.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Ansberg_Veitskapelle_1060027-PSD.jpg",
+      "urheber": "Ermell",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Burgstall Ansberg (Ansberg Veitskapelle 1060027 PSD)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Burgstall Ansberg",
+        "url": "https://de.wikipedia.org/wiki/Burgstall_Ansberg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1178",
+    "slug": "historisches-baunach",
+    "titel": "Historisches Baunach",
+    "schildtext": "Historisches Baunach",
+    "autobahn": "A73",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 87.7
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 95
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Baunach",
+    "koordinaten_schild": {
+      "lat": 49.9743,
+      "lng": 10.87807,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.9833,
+      "lng": 10.85
+    },
+    "beschreibung": "Baunach ist eine kleine Stadt im Landkreis Bamberg mit rund 4000 Einwohnern. Sie liegt an der Mündung der Baunach in den Main, nördlich von Bamberg, und gehört zur Metropolregion Nürnberg.\n\nDie Stadt hat einen historischen Kern mit Fachwerkhäusern, Resten der Stadtbefestigung und einer Stadtpfarrkirche. Das Rathaus und alte Bürgerhäuser rund um den Marktplatz erinnern an die Zeit, als Baunach ein wichtiger Ort an der Handelsstraße zwischen Bamberg und Thüringen war. Kleine Gassen laden zu einem Spaziergang ein.\n\nRund um Baunach liegen die Haßberge und das Maintal mit Rad- und Wanderwegen. Die Weltkulturerbestadt Bamberg ist nur wenige Kilometer entfernt. Für Reisende auf der A73 ist Baunach ein ruhiger, kurzer Halt abseits der großen Städte.\n\nAn der A73 gibt es laut unserer Quelle zwei Tafeln für „Historisches Baunach“: bei Kilometer 87,7 in Fahrtrichtung Süden und bei Kilometer 95 in Fahrtrichtung Norden. Von der Autobahn bis Baunach sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 3,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Baunach_Marktplatz.JPG/1920px-Baunach_Marktplatz.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Baunach_Marktplatz.JPG",
+      "urheber": "Benreis",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Baunach (Baunach Marktplatz)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Baunach",
+        "url": "https://de.wikipedia.org/wiki/Baunach"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1179",
+    "slug": "welterbe-altstadt-bamberg",
+    "titel": "Welterbe Altstadt Bamberg",
+    "schildtext": "Altstadt Bamberg · Weltkulturerbe",
+    "autobahn": "A73",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 94.2
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 109.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Bamberg",
+    "koordinaten_schild": {
+      "lat": 49.90022,
+      "lng": 10.94717,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.8917,
+      "lng": 10.8917
+    },
+    "beschreibung": "Bamberg in Oberfranken hat eine der größten unversehrt erhaltenen historischen Altstädte in Europa. Seit 1993 gehört sie zum UNESCO-Welterbe. Die Stadt ist wie Rom auf sieben Hügeln erbaut und war im Mittelalter Sitz eines mächtigen Bistums, das Kaiser Heinrich II. gegründet hatte.\n\nAuf dem Domberg steht der Kaiserdom mit vier Türmen, in dem Heinrich II. und seine Frau Kunigunde begraben sind. Berühmt ist der Bamberger Reiter, eine Steinfigur aus dem 13. Jahrhundert. Daneben liegen die Alte Hofhaltung und die Neue Residenz mit ihrem Rosengarten. Mitten in der Regnitz steht das Alte Rathaus auf einer Insel, mit bemalten Fassaden. Am Ufer reihen sich die Fischerhäuser von Klein-Venedig.\n\nBamberg ist auch eine Bierstadt mit vielen Brauereien; bekannt ist das Rauchbier. Für einen Rundgang sollte man mindestens einen halben Tag einplanen.\n\nAn der A73 gibt es laut unserer Quelle zwei Tafeln für „Welterbe Altstadt Bamberg“: bei Kilometer 94,2 in Fahrtrichtung Süden und bei Kilometer 109,2 in Fahrtrichtung Norden. Von der Autobahn bis Bamberg sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 10,
+    "abstecher_index": 5,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": true,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Wasserschloss-Villa-Concordia-P3100010.jpg/1920px-Wasserschloss-Villa-Concordia-P3100010.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Wasserschloss-Villa-Concordia-P3100010.jpg",
+      "urheber": "Ermell",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Bamberg (Wasserschloss Villa Concordia P3100010)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Bamberg",
+        "url": "https://de.wikipedia.org/wiki/Bamberg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1180",
+    "slug": "levi-strauss-museum-buttenheim",
+    "titel": "Levi Strauss Museum Buttenheim",
+    "schildtext": "Markt Buttenheim · Geburtshaus Levi's",
+    "autobahn": "A73",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 113.3
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 118.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "museum",
+    "ort": "Buttenheim",
+    "koordinaten_schild": {
+      "lat": 49.79915,
+      "lng": 11.02081,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.8036,
+      "lng": 11.0317
+    },
+    "beschreibung": "Buttenheim ist ein Markt im Landkreis Bamberg im Regnitztal zwischen Bamberg und Nürnberg. Hier wurde 1829 Löb Strauß geboren, der als Levi Strauss weltberühmt werden sollte. Als junger Mann wanderte er mit seiner Familie in die USA aus.\n\nIn San Francisco gründete er einen Großhandel für Stoffe und Kleidung. Zusammen mit dem Schneider Jacob Davis ließ er 1873 eine Hose mit Nieten an den Taschen patentieren, die besonders strapazierfähig war. Daraus wurde die Jeans, die zuerst Goldsucher und Arbeiter trugen und später zum Kleidungsstück für Menschen auf der ganzen Welt wurde.\n\nSein Geburtshaus, ein Fachwerkhaus aus dem 17. Jahrhundert, ist heute das Levi Strauss Museum. Es erzählt von seiner Familie, dem Leben der Juden auf dem Land in Franken, der Auswanderung und der Geschichte der Jeans. Für den Besuch sollte man etwa eine Stunde einplanen.\n\nAn der A73 gibt es laut unserer Quelle zwei Tafeln für „Levi Strauss Museum Buttenheim“: bei Kilometer 113,3 in Fahrtrichtung Süden und bei Kilometer 118,2 in Fahrtrichtung Norden. Von der Autobahn bis Buttenheim sind es nach unserer Schätzung rund 4 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 4,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Buttenheim_Luftbild-20230625-RM-153626.jpg/1920px-Buttenheim_Luftbild-20230625-RM-153626.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Buttenheim_Luftbild-20230625-RM-153626.jpg",
+      "urheber": "Ermell",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Buttenheim (Buttenheim Luftbild 20230625 RM 153626)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Buttenheim",
+        "url": "https://de.wikipedia.org/wiki/Buttenheim"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1181",
+    "slug": "fraenkische-koenigsstadt-forchheim",
+    "titel": "Fränkische Königsstadt Forchheim",
+    "schildtext": "Forchheim · fränkische Königsstadt",
+    "autobahn": "A73",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 118.1
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 128.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Forchheim",
+    "koordinaten_schild": {
+      "lat": 49.73986,
+      "lng": 11.0547,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.7197,
+      "lng": 11.0581
+    },
+    "beschreibung": "Forchheim ist eine Große Kreisstadt im Süden Oberfrankens und das Tor zur Fränkischen Schweiz. Den Beinamen Königsstadt verdankt sie ihrer Geschichte: Im frühen Mittelalter stand hier eine Pfalz der fränkischen Könige, und 911 wurde in Forchheim Konrad I. zum ostfränkischen König gewählt.\n\nDie Kaiserpfalz, ein Bau aus dem 14. Jahrhundert, der auf diese Tradition zurückgeht, beherbergt heute ein Museum mit Stadtgeschichte und Archäologie. Die Altstadt hat ein prächtiges Fachwerkrathaus, Bürgerhäuser und Reste der barocken Festungsanlagen. Durch die Stadt fließt die Wiesent mit kleinen Brücken.\n\nBekannt ist Forchheim auch für das Annafest im Juli, ein großes Volksfest im Kellerwald, wo Bier in Felsenkellern gelagert wird. Für einen Rundgang durch die Altstadt sollte man etwa zwei Stunden einplanen.\n\nAn der A73 gibt es laut unserer Quelle zwei Tafeln für „Fränkische Königsstadt Forchheim“: bei Kilometer 118,1 in Fahrtrichtung Süden und bei Kilometer 128,6 in Fahrtrichtung Norden. Von der Autobahn bis Forchheim sind es nach unserer Schätzung rund 2 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 2,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Forchheim_Hauptstra%C3%9Fe.jpg/1920px-Forchheim_Hauptstra%C3%9Fe.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Forchheim_Hauptstra%C3%9Fe.jpg",
+      "urheber": "Benreis",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Forchheim (Forchheim Hauptstraße)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Forchheim",
+        "url": "https://de.wikipedia.org/wiki/Forchheim"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1182",
+    "slug": "wildpark-hundshaupten",
+    "titel": "Wildpark Hundshaupten",
+    "schildtext": "Wildpark Hundshaupten",
+    "autobahn": "A73",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 131.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "natur",
+    "ort": "Egloffstein-Hundshaupten",
+    "koordinaten_schild": {
+      "lat": 49.69251,
+      "lng": 11.06094,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.717,
+      "lng": 11.23
+    },
+    "beschreibung": "Der Wildpark Hundshaupten liegt bei Hundshaupten, einem Ortsteil von Egloffstein im Landkreis Forchheim, mitten in der Fränkischen Schweiz. Er erstreckt sich über ein rund 40 Hektar großes Gelände mit Wald, Wiesen und Felsen.\n\nIn großzügigen Gehegen leben vor allem heimische Wildtiere und solche, die früher in Mitteleuropa verbreitet waren: Rot- und Damwild, Wildschweine, Wisente, Elche, Luchse, Murmeltiere und Wölfe. Auf den Wegen kann man die Tiere aus der Nähe beobachten, und an einigen Stellen dürfen Kinder Rehe und Ziegen füttern. Der Park liegt an einem Hang, und von manchen Stellen hat man einen schönen Blick über die Landschaft.\n\nRund um Hundshaupten laden die Felsen, Täler und Burgen der Fränkischen Schweiz zu weiteren Ausflügen ein, etwa nach Egloffstein mit seiner Burg. Für den Wildpark sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Wildpark Hundshaupten“ steht laut unserer Quelle an der A73 bei Kilometer 131,7 in Fahrtrichtung Norden. Von der Autobahn bis Egloffstein-Hundshaupten sind es nach unserer Schätzung rund 17 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 17,
+    "abstecher_min": 22,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/2010_Wildparkhundshaupten_1.JPG/1920px-2010_Wildparkhundshaupten_1.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:2010_Wildparkhundshaupten_1.JPG",
+      "urheber": "( User:Alma )",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Wildpark Hundshaupten (2010 Wildparkhundshaupten 1)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Wildpark Hundshaupten",
+        "url": "https://de.wikipedia.org/wiki/Wildpark_Hundshaupten"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
   }
 ]
