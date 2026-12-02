@@ -4,7 +4,9 @@
 // und schreibt sie nach data/import/osm.json.
 // Daten © OpenStreetMap-Mitwirkende, Lizenz ODbL 1.0 (https://opendatacommons.org/licenses/odbl/) –
 // abgeleitete Daten müssen mit „© OpenStreetMap-Mitwirkende, ODbL“ gekennzeichnet werden.
-// Aufruf: NODE_USE_ENV_PROXY=1 node scripts/import/osm.mjs [--endpoint https://…/api/interpreter]
+// Aufruf: NODE_USE_ENV_PROXY=1 node scripts/import/osm.mjs [--endpoint https://…/api/interpreter] [--ohne-tafeln]
+// Anschlussstellen werden je Autobahn in data/import/cache/osm/<A>.json zwischengespeichert,
+// abgefragt wird nur der Kasten um den bekannten Streckenverlauf (data/import/cache/strecken/<A>.json).
 import { holen, schreiben, lesen } from "./lib.mjs";
 
 const i = process.argv.indexOf("--endpoint");
@@ -24,15 +26,18 @@ nwr["traffic_sign"~"DE:386\\\\.3"]${BBOX};
 out center tags;`;
 
 // Anschlussstellen je Autobahn (kleine Abfragen, damit auch langsame Server antworten)
-const asQ = (nr) => `[out:json][timeout:180];${DE}
-way[highway=motorway][ref~"(^|;)A ?${nr}($|;)"]${BBOX}->.mw;
+const asQ = (nr, bbox = BBOX) => `[out:json][timeout:180];${DE}
+way[highway=motorway][ref~"(^|;)A ?${nr}($|;)"]${bbox}->.mw;
 node(w.mw)[highway=motorway_junction];
 out;`;
 const AUTOBAHNEN = [...new Set(lesen("data/schilder.json", []).map((s) => s.autobahn))];
 
+const OHNE_TAFELN = process.argv.includes("--ohne-tafeln");
+const alt = lesen("data/import/osm.json", { tafeln: [] });
 let tafelnRoh = { elements: [] };
-try { tafelnRoh = await abfrage(tafelnQ); } catch (e) { console.warn(`! Tafel-Abfrage fehlgeschlagen (${e.message}) – weiter mit Anschlussstellen`); }
-const tafeln = tafelnRoh.elements.map((e) => ({
+if (OHNE_TAFELN) tafelnRoh = null;
+else try { tafelnRoh = await abfrage(tafelnQ); } catch (e) { console.warn(`! Tafel-Abfrage fehlgeschlagen (${e.message}) – weiter mit Anschlussstellen`); }
+const tafeln = !tafelnRoh ? alt.tafeln : tafelnRoh.elements.map((e) => ({
   osm: `${e.type}/${e.id}`,
   lat: e.lat ?? e.center?.lat, lng: e.lon ?? e.center?.lon,
   traffic_sign: e.tags.traffic_sign,
@@ -44,8 +49,17 @@ console.log(`✓ ${tafeln.length} Tafeln (DE:386.3)`);
 
 const anschlussstellen = [];
 for (const ab of AUTOBAHNEN) {
-  let r;
-  try { r = await abfrage(asQ(ab.slice(1))); } catch (e) { console.warn(`  ! ${ab}: ${e.message}`); continue; }
+  const cache = `data/import/cache/osm/${ab}.json`;
+  let r = lesen(cache, null);
+  if (!r) {
+    // Kasten um die bekannte Strecke (+0,1°), sonst ganz Deutschland
+    const str = lesen(`data/import/cache/strecken/${ab}.json`, null);
+    const pkte = (str?.abschnitte ?? []).flat();
+    const k = pkte.reduce((m, [la, lo]) => [Math.min(m[0], la), Math.min(m[1], lo), Math.max(m[2], la), Math.max(m[3], lo)], [90, 180, -90, -180]);
+    const bbox = pkte.length ? `(${(k[0] - 0.1).toFixed(3)},${(k[1] - 0.1).toFixed(3)},${(k[2] + 0.1).toFixed(3)},${(k[3] + 0.1).toFixed(3)})` : BBOX;
+    try { r = await abfrage(asQ(ab.slice(1), bbox)); } catch (e) { console.warn(`  ! ${ab}: ${e.message}`); continue; }
+    schreiben(cache, r);
+  }
   for (const e of r.elements) {
     const vorhanden = anschlussstellen.find((a) => a.osm === `node/${e.id}`);
     if (vorhanden) { if (!vorhanden.autobahnen.includes(ab)) vorhanden.autobahnen.push(ab); continue; }
