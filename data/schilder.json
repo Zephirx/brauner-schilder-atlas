@@ -74060,5 +74060,692 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1327",
+    "slug": "wasserschloss-raesfeld",
+    "titel": "Wasserschloss Raesfeld",
+    "schildtext": "Wasserschloss Raesfeld",
+    "autobahn": "A31",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 19.1
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 27.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "burg",
+    "ort": "Raesfeld",
+    "koordinaten_schild": {
+      "lat": 51.72125,
+      "lng": 6.93616,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.7639,
+      "lng": 6.8272
+    },
+    "beschreibung": "Schloss Raesfeld im Kreis Borken ist ein Wasserschloss, dessen Geschichte bis ins 12. Jahrhundert zurückreicht. Seine heutige Gestalt erhielt es im 17. Jahrhundert unter Alexander II. von Velen, einem Feldherrn des Dreißigjährigen Krieges, der es zu einer prächtigen Residenz ausbaute.\n\nDas Schloss liegt auf einer Insel, umgeben von Gräften, und hat einen markanten, schlanken Turm. Zur Anlage gehören eine Vorburg, eine Schlosskapelle und ein großer Tiergarten, ein früherer Jagdpark, der heute als Landschaftspark mit Wegen, Teichen und alten Bäumen zugänglich ist. Ein Informationszentrum stellt die Natur und Kulturlandschaft des Westmünsterlands vor.\n\nHeute ist im Schloss eine Akademie des Handwerks untergebracht, die Kurse zur Denkmalpflege anbietet, und es gibt ein Restaurant. Für einen Spaziergang um das Schloss und durch den Tiergarten sollte man ein bis zwei Stunden einplanen.\n\nAn der A31 gibt es laut unserer Quelle zwei Tafeln für „Wasserschloss Raesfeld“: bei Kilometer 19,1 in Fahrtrichtung Norden und bei Kilometer 27,3 in Fahrtrichtung Süden. Von der Autobahn bis Raesfeld sind es nach unserer Schätzung rund 15 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 15,
+    "abstecher_min": 15,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/20140720_110649_Schloss_Raesfeld%2C_Raesfeld_%28DSC04100%29.jpg/1920px-20140720_110649_Schloss_Raesfeld%2C_Raesfeld_%28DSC04100%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:20140720_110649_Schloss_Raesfeld,_Raesfeld_(DSC04100).jpg",
+      "urheber": "Günter Seggebäing, Coesfeld",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Schloss Raesfeld (20140720 110649 Schloss Raesfeld, Raesfeld (DSC04100))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Schloss Raesfeld",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Raesfeld"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1328",
+    "slug": "schloss-lembeck",
+    "titel": "Schloss Lembeck",
+    "schildtext": "Schloss Lembeck",
+    "autobahn": "A31",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 20.3
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 26
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "burg",
+    "ort": "Dorsten-Lembeck",
+    "koordinaten_schild": {
+      "lat": 51.7487,
+      "lng": 6.96351,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.7433,
+      "lng": 7
+    },
+    "beschreibung": "Schloss Lembeck ist ein Wasserschloss im Stadtgebiet von Dorsten, an der Grenze zwischen dem nördlichen Ruhrgebiet und dem südlichen Münsterland. Es liegt im Naturpark Hohe Mark, umgeben von großen Wäldern, und gilt als eines der schönsten Wasserschlösser Westfalens.\n\nDie barocke Anlage besteht aus einer Vorburg und dem Herrenhaus mit seinen Türmen, die sich auf zwei Inseln verteilen und von breiten Gräften umgeben sind. Im Schloss können Museumsräume mit Möbeln, Gemälden und Porzellan aus mehreren Jahrhunderten besichtigt werden. Besonders prächtig ist der große Festsaal.\n\nZum Schloss gehört ein großer Park mit einem Rhododendronwald, der im Frühjahr in leuchtenden Farben blüht. Im Schloss gibt es auch ein Hotel und ein Café. Für den Besuch von Schloss und Park sollte man etwa zwei Stunden einplanen.\n\nAn der A31 gibt es laut unserer Quelle zwei Tafeln für „Schloss Lembeck“: bei Kilometer 20,3 in Fahrtrichtung Norden und bei Kilometer 26 in Fahrtrichtung Süden. Von der Autobahn bis Dorsten-Lembeck sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/20140720_110101_Schloss_Lembeck%2C_Dorsten_%28DSC04052%29.jpg/1920px-20140720_110101_Schloss_Lembeck%2C_Dorsten_%28DSC04052%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:20140720_110101_Schloss_Lembeck,_Dorsten_(DSC04052).jpg",
+      "urheber": "Günter Seggebäing, Coesfeld",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Schloss Lembeck (20140720 110101 Schloss Lembeck, Dorsten (DSC04052))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Schloss Lembeck",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Lembeck"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1329",
+    "slug": "barockschloss-ahaus",
+    "titel": "Barockschloss Ahaus",
+    "schildtext": "Barockschloss Ahaus",
+    "autobahn": "A31",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 55.5
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 60.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "burg",
+    "ort": "Ahaus",
+    "koordinaten_schild": {
+      "lat": 52.06361,
+      "lng": 7.06719,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.0751,
+      "lng": 7.0093
+    },
+    "beschreibung": "Schloss Ahaus ist ein ehemaliges Residenzschloss der Fürstbischöfe von Münster und liegt direkt in der Innenstadt von Ahaus im westlichen Münsterland. Das barocke Wasserschloss wurde im späten 17. Jahrhundert errichtet und ist von Gräften umgeben.\n\nDie Fürstbischöfe nutzten es als Sommer- und Jagdresidenz. Das Schloss hat einen U-förmigen Grundriss mit Türmen an den Ecken und einen schönen Schlosspark. Heute beherbergt es eine Bildungseinrichtung, sodass die Innenräume nur eingeschränkt zugänglich sind. Im Torhaus ist ein Museum untergebracht, das Ausstellungen zur Geschichte der Stadt und der Region zeigt.\n\nDer Schlossgarten ist öffentlich und lädt zu einem Spaziergang ein. Ahaus hat außerdem eine kleine Innenstadt mit Geschäften und Cafés rund um das Schloss. Für Reisende auf der A31 ist ein kurzer Halt mit Spaziergang um das Wasserschloss eine angenehme Pause.\n\nAn der A31 gibt es laut unserer Quelle zwei Tafeln für „Barockschloss Ahaus“: bei Kilometer 55,5 in Fahrtrichtung Norden und bei Kilometer 60,7 in Fahrtrichtung Süden. Von der Autobahn bis Ahaus sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Ahaus%2C_Schloss_Ahaus_--_2014_--_2353_--_Ausschnitt.jpg/1920px-Ahaus%2C_Schloss_Ahaus_--_2014_--_2353_--_Ausschnitt.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Ahaus,_Schloss_Ahaus_--_2014_--_2353_--_Ausschnitt.jpg",
+      "urheber": "Dietmar Rabich",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Schloss Ahaus (Ahaus, Schloss Ahaus   2014   2353   Ausschnitt)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Schloss Ahaus",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Ahaus"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1330",
+    "slug": "rock-n-popmuseum-gronau",
+    "titel": "rock'n'popmuseum Gronau",
+    "schildtext": "rock'n'popmuseum Gronau",
+    "autobahn": "A31",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 69
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 77.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "museum",
+    "ort": "Gronau (Westf.)",
+    "koordinaten_schild": {
+      "lat": 52.19449,
+      "lng": 7.11719,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.2139,
+      "lng": 7.0259
+    },
+    "beschreibung": "Das rock'n'popmuseum in Gronau im Kreis Borken ist ein Museum für Populärkultur. Es zeigt die Geschichte der populären Musik des 20. und 21. Jahrhunderts, vom Schlager und Jazz über Rock 'n' Roll und Beat bis zu Punk, Techno und Hip-Hop. Gronau ist die Geburtsstadt von Udo Lindenberg, der hier 1946 zur Welt kam und in der Ausstellung eine besondere Rolle spielt.\n\nDas Museum ist in einer früheren Turbinenhalle einer Textilfabrik untergebracht. Viele Stationen sind interaktiv: Man kann Musik hören, Instrumente ausprobieren, in einem Studio Sound mischen und sich in eine Bühnensituation versetzen. Kostüme, Instrumente, Plakate und Geräte erzählen, wie sich Musik, Technik und Jugendkultur verändert haben.\n\nWechselnde Ausstellungen widmen sich einzelnen Künstlern und Themen. Für Musikfans ist das Museum ein lohnender Abstecher. Man sollte etwa zwei Stunden einplanen.\n\nAn der A31 gibt es laut unserer Quelle zwei Tafeln für „rock'n'popmuseum Gronau“: bei Kilometer 69 in Fahrtrichtung Norden und bei Kilometer 77,2 in Fahrtrichtung Süden. Von der Autobahn bis Gronau (Westf.) sind es nach unserer Schätzung rund 25 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 25,
+    "abstecher_min": 20,
+    "abstecher_index": 2,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/98/Gronau_muzeo_Rock%E2%80%99n%E2%80%99popmuseum_1.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Gronau_muzeo_Rock%E2%80%99n%E2%80%99popmuseum_1.JPG",
+      "urheber": "Thomas Pusch",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Rock’n’popmuseum (Gronau muzeo Rock’n’popmuseum 1)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Rock’n’popmuseum",
+        "url": "https://de.wikipedia.org/wiki/Rock%E2%80%99n%E2%80%99popmuseum"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1331",
+    "slug": "grafschaft-bentheim",
+    "titel": "Grafschaft Bentheim",
+    "schildtext": "Grafschaft Bentheim",
+    "autobahn": "A31",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 83.8
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 98.6
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 113.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "burg",
+    "ort": "Bad Bentheim",
+    "koordinaten_schild": {
+      "lat": 52.27858,
+      "lng": 7.19361,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.3036,
+      "lng": 7.1594
+    },
+    "beschreibung": "Die Grafschaft Bentheim war eine historische Grafschaft im Südwesten Niedersachsens an der Grenze zu den Niederlanden. Ihr Hauptsitz war die Burg Bentheim, und bis heute heißt der Landkreis um Nordhorn so. Drei Tafeln an der A31 weisen auf die Region hin.\n\nWahrzeichen ist die Burg Bentheim, eine mächtige Höhenburg auf einem Sandsteinfelsen über der Stadt Bad Bentheim. Sie gehört bis heute der fürstlichen Familie und kann besichtigt werden. Der Bentheimer Sandstein war ein begehrter Baustein, der bis in die Niederlande verschifft wurde. Bad Bentheim ist zudem ein Kurort mit Schwefelquellen.\n\nDie Landschaft ist flach, mit Feldern, Wäldern, Mooren und der Vechte, die durch die Grafschaft fließt. Nordhorn hat einen Tierpark und das Kloster Frenswegen. Für einen Abstecher eignen sich ein Burgbesuch, Radtouren entlang der Vechte oder ein Bummel durch Bad Bentheim.\n\nAn der A31 gibt es laut unserer Quelle drei Tafeln für „Grafschaft Bentheim“: bei Kilometer 83,8 in Fahrtrichtung Norden, bei Kilometer 98,6 in Fahrtrichtung Süden und bei Kilometer 113,7 in Fahrtrichtung Norden. Von der Autobahn bis Bad Bentheim sind es nach unserer Schätzung rund 11 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 11,
+    "abstecher_min": 11,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Grafschaft Bentheim",
+        "url": "https://de.wikipedia.org/wiki/Grafschaft_Bentheim"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1332",
+    "slug": "emsland",
+    "titel": "Emsland",
+    "schildtext": "Emsland",
+    "autobahn": "A31",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 97.1
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 107.3
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 128.4
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 135.6
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 182.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "natur",
+    "ort": "Emsland",
+    "koordinaten_schild": {
+      "lat": 52.65931,
+      "lng": 7.18525,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.7,
+      "lng": 7.3
+    },
+    "beschreibung": "Das Emsland ist eine Region im westlichen Niedersachsen entlang der Ems, zwischen dem Münsterland und Ostfriesland. Heute bildet es einen großen Landkreis mit Städten wie Meppen, Lingen und Papenburg. Mehrere Tafeln an der A31 weisen auf die Region hin.\n\nDas Emsland war lange von Mooren geprägt und dünn besiedelt. Erst im 20. Jahrhundert wurden große Moorflächen kultiviert und in Ackerland verwandelt, und neue Dörfer entstanden. Die Geschichte der Moore erzählt das Emsland Moormuseum in Geeste. Daneben gibt es Schlösser wie Clemenswerth und Dankern, und in Papenburg werden auf der Meyer Werft riesige Kreuzfahrtschiffe gebaut.\n\nDie Landschaft ist flach und ruhig, ideal zum Radfahren. Der Emsradweg begleitet den Fluss von der Quelle bis zur Mündung. Für einen Abstecher eignen sich eine Radtour, ein Museumsbesuch oder ein Schloss.\n\nAn der A31 gibt es laut unserer Quelle fünf Tafeln für „Emsland“: bei Kilometer 97,1 in Fahrtrichtung Norden, bei Kilometer 107,3 in Fahrtrichtung Süden, bei Kilometer 128,4 in Fahrtrichtung Süden, bei Kilometer 135,6 in Fahrtrichtung Norden und bei Kilometer 182,6 in Fahrtrichtung Süden. Von der Autobahn bis Emsland sind es nach unserer Schätzung rund 19 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 19,
+    "abstecher_min": 15,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Ems_Haren.JPG/1920px-Ems_Haren.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Ems_Haren.JPG",
+      "urheber": "Corradox",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Emsland (Ems Haren)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Emsland",
+        "url": "https://de.wikipedia.org/wiki/Emsland"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1333",
+    "slug": "kloster-frenswegen",
+    "titel": "Kloster Frenswegen",
+    "schildtext": "Kloster Frenswegen Nordhorn",
+    "autobahn": "A31",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 107.3
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 113.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "kirche",
+    "ort": "Nordhorn-Frenswegen",
+    "koordinaten_schild": {
+      "lat": 52.48976,
+      "lng": 7.20606,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.4546,
+      "lng": 7.0391
+    },
+    "beschreibung": "Das Kloster Frenswegen liegt am nordwestlichen Rand von Nordhorn in der Grafschaft Bentheim, umgeben von alten Bauernhöfen. Es wurde 1394 als Augustiner-Chorherrenstift Sankt Marienwolde gegründet und war ein Zentrum geistlichen Lebens in der Region.\n\nNach der Reformation und der Säkularisation verlor das Kloster seine ursprüngliche Bedeutung, und Teile verfielen. In den 1970er-Jahren gründeten mehrere Kirchen eine Stiftung, die das Kloster als ökumenische Begegnungsstätte wiederbelebte. Heute gibt es hier ein Tagungs- und Gästehaus, in dem Christen verschiedener Konfessionen zusammenkommen, sowie Konzerte und Ausstellungen.\n\nDie Klostergebäude mit ihrem Innenhof und der Klosterkirche sind gut erhalten. Ringsum laden Wiesen, die Vechte und alte Bäume zu einem Spaziergang ein. Für einen Besuch sollte man etwa eine Stunde einplanen.\n\nAn der A31 gibt es laut unserer Quelle zwei Tafeln für „Kloster Frenswegen“: bei Kilometer 107,3 in Fahrtrichtung Norden und bei Kilometer 113,5 in Fahrtrichtung Süden. Von der Autobahn bis Nordhorn-Frenswegen sind es nach unserer Schätzung rund 15 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 15,
+    "abstecher_min": 12,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Kloster_Frenswegen_ehem_Kreuzgang.jpg/1920px-Kloster_Frenswegen_ehem_Kreuzgang.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Kloster_Frenswegen_ehem_Kreuzgang.jpg",
+      "urheber": "Heribert Duling",
+      "lizenz": "GFDL",
+      "lizenz_url": "https://www.gnu.org/copyleft/fdl.html",
+      "alt": "Foto: Kloster Frenswegen (Kloster Frenswegen ehem Kreuzgang)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Kloster Frenswegen",
+        "url": "https://de.wikipedia.org/wiki/Kloster_Frenswegen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1334",
+    "slug": "tierpark-nordhorn",
+    "titel": "Tierpark Nordhorn",
+    "schildtext": "Tierpark Nordhorn",
+    "autobahn": "A31",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 115.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "natur",
+    "ort": "Nordhorn",
+    "koordinaten_schild": {
+      "lat": 52.47564,
+      "lng": 7.21671,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.4283,
+      "lng": 7.0919
+    },
+    "beschreibung": "Der Tierpark Nordhorn in der Grafschaft Bentheim nahe der niederländischen Grenze ist ein wissenschaftlich geführter Zoo mit knapp einer halben Million Besuchern im Jahr. Er versteht sich als Familienzoo und legt großen Wert auf naturnahe Gehege und den Schutz bedrohter Arten.\n\nIm Tierpark leben Tiere aus vielen Teilen der Welt, darunter Kängurus, Erdmännchen, Pinguine und Affen. Ein besonderer Schwerpunkt liegt auf heimischen Tieren und alten Haustierrassen. Im Vechtehof, einem nachgebauten Bauernhof aus der Region, sieht man Schafe, Schweine, Rinder und Hühner alter Rassen und erfährt, wie früher auf dem Land gelebt wurde. Für Kinder gibt es Spielplätze und Streichelgehege.\n\nDer Tierpark liegt an der Vechte am Rand der Stadt. Für den Besuch sollte man einen halben Tag einplanen.\n\nDie braune Tafel für „Tierpark Nordhorn“ steht laut unserer Quelle an der A31 bei Kilometer 115,8 in Fahrtrichtung Süden. Von der Autobahn bis Nordhorn sind es nach unserer Schätzung rund 13 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 13,
+    "abstecher_min": 11,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Eingangsbereich_Tierpark_Nordhorn.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Eingangsbereich_Tierpark_Nordhorn.jpg",
+      "urheber": "Heribert Duling",
+      "lizenz": "CC BY-SA 3.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "alt": "Foto: Tierpark Nordhorn (Eingangsbereich Tierpark Nordhorn)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Tierpark Nordhorn",
+        "url": "https://de.wikipedia.org/wiki/Tierpark_Nordhorn"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1335",
+    "slug": "emsland-moormuseum",
+    "titel": "Emsland Moormuseum",
+    "schildtext": "Emsland Moormuseum Geeste",
+    "autobahn": "A31",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 119.6
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 126.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "museum",
+    "ort": "Geeste-Groß Hesepe",
+    "koordinaten_schild": {
+      "lat": 52.6232,
+      "lng": 7.18697,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.6234,
+      "lng": 7.1856
+    },
+    "beschreibung": "Das Emsland Moormuseum bei Groß Hesepe in der Gemeinde Geeste gilt als größtes Moormuseum Europas. Es erzählt die Geschichte der Moore im Emsland und der Menschen, die mit ihnen lebten.\n\nDas Emsland war lange von riesigen Hochmooren bedeckt. Die Ausstellung zeigt, wie Moore entstehen, welche Pflanzen und Tiere dort leben und wie die Menschen Torf stachen, um zu heizen. Im 20. Jahrhundert wurden die Moore mit gewaltigen Maschinen kultiviert; einige dieser Pflüge und Bagger sind auf dem Gelände zu sehen. Auch die Schicksale der Häftlinge aus den Emslandlagern, die zur Moorarbeit gezwungen wurden, werden thematisiert.\n\nAuf dem Außengelände fährt eine Moorbahn, und Wege führen durch ein Stück erhaltenes Moor. Für Familien gibt es Mitmachangebote. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nAn der A31 gibt es laut unserer Quelle zwei Tafeln für „Emsland Moormuseum“: bei Kilometer 119,6 in Fahrtrichtung Norden und bei Kilometer 126,4 in Fahrtrichtung Süden. Von der Autobahn bis Geeste-Groß Hesepe sind es nach unserer Schätzung rund 10 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 10,
+    "abstecher_min": 9,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/2010-10-30_Geeste%2C_Moormuseum_001_%285207417022%29.jpg/1920px-2010-10-30_Geeste%2C_Moormuseum_001_%285207417022%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:2010-10-30_Geeste,_Moormuseum_001_(5207417022).jpg",
+      "urheber": "Allie_Caulfield from Germany",
+      "lizenz": "CC BY 2.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt": "Foto: Emsland Moormuseum (2010 10 30 Geeste, Moormuseum 001 (5207417022))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Emsland Moormuseum",
+        "url": "https://de.wikipedia.org/wiki/Emsland_Moormuseum"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1336",
+    "slug": "internationaler-naturpark-bourtanger-moor-veenland",
+    "titel": "Internationaler Naturpark Bourtanger Moor-Veenland",
+    "schildtext": "Internationaler Naturpark Moor",
+    "autobahn": "A31",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 120.6
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 140.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "natur",
+    "ort": "Geeste",
+    "koordinaten_schild": {
+      "lat": 52.65834,
+      "lng": 7.18616,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.653,
+      "lng": 7.17
+    },
+    "beschreibung": "Der Internationale Naturpark Bourtanger Moor-Veenland wurde 2006 gegründet und erstreckt sich über das westliche Emsland und die Grafschaft Bentheim in Niedersachsen sowie den Nordosten der Niederlande. Er schützt die Reste des Bourtanger Moors, das einst eines der größten Hochmoore Mitteleuropas war.\n\nEin großer Teil des Moors wurde im 19. und 20. Jahrhundert abgetorft und in Ackerland verwandelt. Heute werden viele Flächen wieder vernässt, damit sich das Moor erholen kann. Dort wachsen Torfmoose, Wollgras und Sonnentau, und Kraniche, Birkhühner und Moorfrösche finden Lebensraum. Auf Bohlenwegen kann man das Moor durchqueren, ohne es zu schädigen.\n\nDer Naturpark verbindet beide Länder mit grenzüberschreitenden Rad- und Wanderwegen. Für einen Abstecher eignen sich eine Moorwanderung oder ein Besuch des Emsland Moormuseums.\n\nAn der A31 gibt es laut unserer Quelle zwei Tafeln für „Internationaler Naturpark Bourtanger Moor-Veenland“: bei Kilometer 120,6 in Fahrtrichtung Norden und bei Kilometer 140,6 in Fahrtrichtung Süden. Von der Autobahn bis Geeste sind es nach unserer Schätzung rund 4 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 4,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Bargerveen7.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bargerveen7.jpg",
+      "urheber": "Hrald",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Internationaler Naturpark Bourtanger Moor-Veenland (Bargerveen7)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Internationaler Naturpark Bourtanger Moor-Veenland",
+        "url": "https://de.wikipedia.org/wiki/Internationaler_Naturpark_Bourtanger_Moor-Veenland"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1337",
+    "slug": "festungsstadt-meppen",
+    "titel": "Festungsstadt Meppen",
+    "schildtext": "Festungswall Meppen",
+    "autobahn": "A31",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 134.6
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 141
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "stadt",
+    "ort": "Meppen",
+    "koordinaten_schild": {
+      "lat": 52.65737,
+      "lng": 7.18704,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.6928,
+      "lng": 7.2919
+    },
+    "beschreibung": "Meppen ist die Kreisstadt des Landkreises Emsland und liegt dort, wo die Hase in die Ems mündet. Im 17. und 18. Jahrhundert war Meppen eine Festung, und Reste der Befestigung sind bis heute im Stadtbild zu sehen. Die Tafel weist auf den Festungswall hin.\n\nDie Wälle und Gräben der früheren Festung wurden später zu Grünanlagen umgestaltet, auf denen man um die Altstadt spazieren kann. In der Altstadt stehen das historische Rathaus mit seinem Treppengiebel, die Propsteikirche und die Arenbergische Rentei, ein Barockbau, in dem früher Abgaben eingezogen wurden. Kleine Gassen und Plätze laden zum Bummeln ein.\n\nMeppen liegt an der Ems und am Dortmund-Ems-Kanal, und an den Ufern führen Rad- und Wanderwege entlang. Für einen Rundgang auf dem Wall und durch die Altstadt sollte man ein bis zwei Stunden einplanen.\n\nAn der A31 gibt es laut unserer Quelle zwei Tafeln für „Festungsstadt Meppen“: bei Kilometer 134,6 in Fahrtrichtung Norden und bei Kilometer 141 in Fahrtrichtung Süden. Von der Autobahn bis Meppen sind es nach unserer Schätzung rund 20 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 20,
+    "abstecher_min": 15,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Meppen",
+        "url": "https://de.wikipedia.org/wiki/Meppen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1338",
+    "slug": "glockenstadt-gescher",
+    "titel": "Glockenstadt Gescher",
+    "schildtext": "Glockenguss in Gescher",
+    "autobahn": "A31",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 41.8
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 47.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "industrie",
+    "ort": "Gescher",
+    "koordinaten_schild": {
+      "lat": 51.95465,
+      "lng": 7.0462,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.9556,
+      "lng": 7.0094
+    },
+    "beschreibung": "Gescher im Kreis Borken ist als Glockenstadt bekannt. Seit dem 17. Jahrhundert werden hier Glocken gegossen; die Glockengießerei Petit & Gebr. Edelbrock besteht nach eigenen Angaben seit 1690 und gehört zu den ältesten in Deutschland. Ihre Glocken läuten in Kirchen auf der ganzen Welt.\n\nDas Westfälische Glockenmuseum zeigt die Geschichte des Glockengießens und eine Sammlung von Glocken aus vielen Jahrhunderten. Man erfährt, wie eine Glocke entsteht: von der Form aus Lehm über das Gießen der flüssigen Bronze bis zum Stimmen des Klangs. Viele Glocken kann man selbst anschlagen. An bestimmten Tagen kann man in der Gießerei bei einem Glockenguss zusehen, ein eindrucksvolles Erlebnis.\n\nGescher hat außerdem einen kleinen Ortskern mit Kirche und Glockenspiel. Für Museum und Ortsbummel sollte man ein bis zwei Stunden einplanen.\n\nAn der A31 gibt es laut unserer Quelle zwei Tafeln für „Glockenstadt Gescher“: bei Kilometer 41,8 in Fahrtrichtung Norden und bei Kilometer 47,7 in Fahrtrichtung Süden. Von der Autobahn bis Gescher sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Petit & Gebr. Edelbrock",
+        "url": "https://de.wikipedia.org/wiki/Petit_%26_Gebr._Edelbrock"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
   }
 ]
