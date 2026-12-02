@@ -1,0 +1,169 @@
+[
+  {
+    "kandidaten": [
+      "wolfenbuettel-lessingstadt"
+    ],
+    "titel": "Lessingstadt Wolfenbüttel",
+    "kategorie": "stadt",
+    "ort": "Wolfenbüttel",
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "beschreibung": "Wolfenbüttel an der Oker war über Jahrhunderte Residenz der Herzöge von Braunschweig-Wolfenbüttel. Die Stadt hat eine der größten zusammenhängenden Fachwerkaltstädte Deutschlands mit Hunderten Fachwerkhäusern, dazu das Schloss, die Hauptkirche Beatae Mariae Virginis und Kanäle, die an Holland erinnern.\n\nWeltberühmt ist die Herzog August Bibliothek, eine der bedeutendsten Bibliotheken für Handschriften und alte Drucke in Europa. Sie besitzt unter anderem das Evangeliar Heinrichs des Löwen. Von 1770 bis zu seinem Tod 1781 war der Dichter Gotthold Ephraim Lessing hier Bibliothekar; in Wolfenbüttel schrieb er Nathan der Weise. Deshalb nennt sich die Stadt Lessingstadt, und das Lessinghaus erinnert an ihn.\n\nWolfenbüttel ist auch die Heimat eines bekannten Kräuterlikörs. Für einen Rundgang durch Altstadt, Schloss und Bibliothek sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "unesco-global-geopark-kaiserpfalz-werla"
+    ],
+    "titel": "Kaiserpfalz Werla",
+    "kategorie": "museum",
+    "ort": "Schladen-Werla",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 52.027,
+      "lng": 10.538
+    },
+    "bundesland": "Niedersachsen",
+    "artikel": {
+      "titel": "Wikipedia: Pfalz Werla",
+      "url": "https://de.wikipedia.org/wiki/Pfalz_Werla"
+    },
+    "beschreibung": "Auf einer Anhöhe über der Oker bei Schladen im Landkreis Wolfenbüttel lag im 10. und 11. Jahrhundert die Kaiserpfalz Werla. Die Könige und Kaiser aus dem Haus der Ottonen hielten hier Hof, und wichtige Versammlungen fanden statt. Später verlor die Pfalz an Bedeutung, als die Kaiser Goslar bevorzugten, und verfiel.\n\nArchäologen haben die Reste der Pfalz ausgegraben. Im Archäologie- und Landschaftspark sind die Grundmauern von Palast, Kapelle und Wohngebäuden sichtbar gemacht, und Teile der Befestigung mit Gräben und Mauern wurden rekonstruiert. Infotafeln erklären, wie die Pfalz aussah und wie das Leben dort war.\n\nWerla gehört zum UNESCO Global Geopark Harz · Braunschweiger Land · Ostfalen, der auf die Erdgeschichte und Kulturlandschaft der Region hinweist. Von der Anhöhe hat man einen Blick bis zum Harz. Für einen Rundgang sollte man ein bis zwei Stunden einplanen.",
+    "unesco": false
+  },
+  {
+    "kandidaten": [
+      "historische-fachwerkstadt-hornburg"
+    ],
+    "titel": "Fachwerkstadt Hornburg",
+    "kategorie": "stadt",
+    "ort": "Schladen-Werla-Hornburg",
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "beschreibung": "Hornburg ist ein Ortsteil der Gemeinde Schladen-Werla im Landkreis Wolfenbüttel und war bis 2013 eine eigenständige Stadt. Der kleine Ort an der Ilse besitzt eine der schönsten Fachwerkaltstädte Norddeutschlands.\n\nIn den Gassen stehen Hunderte Fachwerkhäuser aus dem 16. und 17. Jahrhundert, viele mit kunstvollen Schnitzereien, Inschriften und farbigen Verzierungen an den Balken. Über dem Ort thront die Hornburg, eine Burg, die im 19. Jahrhundert im Stil der Neorenaissance wieder aufgebaut wurde und in Privatbesitz ist. Die Marienkirche besitzt eine prächtige Renaissanceausstattung. Ein Heimatmuseum erzählt die Geschichte des Ortes.\n\nHornburg liegt nahe der früheren innerdeutschen Grenze und wirkt ruhig und ursprünglich. Für Reisende auf der A36 ist ein Bummel durch die Gassen ein angenehmer Halt. Man sollte etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "kloster-woeltingerode"
+    ],
+    "titel": "Kloster Wöltingerode",
+    "kategorie": "kirche",
+    "ort": "Goslar-Vienenburg",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "Kloster Wöltingerode liegt im Goslarer Stadtteil Vienenburg im nördlichen Harzvorland. Es wurde 1174 als Benediktinerkloster gegründet und bald darauf in ein Kloster der Zisterzienserinnen umgewandelt. Nach der Reformation wurde es ein evangelisches Damenstift, später eine landwirtschaftliche Domäne.\n\nDie Klosterkirche aus dem Mittelalter ist erhalten und wird bis heute für Gottesdienste und Konzerte genutzt. Rund um einen Hof stehen die alten Klostergebäude, in denen heute ein Hotel, ein Restaurant und eine Klosterbrennerei untergebracht sind. In der Brennerei werden seit Jahrhunderten Korn und Liköre hergestellt, und bei Führungen kann man zusehen und probieren.\n\nRund um das Kloster liegen Felder, Wiesen und Teiche, und bei klarem Wetter sieht man den Harz. Für einen Besuch mit Führung oder Einkehr sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "nationalpark-harz"
+    ],
+    "titel": "Nationalpark Harz",
+    "kategorie": "natur",
+    "ort": "Wernigerode",
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Der Nationalpark Harz ist einer der größten Waldnationalparks in Deutschland. Er entstand 2006 durch den Zusammenschluss zweier Nationalparks in Niedersachsen und Sachsen-Anhalt und umfasst einen großen Teil des Hochharzes rund um den Brocken.\n\nDer Brocken ist mit gut 1140 Metern der höchste Berg Norddeutschlands. Auf seinem Gipfel ist das Klima rau, und oft liegt er im Nebel. Um ihn herum erstrecken sich Fichtenwälder, Moore, Granitklippen und Bergbäche. In den vergangenen Jahren sind große Teile der Fichten abgestorben, und der Nationalpark lässt die Natur bewusst selbst einen neuen, vielfältigeren Wald entwickeln. Hier leben wieder Luchse, die im Harz erfolgreich ausgewildert wurden.\n\nZum Brocken fährt die Brockenbahn, eine Schmalspurbahn mit Dampflok. Zahlreiche Wanderwege führen durch den Nationalpark. Für einen Ausflug sollte man einen ganzen Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "osterwieck-fachwerkstadt-am-fallstein"
+    ],
+    "titel": "Fachwerkstadt Osterwieck",
+    "kategorie": "stadt",
+    "ort": "Osterwieck",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Osterwieck ist eine Stadt im Landkreis Harz in Sachsen-Anhalt, am Südhang des Großen Fallsteins und an der Ilse. Sie ist die westlichste Gemeinde Sachsen-Anhalts und liegt direkt an der früheren innerdeutschen Grenze.\n\nDie Altstadt ist ein Juwel der Fachwerkbaukunst. Rund vierhundert Fachwerkhäuser aus mehreren Jahrhunderten sind erhalten, viele mit kunstvollen Schnitzereien, Inschriften und bunten Farben, die zu den schönsten im Harzvorland gehören. Die Stephanikirche mit ihren beiden Türmen überragt die Stadt. Weil Osterwieck zu DDR-Zeiten im Grenzgebiet lag, blieb das Stadtbild weitgehend unverändert, und nach der Wende wurde vieles liebevoll saniert.\n\nDer Große Fallstein ist ein bewaldeter Höhenzug mit Wanderwegen. Für einen Bummel durch die Altstadt sollte man etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "ilsetal-nationalparkort-ilsenburg",
+      "nationalparkort-ilsenburg"
+    ],
+    "slug": "ilsetal-ilsenburg",
+    "titel": "Ilsetal und Nationalparkort Ilsenburg",
+    "kategorie": "natur",
+    "ort": "Ilsenburg (Harz)",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "beschreibung": "Ilsenburg ist eine Kleinstadt am Nordrand des Harzes an der Ilse und ein staatlich anerkannter Luftkurort. Als Nationalparkort ist sie ein Tor zum Nationalpark Harz. Zwei Tafeln weisen auf den Ort und das Ilsetal hin.\n\nDas Ilsetal zieht sich von Ilsenburg bis hinauf ins Quellgebiet der Ilse in der Nähe des Brockengipfels. Die Ilse stürzt über Granitblöcke und bildet kleine Wasserfälle, die Ilsefälle. Am Eingang des Tals ragt der Ilsestein auf, ein Granitfelsen mit einem eisernen Kreuz. Heinrich Heine wanderte auf seiner Harzreise durch das Tal und schwärmte davon; ein Wanderweg trägt seinen Namen.\n\nIn Ilsenburg selbst steht ein ehemaliges Kloster mit einer romanischen Kirche, und Teiche und Hütten erinnern an die Eisenverarbeitung. Für eine Wanderung im Ilsetal sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "schloss-fachwerkstadt-wernigerode"
+    ],
+    "titel": "Schloss und Fachwerkstadt Wernigerode",
+    "kategorie": "stadt",
+    "ort": "Wernigerode",
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "beschreibung": "Wernigerode im Landkreis Harz wird seit einem Ausspruch des Dichters Hermann Löns die bunte Stadt am Harz genannt. Die Altstadt mit ihren Fachwerkhäusern gehört zu den schönsten in Deutschland.\n\nWahrzeichen ist das Rathaus am Marktplatz, ein Fachwerkbau mit zwei spitzen Erkertürmen und reichem Schnitzwerk, der wie aus einem Märchen wirkt. Ringsum und in den Nebenstraßen stehen zahlreiche Fachwerkhäuser, darunter das Kleinste Haus und das Schiefe Haus. Über der Stadt thront das Schloss Wernigerode, das im 19. Jahrhundert im Stil des Historismus umgebaut wurde. Es zeigt prächtig eingerichtete Räume aus der Zeit der Grafen zu Stolberg-Wernigerode.\n\nAm Bahnhof Wernigerode beginnen die Fahrten der Harzer Schmalspurbahnen auf den Brocken. Für Altstadt und Schloss sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "westernstadt-pullman-city-hasselfelde",
+      "hasselfelde"
+    ],
+    "slug": "pullman-city-hasselfelde",
+    "titel": "Pullman City und Hasselfelde",
+    "kategorie": "natur",
+    "ort": "Oberharz am Brocken-Hasselfelde",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "beschreibung": "Hasselfelde ist ein Ortsteil der Stadt Oberharz am Brocken im Landkreis Harz und ein staatlich anerkannter Erholungsort im Unterharz. Bekannt ist der Ort vor allem durch Pullman City Harz, eine Westernstadt, die nach eigenen Angaben mit 200.000 Quadratmetern die größte ihrer Art in Deutschland ist.\n\nIn Pullman City wird der Wilde Westen lebendig. Es gibt eine Hauptstraße mit Saloons, Geschäften und Holzhäusern, Shows mit Cowboys, Pferden und Lassos, Paraden und Konzerte mit Country-Musik. Besucher können reiten, Gold waschen oder in Blockhütten übernachten. Besonders für Familien mit Kindern ist das ein abwechslungsreicher Tag.\n\nHasselfelde selbst liegt in einer offenen Hochfläche mit Wiesen und Wäldern, und in der Nähe gibt es Talsperren und Wanderwege. Für Pullman City sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "seilbahnen-thale-erlebniswelt"
+    ],
+    "titel": "Thale – Seilbahnen und Bodetal",
+    "kategorie": "natur",
+    "ort": "Thale",
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "beschreibung": "Thale ist eine Kleinstadt am nordöstlichen Rand des Harzes, dort wo die Bode aus dem Gebirge tritt. Oberhalb der Stadt beginnt das Bodetal, eine der eindrucksvollsten Schluchten in Deutschland, mit bis zu 200 Meter hohen Felswänden aus Granit.\n\nÜber dem Tal liegen zwei berühmte Felsplateaus: der Hexentanzplatz und die Rosstrappe. Um beide ranken sich Sagen; auf dem Hexentanzplatz sollen sich in der Walpurgisnacht die Hexen versammeln. Von Thale aus führen eine Kabinenseilbahn zum Hexentanzplatz und ein Sessellift zur Rosstrappe. Oben gibt es Aussichtspunkte, ein Bergtheater unter freiem Himmel, einen Tierpark und weitere Attraktionen. Die Erlebniswelt in Thale bietet außerdem Sommerrodelbahn und andere Angebote.\n\nEin Wanderweg führt durch das Bodetal bis Treseburg. Für Seilbahnfahrt und Wanderung sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "stiftskirche-sankt-cyrakus-gernrode"
+    ],
+    "titel": "Stiftskirche St. Cyriakus Gernrode",
+    "kategorie": "kirche",
+    "ort": "Quedlinburg-Gernrode",
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "beschreibung": "Gernrode ist ein Ortsteil von Quedlinburg am nordöstlichen Rand des Harzes. Hier gründete Markgraf Gero 961 ein Damenstift, und die Stiftskirche St. Cyriakus, die damals entstand, ist bis heute erhalten. Sie gehört zu den bedeutendsten Bauwerken aus der Zeit der Ottonen in Deutschland.\n\nDie romanische Basilika hat einen klaren, hohen Innenraum mit Emporen, was für ihre Entstehungszeit ungewöhnlich ist. Eine Besonderheit ist das Heilige Grab, eine Nachbildung des Grabes Christi in Jerusalem aus dem 11. Jahrhundert, das als ältestes erhaltenes seiner Art in Deutschland gilt. Seine Reliefs gehören zu den frühesten großen Steinskulpturen im Land.\n\nGernrode liegt an der Straße der Romanik, und die Welterbestadt Quedlinburg mit ihrer Altstadt ist nur wenige Kilometer entfernt. Von Gernrode fährt außerdem die Selketalbahn in den Harz. Für die Kirche sollte man etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "schloss-ballenstedt"
+    ],
+    "titel": "Schloss Ballenstedt",
+    "kategorie": "burg",
+    "ort": "Ballenstedt",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "Ballenstedt ist eine Kleinstadt am Harzrand im Landkreis Harz und historisch eng mit dem Adelsgeschlecht der Askanier verbunden. Die Stadt gilt als Wiege Anhalts, denn von hier aus begann der Aufstieg der Askanier, aus deren Familie Albrecht der Bär stammte, der Gründer der Mark Brandenburg.\n\nDas Schloss Ballenstedt steht auf einer Anhöhe über der Stadt. Es ging aus einem Kloster hervor und wurde im 18. Jahrhundert zur Residenz der Fürsten von Anhalt-Bernburg ausgebaut. Im Schloss befindet sich die Gruft mit dem Grab Albrechts des Bären. Ein Museum zeigt die Geschichte der Askanier und der Stadt.\n\nRund um das Schloss erstreckt sich ein Park mit Terrassen und Wasserachsen, der nach Plänen von Peter Joseph Lenné umgestaltet wurde. In der Stadt gibt es ein kleines Theater aus dem 18. Jahrhundert. Für Schloss und Park sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "burg-falkenstein"
+    ],
+    "titel": "Burg Falkenstein (Harz)",
+    "kategorie": "burg",
+    "ort": "Falkenstein/Harz",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "koordinaten_ziel": {
+      "lat": 51.6827,
+      "lng": 11.2634
+    },
+    "bundesland": "Sachsen-Anhalt",
+    "artikel": {
+      "titel": "Wikipedia: Burg Falkenstein (Harz)",
+      "url": "https://de.wikipedia.org/wiki/Burg_Falkenstein_(Harz)"
+    },
+    "beschreibung": "Die Burg Falkenstein liegt hoch über dem Selketal im Unterharz in Sachsen-Anhalt. Sie wurde im 12. Jahrhundert errichtet und ist eine der am besten erhaltenen mittelalterlichen Burgen im Harz.\n\nDer Überlieferung nach schrieb hier Eike von Repgow im frühen 13. Jahrhundert den Sachsenspiegel, das bedeutendste deutsche Rechtsbuch des Mittelalters, auf Anregung des Grafen Hoyer von Falkenstein. Die Burg mit ihren Mauern, Türmen und Wohnbauten vermittelt einen lebendigen Eindruck vom Leben im Mittelalter. Im Museum sind Rittersaal, Burgküche, Kapelle und Waffenkammer zu sehen.\n\nIn der Burg gibt es eine Falknerei, und bei Flugvorführungen zeigen Greifvögel ihr Können. Die Burg ist nur zu Fuß oder mit einer kleinen Bahn vom Parkplatz aus zu erreichen. Für den Besuch sollte man etwa zwei Stunden einplanen."
+  }
+]

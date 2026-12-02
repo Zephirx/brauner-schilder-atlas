@@ -1,0 +1,343 @@
+[
+  {
+    "kandidaten": [
+      "schloss-koenigs-wusterhausen"
+    ],
+    "titel": "Schloss Königs Wusterhausen",
+    "kategorie": "burg",
+    "ort": "Königs Wusterhausen",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Schloss Königs Wusterhausen liegt in der gleichnamigen Stadt südöstlich von Berlin. Es war die bevorzugte Residenz des preußischen Königs Friedrich Wilhelm I., der als Soldatenkönig in die Geschichte einging. Er liebte die Jagd in den Wäldern ringsum und verbrachte hier viel Zeit, abseits des Hoflebens in Berlin.\n\nDas Schloss ist eher schlicht und erinnert an ein Jagdhaus. Im Inneren sind Räume aus der Zeit des Königs zu sehen, darunter der Saal, in dem das Tabakskollegium tagte: eine Runde von Vertrauten, die mit dem König rauchte, trank und über Politik sprach. Viele Gemälde zeigen Soldaten und Jagdszenen, einige malte der König selbst. Der junge Kronprinz Friedrich, später Friedrich der Große, verbrachte hier Teile seiner strengen Kindheit.\n\nRund um das Schloss liegt ein kleiner Park an der Notte. Für den Besuch sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "dahme-seengebiet"
+    ],
+    "titel": "Dahme-Seengebiet",
+    "kategorie": "natur",
+    "ort": "Dahme-Seengebiet",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 52.25,
+      "lng": 13.75
+    },
+    "bundesland": "Brandenburg",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Das Dahme-Seengebiet liegt südöstlich von Berlin rund um Königs Wusterhausen. Die Dahme, ein Nebenfluss der Spree, durchfließt hier eine Kette von Seen, die durch Flüsse, Kanäle und Fließe miteinander verbunden sind. Zusammen mit kleineren Seen in den Wäldern ringsum entsteht eine wasserreiche Landschaft.\n\nDie Region ist bei Wassersportlern, Paddlern und Bootsfahrern sehr beliebt. Man kann von See zu See fahren, an Badestellen schwimmen oder vom Ufer aus angeln. Dazwischen liegen Kiefernwälder, kleine Dörfer und Ferienorte. Ein großer Teil gehört zum Naturpark Dahme-Heideseen mit zahlreichen kleinen, klaren Seen.\n\nFür einen Abstecher eignen sich eine Kanutour, eine Schifffahrt, eine Radtour auf dem Dahme-Radweg oder ein Bad im Sommer. Die Seen sind von Berlin und von der A13 aus schnell erreichbar. Man sollte einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "naturpark-dahme-heideseen"
+    ],
+    "titel": "Naturpark Dahme-Heideseen",
+    "kategorie": "natur",
+    "ort": "Prieros",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Der Naturpark Dahme-Heideseen ist eines der Großschutzgebiete in Brandenburg und liegt südöstlich von Berlin und Königs Wusterhausen in den Landkreisen Dahme-Spreewald und Oder-Spree. Er umfasst eine von der Eiszeit geprägte Landschaft mit über hundert Seen.\n\nViele Seen liegen versteckt in Kiefern- und Mischwäldern, manche sind klein und klar, andere groß und von Schilf umgeben. Dazwischen gibt es Heideflächen, Moore, Dünen und Flusstäler. Hier leben Seeadler, Fischotter, Kraniche und Biber. Die Dörfer sind klein und ruhig, viele mit Feldsteinkirchen und alten Bauernhäusern.\n\nFür einen Abstecher eignen sich Wanderungen und Radtouren auf gut markierten Wegen, Kanufahrten oder ein Bad in einem der Seen. Ein Naturparkzentrum informiert über Natur und Landschaft. Für einen Ausflug sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "kriegsgraeberstaette-waldfriedhof-halbe"
+    ],
+    "titel": "Waldfriedhof Halbe",
+    "kategorie": "museum",
+    "ort": "Halbe",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Der Waldfriedhof Halbe im Landkreis Dahme-Spreewald ist eine der größten Kriegsgräberstätten in Deutschland. Hier ruhen über 28.000 Tote, die meisten von ihnen Opfer der Kesselschlacht von Halbe im April 1945. In den letzten Kriegstagen wurden in den Wäldern südlich von Berlin deutsche Truppen eingeschlossen, und bei den Kämpfen starben Soldaten beider Seiten, aber auch viele Zivilisten und Flüchtlinge.\n\nAußerdem sind hier Menschen begraben, die nach dem Krieg im sowjetischen Speziallager Ketschendorf ums Leben kamen, sowie Opfer der nationalsozialistischen Militärjustiz. Viele der Toten sind bis heute nicht namentlich bekannt.\n\nDer Friedhof liegt ruhig im Wald, mit schlichten Grabsteinen und Gedenkorten. Eine Ausstellung im Besucherzentrum erzählt die Geschichte der Schlacht und der Toten. Der Besuch ist ein Ort des Innehaltens und der Mahnung für den Frieden. Man sollte etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "museumsdorf-glashuette"
+    ],
+    "titel": "Museumsdorf Baruther Glashütte",
+    "kategorie": "industrie",
+    "ort": "Baruth/Mark-Glashütte",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Glashütte ist ein kleiner Ort im Süden des Landkreises Teltow-Fläming, der seinen Namen der Glasherstellung verdankt. Von 1716 bis 1980 wurde hier Glas produziert. Heute ist der ganze Ort ein Technisches Denkmal und Museumsdorf, das die Sozial- und Technikgeschichte des Glasmacherortes erzählt.\n\nIm Museum sieht man, wie Glas hergestellt wurde: aus Sand, Kalk und Soda, geschmolzen in heißen Öfen und von Glasbläsern zu Flaschen, Lampenschirmen und Gebrauchsglas geformt. In einer Schauwerkstatt kann man Glasbläsern bei der Arbeit zusehen und Glas kaufen. Die alten Arbeiterhäuser, die Hütte und Werkstätten bilden ein geschlossenes Ensemble.\n\nIm Dorf gibt es außerdem Werkstätten von Kunsthandwerkern, Cafés und eine Gaststätte. Rund um Glashütte liegen Wälder und das Baruther Urstromtal. Für den Besuch sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "historischer-stadtkern-dahme-mark"
+    ],
+    "titel": "Historischer Stadtkern Dahme/Mark",
+    "kategorie": "stadt",
+    "ort": "Dahme/Mark",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Dahme/Mark ist eine kleine Stadt im Landkreis Teltow-Fläming im Süden Brandenburgs. Sie gehört zur Arbeitsgemeinschaft der Städte mit historischen Stadtkernen in Brandenburg und hat ihren mittelalterlichen Grundriss bewahrt.\n\nDer Stadtkern ist noch teilweise von einer Stadtmauer umgeben, und am Rand liegt die Ruine eines Schlosses, das im 17. Jahrhundert ausgebaut und im 20. Jahrhundert zerstört wurde; Teile der Mauern und ein Park sind erhalten. Rund um den Marktplatz stehen Bürgerhäuser, die Stadtkirche St. Marien und weitere kleine Kirchen. Die Stadt liegt am Oberlauf der Dahme, nach der sie benannt ist.\n\nDahme ist ruhig und überschaubar, ein Ort für einen kurzen Spaziergang durch die Gassen und den Schlosspark. Für Reisende auf der A13 ist die Stadt ein Halt abseits der bekannten Ziele. Man sollte etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "biosphaerenreservat-spreewald-b-ota"
+    ],
+    "titel": "UNESCO-Biosphärenreservat Spreewald",
+    "kategorie": "natur",
+    "ort": "Spreewald",
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Der Spreewald liegt etwa 100 Kilometer südlich von Berlin. Das Biosphärenreservat umfasst rund 475 Quadratkilometer und ist seit 1991 von der UNESCO anerkannt. Es schützt eine in Mitteleuropa einzigartige Landschaft, in der sich die Spree in Hunderte kleine Wasserläufe, die Fließe, verzweigt.\n\nZwischen den Fließen liegen Wiesen, Erlenwälder, Felder und Dörfer, die zum Teil nur mit dem Boot zu erreichen sind. Traditionell bewegen sich die Bewohner mit flachen Kähnen fort, die mit einer Stange gestakt werden. Eine Kahnfahrt durch die Fließe ist das typische Erlebnis im Spreewald. Die Region ist auch Heimat der Sorben, deren Sprache und Bräuche hier gepflegt werden; der sorbische Name des Spreewalds ist Błota. Bekannt sind die Spreewaldgurken.\n\nFür einen Abstecher eignen sich eine Kahnfahrt, eine Paddeltour oder eine Radtour. Man sollte mindestens einen ganzen Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "schlossinsel-luebben-spreewald",
+      "schlossinsel-luebben"
+    ],
+    "slug": "schlossinsel-luebben",
+    "titel": "Schlossinsel Lübben",
+    "kategorie": "burg",
+    "ort": "Lübben (Spreewald)",
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "beschreibung": "Lübben im Spreewald ist eine Kreisstadt im Landkreis Dahme-Spreewald und gilt als Tor zum Unterspreewald. Zwei Tafeln weisen auf die Schlossinsel hin, eine von Spreearmen umgebene Insel mit dem Schloss Lübben und einem modernen Park.\n\nDas Schloss geht auf eine Burg aus dem Hochmittelalter zurück und wurde später zum Sitz der Landstände der Niederlausitz. Bekannt ist es vor allem durch seinen neugotischen Wappensaal aus dem Jahr 1915, dessen Wände und Decke mit Hunderten Wappen geschmückt sind. Im Schloss erzählt ein Museum die Geschichte der Stadt und der Niederlausitz.\n\nDie Schlossinsel wurde für eine Landesgartenschau umgestaltet und ist heute ein Park mit Spielplätzen, Wasserflächen, Wegen und einem Hafen, von dem Kähne in den Spreewald starten. In Lübben wirkte im 17. Jahrhundert der Kirchenlieddichter Paul Gerhardt; die Paul-Gerhardt-Kirche erinnert an ihn. Für einen Besuch sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "tropical-islands"
+    ],
+    "titel": "Tropical Islands",
+    "kategorie": "natur",
+    "ort": "Krausnick",
+    "besuchsdauer": "ein Tag",
+    "eintritt": true,
+    "beschreibung": "Tropical Islands ist ein großer Freizeit- und Wasserpark in Krausnick im Landkreis Dahme-Spreewald. Er befindet sich seit 2004 in einer riesigen Halle, die ursprünglich für den Bau von Luftschiffen errichtet wurde. Die Halle gehört zu den größten freitragenden Hallen der Welt und ist schon von der Autobahn aus zu sehen.\n\nIm Inneren herrscht das ganze Jahr tropisches Klima. Ein Regenwald mit Tausenden Pflanzen, ein Sandstrand an einem großen Becken, eine Lagune, Rutschen und Saunen schaffen das Gefühl eines Urlaubs in der Südsee. Dazu kommen Shows, Restaurants und Übernachtungsmöglichkeiten in Zelten, Lodges und Zimmern. Draußen gibt es im Sommer weitere Becken und eine Liegewiese.\n\nTropical Islands ist besonders bei Familien beliebt, die dem grauen Wetter entfliehen möchten. Für den Besuch sollte man einen ganzen Tag einplanen; die Eintrittspreise sind nicht gering."
+  },
+  {
+    "kandidaten": [
+      "stadt-jueterbog-staette-der-reformation"
+    ],
+    "titel": "Jüterbog – Stätte der Reformation",
+    "kategorie": "stadt",
+    "ort": "Jüterbog",
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "beschreibung": "Jüterbog ist eine Kleinstadt im Landkreis Teltow-Fläming. Die Tafel nennt sie eine Stätte der Reformation, denn hier spielte sich ein Vorspiel zu Martin Luthers Thesenanschlag ab. 1517 predigte der Dominikanermönch Johann Tetzel in Jüterbog und verkaufte Ablassbriefe, mit denen sich Gläubige von Sündenstrafen freikaufen konnten. Viele Menschen aus dem nahen Wittenberg kamen dazu, was Luther empörte und ihn zu seinen 95 Thesen veranlasste.\n\nIn der Nikolaikirche ist der sogenannte Tetzelkasten zu sehen, eine Truhe, in der angeblich das Ablassgeld gesammelt wurde. Die Altstadt ist noch von Teilen der Stadtmauer mit drei prächtigen Toren umgeben. Rathaus, Kirchen und das frühere Mönchenkloster mit einem Kulturzentrum prägen das Stadtbild.\n\nWenige Kilometer entfernt liegt das Kloster Zinna, eine Zisterzienserabtei. Für Jüterbog sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "naturpark-niederlausitzer-landruecken"
+    ],
+    "titel": "Naturpark Niederlausitzer Landrücken",
+    "kategorie": "natur",
+    "ort": "Luckau",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Der Naturpark Niederlausitzer Landrücken liegt westlich des Spreewalds im Süden Brandenburgs und ist rund 580 Quadratkilometer groß. Er umfasst einen Höhenzug aus der vorletzten Eiszeit, den Niederlausitzer Landrücken, und die angrenzenden Niederungen.\n\nDie Landschaft ist abwechslungsreich: Wälder, Heiden, Moore, Seen und kleine Dörfer wechseln sich ab. Ein Teil des Gebiets war früher Braunkohletagebau, und dort sind heute neue Seen und Wildnisflächen entstanden, auf denen sich die Natur ungestört entwickelt. In der Naturlandschaft Wanninchen, einem Naturschutzzentrum, rasten im Herbst Tausende Kraniche. Wölfe, Fischadler und Wiedehopfe leben ebenfalls hier.\n\nFür einen Abstecher eignen sich Wanderungen und Radtouren, eine Beobachtung der Kraniche im Herbst oder ein Besuch des Wasserschlosses Fürstlich Drehna. Man sollte einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "historischer-stadtkern-luckau"
+    ],
+    "titel": "Historischer Stadtkern Luckau",
+    "kategorie": "stadt",
+    "ort": "Luckau",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "Luckau ist eine Stadt im Landkreis Dahme-Spreewald und war vor allem vor dem Dreißigjährigen Krieg eine der wichtigsten Städte der Niederlausitz. Der Stadtkern hat sich viel von seinem historischen Gesicht bewahrt und gehört zu den Städten mit historischen Stadtkernen in Brandenburg.\n\nDer Marktplatz ist von prächtigen Bürgerhäusern mit verzierten Giebeln aus Barock und Renaissance umgeben. Die große Nikolaikirche mit ihrer reichen Barockausstattung überragt die Altstadt. Ein großer Teil der Stadtmauer mit Wiekhäusern und einem Wall ist erhalten. Das frühere Gefängnis in einem alten Kloster, in dem unter anderem Karl Liebknecht inhaftiert war, beherbergt heute ein Museum zur Geschichte der Niederlausitz.\n\nRund um die Stadtmauer führt ein Grüngürtel mit Wegen. Für einen Rundgang durch die Altstadt sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "schloss-luebbenau"
+    ],
+    "titel": "Schloss Lübbenau",
+    "kategorie": "burg",
+    "ort": "Lübbenau/Spreewald",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Schloss Lübbenau ist ein klassizistisches Schloss in Lübbenau im Spreewald, das zwischen 1817 und 1839 für die Grafen zu Lynar erbaut wurde. Die Familie besaß die Herrschaft Lübbenau über Jahrhunderte. Heute ist das Schloss ein Hotel mit Restaurant.\n\nDas Schloss liegt in einem großen Landschaftspark an der Spree, mit alten Bäumen, Wiesen und Wasserläufen. Zum Ensemble gehören eine Orangerie, in der das Spreewald-Museum Ausstellungen zeigt, und ein Marstall. Der Park ist frei zugänglich und lädt zu einem Spaziergang ein.\n\nLübbenau ist einer der wichtigsten Ausgangsorte für Kahnfahrten in den Oberspreewald. Am Hafen warten die Kähne, mit denen man durch die Fließe nach Lehde mit seinem Freilandmuseum fahren kann. Die kleine Altstadt hat eine barocke Kirche. Für Schlosspark und Altstadt sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "luebbenau-spreewald-freilandmuseum-lehde-ledy"
+    ],
+    "titel": "Freilandmuseum Lehde",
+    "kategorie": "museum",
+    "ort": "Lübbenau/Spreewald-Lehde",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "koordinaten_ziel": {
+      "lat": 51.871,
+      "lng": 13.964
+    },
+    "bundesland": "Brandenburg",
+    "artikel": {
+      "titel": "Wikipedia: Freilandmuseum Lehde",
+      "url": "https://de.wikipedia.org/wiki/Freilandmuseum_Lehde"
+    },
+    "beschreibung": "Lehde ist ein kleines Dorf im Spreewald, das zu Lübbenau gehört. Es liegt mitten zwischen den Fließen, und lange Zeit war es nur mit dem Kahn zu erreichen. Heute gibt es auch einen Fußweg, doch die typische Anreise ist immer noch die Kahnfahrt von Lübbenau. Der sorbische Name des Ortes ist Lědy.\n\nIm Freilandmuseum Lehde sind alte Bauernhöfe aus dem Spreewald zu sehen, mit Wohnhäusern, Ställen und Scheunen aus Holz und mit Schilf gedeckten Dächern. Die Häuser sind eingerichtet und zeigen, wie die Menschen hier im 19. Jahrhundert lebten und arbeiteten, wie sie fischten, Gemüse anbauten und ihre Kähne nutzten. Auch die sorbische Kultur mit ihren Trachten und Bräuchen wird vorgestellt.\n\nDas Dorf Lehde selbst ist malerisch, mit Gärten, Brücken und Gasthäusern am Wasser. Für Museum und Kahnfahrt sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "fuerstlich-drehna"
+    ],
+    "titel": "Wasserschloss Fürstlich Drehna",
+    "kategorie": "burg",
+    "ort": "Luckau-Fürstlich Drehna",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Fürstlich Drehna ist ein Ortsteil der Stadt Luckau im Landkreis Dahme-Spreewald. Sein Mittelpunkt ist ein Wasserschloss im Stil der Renaissance, das von einem Graben umgeben ist und in einem großen Landschaftspark liegt.\n\nDas Schloss geht auf eine mittelalterliche Wasserburg zurück und wurde im 16. Jahrhundert ausgebaut. Über die Jahrhunderte gehörte es verschiedenen Adelsfamilien, zuletzt den Fürsten zu Lynar, nach denen der Ort seinen Namen trägt. Heute ist im Schloss ein Hotel untergebracht, und der Park mit alten Bäumen, Teichen und Wegen ist frei zugänglich. Zum Ort gehören auch eine kleine Brauerei und ein Gasthaus.\n\nFürstlich Drehna liegt im Naturpark Niederlausitzer Landrücken, und ganz in der Nähe gibt es Seen, die aus früheren Tagebauen entstanden sind. Für einen Spaziergang durch Park und Ort sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "besucherbergwerk-f60"
+    ],
+    "titel": "Besucherbergwerk F60",
+    "kategorie": "industrie",
+    "ort": "Lichterfeld-Schacksdorf",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Das Besucherbergwerk F60 liegt am Bergheider See nahe Lichterfeld im Landkreis Elbe-Elster. Hier steht eine Abraumförderbrücke, eine der größten beweglichen Arbeitsmaschinen der Welt. Mit über 500 Metern Länge wird sie auch der liegende Eiffelturm der Lausitz genannt.\n\nSolche Förderbrücken wurden im Braunkohletagebau eingesetzt, um die Erdschichten über der Kohle abzutragen und auf der anderen Seite des Tagebaus wieder aufzuschütten. Die F60 in Lichterfeld war nur wenige Jahre in Betrieb, bevor der Tagebau 1992 stillgelegt wurde. Statt sie zu verschrotten, wurde sie als Industriedenkmal erhalten.\n\nBei Führungen steigt man auf die Brücke und läuft über Treppen und Stege bis in luftige Höhe, mit weitem Blick über den See und die Bergbaufolgelandschaft. Am Abend wird die Brücke farbig angestrahlt, und es finden Konzerte statt. Für den Besuch sollte man etwa zwei Stunden einplanen; festes Schuhwerk ist sinnvoll."
+  },
+  {
+    "kandidaten": [
+      "historischer-stadtkern-doberlug"
+    ],
+    "titel": "Kloster und Schloss Doberlug",
+    "kategorie": "burg",
+    "ort": "Doberlug-Kirchhain",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "Doberlug-Kirchhain ist eine Doppelstadt im Süden Brandenburgs, die 1950 aus den benachbarten Kleinstädten Doberlug und Kirchhain entstand. Die Tafel weist auf den historischen Stadtkern von Doberlug hin, der um ein Kloster gewachsen ist.\n\nIm 12. Jahrhundert gründeten Zisterziensermönche hier ein Kloster, das zu den bedeutendsten in der Niederlausitz gehörte. Die romanische Klosterkirche aus Backstein ist erhalten und eindrucksvoll. Nach der Reformation wurde aus dem Klosterbesitz das Schloss Doberlug, ein Renaissanceschloss mit Wassergraben, das von sächsischen Herzögen genutzt wurde. Nach aufwendiger Sanierung war es 2014 Ort der Brandenburgischen Landesausstellung und wird heute für Ausstellungen genutzt.\n\nIn Kirchhain erinnert ein Museum an die Tradition der Weißgerber, die hier Leder herstellten. Für Kloster und Schloss sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "gartenstadt-marga-senftenberg"
+    ],
+    "titel": "Gartenstadt Marga",
+    "kategorie": "stadt",
+    "ort": "Senftenberg-Brieske",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Die Gartenstadt Marga in Brieske bei Senftenberg ist eine Werkssiedlung, die von 1907 bis in die 1910er-Jahre für die Arbeiter einer Braunkohlengrube gebaut wurde. Sie gilt als eine der ersten Gartenstädte in Deutschland.\n\nDie Idee der Gartenstadt war damals neu: Statt enger Mietskasernen sollten die Arbeiter in gesunden Häusern mit eigenem Garten wohnen. In Marga gruppieren sich die Häuser kreisförmig um einen zentralen Marktplatz mit Kirche, Schule, Gasthaus und Läden. Die Häuser sind abwechslungsreich gestaltet, mit Giebeln, Erkern und farbigen Fassaden, sodass trotz der einheitlichen Planung kein eintöniges Bild entsteht.\n\nNach der Wende wurde die Siedlung umfassend saniert und ist heute ein gefragter Wohnort und ein Denkmal der Industriekultur. Ein Rundgang mit Infotafeln erklärt die Geschichte. Für einen Spaziergang sollte man etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "eurospeedway-lausitz"
+    ],
+    "titel": "Lausitzring",
+    "kategorie": "industrie",
+    "ort": "Schipkau-Klettwitz",
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "beschreibung": "Der Lausitzring, früher EuroSpeedway Lausitz, ist eine Motorsport-Anlage im Ortsteil Klettwitz der Gemeinde Schipkau in der Niederlausitz, rund 115 Kilometer südlich von Berlin. Er wurde im Jahr 2000 auf einem früheren Braunkohletagebaugelände eröffnet.\n\nZur Anlage gehören ein großes Oval nach amerikanischem Vorbild und eine Rennstrecke im Inneren, die für Rennen von Autos und Motorrädern genutzt wird. Auf dem Lausitzring fanden unter anderem Rennen der Tourenwagen- und Superbike-Serien statt. Heute wird die Anlage auch als Teststrecke für die Fahrzeugentwicklung genutzt, und es gibt Fahrertrainings und Veranstaltungen.\n\nBei Rennen und Events können Zuschauer die Tribünen besuchen. An anderen Tagen ist das Gelände nur eingeschränkt zugänglich, daher sollte man vorher prüfen, was stattfindet. In der Umgebung liegen die Seen des Lausitzer Seenlands und die Förderbrücke F60."
+  },
+  {
+    "kandidaten": [
+      "saengerstadt-finsterwalde"
+    ],
+    "titel": "Sängerstadt Finsterwalde",
+    "kategorie": "stadt",
+    "ort": "Finsterwalde",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "Finsterwalde ist die größte Stadt im Landkreis Elbe-Elster im Süden Brandenburgs. Den Beinamen Sängerstadt verdankt sie einem Lied: Ende des 19. Jahrhunderts entstand Wir sind die Sänger von Finsterwalde, ein heiteres Lied über eine Gruppe von Sängern, das in ganz Deutschland bekannt wurde.\n\nDie Stadt hat diesen Ruf angenommen und feiert regelmäßig ein Sängerfest, bei dem Chöre aus vielen Orten auftreten. Auf dem Marktplatz steht ein Brunnen mit Sängerfiguren. Das Schloss Finsterwalde, ein Renaissancebau, ist heute ein Sitz der Stadtverwaltung und kann teilweise besichtigt werden. Die Altstadt hat Bürgerhäuser und die Trinitatiskirche.\n\nIm Kreismuseum erfährt man mehr über die Geschichte der Stadt, die durch Tuchmacherei und Industrie geprägt wurde. Für einen Bummel durch die Altstadt sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "kunstguss-museum-lauchhammer"
+    ],
+    "titel": "Kunstgussmuseum Lauchhammer",
+    "kategorie": "museum",
+    "ort": "Lauchhammer",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Lauchhammer im Landkreis Oberspreewald-Lausitz ist seit dem 18. Jahrhundert für seinen Kunstguss bekannt. Im Eisenwerk Lauchhammer wurden erstmals in Deutschland große Figuren aus Eisen gegossen, später auch aus Bronze. Viele Denkmäler, Brunnenfiguren und Plastiken in Deutschland und anderen Ländern stammen aus Lauchhammer.\n\nDas Kunstgussmuseum wurde 1993 eröffnet und zeigt die Geschichte dieser Tradition. Zu sehen sind Gussmodelle, Figuren, Reliefs, Grabdenkmäler und Gebrauchsgegenstände aus Eisen und Bronze sowie Werkzeuge der Gießer. Man erfährt, wie eine Figur vom Modell über die Gussform bis zum fertigen Kunstwerk entsteht.\n\nLauchhammer war außerdem ein Zentrum der Braunkohle- und Energieindustrie. Die Biotürme, frühere Kläranlagen einer Kokerei, sind heute ein Industriedenkmal mit Aussichtsplattform. Für das Museum sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "naturpark-niederlausitzer-heidelandschaft"
+    ],
+    "titel": "Naturpark Niederlausitzer Heidelandschaft",
+    "kategorie": "natur",
+    "ort": "Bad Liebenwerda",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Der Naturpark Niederlausitzer Heidelandschaft liegt im Süden Brandenburgs, im Landkreis Elbe-Elster, und umfasst rund 480 Quadratkilometer. Hier ist die älteste Landschaft Brandenburgs zu finden: Sie wurde von Gletschern der vorletzten Eiszeit vor etwa 180.000 Jahren geformt und später kaum noch verändert.\n\nDie Landschaft wird von Kiefernwäldern, Heideflächen, Mooren, Teichen und den Auen der Schwarzen Elster geprägt. Weite Teile waren früher Truppenübungsplatz oder Tagebau und haben sich zu wertvollen Lebensräumen entwickelt. Im Spätsommer blüht die Heide lila. Hier leben Wölfe, Kraniche, Ziegenmelker und viele Insektenarten.\n\nAm Rand des Naturparks liegen Kurorte wie Bad Liebenwerda und die Stadt Uebigau. Für einen Abstecher eignen sich Radtouren, Wanderungen durch die Heide oder ein Besuch der Teiche. Man sollte einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "kulturschloss-grossenhain"
+    ],
+    "titel": "Kulturschloss Großenhain",
+    "kategorie": "burg",
+    "ort": "Großenhain",
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "beschreibung": "Großenhain ist eine Große Kreisstadt im Landkreis Meißen, nördlich von Dresden. Mitten in der Stadt steht das Schloss Großenhain, das heute unter dem Namen Kulturschloss als Kulturzentrum genutzt wird.\n\nDas Schloss geht auf eine mittelalterliche Burg zurück und wurde in der Renaissance umgebaut. Nach Jahren des Verfalls wurde es saniert und beherbergt heute Räume für Kunst, Konzerte, Theater, Tagungen und Ausstellungen. Der Schlosshof und die Wehrmauern vermitteln noch einen Eindruck von der alten Anlage.\n\nGroßenhain hat außerdem einen großen Marktplatz mit dem Rathaus und die Marienkirche. Die Stadt war lange von der Textilindustrie geprägt. In der Nähe liegen der Barockgarten Zabeltitz und das Schloss Schönfeld. Für einen Besuch des Kulturschlosses und einen Bummel durch die Stadt sollte man etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "koenigsbruecker-heide"
+    ],
+    "titel": "Königsbrücker Heide",
+    "kategorie": "natur",
+    "ort": "Königsbrück",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Die Königsbrücker Heide liegt in der Westlausitz nördlich von Königsbrück. Mit fast 7000 Hektar ist sie eines der größten Naturschutzgebiete Deutschlands und das größte in Sachsen.\n\nÜber ein Jahrhundert lang war das Gebiet ein Truppenübungsplatz, zuerst der sächsischen Armee, später der Wehrmacht und schließlich der sowjetischen Streitkräfte. Nach deren Abzug 1992 wurde es unter Schutz gestellt. Seither darf sich die Natur in großen Teilen ungestört entwickeln: Heideflächen wachsen zu, Wälder entstehen, Moore und Gewässer bilden sich. Wölfe, Seeadler und viele seltene Arten leben hier.\n\nWeil das Gebiet stellenweise noch mit Munition belastet ist, darf man es nur auf ausgewiesenen Wegen betreten. Ein Besucherzentrum in Königsbrück und Aussichtstürme am Rand ermöglichen einen Einblick in die Wildnis. Für eine Wanderung auf den erlaubten Wegen sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "schloss-schoenfeld"
+    ],
+    "titel": "Schloss Schönfeld",
+    "kategorie": "burg",
+    "ort": "Schönfeld (Landkreis Meißen)",
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "beschreibung": "Schloss Schönfeld liegt in der Gemeinde Schönfeld im Landkreis Meißen, östlich von Großenhain. Es wurde als Wasserburg im 13. Jahrhundert erstmals erwähnt und im Lauf der Jahrhunderte zu einem Schloss ausgebaut. Seine heutige Gestalt mit Türmen und Giebeln erhielt es vor allem im 19. Jahrhundert im Stil der Neorenaissance.\n\nDas Schloss ist von einem Wassergraben und einem Park umgeben. Über die Jahrhunderte gehörte es verschiedenen Adelsfamilien. Nach dem Zweiten Weltkrieg wurde es anders genutzt und verfiel teilweise. Seit einigen Jahren wird es von einem Verein und der Gemeinde wiederbelebt und für Veranstaltungen, Führungen und Feste genutzt.\n\nRund um Schönfeld liegt eine ruhige ländliche Gegend mit Feldern und kleinen Dörfern. Für Reisende auf der A13 ist das Schloss ein kurzer Abstecher, der sich mit dem Barockgarten Zabeltitz verbinden lässt."
+  },
+  {
+    "kandidaten": [
+      "barockgarten-zabeltitz"
+    ],
+    "titel": "Barockgarten Zabeltitz",
+    "kategorie": "natur",
+    "ort": "Großenhain-Zabeltitz",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Zabeltitz ist ein Straßendorf, das zur Stadt Großenhain im Norden des Landkreises Meißen gehört. Überregional bekannt ist es durch seine Schloss- und Parkanlage, besonders den Barockgarten, der zu den am besten erhaltenen Barockgärten in Sachsen zählt.\n\nDer Garten wurde im frühen 18. Jahrhundert unter August dem Starken angelegt, der Zabeltitz als Lustschloss nutzte. Er ist streng geometrisch gestaltet, mit langen Wasserbecken, Alleen, Hecken, Rasenflächen und Sandsteinfiguren. Am Ende der Hauptachse steht das Palais, ein barocker Bau, und daneben das Alte Schloss aus der Renaissance. Ein englischer Landschaftspark schließt an.\n\nDer Garten ist frei zugänglich und lädt zu einem ruhigen Spaziergang ein. Im Sommer finden hier Konzerte und Feste statt. Für einen Rundgang sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "schloss-wackerbarth"
+    ],
+    "titel": "Schloss Wackerbarth",
+    "kategorie": "burg",
+    "ort": "Radebeul",
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "beschreibung": "Schloss Wackerbarth, ursprünglich Wackerbarths Ruh genannt, liegt im Radebeuler Stadtteil Niederlößnitz an den Hängen des Elbtals bei Dresden. Das Barockschloss wurde im 18. Jahrhundert für den sächsischen Minister August Christoph von Wackerbarth als Alterssitz gebaut und ist von Weinbergen umgeben.\n\nHeute ist Schloss Wackerbarth das Sächsische Staatsweingut und wird als Erlebnisweingut geführt. Bei Führungen erfährt man, wie Wein und Sekt hergestellt werden, und kann im Sektkeller die traditionelle Flaschengärung sehen. In der Vinothek kann man Weine aus Sachsen probieren und kaufen. Ein Barockgarten mit Belvedere gehört zum Ensemble.\n\nDie Lößnitz um Radebeul gehört zum kleinen, aber feinen Weinbaugebiet Sachsen, einem der nördlichsten in Europa. Für Schloss und Weinprobe sollte man etwa zwei Stunden einplanen; Fahrer bleiben bei Traubensaft."
+  },
+  {
+    "kandidaten": [
+      "heinrich-zille-stadt-radeberg"
+    ],
+    "titel": "Heinrich-Zille-Stadt Radeberg",
+    "kategorie": "stadt",
+    "ort": "Radeberg",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "Radeberg ist eine Große Kreisstadt im Landkreis Bautzen am Rand der Dresdner Heide. Hier wurde 1858 Heinrich Zille geboren, der später in Berlin mit seinen Zeichnungen vom Leben der einfachen Leute in den Hinterhöfen berühmt wurde. Die Stadt nennt sich deshalb Heinrich-Zille-Stadt, und ein Denkmal und Erinnerungsorte sind ihm gewidmet.\n\nBekannt ist Radeberg auch für sein Bier. Die Radeberger Brauerei wurde im 19. Jahrhundert gegründet und braut ein Pilsner, das in ganz Deutschland getrunken wird. Bei Führungen kann man die Brauerei besichtigen.\n\nÜber der Stadt steht das Schloss Klippenstein, ein Renaissanceschloss mit einem Museum zur Stadtgeschichte. Die Altstadt hat einen Marktplatz mit Rathaus und Bürgerhäusern. Rund um Radeberg laden die Wälder der Dresdner Heide und das Seifersdorfer Tal zu Spaziergängen ein. Für einen Besuch sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "loessnitzgrundbahn"
+    ],
+    "titel": "Lößnitzgrundbahn",
+    "kategorie": "industrie",
+    "ort": "Radebeul",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "beschreibung": "Die Lößnitzgrundbahn ist eine Schmalspurbahn mit einer Spurweite von 750 Millimetern, die von Radebeul Ost über Moritzburg nach Radeburg fährt. Sie wurde in den 1880er-Jahren eröffnet und wird bis heute im regulären Fahrplan mit Dampflokomotiven betrieben.\n\nDie Strecke ist rund 16 Kilometer lang. Sie führt zunächst durch den Lößnitzgrund, ein enges, bewaldetes Tal mit Weinbergen am Rand, und dann über die Moritzburger Teichlandschaft. Unterwegs liegt Schloss Moritzburg, das prächtige Jagdschloss Augusts des Starken auf einer Insel in einem See. Die Bahn hält in der Nähe, sodass man die Fahrt gut mit einem Schlossbesuch verbinden kann.\n\nFür Familien und Eisenbahnfreunde ist eine Fahrt mit der Lößnitzgrundbahn ein Erlebnis. An bestimmten Tagen fahren auch historische Züge. Für Hin- und Rückfahrt mit Besuch in Moritzburg sollte man einen halben Tag einplanen."
+  }
+]

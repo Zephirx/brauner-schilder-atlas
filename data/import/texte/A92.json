@@ -1,0 +1,128 @@
+[
+  {
+    "kandidaten": [
+      "wallfahrtskirche-woerth-mutter-vom-guten-rat"
+    ],
+    "titel": "Wallfahrtskirche Wörth an der Isar",
+    "kategorie": "kirche",
+    "ort": "Wörth an der Isar",
+    "besuchsdauer": "30 Min.",
+    "eintritt": false,
+    "beschreibung": "Wörth an der Isar ist eine Gemeinde im niederbayerischen Landkreis Landshut, im Tal der Isar zwischen Landshut und Dingolfing. Die Pfarrkirche St. Laurentius ist seit 1944 Ziel einer Wallfahrt zur Mutter vom Guten Rat, auf die die Tafel hinweist. Die Pfarrei selbst wurde erst 1935 errichtet.\n\nVerehrt wird eine Nachbildung des Gnadenbildes Maria vom Guten Rat, dessen Original sich im italienischen Genazzano bei Rom befindet. Dieses Marienbild zeigt die Muttergottes mit dem Kind, die zärtlich ihre Wange an das Kind lehnt. Die Wallfahrt entstand während des Zweiten Weltkriegs, als viele Menschen in ihrer Not Trost suchten, und wird bis heute gepflegt.\n\nDie Kirche liegt im Ortskern und ist meist tagsüber geöffnet. Die Isarauen rund um Wörth eignen sich für Spaziergänge und Radtouren auf dem Isarradweg. Für einen kurzen Besuch der Kirche sollte man etwa eine halbe Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "schloss-schleissheim"
+    ],
+    "titel": "Schlossanlage Schleißheim",
+    "kategorie": "burg",
+    "ort": "Oberschleißheim",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "beschreibung": "Die Schlossanlage Schleißheim liegt in Oberschleißheim nördlich von München. Von 1726 bis 1918 war sie Sommersitz der bayerischen Kurfürsten und Könige aus dem Haus Wittelsbach. Sie gehört zu den bedeutendsten Barockanlagen in Deutschland und besteht aus drei Schlössern in einem großen Park.\n\nDas Alte Schloss geht auf ein Landhaus Herzog Wilhelms V. zurück und zeigt heute Ausstellungen zur Volksfrömmigkeit und zur Geschichte Preußens. Das Neue Schloss ließ Kurfürst Max Emanuel ab 1701 als prunkvolle Residenz bauen. Es besitzt ein riesiges Treppenhaus, festliche Säle mit Deckengemälden und eine Gemäldegalerie mit Barockbildern. Am anderen Ende des Parks liegt das Jagdschlösschen Lustheim mit einer bedeutenden Sammlung Meißener Porzellans.\n\nDer Hofgarten mit Kanälen, Kaskade und Hecken ist einer der wenigen erhaltenen Barockgärten Deutschlands. Gleich nebenan liegt die Flugwerft Schleißheim des Deutschen Museums. Man sollte einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "besucherpark-flughafen-muenchen-franz-josef-strauss"
+    ],
+    "titel": "Besucherpark Flughafen München",
+    "kategorie": "industrie",
+    "ort": "Flughafen München",
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "koordinaten_ziel": {
+      "lat": 48.3445,
+      "lng": 11.77
+    },
+    "bundesland": "Bayern",
+    "beschreibung": "Der Flughafen München Franz Josef Strauß ist der Verkehrsflughafen der bayerischen Landeshauptstadt und einer der größten Flughäfen Deutschlands. Er liegt im Erdinger Moos nordöstlich von München und wurde 1992 eröffnet, als der alte Flughafen in Riem zu klein geworden war. Die Tafel weist auf den Besucherpark hin.\n\nIm Besucherpark kann man den Flugbetrieb aus der Nähe erleben. Vom Besucherhügel blickt man über die Start- und Landebahnen und sieht die Flugzeuge starten und landen. Auf dem Gelände stehen historische Flugzeuge, darunter Verkehrsflugzeuge vergangener Jahrzehnte, die man teilweise von innen besichtigen kann. Ein Informationszentrum erklärt, wie ein großer Flughafen funktioniert.\n\nVon hier aus starten außerdem Rundfahrten über das Flughafengelände. Für Familien gibt es Spielplätze und ein Restaurant. Für den Besuch sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "erding-historische-altstadt"
+    ],
+    "titel": "Historische Altstadt Erding",
+    "kategorie": "stadt",
+    "ort": "Erding",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Erding ist eine altbayerische Herzogstadt und Große Kreisstadt nordöstlich von München. Sie wurde im 13. Jahrhundert von den Wittelsbacher Herzögen gegründet und war über Jahrhunderte ein wichtiger Marktort im fruchtbaren Umland.\n\nDie Altstadt hat ihren historischen Grundriss bewahrt. Ihr Wahrzeichen ist der Schöne Turm, ein früherer Stadtturm aus dem Mittelalter mit spitzem Helm. Die Stadtpfarrkirche St. Johannes ist eine große gotische Backsteinkirche mit einem frei stehenden Glockenturm. Am Schrannenplatz und in der Langen Zeile stehen Bürgerhäuser mit barocken und klassizistischen Fassaden, und in der Nähe liegt die Wallfahrtskirche Heilig Blut.\n\nErding ist auch für sein Weißbier bekannt, das hier in großen Mengen gebraut wird, und für die Therme Erding am Stadtrand. Das Museum Erding erzählt von der Geschichte der Stadt und des Landkreises. Für einen Bummel sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "therme-erding"
+    ],
+    "titel": "Therme Erding",
+    "kategorie": "stadt",
+    "ort": "Erding",
+    "besuchsdauer": "ein Tag",
+    "eintritt": true,
+    "beschreibung": "Die Therme Erding ist ein Thermalbad am Stadtrand von Erding mit staatlich anerkanntem Thermalheilwasser. Sie gilt als eine der größten Thermen der Welt. Ihr Wasser stammt aus einer Quelle in großer Tiefe, die eigentlich bei einer Bohrung nach Erdöl entdeckt wurde.\n\nDas Bad besteht aus mehreren Bereichen. Im Thermenparadies unter einer großen Glaskuppel gibt es Becken mit warmem Wasser, Palmen und eine Lagune, die an die Südsee erinnert. Im Rutschenparadies Galaxy reihen sich zahlreiche Wasserrutschen aneinander, von gemütlich bis rasant. Dazu kommt ein großer Saunabereich mit vielen verschiedenen Saunen, und ein Wellenbad sorgt für Badespaß.\n\nDie Therme ist an Wochenenden und in den Ferien oft gut besucht. Familien mit Kindern zieht es vor allem in den Rutschenbereich, während Erwachsene die ruhigeren Bereiche nutzen. Für den Besuch sollte man einen ganzen Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "kastulusmuenster-moosburg-a-d-isar"
+    ],
+    "titel": "Kastulusmünster Moosburg",
+    "kategorie": "kirche",
+    "ort": "Moosburg an der Isar",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Das Münster St. Kastulus ist die Hauptkirche der Stadt Moosburg an der Isar im Landkreis Freising. Die Kirche geht auf ein Kloster zurück, das schon im 8. Jahrhundert gegründet wurde und die Reliquien des heiligen Kastulus, eines römischen Märtyrers, aufnahm. Später wurde daraus ein Kollegiatstift.\n\nDer heutige Bau ist eine romanische Basilika aus dem 12. Jahrhundert, die später gotisch verändert wurde. Am Westportal sind romanische Steinfiguren erhalten. Herzstück der Ausstattung ist der spätgotische Hochaltar von Hans Leinberger, einem der bedeutendsten Bildschnitzer seiner Zeit. Der Altar zeigt die Muttergottes mit Heiligen und ist ein Meisterwerk der Holzschnitzkunst.\n\nMoosburg selbst ist eine kleine Stadt an Isar und Amper mit einer Altstadt rund um das Münster. Im Zweiten Weltkrieg lag hier ein großes Kriegsgefangenenlager, an das eine Gedenkstätte erinnert. Für das Münster sollte man etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "die-gotische-stadt-landshut"
+    ],
+    "titel": "Die gotische Stadt Landshut",
+    "kategorie": "stadt",
+    "ort": "Landshut",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "beschreibung": "Landshut ist die Hauptstadt von Niederbayern und liegt an der Isar. Im späten Mittelalter war Landshut Residenz der reichen Herzöge von Bayern-Landshut und eines der wichtigsten politischen und kulturellen Zentren in Süddeutschland. Aus dieser Zeit stammen viele gotische Bauten, weshalb sich Landshut als gotische Stadt bezeichnet.\n\nDie prächtige Altstadt ist eine breite Straße, gesäumt von hohen Bürgerhäusern mit spitzen Giebeln. An ihrem Ende ragt die Martinskirche auf, deren Turm mit rund 130 Metern der höchste Backsteinturm der Welt ist. Die Stadtresidenz ist ein Renaissancepalast nach italienischem Vorbild, und über der Stadt thront die Burg Trausnitz.\n\nAlle vier Jahre feiert die Stadt die Landshuter Hochzeit, eines der größten historischen Feste Europas. Es erinnert an die prunkvolle Hochzeit des Herzogssohns Georg mit der polnischen Königstochter Hedwig im Jahr 1475. Für die Altstadt sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "burg-trausnitz"
+    ],
+    "titel": "Burg Trausnitz Landshut",
+    "kategorie": "burg",
+    "ort": "Landshut",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Die Burg Trausnitz thront auf einem Hügel über der Altstadt von Landshut. Sie wurde ab 1204 von den Wittelsbacher Herzögen gegründet, im selben Jahr wie die Stadt, und war über Jahrhunderte ihre Residenz. Von der Burg hat man einen weiten Blick über die Dächer von Landshut und das Isartal.\n\nDie Anlage vereint Bauten aus mehreren Epochen. Aus dem Mittelalter stammen die romanische Burgkapelle mit wertvollen Figuren und die Wehrmauern. In der Renaissance ließ Herzog Wilhelm V. die Burg prächtig umbauen. Berühmt ist die Narrentreppe, deren Wände mit lebensgroßen Figuren der italienischen Commedia dell’Arte bemalt sind, einzigartig nördlich der Alpen.\n\nBei Führungen sieht man die herzoglichen Wohnräume. Außerdem zeigt die Kunst- und Wunderkammer, eine Sammlung des Bayerischen Nationalmuseums, kostbare und seltsame Dinge, wie sie Fürsten im 16. Jahrhundert sammelten. Für den Besuch sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "dingolfing"
+    ],
+    "titel": "Dingolfing",
+    "kategorie": "stadt",
+    "ort": "Dingolfing",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Dingolfing ist die Kreisstadt des Landkreises Dingolfing-Landau in Niederbayern und liegt an der Isar. Die Stadt ist vor allem als Standort eines großen Werks von BMW bekannt, das zu den größten Automobilwerken Europas gehört und Tausenden Menschen aus der Region Arbeit gibt.\n\nDoch Dingolfing hat auch eine lange Geschichte. Schon im 8. Jahrhundert fanden hier Versammlungen der bayerischen Herzöge und Bischöfe statt. Die Stadt besteht aus der Unteren Stadt an der Isar und der Oberen Stadt auf einer Anhöhe. Dort steht das Herzogsschloss, ein spätgotischer Backsteinbau, in dem heute ein Museum untergebracht ist. Die Pfarrkirche St. Johannes ist eine große gotische Backsteinhalle, und der Storchenturm ist ein Rest der Stadtbefestigung.\n\nDas Museum Dingolfing erzählt von der Geschichte der Stadt und vom Automobilbau bei Glas und BMW. Für einen Rundgang sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "landau-a-d-isar-vorgeschichtsmuseum"
+    ],
+    "titel": "Landau an der Isar: Vorgeschichtsmuseum",
+    "kategorie": "museum",
+    "ort": "Landau an der Isar",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Landau an der Isar ist die zweitgrößte Stadt im Landkreis Dingolfing-Landau und mit ihrer Gründung im Jahr 1224 die älteste. Die Altstadt liegt auf einer Anhöhe über dem Isartal und wird von der barocken Stadtpfarrkirche Mariä Himmelfahrt überragt. Die Tafel weist auf das Niederbayerische Archäologiemuseum hin.\n\nDas Museum ist im Kastenhof untergebracht, einem früheren herzoglichen Speicher. Es zeigt die Vorgeschichte des fruchtbaren Isartals und des Gäubodens von der Steinzeit bis zu den Kelten und Römern. Die Region wurde schon sehr früh von Bauern besiedelt, und Ausgrabungen haben zahlreiche Funde zutage gebracht: Werkzeuge, Keramik, Schmuck und Grabbeigaben. Nachbauten und Modelle zeigen, wie die Menschen damals lebten.\n\nIn der Nähe liegt ein steinzeitliches Freilichtgelände. Die Steinfelskirche, in einen Hang gebaut, ist eine weitere Besonderheit Landaus. Für das Museum sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "st-jakob-in-plattling"
+    ],
+    "titel": "St. Jakob in Plattling",
+    "kategorie": "kirche",
+    "ort": "Plattling",
+    "besuchsdauer": "30 Min.",
+    "eintritt": false,
+    "beschreibung": "St. Jakob ist eine Friedhofskirche in Plattling im Landkreis Deggendorf, nahe der Isar kurz vor ihrer Mündung in die Donau. Sie gehört zur Pfarrei St. Magdalena und ist eines der ältesten Bauwerke der Stadt.\n\nDie Kirche ist eine romanische Basilika aus dem Mittelalter, die in der Gotik umgebaut wurde. Von außen wirkt sie schlicht, doch die Architektur mit ihrem Mittelschiff und den niedrigeren Seitenschiffen zeigt, dass sie einmal eine bedeutende Kirche war. Im Inneren sind Reste mittelalterlicher Ausstattung und Grabmäler erhalten. Rund um die Kirche liegt der Friedhof.\n\nPlattling selbst ist ein Verkehrsknoten mit einem großen Bahnhof, an dem sich mehrere Strecken treffen. Die Isarauen und die nahe Donau eignen sich für Spaziergänge und Radtouren. Öffnungszeiten der Kirche sollte man vorher klären. Für einen Besuch sollte man etwa eine halbe Stunde einplanen."
+  }
+]

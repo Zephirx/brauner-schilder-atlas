@@ -1,0 +1,642 @@
+[
+  {
+    "kandidaten": [
+      "naturpark-lauenburgische-seen"
+    ],
+    "titel": "Naturpark Lauenburgische Seen",
+    "kategorie": "natur",
+    "ort": "Ratzeburg",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Der Naturpark Lauenburgische Seen wurde 1961 gegründet und gehört zu den ältesten Naturparks in Schleswig-Holstein. Er liegt im Kreis Herzogtum Lauenburg im Südosten des Landes, direkt an der Grenze zu Mecklenburg-Vorpommern.\n\nDie Landschaft wurde von der letzten Eiszeit geformt. Gletscher hinterließen Hügel, Rinnen und zahlreiche Seen, darunter den Ratzeburger See, den Schaalsee und viele kleinere Gewässer. Dazwischen liegen Buchenwälder, Moore, Wiesen und kleine Dörfer. Mitten im Ratzeburger See liegt die Inselstadt Ratzeburg mit ihrem romanischen Dom aus Backstein, den Heinrich der Löwe stiften ließ.\n\nFür einen Abstecher eignen sich eine Wanderung oder Radtour um einen der Seen, eine Kanufahrt oder ein Besuch in Ratzeburg mit Dom und Altstadt. Im Sommer kann man in vielen Seen baden."
+  },
+  {
+    "kandidaten": [
+      "unesco-biosphaerenreservat-schaalsee"
+    ],
+    "titel": "UNESCO-Biosphärenreservat Schaalsee",
+    "kategorie": "natur",
+    "ort": "Zarrentin am Schaalsee",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Das Biosphärenreservat Schaalsee liegt im Westen Mecklenburg-Vorpommerns an der Grenze zu Schleswig-Holstein. Seit 2000 ist es von der UNESCO als Biosphärenreservat anerkannt.\n\nVon 1952 bis 1990 lagen weite Teile der Landschaft im Sperrgebiet an der innerdeutschen Grenze. Weil hier kaum jemand hinkam, konnte sich die Natur ungestört entwickeln. Heute ist der Schaalsee mit seinen vielen Buchten, Inseln und Halbinseln einer der tiefsten Seen Norddeutschlands, umgeben von Wäldern, Mooren und Wiesen. Seeadler, Kraniche, Fischotter und viele seltene Pflanzen leben hier.\n\nIn Zarrentin informiert das Pahlhuus, das Informationszentrum des Biosphärenreservats, über Natur und Geschichte. Von dort führen Wanderwege und Radrouten am Ufer entlang. Für einen Abstecher eignen sich eine Wanderung, eine Radtour oder ein Bad im klaren Wasser des Sees."
+  },
+  {
+    "kandidaten": [
+      "grenzhus-schlagsdorf-informationszentrum-zur-innerdeutschen-grenze",
+      "ehemalige-innerdeutsche-grenze-1945-1990"
+    ],
+    "slug": "grenzhus-schlagsdorf",
+    "titel": "Grenzhus Schlagsdorf",
+    "kategorie": "museum",
+    "ort": "Schlagsdorf",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "koordinaten_ziel": {
+      "lat": 53.7335,
+      "lng": 10.8227
+    },
+    "bundesland": "Mecklenburg-Vorpommern",
+    "beschreibung": "Zwei Tafeln an der A20 erinnern an die innerdeutsche Grenze, die bis 1990 zwischen Lübeck und Mecklenburg verlief. In Schlagsdorf im Landkreis Nordwestmecklenburg, nur wenige Kilometer von der früheren Grenze entfernt, informiert das Grenzhus über die Geschichte der Teilung.\n\nDie Ausstellung zeigt, wie die DDR die Grenze ausbaute und überwachte, wie Menschen im Sperrgebiet lebten und welche Folgen Zwangsaussiedlungen für viele Familien hatten. Berichte von Zeitzeugen, Fotos und Dokumente machen die Geschichte greifbar. Auch die Fluchtversuche und das Schicksal von Menschen, die dabei ums Leben kamen, werden dargestellt.\n\nDraußen ist ein Freigelände mit rekonstruierten Grenzanlagen zu sehen: Zaun, Kolonnenweg, Wachturm und Signalanlagen. Von hier aus führen Wege zum früheren Grenzstreifen, der heute Teil des Grünen Bandes ist, eines Biotopverbunds entlang der einstigen Grenze. Für den Besuch sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "museen-und-musik-kulturort-schoenberg-in-mecklenburg"
+    ],
+    "titel": "Kulturort Schönberg",
+    "kategorie": "stadt",
+    "ort": "Schönberg (Mecklenburg)",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "Schönberg ist eine kleine Stadt im Landkreis Nordwestmecklenburg, nicht weit von Lübeck. Historisch war sie Hauptort des Fürstentums Ratzeburg, eines kleinen Landesteils von Mecklenburg-Strelitz, der vom übrigen Land getrennt lag. Die Tafel stellt Schönberg als Kulturort mit Museen und Musik vor.\n\nIm Volkskundemuseum und im Bechelsdorfer Schulzenhaus, einem niederdeutschen Hallenhaus aus dem 18. Jahrhundert, wird das ländliche Leben im Ratzeburger Land gezeigt, mit Möbeln, Trachten und Arbeitsgeräten. Die Stadtkirche St. Laurentius ist ein gotischer Backsteinbau, in dem regelmäßig Konzerte stattfinden.\n\nSchönberg selbst ist ruhig und überschaubar, mit einem kleinen Markt und alten Häusern. Für Reisende auf der A20 bietet sich ein Halt mit Museumsbesuch an, der sich gut mit einem Abstecher ins nahe Lübeck oder an den Schaalsee verbinden lässt."
+  },
+  {
+    "kandidaten": [
+      "klosterstadt-rehna"
+    ],
+    "titel": "Klosterstadt Rehna",
+    "kategorie": "kirche",
+    "ort": "Rehna",
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "beschreibung": "Rehna ist eine kleine Landstadt im Landkreis Nordwestmecklenburg. Im Mittelalter entstand hier ein Nonnenkloster, das im Lauf seiner Geschichte von Benediktinerinnen, Prämonstratenserinnen und schließlich Zisterzienserinnen bewohnt wurde, bis es 1552 im Zuge der Reformation aufgehoben wurde.\n\nErhalten sind die Klosterkirche, ein Backsteinbau mit Teilen aus Romanik und Gotik, und Gebäude der Klausur mit einem Kreuzgang. Die Anlage gehört zu den am besten erhaltenen mittelalterlichen Klosteranlagen in Mecklenburg. In der Kirche sind ein mittelalterlicher Altar und Wandmalereien zu sehen. Der Kreuzgang und andere Räume werden heute für Ausstellungen und Veranstaltungen genutzt.\n\nRehna liegt an der Radegast, einem kleinen Fluss, in einer ruhigen, ländlichen Gegend. Für Reisende auf der A20 ist das Kloster ein lohnender Halt abseits der bekannten Ziele."
+  },
+  {
+    "kandidaten": [
+      "schloss-bothmer-kluetz"
+    ],
+    "titel": "Schloss Bothmer",
+    "kategorie": "burg",
+    "ort": "Klütz",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Schloss Bothmer in Klütz ist das größte barocke Schloss in Mecklenburg-Vorpommern. Es wurde von 1726 bis 1732 für Hans Caspar von Bothmer erbaut, einen hannoverschen Diplomaten, der lange in London tätig war. Der Einfluss englischer Landsitze ist an dem Backsteinbau gut zu erkennen.\n\nDie Anlage besteht aus einem Haupthaus und Seitenflügeln, die einen Ehrenhof umschließen, und ist von einem Wassergraben umgeben. Sehenswert sind das Vestibül, der Gartensaal und der Festsaal. Eine Ausstellung erzählt die Geschichte der Familie Bothmer und des Schlosses. Zum Schloss führt die Festonallee, eine Allee aus Linden, deren Äste zu Girlanden verflochten sind.\n\nDer Schlosspark lädt zu Spaziergängen ein. Klütz liegt im Klützer Winkel, einer hügeligen Landschaft nahe der Ostsee; das Seebad Boltenhagen ist nur wenige Kilometer entfernt. Für den Besuch sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "weisse-wiek-boltenhagen"
+    ],
+    "titel": "Ostseebad Boltenhagen und Weiße Wiek",
+    "kategorie": "natur",
+    "ort": "Boltenhagen",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "beschreibung": "Boltenhagen ist ein Ostseebad im Norden des Landkreises Nordwestmecklenburg an der Mecklenburger Bucht. Es ist eines der ältesten Seebäder Mecklenburgs und trägt den Titel Seeheilbad.\n\nDer Ort hat einen langen, flachen Sandstrand, eine Seebrücke und eine Strandpromenade mit Villen in Bäderarchitektur. Am Rand des Ortes erhebt sich eine Steilküste, von der man einen weiten Blick über die Ostsee hat. Die Tafel nennt die Weiße Wiek, einen neuen Ortsteil mit Jachthafen, Hotel und Ferienwohnungen im Ortsteil Tarnewitz, der auf dem Gelände eines früheren Militärgeländes entstand.\n\nBoltenhagen eignet sich für einen Strandtag, einen Spaziergang über die Seebrücke oder an der Steilküste entlang. In der Nähe liegt Schloss Bothmer in Klütz. Für einen Abstecher von der A20 sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "dorf-mecklenburg-wiege-des-landes"
+    ],
+    "titel": "Dorf Mecklenburg",
+    "kategorie": "stadt",
+    "ort": "Dorf Mecklenburg",
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "beschreibung": "Dorf Mecklenburg ist eine Gemeinde wenige Kilometer südlich von Wismar. Die Tafel nennt den Ort die Wiege des Landes, denn hier stand die Mecklenburg, die Hauptburg der slawischen Obotriten, von der das ganze Land seinen Namen hat. Der Name bedeutet große Burg.\n\nVon der Burg ist heute nur der Burgwall erhalten, ein großer, ringförmiger Erdwall am Rand des Dorfes, den man besteigen kann. Im 10. Jahrhundert wurde die Burg in einer Urkunde Kaiser Ottos III. erwähnt. Von hier aus beherrschten die Obotritenfürsten weite Teile des heutigen Mecklenburg, und von ihnen stammte das mecklenburgische Fürstenhaus ab, das bis 1918 regierte.\n\nIm Ort gibt es außerdem eine Kirche und eine Windmühle, in der ein Agrarmuseum eingerichtet ist. Für Reisende auf der A20 ist der Burgwall ein geschichtsträchtiger kurzer Halt, der sich gut mit einem Besuch in Wismar verbinden lässt."
+  },
+  {
+    "kandidaten": [
+      "phantechnikum-technikwelt-wismar"
+    ],
+    "titel": "phanTECHNIKUM Wismar",
+    "kategorie": "museum",
+    "ort": "Wismar",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Das phanTECHNIKUM in Wismar ist das Ausstellungshaus des Technischen Landesmuseums Mecklenburg-Vorpommern. Auf über 3000 Quadratmetern wird die Technikgeschichte der Regionen Mecklenburg und Vorpommern lebendig und anschaulich präsentiert.\n\nDie Ausstellung ist in Themenwelten gegliedert, etwa zu Feuer, Wasser, Luft und Erde. Zu sehen sind Fahrzeuge, Flugzeuge, Maschinen, Motoren und Erfindungen aus der Region, darunter Zeugnisse des Flugzeugbaus und der Schiffbauindustrie an der Ostseeküste. Zahlreiche Experimentierstationen laden dazu ein, technische und physikalische Zusammenhänge selbst auszuprobieren, was das Museum besonders für Familien mit Kindern interessant macht.\n\nWismar selbst gehört mit Stralsund zum UNESCO-Welterbe der Hansestädte und hat eine sehenswerte Altstadt mit Marktplatz, Backsteinkirchen und Hafen. Für das Museum sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "schweriner-seenland"
+    ],
+    "titel": "Schweriner Seenland",
+    "kategorie": "natur",
+    "ort": "Schwerin",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Das Schweriner Seenland liegt rund um den Schweriner See in Westmecklenburg. Der See ist mit über 60 Quadratkilometern einer der größten Seen Deutschlands. Er entstand in der letzten Eiszeit als Gletscherzungensee und ist durch einen Damm in einen Außen- und einen Innensee geteilt.\n\nAm Südufer liegt die Landeshauptstadt Schwerin. Ihr Wahrzeichen ist das Schweriner Schloss auf einer Insel im See, ein märchenhaft wirkender Bau mit Türmen und Kuppeln aus dem 19. Jahrhundert, in dem heute der Landtag tagt. Seit 2024 gehört das Residenzensemble Schwerin zum UNESCO-Welterbe. Ringsum liegen weitere Seen, Wälder und Dörfer.\n\nFür einen Abstecher eignen sich ein Besuch des Schlosses mit dem Schlossgarten, eine Fahrt mit dem Ausflugsschiff über den See oder eine Radtour am Ufer entlang."
+  },
+  {
+    "kandidaten": [
+      "insel-poel"
+    ],
+    "titel": "Insel Poel",
+    "kategorie": "natur",
+    "ort": "Insel Poel",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "beschreibung": "Die Insel Poel liegt rund zehn Kilometer nördlich von Wismar in der Wismarer Bucht. Sie ist etwa 37 Quadratkilometer groß und über einen Damm mit dem Festland verbunden, sodass man bequem mit dem Auto hinüberfahren kann. Auf der Insel leben rund 2500 Menschen.\n\nPoel ist ruhig und ländlich geprägt, mit Feldern, kleinen Dörfern und langen Stränden. Größter Ort ist Kirchdorf am Ende einer tiefen Bucht, mit einer Kirche aus dem 13. Jahrhundert und den Resten einer Festung aus der Schwedenzeit. An der Nordküste liegen feinsandige Strände, etwa bei Timmendorf und Schwarzer Busch, mit Blick auf die offene Ostsee.\n\nFür einen Abstecher eignen sich ein Strandtag, eine Radtour rund um die Insel oder ein Besuch im Hafen von Timmendorf mit seinem kleinen Leuchtturm. Die Insel ist auch bei Vogelbeobachtern beliebt."
+  },
+  {
+    "kandidaten": [
+      "sternberger-seenlandschaft"
+    ],
+    "titel": "Naturpark Sternberger Seenland",
+    "kategorie": "natur",
+    "ort": "Sternberg",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Der Naturpark Sternberger Seenland liegt östlich des Schweriner Sees in den Landkreisen Ludwigslust-Parchim und Nordwestmecklenburg. Er umfasst die Seengebiete um Warin und Neukloster, die Sternberger Seenlandschaft und das mittlere Warnowtal.\n\nDie Landschaft wurde von der Eiszeit geformt und ist abwechslungsreich: Seen, Hügel, Wälder, Moore und Flusstäler wechseln sich ab. Besonders reizvoll ist das Durchbruchstal der Warnow und der Mildenitz, wo sich die Flüsse tief in die Landschaft eingeschnitten haben. Im Naturpark leben Seeadler, Kraniche und Eisvögel. Die kleine Stadt Sternberg mit ihrer Backsteinkirche liegt am Ufer eines Sees.\n\nFür einen Abstecher eignen sich eine Kanutour auf der Warnow, eine Wanderung durch das Durchbruchstal oder ein Bad in einem der vielen Seen. In Groß Raden gibt es außerdem ein archäologisches Freilichtmuseum mit einem nachgebauten slawischen Tempelort."
+  },
+  {
+    "kandidaten": [
+      "neukloster-sonnenkamp"
+    ],
+    "titel": "Kloster Sonnenkamp Neukloster",
+    "kategorie": "kirche",
+    "ort": "Neukloster",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Neukloster ist eine kleine Landstadt im Osten des Landkreises Nordwestmecklenburg, zwischen Wismar und Bützow. Ihren Namen verdankt sie einem Kloster, das im 13. Jahrhundert unter dem Namen Sonnenkamp gegründet wurde. Es war ein Nonnenkloster der Zisterzienserinnen und wurde nach der Reformation aufgehoben.\n\nErhalten ist die Klosterkirche, ein frühgotischer Backsteinbau aus dem 13. Jahrhundert, der heute als evangelische Stadtkirche dient. Sie gehört zu den ältesten Backsteinkirchen in Mecklenburg. Bemerkenswert sind die mittelalterlichen Glasfenster im Chor, die zu den ältesten erhaltenen in der Region gezählt werden. Neben der Kirche stehen ein Glockenturm aus Holz und einige weitere Gebäude der früheren Klosteranlage.\n\nNeukloster liegt am Neuklostersee, an dem man spazieren gehen kann. Für Reisende auf der A20 ist die Klosterkirche ein lohnender kurzer Halt."
+  },
+  {
+    "kandidaten": [
+      "kuehlung-salzhaff"
+    ],
+    "titel": "Kühlung und Salzhaff",
+    "kategorie": "natur",
+    "ort": "Kühlung",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Die Kühlung ist ein bewaldeter Höhenzug westlich und südlich von Bad Doberan, der bis knapp 130 Meter hoch ist. Für das flache Mecklenburg ist das beachtlich, und von seinen Höhen hat man weite Ausblicke über die Ostsee. Der Name kommt von den Kuhlen, den vielen kleinen Tälern und Senken am Nordhang.\n\nAuf dem Höhenzug liegen Buchenwälder, Wiesen und kleine Dörfer. Ein Aussichtsturm auf dem Diedrichshagener Berg und der Leuchtturm Bastorf ermöglichen einen Blick bis zur Küste. Westlich der Kühlung liegt das Salzhaff, eine flache Bucht der Ostsee, die durch die Halbinsel Wustrow vom offenen Meer getrennt ist. Hier liegt das kleine Ostseebad Rerik; am Haff rasten viele Wasservögel.\n\nFür einen Abstecher eignen sich eine Wanderung durch die Wälder der Kühlung, eine Radtour zum Salzhaff oder ein Besuch des Ostseebads Kühlungsborn am Fuß des Höhenzugs."
+  },
+  {
+    "kandidaten": [
+      "stiftskirche-buetzow-kloster-ruehn"
+    ],
+    "titel": "Stiftskirche Bützow und Kloster Rühn",
+    "kategorie": "kirche",
+    "ort": "Bützow",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Bützow im Landkreis Rostock war im Mittelalter Residenz der Bischöfe von Schwerin. Die Stiftskirche St. Maria, St. Johannes und St. Elisabeth ist ein typischer Bau der norddeutschen Backsteingotik und gehört zur Europäischen Route der Backsteingotik. Ihr Chor mit Umgang ist besonders eindrucksvoll.\n\nIm 18. Jahrhundert hatte Bützow für einige Jahrzehnte sogar eine Universität. Die kleine Stadt liegt an der Warnow, und der Bützower See lädt zu einem Spaziergang ein.\n\nWenige Kilometer entfernt liegt das Kloster Rühn, ein früheres Nonnenkloster der Zisterzienserinnen aus dem 13. Jahrhundert. Erhalten sind die Klosterkirche aus Backstein und Gebäude der Klausur, die heute für Ausstellungen und Veranstaltungen genutzt werden. Im Sommer finden hier Konzerte statt. Für beide Ziele zusammen sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "ostseebad-kuehlungsborn"
+    ],
+    "titel": "Ostseebad Kühlungsborn",
+    "kategorie": "stadt",
+    "ort": "Kühlungsborn",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "beschreibung": "Kühlungsborn ist eines der ältesten und beliebtesten Ostseebäder in Mecklenburg-Vorpommern. Der Ort liegt an der Mecklenburger Bucht am Fuß der Kühlung, nach der er benannt ist. Mit über drei Kilometern hat er die zweitlängste Strandpromenade Deutschlands.\n\nEntlang der Promenade stehen Villen und Hotels in Bäderarchitektur mit weißen Fassaden, Balkonen und Türmchen. Davor erstreckt sich ein breiter Sandstrand. Die Seebrücke führt weit hinaus aufs Meer, und im Bootshafen liegen Segel- und Ausflugsboote. Ein Stadtwald trennt die beiden Ortsteile Ost und West.\n\nEine Attraktion ist die Molli, eine historische Schmalspurbahn mit Dampflokomotive, die von Bad Doberan über Heiligendamm nach Kühlungsborn fährt, teilweise mitten durch die Straßen. Für einen Abstecher sollte man einen halben Tag einplanen, etwa für einen Strandspaziergang und eine Fahrt mit der Molli."
+  },
+  {
+    "kandidaten": [
+      "kuenstlerkolonie-schwaan"
+    ],
+    "titel": "Künstlerkolonie Schwaan",
+    "kategorie": "museum",
+    "ort": "Schwaan",
+    "besuchsdauer": "1 Std.",
+    "eintritt": true,
+    "beschreibung": "Schwaan ist eine Kleinstadt an der Warnow zwischen Rostock und Güstrow. Ende des 19. Jahrhunderts bildete sich hier eine Künstlerkolonie, ähnlich wie in Worpswede oder Ahrenshoop. Die Maler suchten Ruhe, Natur und Licht abseits der Großstädte.\n\nWichtige Vertreter waren Franz Bunke und Rudolf Bartels, die beide aus der Gegend stammten, sowie weitere Maler, die sich ihnen anschlossen. Sie malten die Landschaft rund um Schwaan: die Warnowwiesen, Felder, Bauernhöfe, Gärten und Alleen, oft in hellen, stimmungsvollen Farben. Die Kolonie bestand bis in die erste Hälfte des 20. Jahrhunderts.\n\nIm Kunstmuseum Schwaan, in einer früheren Wassermühle an der Beke, werden Werke der Künstlerkolonie gezeigt, ergänzt durch wechselnde Ausstellungen. Ein Kunstpfad führt zu Orten, die die Maler festhielten. Für Reisende auf der A20 ist Schwaan ein ruhiges, kulturelles Ziel.",
+    "koordinaten_ziel": {
+      "lat": 53.937,
+      "lng": 12.106
+    },
+    "bundesland": "Mecklenburg-Vorpommern"
+  },
+  {
+    "kandidaten": [
+      "heiligendamm-erstes-deutsches-seebad"
+    ],
+    "titel": "Heiligendamm",
+    "kategorie": "stadt",
+    "ort": "Bad Doberan-Heiligendamm",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Heiligendamm ist ein Ortsteil von Bad Doberan an der Ostseeküste und das älteste Seebad Deutschlands. 1793 gründete Herzog Friedrich Franz I. von Mecklenburg hier das erste Seebad auf dem europäischen Festland, nachdem Ärzte das Baden im Meer als gesund empfohlen hatten.\n\nWegen seiner weißen klassizistischen Gebäude wird Heiligendamm die Weiße Stadt am Meer genannt. Das Kurhaus und die Logierhäuser an der Promenade gehören heute zu einem Grandhotel. 2007 fand hier der G8-Gipfel der führenden Industrienationen statt. Ein Teil der Villen, die sogenannte Perlenkette, steht noch leer und wartet auf ihre Sanierung.\n\nHeiligendamm hat einen Strand mit Seebrücke und einen alten Buchenwald direkt hinter der Küste. Die Molli, eine historische Dampfeisenbahn, hält hier auf ihrem Weg zwischen Bad Doberan und Kühlungsborn. Für einen Spaziergang an der Promenade sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "doberaner-muenster"
+    ],
+    "titel": "Doberaner Münster",
+    "kategorie": "kirche",
+    "ort": "Bad Doberan",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Das Münster in Bad Doberan war bis zur Mitte des 16. Jahrhunderts die Kirche des Zisterzienserklosters Doberan, das 1171 gegründet wurde. Es war das erste Kloster in Mecklenburg und Grablege der mecklenburgischen Fürsten. Heute ist das Münster evangelische Pfarrkirche.\n\nDie Kirche ist ein Hauptwerk der norddeutschen Backsteingotik. Hohe Gewölbe und schlanke Pfeiler prägen den Innenraum. Außergewöhnlich ist die mittelalterliche Ausstattung, die fast vollständig erhalten ist: der Hochaltar, einer der ältesten Flügelaltäre der Kunstgeschichte, ein großer Kreuzaltar, ein Sakramentshaus, Chorgestühl und zahlreiche Grabmäler. Kaum eine andere Kirche in Deutschland bewahrt so viel aus dem Mittelalter.\n\nRund um das Münster liegt der Klosterbezirk mit Ruinen und Wirtschaftsgebäuden. Bad Doberan selbst hat klassizistische Bauten aus der Zeit, als die Herzöge hier ihren Sommersitz hatten. Für den Besuch sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "hansestadt-rostock"
+    ],
+    "titel": "Hansestadt Rostock",
+    "kategorie": "stadt",
+    "ort": "Rostock",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "beschreibung": "Rostock ist die größte Stadt Mecklenburg-Vorpommerns und liegt an der Warnow, kurz vor ihrer Mündung in die Ostsee. Im Mittelalter war sie eine bedeutende Hansestadt. 1419 wurde hier die erste Universität im Ostseeraum gegründet, eine der ältesten Universitäten Nordeuropas.\n\nIn der Innenstadt erinnern Backsteinbauten an die Zeit der Hanse. Die Marienkirche birgt eine astronomische Uhr aus dem Jahr 1472, deren Werk noch läuft. Am Neuen Markt stehen das Rathaus und Giebelhäuser, und vom Stadthafen aus kann man Schiffe beobachten. Die Kröpeliner Straße ist die Haupteinkaufsstraße.\n\nZu Rostock gehört auch Warnemünde, ein Seebad an der Ostsee mit breitem Strand, Leuchtturm und dem Alten Strom, an dem Fischkutter liegen. Hier legen auch große Kreuzfahrtschiffe an. Für Rostock und Warnemünde zusammen sollte man mindestens einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "miniland-m-v-modell-und-landschaftspark"
+    ],
+    "titel": "miniland MV",
+    "kategorie": "natur",
+    "ort": "Dummerstorf-Göldenitz",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Das miniland Mecklenburg-Vorpommern ist ein Miniaturpark in Göldenitz, einem Ortsteil von Dummerstorf südöstlich von Rostock. Auf einer Fläche von rund viereinhalb Hektar sind mehr als 70 detailgetreue Nachbildungen von Bauwerken aus dem ganzen Land zu sehen.\n\nDie Modelle zeigen Schlösser, Kirchen, Leuchttürme, Stadttore, Windmühlen und bekannte Gebäude, etwa das Schweriner Schloss oder Bauwerke aus den Hansestädten. Sie sind in eine Landschaft mit Wegen, Teichen und Pflanzen eingebettet, sodass man bei einem Rundgang einen Überblick über die Sehenswürdigkeiten Mecklenburg-Vorpommerns bekommt. Viele Modelle sind im Maßstab 1:25 gebaut.\n\nFür Kinder gibt es Spielplätze und kleine Attraktionen. Der Park eignet sich gut für eine Pause mit Familie auf der Fahrt an die Ostsee. Für den Rundgang sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "vogelpark-marlow"
+    ],
+    "titel": "Vogelpark Marlow",
+    "kategorie": "natur",
+    "ort": "Marlow",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "beschreibung": "Der Vogelpark Marlow liegt in der kleinen Stadt Marlow im Landkreis Vorpommern-Rügen, zwischen Rostock und Stralsund. Er ist einer der größten Vogelparks in Norddeutschland und hält Vögel aus aller Welt, ergänzt durch andere Tierarten.\n\nAuf einem weitläufigen Gelände gibt es begehbare Volieren, Teiche und Gehege, in denen Papageien, Pelikane, Flamingos, Eulen, Greifvögel und viele weitere Arten leben. In manchen Anlagen kann man den Vögeln sehr nahe kommen, etwa beim Füttern der Loris. Flugvorführungen mit Greifvögeln und Papageien gehören zu den Höhepunkten. Neben Vögeln gibt es auch Kängurus, Erdmännchen und andere Tiere.\n\nFür Kinder gibt es große Spielplätze, und Wege führen durch Wald und Wiesen. Der Park eignet sich gut für einen Familienausflug auf dem Weg an die Ostsee. Man sollte einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "bernsteinstadt-ribnitz-damgarten"
+    ],
+    "titel": "Deutsches Bernsteinmuseum Ribnitz-Damgarten",
+    "kategorie": "museum",
+    "ort": "Ribnitz-Damgarten",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Ribnitz-Damgarten liegt am Saaler Bodden, an der Grenze zwischen Mecklenburg und Vorpommern. Die Stadt nennt sich Bernsteinstadt, denn hier ist das Deutsche Bernsteinmuseum zu Hause, und in Werkstätten wird bis heute Bernstein zu Schmuck verarbeitet.\n\nDas Museum ist im früheren Klarissenkloster untergebracht, einem Backsteinbau aus dem Mittelalter. Es erklärt, wie Bernstein vor Millionen Jahren aus dem Harz von Bäumen entstand und warum er an der Ostseeküste angespült wird. Zu sehen sind Bernsteinstücke mit eingeschlossenen Insekten und Pflanzen, kunstvolle Schmuckstücke und Gegenstände aus verschiedenen Epochen. In einer Schauwerkstatt kann man bei der Verarbeitung zusehen.\n\nRibnitz-Damgarten ist außerdem ein Tor zur Halbinsel Fischland-Darß-Zingst mit ihren Stränden und Boddenlandschaften. Für das Museum sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "recknitztal"
+    ],
+    "titel": "Recknitztal",
+    "kategorie": "natur",
+    "ort": "Recknitztal",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 54.03,
+      "lng": 12.55
+    },
+    "bundesland": "Mecklenburg-Vorpommern",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Die Recknitz ist ein Fluss in Mecklenburg-Vorpommern, der bei Ribnitz-Damgarten in den Saaler Bodden mündet. Auf einem großen Teil ihres Laufs bildete sie die historische Grenze zwischen Mecklenburg und Vorpommern. Sie gibt dem Amt Recknitz-Trebeltal seinen Namen.\n\nDas Recknitztal ist eine ruhige, naturnahe Flusslandschaft mit Wiesen, Mooren, Erlenwäldern und kleinen Dörfern. Der Fluss windet sich in Schleifen durch ein breites Tal, das in der Eiszeit entstand. Hier leben Biber, Fischotter, Eisvögel und viele Wiesenvögel. Am Ufer liegen kleine Städte wie Tessin, Bad Sülze mit seinem Salzmuseum und Marlow.\n\nFür einen Abstecher eignen sich eine Kanutour auf der Recknitz, eine Radtour auf dem Recknitz-Radweg oder ein Spaziergang durch die Flussauen. Die Landschaft ist ideal für alle, die nach der Fahrt Ruhe suchen."
+  },
+  {
+    "kandidaten": [
+      "kloster-und-schlossanlage-dargun"
+    ],
+    "titel": "Kloster- und Schlossanlage Dargun",
+    "kategorie": "burg",
+    "ort": "Dargun",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "Dargun ist eine kleine Stadt im Landkreis Mecklenburgische Seenplatte. Hier gründeten Zisterziensermönche im 12. Jahrhundert eines der ersten Klöster in der Region. Nach der Reformation wurde das Kloster aufgelöst, und die Herzöge von Mecklenburg ließen es zu einem Schloss umbauen.\n\nSo entstand eine ungewöhnliche Anlage, in der Teile des mittelalterlichen Klosters mit Bauten der Renaissance und des Barock verbunden sind. Die Klosterkirche aus Backstein und das Schloss mit seinem Innenhof bilden ein großes Ensemble. Kurz vor Ende des Zweiten Weltkriegs brannte die Anlage aus und stand danach lange als Ruine.\n\nSeit einigen Jahrzehnten werden Kloster und Schloss schrittweise gesichert und teilweise wieder aufgebaut. Heute finden hier Konzerte, Ausstellungen und Veranstaltungen statt, und die eindrucksvollen Ruinen sind zu besichtigen. Der Klostersee und ein Park laden zu einem Spaziergang ein."
+  },
+  {
+    "kandidaten": [
+      "bibelzentrum-barth"
+    ],
+    "titel": "Bibelzentrum Barth",
+    "kategorie": "museum",
+    "ort": "Barth",
+    "besuchsdauer": "1 Std.",
+    "eintritt": true,
+    "beschreibung": "Das Bibelzentrum Barth ist in der früheren Hospitalkirche St. Jürgen in Barth eingerichtet, einer kleinen Stadt am Barther Bodden. Es zeigt unter anderem die Barther Bibel, die 1588 in der Stadt in mittelniederdeutscher Sprache gedruckt wurde und als eine der letzten großen Bibelausgaben auf Niederdeutsch gilt.\n\nDie Ausstellung erklärt, wie die Bibel entstanden ist, wie sie übersetzt und verbreitet wurde und welche Bedeutung sie für Sprache und Kultur hat. Man erfährt etwas über die Arbeit der Schreiber und Drucker, und an Mitmachstationen kann man alte Schriften ausprobieren. Ein Bibelgarten mit Pflanzen, die in der Bibel erwähnt werden, ergänzt das Angebot.\n\nBarth selbst ist eine Kleinstadt mit einer großen Backsteinkirche, der Marienkirche, und einem Hafen. Sie liegt am Tor zur Halbinsel Fischland-Darß-Zingst. Für das Bibelzentrum sollte man etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "mecklenburgische-schweiz"
+    ],
+    "titel": "Mecklenburgische Schweiz",
+    "kategorie": "natur",
+    "ort": "Teterow",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 53.76,
+      "lng": 12.62
+    },
+    "bundesland": "Mecklenburg-Vorpommern",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Die Mecklenburgische Schweiz ist eine Landschaft im Zentrum Mecklenburg-Vorpommerns, nordwestlich des Malchiner und des Kummerower Sees. Ihren Namen bekam sie wegen ihrer für Mecklenburg ungewöhnlich hügeligen Oberfläche, die in der letzten Eiszeit entstand. Mit den Alpen hat sie wenig gemein, aber die Hügel, Täler und Seen geben ihr einen besonderen Reiz.\n\nZwischen den Hügeln liegen Wälder, Felder, kleine Seen und zahlreiche Gutshäuser und Schlösser, etwa in Basedow, Burg Schlitz und Ulrichshusen, wo im Sommer Konzerte der Festspiele Mecklenburg-Vorpommern stattfinden. Kleine Städte wie Teterow mit seinem Bergring, einer Motorradrennstrecke, und Malchin gehören dazu.\n\nFür einen Abstecher eignen sich eine Radtour durch die Hügel, ein Besuch eines der Gutshäuser oder ein Ausflug an den Kummerower See. Die Gegend ist ruhig und wenig besucht."
+  },
+  {
+    "kandidaten": [
+      "trebeltal"
+    ],
+    "titel": "Trebeltal",
+    "kategorie": "natur",
+    "ort": "Tribsees",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 54.06,
+      "lng": 12.8
+    },
+    "bundesland": "Mecklenburg-Vorpommern",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Die Trebel ist ein rund 70 Kilometer langer Fluss in Vorpommern, der bei Demmin in die Peene mündet. Ihr Name kommt aus dem Slawischen und bedeutet so viel wie Fluss durch Rodeland. Zusammen mit der Recknitz bildete die Trebel lange die Grenze zwischen Mecklenburg und Vorpommern.\n\nDas Trebeltal ist ein breites, flaches Flusstal mit großen Niedermooren. Viele dieser Moore wurden früher entwässert und als Weideland genutzt. Inzwischen werden Teile wieder vernässt, damit das Moor wachsen und Kohlenstoff speichern kann. Dadurch kehren Wiesenvögel, Kraniche und andere seltene Arten zurück.\n\nAm Fluss liegt das Städtchen Tribsees mit seiner Backsteinkirche und zwei mittelalterlichen Stadttoren. Für einen Abstecher eignen sich ein Spaziergang am Rand der Moorwiesen, eine Kanutour oder eine Radtour auf ruhigen Wegen durch die weite Landschaft."
+  },
+  {
+    "kandidaten": [
+      "grimmen"
+    ],
+    "titel": "Grimmen",
+    "kategorie": "stadt",
+    "ort": "Grimmen",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Grimmen ist eine Kleinstadt im Landkreis Vorpommern-Rügen, zwischen Stralsund und Greifswald. Die Stadt entstand im 13. Jahrhundert und hat ihren mittelalterlichen Charakter in Teilen bewahrt.\n\nBesonders bemerkenswert sind die drei erhaltenen Stadttore aus Backstein: das Mühlentor, das Greifswalder Tor und das Stralsunder Tor. Am Marktplatz steht das gotische Rathaus mit seinem verzierten Giebel, ein schönes Beispiel der norddeutschen Backsteingotik. Die Marienkirche, ebenfalls ein Backsteinbau, überragt die Altstadt. Im Mühlentor ist ein kleines Heimatmuseum eingerichtet.\n\nRund um Grimmen erstreckt sich die flache vorpommersche Landschaft mit Feldern, Alleen und kleinen Dörfern. Für Reisende auf der A20 ist ein Spaziergang durch die Altstadt zu den Stadttoren ein angenehmer kurzer Halt. Stralsund und Greifswald liegen jeweils etwa 25 Kilometer entfernt."
+  },
+  {
+    "kandidaten": [
+      "insel-ruegen-insel-hiddensee"
+    ],
+    "titel": "Inseln Rügen und Hiddensee",
+    "kategorie": "natur",
+    "ort": "Rügen",
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "unesco": true,
+    "beschreibung": "Rügen ist die größte Insel Deutschlands, mit über 900 Quadratkilometern und einer stark zerklüfteten Küste mit vielen Halbinseln und Bodden. Über den Rügendamm und die Rügenbrücke ist sie von Stralsund aus mit dem Auto zu erreichen.\n\nBerühmt sind die Kreidefelsen im Nationalpark Jasmund, allen voran der Königsstuhl, die Caspar David Friedrich malte. Die alten Buchenwälder von Jasmund gehören seit 2011 zum UNESCO-Welterbe. Im Norden liegt Kap Arkona mit seinen Leuchttürmen, im Osten reihen sich Seebäder wie Binz, Sellin und Göhren mit Bäderarchitektur und Seebrücken aneinander. Der Rasende Roland, eine Dampfkleinbahn, verbindet einige von ihnen.\n\nWestlich von Rügen liegt Hiddensee, eine schmale, autofreie Insel, die nur mit dem Schiff zu erreichen ist. Für einen Abstecher nach Rügen sollte man mindestens einen ganzen Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "ozeaneum-stralsund"
+    ],
+    "titel": "OZEANEUM Stralsund",
+    "kategorie": "museum",
+    "ort": "Stralsund",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "beschreibung": "Das Ozeaneum in Stralsund gehört zur Stiftung Deutsches Meeresmuseum. Es wurde 2008 auf der Hafeninsel eröffnet und schon 2010 als Europas Museum des Jahres ausgezeichnet. Das moderne Gebäude mit seiner geschwungenen weißen Fassade ist ein auffälliger Kontrast zu den alten Speichern ringsum.\n\nDas Museum widmet sich den nördlichen Meeren. In großen Aquarien lebt die Unterwasserwelt der Ostsee und der Nordsee, vom Hering bis zum Hai, und ein riesiges Becken zeigt einen Schwarm im offenen Meer. Höhepunkt ist eine Halle mit lebensgroßen Modellen von Walen, unter denen man liegen und staunen kann. Auf dem Dach leben Humboldt-Pinguine.\n\nStralsund selbst gehört mit seiner Altstadt zum UNESCO-Welterbe der Hansestädte und lädt zu einem Rundgang ein. Für das Ozeaneum sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "universitaets-und-hansestadt-greifswald"
+    ],
+    "titel": "Universitäts- und Hansestadt Greifswald",
+    "kategorie": "stadt",
+    "ort": "Greifswald",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 54.0961,
+      "lng": 13.3773
+    },
+    "bundesland": "Mecklenburg-Vorpommern",
+    "beschreibung": "Greifswald liegt am Ryck, kurz vor dessen Mündung in den Greifswalder Bodden. Die Stadt war im Mittelalter Mitglied der Hanse. 1456 wurde hier eine Universität gegründet, die zu den ältesten in Mitteleuropa gehört und die Stadt bis heute prägt; ein großer Teil der Einwohner studiert oder arbeitet an der Universität.\n\nDie Altstadt hat einen großen Marktplatz mit Giebelhäusern aus Backstein und dem Rathaus. Darüber ragen die Türme von drei mittelalterlichen Kirchen auf: der Dom St. Nikolai, die Marienkirche und die Jacobikirche. Der Maler Caspar David Friedrich wurde 1774 in Greifswald geboren. Eines seiner bekanntesten Motive ist die Ruine des Klosters Eldena am Stadtrand.\n\nAm Ryck liegt das Fischerdorf Wieck mit einer hölzernen Klappbrücke nach holländischem Vorbild. Für Greifswald sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "pommersches-landesmuseum-greifswald"
+    ],
+    "titel": "Pommersches Landesmuseum",
+    "kategorie": "museum",
+    "ort": "Greifswald",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Das Pommersche Landesmuseum in Greifswald widmet sich der Geschichte, Kunst und Kultur der früheren Provinz Pommern, die heute zum größten Teil zu Polen gehört. Ein besonderes Anliegen ist die Verständigung mit dem Nachbarland.\n\nDie Ausstellung führt von der Urgeschichte über das Mittelalter und die Zeit der Herzöge von Pommern bis ins 20. Jahrhundert. Zu sehen sind archäologische Funde, Kunstwerke und Alltagsgegenstände. Ein Höhepunkt ist der Croy-Teppich, ein großer Bildteppich aus dem 16. Jahrhundert, der die pommersche Herzogsfamilie mit Martin Luther zeigt. In der Gemäldegalerie hängen Werke von Caspar David Friedrich, der in Greifswald geboren wurde, sowie von anderen Malern der Romantik.\n\nDas Museum ist in einem früheren Franziskanerkloster und angrenzenden Neubauten mitten in der Altstadt untergebracht. Für den Besuch sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "barockschloss-griebenow"
+    ],
+    "titel": "Barockschloss Griebenow",
+    "kategorie": "burg",
+    "ort": "Süderholz-Griebenow",
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "beschreibung": "Schloss Griebenow liegt in der Gemeinde Süderholz, neun Kilometer westlich von Greifswald. Es wurde 1709 errichtet, als Vorpommern zu Schweden gehörte, und ist eines der wenigen erhaltenen Barockschlösser in Vorpommern.\n\nDas Schloss bildet mit dem Gutspark, den Wirtschaftsgebäuden und der Kirche ein denkmalgeschütztes Ensemble. Die Kirche ist ein ungewöhnlicher Fachwerkbau mit einem achteckigen Grundriss und einem barocken Inneren. Der Park im englischen Stil mit alten Bäumen und Teichen lädt zu einem Spaziergang ein. Das Schloss selbst wird von einem Verein erhalten und für Veranstaltungen genutzt.\n\nGriebenow ist ein ruhiger Ort, typisch für die Gutsdörfer Vorpommerns. Für Reisende auf der A20 ist der Besuch ein kurzer, entspannter Halt, der sich gut mit Greifswald verbinden lässt."
+  },
+  {
+    "kandidaten": [
+      "wolgast-historische-altstadt"
+    ],
+    "titel": "Historische Altstadt Wolgast",
+    "kategorie": "stadt",
+    "ort": "Wolgast",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Wolgast liegt am Peenestrom gegenüber der Insel Usedom und wird deshalb auch Tor zur Insel Usedom genannt. Im 16. und 17. Jahrhundert war die Stadt Residenz der Herzöge von Pommern-Wolgast; ihr Schloss ist jedoch nicht erhalten.\n\nWahrzeichen ist die Petrikirche, eine große Backsteinkirche, in der ein Totentanz aus dem 18. Jahrhundert zu sehen ist, eine Bilderfolge, in der der Tod Menschen aller Stände holt. Am Markt stehen das Rathaus und alte Bürgerhäuser. Der Maler Philipp Otto Runge, einer der wichtigsten Künstler der Romantik, wurde 1777 in Wolgast geboren; sein Geburtshaus ist ein Museum.\n\nÜber den Peenestrom führt eine Klappbrücke nach Usedom, die zu bestimmten Zeiten für Schiffe geöffnet wird. Am Hafen liegen Werft- und Fischerboote. Für einen Bummel durch die Altstadt sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "naturpark-insel-usedom"
+    ],
+    "titel": "Naturpark Insel Usedom",
+    "kategorie": "natur",
+    "ort": "Usedom",
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Der Naturpark Insel Usedom umfasst den deutschen Teil der Insel Usedom bis zur polnischen Grenze. Dazu gehören auch das Achterwasser, der Peenestrom, der nördliche Teil des Stettiner Haffs und die flachen Küstengewässer der Ostsee.\n\nUsedom ist eine Insel voller Gegensätze. An der Ostseeküste liegen lange Sandstrände und Seebäder, im Hinterland ruhige Dörfer, Seen, Wälder, Moore und Wiesen. Das Achterwasser ist eine große, flache Bucht, an deren Ufern Schilf wächst und viele Wasservögel leben. Im Süden, im Lieper Winkel und am Haff, ist die Landschaft besonders ursprünglich. Seeadler brüten hier ebenso wie Kraniche.\n\nFür einen Abstecher eignen sich Radtouren über die Insel, eine Wanderung an der Steilküste, Bootsfahrten auf dem Achterwasser oder ein Besuch der Seebäder. Für Usedom sollte man mindestens einen ganzen Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "peenemuende-historisch-technisches-museum"
+    ],
+    "titel": "Historisch-Technisches Museum Peenemünde",
+    "kategorie": "museum",
+    "ort": "Peenemünde",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Peenemünde liegt im Norden der Insel Usedom. Ab 1936 entstand hier die Heeresversuchsanstalt, in der unter der Leitung von Wernher von Braun die erste Großrakete der Welt entwickelt wurde. Unter dem Namen V2 setzte die Wehrmacht sie im Zweiten Weltkrieg als Waffe gegen Städte wie London und Antwerpen ein.\n\nDas Historisch-Technische Museum ist im früheren Kraftwerk der Versuchsanstalt untergebracht, einem riesigen Backsteinbau. Die Ausstellung zeigt nicht nur die Technik, sondern auch die Schattenseiten: Tausende Zwangsarbeiter und KZ-Häftlinge mussten für das Raketenprogramm arbeiten, viele starben. Auch die Opfer der Raketenangriffe werden nicht vergessen. Das Museum versteht sich daher auch als Ort der Mahnung.\n\nAuf dem Außengelände stehen Nachbauten von Raketen und Fahrzeugen. Für den Besuch sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "peenetal"
+    ],
+    "titel": "Peenetal",
+    "kategorie": "natur",
+    "ort": "Peenetal",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 53.88,
+      "lng": 13.25
+    },
+    "bundesland": "Mecklenburg-Vorpommern",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Die Peene ist ein Küstenfluss in Vorpommern, der in den Peenestrom und damit in die Ostsee mündet. Weil sie auf ihren letzten Dutzend Kilometern kaum Gefälle hat, fließt sie sehr langsam, und bei Nordwind kann das Wasser sogar flussaufwärts fließen. Wegen ihrer Ursprünglichkeit nennt man sie den Amazonas des Nordens.\n\nDas Peenetal ist eines der größten zusammenhängenden Flusstalmoore Mitteleuropas. Der Fluss windet sich durch Schilf, Erlenbrüche und Moorwiesen, und an seinen Ufern leben Seeadler, Fischotter, Biber und Eisvögel. Weite Teile des Tals sind als Naturschutzgebiet geschützt, und nach der Wiedervernässung entwickeln sich die Moore wieder.\n\nFür einen Abstecher eignen sich eine Kanutour, eine Fahrt mit dem Solarboot oder eine Wanderung auf den Wegen am Rand des Tals. In Anklam und Demmin gibt es Ausgangspunkte für Touren."
+  },
+  {
+    "kandidaten": [
+      "hanse-und-lilienthalstadt-anklam"
+    ],
+    "titel": "Hanse- und Lilienthalstadt Anklam",
+    "kategorie": "museum",
+    "ort": "Anklam",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "Anklam liegt an der Peene im Landkreis Vorpommern-Greifswald und war im Mittelalter Mitglied der Hanse. Wie Wolgast wird die Stadt Tor zur Insel Usedom genannt. Ihr Beiname Lilienthalstadt erinnert an ihren berühmtesten Sohn.\n\nOtto Lilienthal wurde 1848 in Anklam geboren. Er war einer der ersten Menschen, die mit selbstgebauten Gleitflugzeugen erfolgreich und wiederholt flogen, und gilt als Wegbereiter der Luftfahrt. Seine Versuche zeigten, dass Fliegen mit Flügeln möglich ist. 1896 verunglückte er bei einem Flug tödlich. Das Otto-Lilienthal-Museum in Anklam stellt sein Leben und seine Flugapparate vor, mit Nachbauten und vielen Informationen zur frühen Geschichte des Fliegens.\n\nIn der Stadt erinnern außerdem das Steintor, die Marienkirche und Reste der Stadtmauer an die Hansezeit. Für das Museum sollte man etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "insel-usedom-promenade-der-baederarchitektur"
+    ],
+    "titel": "Usedom: Promenade der Bäderarchitektur",
+    "kategorie": "stadt",
+    "ort": "Heringsdorf",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 53.955,
+      "lng": 14.168
+    },
+    "bundesland": "Mecklenburg-Vorpommern",
+    "beschreibung": "An der Ostseeküste der Insel Usedom liegen die drei Kaiserbäder Bansin, Heringsdorf und Ahlbeck. Sie wurden im 19. Jahrhundert zu eleganten Seebädern, in denen auch die kaiserliche Familie und viele Berliner ihren Sommer verbrachten. Daher der Name.\n\nDie Orte sind durch eine Strandpromenade verbunden, die bis ins polnische Świnoujście reicht und zu den längsten in Europa gehört. An ihr stehen zahlreiche Villen in Bäderarchitektur, mit weißen Fassaden, Holzbalkonen, Erkern und Türmchen. Die Seebrücke von Ahlbeck aus dem Jahr 1898 mit ihren Holzpavillons ist die älteste erhaltene in Deutschland. In Heringsdorf führt eine lange Seebrücke weit aufs Meer hinaus.\n\nVor der Promenade erstreckt sich ein breiter, feiner Sandstrand. Für einen Spaziergang oder eine Radtour entlang der Promenade und einen Strandbesuch sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "burg-klempenow"
+    ],
+    "titel": "Burg Klempenow",
+    "kategorie": "burg",
+    "ort": "Breest-Klempenow",
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "beschreibung": "Die Burg Klempenow liegt direkt an der Tollense, etwa 15 Kilometer nördlich von Altentreptow im Landkreis Mecklenburgische Seenplatte. Die mittelalterliche Wasserburg bewachte einst einen Übergang über den Fluss und die Grenze zwischen Pommern und Mecklenburg.\n\nErhalten sind der wuchtige Bergfried, Teile der Ringmauer und Wohngebäude. Über Jahrhunderte gehörte die Burg verschiedenen Adelsfamilien und diente später als Gutshof. Nach langem Verfall wurde sie seit den 1990er-Jahren von einem Verein gerettet und saniert. Heute ist sie ein Kulturort mit Ausstellungen, Konzerten, Lesungen und Kunstwerkstätten.\n\nVom Bergfried hat man einen Blick über das Tollensetal mit seinen Wiesen und Mooren. Ein Café lädt zur Pause ein. Für Reisende auf der A20 ist die Burg ein ruhiger, ungewöhnlicher Halt nur wenige Minuten von der Autobahn."
+  },
+  {
+    "kandidaten": [
+      "reuterstadt-stavenhagen"
+    ],
+    "titel": "Reuterstadt Stavenhagen",
+    "kategorie": "museum",
+    "ort": "Stavenhagen",
+    "besuchsdauer": "1 Std.",
+    "eintritt": true,
+    "beschreibung": "Stavenhagen ist eine Kleinstadt im Landkreis Mecklenburgische Seenplatte. Seit 1949 trägt sie den Beinamen Reuterstadt, denn hier wurde 1810 Fritz Reuter geboren, der bedeutendste Dichter in niederdeutscher Sprache. Sein Vater war Bürgermeister der Stadt.\n\nReuter studierte, wurde als junger Mann wegen seiner Zugehörigkeit zu einer Burschenschaft verhaftet und verbrachte Jahre in Festungshaft. Später schrieb er Romane und Erzählungen auf Plattdeutsch, die das Leben in Mecklenburg mit Humor und Menschlichkeit beschreiben, etwa Ut mine Stromtid. Seine Bücher waren im 19. Jahrhundert äußerst beliebt.\n\nIm Rathaus, in dem Reuter seine Kindheit verbrachte, ist heute das Fritz-Reuter-Literaturmuseum untergebracht. Vor dem Rathaus steht ein Denkmal des Dichters. Das Schloss Stavenhagen erhebt sich über der Stadt. Für das Museum sollte man etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "neubrandenburg-stadt-der-vier-tore"
+    ],
+    "titel": "Neubrandenburg – Stadt der vier Tore",
+    "kategorie": "stadt",
+    "ort": "Neubrandenburg",
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "beschreibung": "Neubrandenburg ist die drittgrößte Stadt Mecklenburg-Vorpommerns und liegt am Nordende des Tollensesees. Die Stadt wurde 1248 gegründet und ist berühmt für ihre fast vollständig erhaltene mittelalterliche Stadtbefestigung.\n\nDie Stadtmauer aus Feldstein umschließt die Innenstadt auf einer Länge von über zwei Kilometern. In sie eingebaut sind die Wiekhäuser, kleine Fachwerkhäuser, die früher der Verteidigung dienten und heute bewohnt sind. Vier prächtige gotische Backsteintore führen in die Stadt: das Treptower, das Friedländer, das Stargarder und das Neue Tor. Sie gehören zu den schönsten Beispielen der Backsteingotik. Die Marienkirche wurde zu einem Konzertsaal umgebaut.\n\nDer Tollensesee lädt zu Bootsfahrten und Spaziergängen am Ufer ein. Für einen Rundgang auf dem Wall um die Stadtmauer sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "burg-stargard"
+    ],
+    "titel": "Burg Stargard",
+    "kategorie": "burg",
+    "ort": "Burg Stargard",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "Burg Stargard ist eine Kleinstadt südöstlich von Neubrandenburg. Auf dem Burgberg über der Stadt steht die mittelalterliche Burg Stargard, die der Stadt und der Herrschaft Stargard ihren Namen gab. Sie gilt als nördlichste Höhenburg Deutschlands.\n\nDie Burg wurde im 13. Jahrhundert von den Markgrafen von Brandenburg errichtet und kam später an Mecklenburg. Erhalten sind der Bergfried, das Torhaus, Mauern und mehrere Gebäude, in denen heute ein Museum, ein Restaurant und Veranstaltungsräume untergebracht sind. Vom Turm hat man einen weiten Blick über die hügelige Landschaft.\n\nIm Sommer finden auf der Burg Mittelalterfeste und Konzerte statt. Die Stadt selbst ist klein und ruhig. Für Reisende auf der A20 lässt sich der Besuch gut mit einem Halt in Neubrandenburg verbinden."
+  },
+  {
+    "kandidaten": [
+      "naturpark-feldberger-seenlandschaft"
+    ],
+    "titel": "Naturpark Feldberger Seenlandschaft",
+    "kategorie": "natur",
+    "ort": "Feldberg",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Der Naturpark Feldberger Seenlandschaft liegt im Südosten Mecklenburg-Vorpommerns an der Grenze zu Brandenburg. Er wird von klaren Seen, bewaldeten Hügeln und kleinen Dörfern geprägt, die in der letzten Eiszeit entstandene Landschaft ist besonders abwechslungsreich.\n\nBekannt sind der Schmale Luzin, ein langer, schmaler See, über den eine handbetriebene Seilfähre führt, und der Breite Luzin, einer der tiefsten Seen des Landes. Am Ufer liegt das Dorf Carwitz, in dem der Schriftsteller Hans Fallada lebte; sein Haus ist ein Museum. Die Heiligen Hallen sind ein alter Buchenwald mit mächtigen Bäumen, und ein Teil des Müritz-Nationalparks gehört zu den UNESCO-Buchenwäldern.\n\nFür einen Abstecher eignen sich eine Wanderung, eine Kanufahrt auf den Seen, ein Bad im klaren Wasser oder ein Besuch des Fallada-Hauses."
+  },
+  {
+    "kandidaten": [
+      "woldegk-stadt-der-windmuehlen"
+    ],
+    "titel": "Windmühlenstadt Woldegk",
+    "kategorie": "stadt",
+    "ort": "Woldegk",
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "beschreibung": "Woldegk ist eine kleine Landstadt im Südosten Mecklenburg-Vorpommerns. Sie liegt auf einem Hügel, und schon von Weitem sind ihre Windmühlen zu sehen. Seit 2008 führt sie offiziell die Bezeichnung Windmühlenstadt.\n\nVon einst zahlreichen Mühlen sind sechs historische Windmühlen erhalten, die rund um die Altstadt stehen. In einer von ihnen ist ein Mühlenmuseum eingerichtet, das die Arbeit der Müller und die Technik der Windmühlen erklärt. Woldegk war wegen seiner Lage auf der Höhe ein idealer Standort, denn hier weht fast immer Wind.\n\nDie Altstadt hat eine große Backsteinkirche und Reste der Stadtmauer. Rund um Woldegk erstreckt sich eine hügelige, offene Landschaft mit Feldern und Alleen, die sogenannten Woldegker Höhen. Für Reisende auf der A20 ist ein Spaziergang zu den Mühlen ein lohnender kurzer Halt."
+  },
+  {
+    "kandidaten": [
+      "brohmer-berge"
+    ],
+    "titel": "Brohmer Berge",
+    "kategorie": "natur",
+    "ort": "Friedland",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Die Brohmer Berge sind ein bewaldeter Endmoränenzug im Südosten Mecklenburg-Vorpommerns, in den Landkreisen Mecklenburgische Seenplatte und Vorpommern-Greifswald. Sie sind bis gut 150 Meter hoch und umfassen rund 6500 Hektar. Benannt sind sie nach dem Ort Brohm, einem Ortsteil von Friedland.\n\nDie Hügel wurden in der letzten Eiszeit von Gletschern aufgeschoben. Heute sind sie überwiegend mit Buchen- und Mischwäldern bedeckt, in denen Rotwild, Wildschweine und Schreiadler leben. Dazwischen liegen kleine Seen, Moore und Täler. Für das flache Land ringsum ist der Höhenzug eine willkommene Abwechslung.\n\nDie Brohmer Berge sind ein ruhiges Wandergebiet, das wenig bekannt ist. Für einen Abstecher eignen sich Wanderungen und Radtouren auf Waldwegen. Die A20 führt westlich an dem Höhenzug vorbei."
+  },
+  {
+    "kandidaten": [
+      "kuerassierstadt-pasewalk"
+    ],
+    "titel": "Kürassierstadt Pasewalk",
+    "kategorie": "stadt",
+    "ort": "Pasewalk",
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "beschreibung": "Pasewalk ist eine Kleinstadt an der Uecker im Landkreis Vorpommern-Greifswald. Ihren Beinamen Kürassierstadt verdankt sie dem preußischen Kürassier-Regiment Königin, einem berühmten Reiterregiment, das hier von 1721 bis 1919 stationiert war. Ein Museum erinnert an seine Geschichte.\n\nPasewalk hat Teile seiner mittelalterlichen Befestigung bewahrt, darunter das Prenzlauer Tor, das Mühlentor und den Pulverturm Kiek in de Mark. Die Marienkirche und die Nikolaikirche sind große Backsteinkirchen der Gotik. Die Altstadt wurde im Zweiten Weltkrieg stark zerstört, doch die erhaltenen Bauten lohnen einen Spaziergang.\n\nPasewalk liegt am Rand des Ueckertals, das zum Wandern und Radfahren einlädt. Für Reisende auf der A20 ist die Stadt ein Halt auf dem Weg an das Stettiner Haff oder nach Usedom."
+  },
+  {
+    "kandidaten": [
+      "ukranenland-torgelow"
+    ],
+    "titel": "Ukranenland Torgelow",
+    "kategorie": "museum",
+    "ort": "Torgelow",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Das Ukranenland in Torgelow ist ein archäologisches Freilichtmuseum, das das Leben der Ukranen zeigt, eines slawischen Stammes, der im frühen Mittelalter an der Uecker siedelte. Getragen wird es von einem Verein.\n\nAuf dem Gelände wurde ein Dorf aus dem 9. und 10. Jahrhundert nachgebaut, mit Wohnhäusern, Werkstätten und einem Hafen. Die Häuser entstanden mit Werkzeugen und Techniken der damaligen Zeit, denn das Museum betreibt experimentelle Archäologie. Am Fluss liegen nachgebaute slawische Boote, mit denen auch Fahrten unternommen werden.\n\nAn Aktionstagen zeigen Darsteller in historischer Kleidung Handwerk wie Schmieden, Töpfern, Weben und Bootsbau, und Kinder können selbst mitmachen. Ergänzt wird das Freilichtmuseum durch eine Burganlage. Für den Besuch sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "stettiner-haff-ueckermuender-heide"
+    ],
+    "titel": "Stettiner Haff und Ueckermünder Heide",
+    "kategorie": "natur",
+    "ort": "Ueckermünde",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 53.74,
+      "lng": 14.05
+    },
+    "bundesland": "Mecklenburg-Vorpommern",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Das Stettiner Haff ist eine große Lagune im Mündungsgebiet von Oder und Peene. Es ist das zweitgrößte Haff der Ostsee und wird durch die Inseln Usedom und Wolin vom offenen Meer getrennt. Der westliche Teil gehört zu Deutschland, der östliche zu Polen.\n\nAm Südufer liegt Ueckermünde mit einem Strand, einem Hafen und einem kleinen Schloss der Pommernherzöge. Dahinter erstreckt sich die Ueckermünder Heide, ein großes Waldgebiet mit Kiefern, Mooren, Dünen und kleinen Dörfern. Die Region ist dünn besiedelt und ruhig. Seeadler, Kraniche und Fischotter leben hier, und am Haff rasten im Herbst viele Zugvögel.\n\nFür einen Abstecher eignen sich ein Strandbesuch in Ueckermünde, eine Radtour durch die Heide, eine Bootsfahrt auf dem Haff oder ein Besuch im Tierpark Ueckermünde."
+  },
+  {
+    "kandidaten": [
+      "prenzlau-dominikanerkloster"
+    ],
+    "titel": "Dominikanerkloster Prenzlau",
+    "kategorie": "museum",
+    "ort": "Prenzlau",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "koordinaten_ziel": {
+      "lat": 53.3165,
+      "lng": 13.8638
+    },
+    "bundesland": "Brandenburg",
+    "beschreibung": "Prenzlau ist die Kreisstadt der Uckermark im Norden Brandenburgs und liegt am Unteruckersee. Im Mittelalter war sie eine der größten Städte der Mark Brandenburg. Das Dominikanerkloster ist eine der am besten erhaltenen mittelalterlichen Klosteranlagen Norddeutschlands.\n\nDas Kloster wurde im 13. Jahrhundert von Dominikanermönchen gegründet. Erhalten sind die Klosterkirche, der Kreuzgang und die Klausurgebäude aus Backstein. Heute beherbergt die Anlage das Kulturhistorische Museum mit Ausstellungen zur Geschichte der Stadt und der Uckermark, eine Bibliothek und Räume für Konzerte und Veranstaltungen.\n\nWeithin sichtbar ist die Marienkirche mit ihrem prächtigen Ostgiebel, einem Meisterwerk der Backsteingotik. Reste der Stadtmauer mit Türmen sind erhalten. Am Seeufer lädt ein Park zu einem Spaziergang ein. Für Kloster und Altstadt sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "nationalpark-unteres-odertal"
+    ],
+    "titel": "Nationalpark Unteres Odertal",
+    "kategorie": "natur",
+    "ort": "Criewen",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Der Nationalpark Unteres Odertal liegt im Nordosten Brandenburgs an der Grenze zu Polen. Er wurde 1995 gegründet und ist der einzige Auen-Nationalpark Deutschlands. Gemeinsam mit Schutzgebieten auf polnischer Seite bildet er den Internationalpark Unteres Odertal.\n\nDie Landschaft wird vom Wasser der Oder bestimmt. Zwischen dem Fluss und den Deichen liegen große Polder, die im Winter und Frühjahr überflutet werden. Dann rasten hier Zehntausende Gänse, Schwäne und Enten. Im Sommer sind die Auen Lebensraum für Störche, Wachtelkönige, Seeadler und Biber. An den Hängen des Odertals wachsen seltene Trockenrasen.\n\nDas Nationalparkhaus in Criewen bei Schwedt informiert über die Natur. Für einen Abstecher eignen sich Radtouren auf dem Oder-Neiße-Radweg, Wanderungen auf den Deichen oder eine Kanutour. Im Frühjahr und Herbst ist die Vogelwelt am eindrucksvollsten."
+  }
+]

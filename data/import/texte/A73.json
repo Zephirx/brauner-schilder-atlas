@@ -1,0 +1,346 @@
+[
+  {
+    "kandidaten": [
+      "roedental-schloss-rosenau-glasmuseum"
+    ],
+    "titel": "Schloss Rosenau und Glasmuseum Rödental",
+    "kategorie": "burg",
+    "ort": "Rödental",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "koordinaten_ziel": {
+      "lat": 50.2903,
+      "lng": 11.0247
+    },
+    "bundesland": "Bayern",
+    "artikel": {
+      "titel": "Wikipedia: Schloss Rosenau (Rödental)",
+      "url": "https://de.wikipedia.org/wiki/Schloss_Rosenau_(R%C3%B6dental)"
+    },
+    "beschreibung": "Rödental ist eine Stadt im Landkreis Coburg, etwa sieben Kilometer nordöstlich von Coburg. Hier steht Schloss Rosenau, in dem 1819 Prinz Albert von Sachsen-Coburg und Gotha geboren wurde, der spätere Ehemann der britischen Königin Victoria. Victoria besuchte das Schloss später und schwärmte von seiner Lage.\n\nDas Schloss wurde Anfang des 19. Jahrhunderts im Stil der Neugotik umgebaut, mit Zinnen, Türmen und spitzbogigen Fenstern. Die Innenräume sind mit Möbeln und Dekorationen aus der Zeit des Biedermeier und der Romantik ausgestattet und können bei Führungen besichtigt werden. Rund um das Schloss liegt ein Landschaftspark im englischen Stil mit Teichen, Wasserfällen und alten Bäumen.\n\nIn der früheren Orangerie zeigt das Europäische Museum für Modernes Glas Werke zeitgenössischer Glaskunst aus vielen Ländern. Für Schloss, Park und Museum sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "therme-bad-rodach"
+    ],
+    "titel": "Therme Bad Rodach",
+    "kategorie": "stadt",
+    "ort": "Bad Rodach",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Bad Rodach ist eine kleine Stadt im Landkreis Coburg, direkt an der Grenze zu Thüringen. Seit 1999 ist sie als Heilbad anerkannt, mit der wärmsten Thermalquelle Frankens. Das Wasser kommt aus großer Tiefe und ist reich an Mineralien.\n\nIn der Therme kann man in Becken innen und außen in warmem Thermalwasser baden, und es gibt eine Saunalandschaft sowie Angebote für Gesundheit und Entspannung. Das Wasser wird bei Beschwerden von Gelenken, Rücken und Kreislauf genutzt. Rund um die Therme liegt ein Kurpark mit Wegen und Ruheplätzen.\n\nBad Rodach selbst hat eine kleine Altstadt mit Marktplatz, einem Jagdschloss der Coburger Herzöge und Fachwerkhäusern. Bis 1990 lag der Ort direkt an der innerdeutschen Grenze. Für Reisende auf der A73 ist ein Bad in der Therme eine erholsame Pause; man sollte etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "markt-feucht-zeidelwesen"
+    ],
+    "titel": "Markt Feucht und das Zeidelwesen",
+    "kategorie": "museum",
+    "ort": "Feucht",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Feucht ist ein Markt im Landkreis Nürnberger Land am südöstlichen Stadtrand von Nürnberg. Die Tafel erinnert an das Zeidelwesen, eine alte Form der Bienenhaltung, die in Feucht eine besondere Rolle spielte.\n\nZeidler waren Waldbienenhalter. Sie hielten Bienen in ausgehöhlten Bäumen im Nürnberger Reichswald und ernteten deren Honig und Wachs. Für Nürnberg war das wichtig, denn Honig wurde für die berühmten Lebkuchen gebraucht und Wachs für Kerzen. Die Zeidler in Feucht hatten deshalb besondere Rechte, die ihnen der Kaiser verliehen hatte, darunter eine eigene Gerichtsbarkeit. Im Zeidelmuseum erfährt man mehr über dieses alte Handwerk und über die Bienen.\n\nFeucht ist außerdem mit dem Raumfahrtpionier Hermann Oberth verbunden, der hier lebte; ein Museum ist ihm gewidmet. Für einen Museumsbesuch sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "schloss-bertholdsburg-schleusingen-naturhistorisches-museum"
+    ],
+    "titel": "Schloss Bertholdsburg Schleusingen",
+    "kategorie": "museum",
+    "ort": "Schleusingen",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Schloss Bertholdsburg steht am Rand der Altstadt von Schleusingen im Landkreis Hildburghausen, über dem Zusammenfluss zweier Bäche. Es war ab dem 13. Jahrhundert die Residenz der Grafen von Henneberg, die über weite Teile Südthüringens herrschten, und wurde im 16. Jahrhundert zu einem Renaissanceschloss ausgebaut.\n\nHeute beherbergt das Schloss das Naturhistorische Museum. Es zeigt die Geologie und Natur Südthüringens: Minerale und Gesteine aus dem Thüringer Wald, Fossilien aus vielen Erdzeitaltern, darunter Saurierfährten, und Tiere der Region. Ein Schwerpunkt ist die Erdgeschichte, die man an Exponaten und Modellen verfolgen kann. Daneben gibt es Ausstellungen zur Geschichte des Schlosses und der Henneberger Grafen.\n\nDie Altstadt von Schleusingen liegt direkt unterhalb des Schlosses. Für das Museum sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "kloster-vessra-hennebergisches-museum"
+    ],
+    "titel": "Kloster Veßra – Hennebergisches Museum",
+    "kategorie": "museum",
+    "ort": "Kloster Veßra",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Kloster Veßra im Landkreis Hildburghausen war ein Stift der Prämonstratenser, das 1131 von Graf Gotebold von Henneberg gegründet wurde. Es diente den Grafen von Henneberg als Hauskloster und Grablege. Nach der Reformation wurde es aufgelöst und später als Gutshof genutzt. Heute ist Kloster Veßra eine Gemeinde, die nach dem Kloster benannt ist.\n\nDie Anlage ist ungewöhnlich gut erhalten. Die Ruine der romanischen Klosterkirche, die Torkirche, die Mauern und Wirtschaftsgebäude bilden ein großes Ensemble. Darin ist das Hennebergische Museum untergebracht, ein Freilichtmuseum, das die Geschichte des Klosters und die ländliche Kultur Südthüringens zeigt. Bauernhäuser, Scheunen und Werkstätten aus der Region wurden hier wieder aufgebaut.\n\nAn Aktionstagen werden Handwerk und Landwirtschaft vorgeführt. Für den Besuch sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "denkmalstadt-fuerth"
+    ],
+    "titel": "Denkmalstadt Fürth",
+    "kategorie": "stadt",
+    "ort": "Fürth",
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "beschreibung": "Fürth ist eine kreisfreie Stadt in Mittelfranken, die mit Nürnberg und Erlangen ein Städtedreieck bildet. Weil sie im Zweiten Weltkrieg vergleichsweise wenig zerstört wurde, hat Fürth eine der höchsten Dichten an Baudenkmälern unter den deutschen Großstädten: Rund 2000 Gebäude stehen unter Denkmalschutz.\n\nIn der Altstadt rund um den Gustavsplatz und den Grünen Markt stehen barocke und mittelalterliche Häuser. Die Königstraße und die Hornschuchpromenade zeigen prächtige Fassaden aus der Gründerzeit. Das Rathaus mit seinem Turm nach dem Vorbild des Palazzo Vecchio in Florenz ist ein Wahrzeichen. Fürth hatte eine der bedeutendsten jüdischen Gemeinden in Süddeutschland, an die das Jüdische Museum Franken erinnert.\n\n1835 fuhr zwischen Nürnberg und Fürth die erste Eisenbahn in Deutschland. Für einen Stadtrundgang sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "glasstadt-lauscha"
+    ],
+    "titel": "Glasstadt Lauscha",
+    "kategorie": "industrie",
+    "ort": "Lauscha",
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "beschreibung": "Lauscha ist eine kleine Stadt im Landkreis Sonneberg im Thüringer Schiefergebirge. Seit dem 16. Jahrhundert wird hier Glas hergestellt, und der Ort ist durch das Glasbläserhandwerk weltberühmt geworden. In Lauscha wurde im 19. Jahrhundert der gläserne Christbaumschmuck erfunden, der heute an Weihnachtsbäumen in aller Welt hängt.\n\nIn vielen Werkstätten kann man Glasbläsern zusehen, wie sie vor der Flamme Kugeln, Figuren und Vasen formen. Das Museum für Glaskunst zeigt die Geschichte des Glases in Lauscha mit Christbaumschmuck, Kunstglas, Glasaugen und Gebrauchsglas. In einer Farbglashütte wird noch heute farbiges Glas geschmolzen.\n\nLauscha liegt in einem engen Tal, und die Häuser ziehen sich die Hänge hinauf. Rund um den Ort laden Wanderwege und im Winter Skipisten ein. In der Adventszeit ist der Ort besonders stimmungsvoll. Für einen Besuch sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "deutsches-spielzeugmuseum-sonneberg"
+    ],
+    "titel": "Deutsches Spielzeugmuseum Sonneberg",
+    "kategorie": "museum",
+    "ort": "Sonneberg",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Sonneberg im Süden Thüringens war über lange Zeit ein Weltzentrum der Spielzeugherstellung. Im 19. und frühen 20. Jahrhundert kamen hier ein großer Teil der Puppen und Spielwaren her, die in alle Welt verkauft wurden. Daran erinnert das Deutsche Spielzeugmuseum, das 1901 gegründet wurde und als ältestes Spielzeugmuseum Deutschlands gilt.\n\nDie Sammlung umfasst Puppen, Teddybären, Blechspielzeug, Holzfiguren, Puppenstuben und Spiele aus mehreren Jahrhunderten und vielen Ländern. Berühmt ist die Thüringer Kirmes, eine große Szene mit Dutzenden lebensgroßer Figuren, die für die Weltausstellung 1910 in Brüssel geschaffen wurde und ein Dorffest darstellt.\n\nDas Museum ist für Kinder und Erwachsene gleichermaßen interessant, denn viele finden hier Spielzeug aus ihrer eigenen Kindheit wieder. Gleich über der früheren Grenze liegt Neustadt bei Coburg, die Bayerische Puppenstadt. Für den Besuch sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "ferien-region-masserberg"
+    ],
+    "titel": "Ferienregion Masserberg",
+    "kategorie": "natur",
+    "ort": "Masserberg",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "beschreibung": "Masserberg ist eine Gemeinde im Landkreis Hildburghausen auf dem Kamm des Thüringer Schiefergebirges, in rund 800 Metern Höhe. Sie ist ein staatlich anerkannter heilklimatischer Kurort, denn die Luft hier oben ist besonders klar und frisch.\n\nDer Ort liegt direkt am Rennsteig, dem bekanntesten Höhenwanderweg Deutschlands, und ist ein guter Ausgangspunkt für Wanderungen über den Kamm. Die Rennsteigwarte, ein Aussichtsturm, bietet einen weiten Blick über die bewaldeten Höhen bis nach Franken. Im Kurort gibt es ein Badehaus mit Becken und Sauna sowie einen Kurpark.\n\nIm Winter ist Masserberg ein Ziel für Langläufer, denn viele Loipen führen über die Höhen. Im Sommer laden Bergwiesen und Wälder zum Wandern ein. Für einen Abstecher sollte man einen halben Tag einplanen, etwa für eine Wanderung auf dem Rennsteig."
+  },
+  {
+    "kandidaten": [
+      "saalfelder-feengrotten"
+    ],
+    "titel": "Saalfelder Feengrotten",
+    "kategorie": "natur",
+    "ort": "Saalfeld/Saale",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Die Feengrotten am Rand von Saalfeld sind ein Schaubergwerk am Rand des Thüringer Schiefergebirges. Vom 16. bis ins 19. Jahrhundert wurde hier Alaunschiefer abgebaut, der zum Gerben und Färben gebraucht wurde. Nach der Stilllegung tropfte mineralhaltiges Wasser durch das Gestein und schuf über die Jahrzehnte farbige Tropfsteine und Ablagerungen.\n\n1914 wurden die Grotten für Besucher geöffnet. Sie gelten als die farbenreichsten Schaugrotten der Welt: Die Wände und Tropfsteine leuchten in Braun, Ocker, Rot, Grün und Blau. Höhepunkt ist der Märchendom, eine Halle, in der die Farben besonders eindrucksvoll wirken und in der eine Gralsburg-Formation zu sehen ist. Führungen erklären Bergbau und Entstehung.\n\nRund um die Grotten gibt es einen Erlebnispark mit Spielplätzen und dem Feenweltchen für Kinder. Im Inneren ist es kühl, eine Jacke ist sinnvoll. Für den Besuch sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "schloss-callenberg-deutsches-schuetzenmuseum"
+    ],
+    "titel": "Schloss Callenberg",
+    "kategorie": "burg",
+    "ort": "Coburg",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Schloss Callenberg liegt auf einer Anhöhe am nordwestlichen Stadtrand von Coburg. Es war Jagdschloss und Sommerresidenz der Herzöge von Sachsen-Coburg und Gotha und zuletzt lange ihr Hauptwohnsitz in Coburg. Seine heutige Gestalt im Stil der Neugotik erhielt es im 19. Jahrhundert.\n\nBei Führungen sieht man die Wohnräume der herzoglichen Familie mit Möbeln, Gemälden und Porzellan. Die Herzogsfamilie war mit vielen europäischen Königshäusern verwandt, etwa mit dem britischen, belgischen und bulgarischen, und das Schloss erzählt davon. Im Schloss befindet sich außerdem das Deutsche Schützenmuseum, das die Geschichte des Schützenwesens in Deutschland zeigt.\n\nRund um das Schloss erstreckt sich ein Landschaftspark mit alten Bäumen und Ausblicken über das Coburger Land. Für Schloss und Museum sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "oberes-maintal-coburger-land"
+    ],
+    "titel": "Oberes Maintal – Coburger Land",
+    "kategorie": "natur",
+    "ort": "Obermain",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 50.15,
+      "lng": 11.02
+    },
+    "bundesland": "Bayern",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Das Obere Maintal und das Coburger Land liegen im Norden Oberfrankens. Hier fließen der Weiße und der Rote Main zusammen und bilden den Main, der sich in einem breiten Tal durch eine Hügellandschaft windet.\n\nDer Abschnitt zwischen Lichtenfels und Bad Staffelstein wird Gottesgarten genannt. Dort stehen auf gegenüberliegenden Anhöhen zwei der bedeutendsten Barockbauten Frankens: Kloster Banz und die Basilika Vierzehnheiligen. Darüber erhebt sich der Staffelberg mit seiner Kapelle. Weiter nördlich liegt das Coburger Land mit der Veste Coburg, Schlössern und Dörfern. Lichtenfels ist die Deutsche Korbstadt, und in Bad Staffelstein sprudelt die Obermain Therme.\n\nFür einen Abstecher eignen sich eine Radtour auf dem Mainradweg, eine Wanderung auf den Staffelberg oder ein Besuch von Banz und Vierzehnheiligen. Die Region ist auch für ihre vielen kleinen Brauereien bekannt."
+  },
+  {
+    "kandidaten": [
+      "veste-stadt-coburg"
+    ],
+    "titel": "Veste und Stadt Coburg",
+    "kategorie": "burg",
+    "ort": "Coburg",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "beschreibung": "Die Veste Coburg überragt die Stadt Coburg im Norden Oberfrankens und wird wegen ihrer Lage und Größe Fränkische Krone genannt. Sie ist eine der größten Burganlagen Deutschlands. Die mittelalterliche Burg wurde im 16. Jahrhundert zu einer Festung ausgebaut. 1530 lebte Martin Luther hier ein halbes Jahr, während in Augsburg der Reichstag tagte, an dem er nicht teilnehmen durfte.\n\nHeute beherbergt die Veste die Kunstsammlungen mit Gemälden, darunter Werke von Lucas Cranach, einer großen Sammlung von Kupferstichen, Gläsern, Waffen, Rüstungen und Prunkwagen. Die Lutherzimmer erinnern an den Reformator.\n\nUnterhalb der Veste liegt die Stadt Coburg, über Jahrhunderte Residenz der Herzöge von Sachsen-Coburg und Gotha, deren Familie mit vielen Königshäusern Europas verbunden war. Schloss Ehrenburg, der Marktplatz und das Landestheater lohnen einen Rundgang. Für Veste und Stadt sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "neustadt-bei-coburg-bayerische-puppenstadt"
+    ],
+    "titel": "Bayerische Puppenstadt Neustadt bei Coburg",
+    "kategorie": "museum",
+    "ort": "Neustadt bei Coburg",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Neustadt bei Coburg ist eine Große Kreisstadt im Landkreis Coburg, direkt an der Grenze zu Thüringen. Sie bildet mit der benachbarten thüringischen Stadt Sonneberg eine Doppelstadt, die bis 1990 durch die innerdeutsche Grenze getrennt war. Wie Sonneberg ist Neustadt ein traditionelles Zentrum der Spielzeug- und Puppenherstellung.\n\nDen Beinamen Bayerische Puppenstadt verdankt Neustadt den vielen Puppenmachern, die hier über Generationen arbeiteten. Im Museum der Deutschen Spielzeugindustrie sind Puppen, Teddybären, Holzspielzeug und Spiele aus verschiedenen Epochen zu sehen, dazu eine Sammlung von Trachtenpuppen aus aller Welt. Werkstätten zeigen die Herstellung von Puppen.\n\nJedes Jahr findet in Neustadt eine Puppenfestwoche statt. Gemeinsam mit dem Deutschen Spielzeugmuseum in Sonneberg ergibt sich ein schöner Ausflug für Familien. Für das Museum sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "wasserschloss-mitwitz"
+    ],
+    "titel": "Wasserschloss Mitwitz",
+    "kategorie": "burg",
+    "ort": "Mitwitz",
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "beschreibung": "Das Wasserschloss Mitwitz steht in der Marktgemeinde Mitwitz zwischen Coburg und Kronach, im Steinachgrund an der Mündung der Föritz in die Steinach. Es gehört zu den schönsten Wasserschlössern in Franken.\n\nDas Schloss geht auf eine mittelalterliche Wasserburg zurück und wurde im 16. und 17. Jahrhundert zu einer Renaissanceanlage ausgebaut. Es ist ringsum von einem Wassergraben umgeben, über den eine Brücke zum Tor führt. Türme, Erker und Giebel spiegeln sich im Wasser. Über Jahrhunderte gehörte es der Familie von Würtzburg, später anderen Besitzern. Heute ist das Schloss im Besitz des Landkreises Kronach und wird für Ausstellungen, Seminare und Veranstaltungen genutzt.\n\nIn Mitwitz gibt es außerdem ein zweites Schloss, das Obere Schloss, und eine Ökologische Bildungsstätte. Für einen Spaziergang rund um das Wasserschloss sollte man etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "schloss-tambach-wildpark"
+    ],
+    "titel": "Schloss und Wildpark Tambach",
+    "kategorie": "natur",
+    "ort": "Weitramsdorf-Tambach",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "beschreibung": "Schloss Tambach liegt im Landkreis Coburg, westlich von Coburg. Das barocke Schloss wurde Ende des 17. Jahrhunderts als Sommerresidenz der Äbte des Klosters Langheim errichtet. Heute ist es der Wohnsitz der Grafen zu Ortenburg und kann nur von außen betrachtet werden.\n\nZum Schloss gehört der Wildpark Tambach, ein weitläufiges Gelände mit Wald, Wiesen und Teichen, auf dem heimische Tiere in großen Gehegen leben: Rot- und Damwild, Wildschweine, Luchse, Wölfe, Bären und viele andere. Ein Höhepunkt sind die Flugvorführungen der Falknerei, bei denen Greifvögel und Eulen über die Köpfe der Zuschauer hinwegfliegen. Für Kinder gibt es Spielplätze und Streichelgehege.\n\nDer Wildpark ist ein beliebtes Ausflugsziel für Familien im Coburger Land. Für den Rundgang mit Flugvorführung sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "ahorn-schlosspark-hohenstein"
+    ],
+    "titel": "Ahorn und Schlosspark Hohenstein",
+    "kategorie": "natur",
+    "ort": "Ahorn (Landkreis Coburg)",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Ahorn ist eine Gemeinde am südlichen Stadtrand von Coburg. Ihr Name geht auf die Ahornbäume zurück, die früher auf dem Gemeindegebiet standen. Die Tafel weist auf den Schlosspark Hohenstein hin.\n\nSchloss Hohenstein liegt auf einer Anhöhe über dem Itzgrund und geht auf eine mittelalterliche Burg zurück. Im 19. Jahrhundert wurde es im romantischen Stil umgebaut und mit einem Landschaftspark umgeben. Das Schloss wird heute als Hotel und für Veranstaltungen genutzt; der Park mit alten Bäumen, Wegen und Aussichtspunkten lädt zu einem Spaziergang ein. Von hier hat man einen schönen Blick über das Coburger Land.\n\nIn Ahorn gibt es außerdem ein Schloss im Ort und ein Gerätemuseum, das landwirtschaftliche Geräte und Handwerk der Region zeigt. Für Reisende auf der A73 ist ein Spaziergang im Schlosspark eine ruhige Pause nahe Coburg."
+  },
+  {
+    "kandidaten": [
+      "sesslach-historische-altstadt"
+    ],
+    "titel": "Historische Altstadt Seßlach",
+    "kategorie": "stadt",
+    "ort": "Seßlach",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Seßlach ist eine kleine Stadt im Landkreis Coburg. Sie hat ein außergewöhnlich gut erhaltenes mittelalterliches Stadtbild und ist vollständig von ihrer Stadtmauer umgeben. Drei Tortürme führen in die Altstadt.\n\nInnerhalb der Mauer stehen Fachwerkhäuser, eine Kirche und ein Rathaus. Kaum moderne Bauten stören das Bild, und so wirkt Seßlach wie aus einer anderen Zeit. Deshalb wurde die Stadt als Filmkulisse bekannt; mehrfach wurden hier historische Filme und Fernsehserien gedreht. Ein Rundweg führt außen an der Stadtmauer entlang, mit schönen Blicken auf Türme und Dächer.\n\nRund um Seßlach liegen Felder und Wälder des Coburger Landes. Für Reisende auf der A73 ist ein Spaziergang durch die Altstadt und um die Mauer ein angenehmer kurzer Halt, für den man etwa eine Stunde einplanen sollte."
+  },
+  {
+    "kandidaten": [
+      "gottesgarten-kloster-banz-vierzehnheiligen"
+    ],
+    "titel": "Gottesgarten: Kloster Banz und Vierzehnheiligen",
+    "kategorie": "kirche",
+    "ort": "Bad Staffelstein",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "beschreibung": "Im Maintal bei Bad Staffelstein stehen auf gegenüberliegenden Anhöhen zwei der bedeutendsten Barockbauten Frankens. Die Landschaft dazwischen wird Gottesgarten genannt, und die Tafel weist auf beide hin.\n\nKloster Banz war eine Benediktinerabtei, die im 18. Jahrhundert prächtig im Barock ausgebaut wurde. Die Klosterkirche von Johann Dientzenhofer hat einen kunstvoll geschwungenen Innenraum. Heute ist Banz ein Bildungszentrum einer politischen Stiftung; die Kirche kann besichtigt werden.\n\nAuf der anderen Talseite steht die Basilika Vierzehnheiligen, ein Meisterwerk von Balthasar Neumann aus der Mitte des 18. Jahrhunderts. Die Wallfahrtskirche ist den vierzehn Nothelfern geweiht. Ihr heller, festlicher Innenraum mit dem Gnadenaltar in der Mitte gehört zu den schönsten Kirchenräumen des Rokoko. Für beide sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "obermain-therme"
+    ],
+    "titel": "Obermain Therme Bad Staffelstein",
+    "kategorie": "stadt",
+    "ort": "Bad Staffelstein",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "koordinaten_ziel": {
+      "lat": 50.0996,
+      "lng": 11.0005
+    },
+    "bundesland": "Bayern",
+    "artikel": {
+      "titel": "Wikipedia: Bad Staffelstein",
+      "url": "https://de.wikipedia.org/wiki/Bad_Staffelstein"
+    },
+    "beschreibung": "Bad Staffelstein im Landkreis Lichtenfels liegt im Gottesgarten am Obermain, zwischen Kloster Banz, Vierzehnheiligen und dem Staffelberg. Die Stadt ist ein Heilbad, und ihr Mittelpunkt für Gäste ist die Obermain Therme.\n\nDie Therme wird aus einer Quelle gespeist, die als wärmste und stärkste Thermalsole Bayerns gilt. Das Wasser kommt aus über tausend Metern Tiefe und ist sehr salzhaltig, sodass man darin fast schwebt wie im Meer. Es gibt zahlreiche Becken innen und außen mit unterschiedlichem Salzgehalt, eine große Saunalandschaft und Angebote für Gesundheit und Entspannung.\n\nBad Staffelstein hat außerdem eine hübsche Altstadt mit einem Fachwerkrathaus. Der Rechenmeister Adam Ries wurde hier geboren. Nach einer Wanderung auf den Staffelberg oder einem Besuch in Vierzehnheiligen ist ein Bad in der Therme eine willkommene Erholung. Man sollte einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "festung-rosenberg-cranach-stadt-kronach"
+    ],
+    "titel": "Festung Rosenberg und Cranach-Stadt Kronach",
+    "kategorie": "burg",
+    "ort": "Kronach",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "beschreibung": "Kronach im Norden Oberfrankens wird von der Festung Rosenberg überragt, einer Höhenburg, die von einer barocken Festungsanlage umgeben ist. Sie gehört zu den am besten erhaltenen Festungen in Bayern und wurde in ihrer Geschichte nie eingenommen.\n\nAuf dem Gelände kann man die mächtigen Bastionen, Gräben und Kasematten erkunden. In der Festung ist die Fränkische Galerie untergebracht, eine Zweigstelle des Bayerischen Nationalmuseums, die Malerei und Skulptur aus Franken vom Mittelalter bis zur Renaissance zeigt. Dazu gehören Werke von Lucas Cranach dem Älteren, der um 1472 in Kronach geboren wurde und nach dem sich die Stadt Cranach-Stadt nennt.\n\nDie Altstadt von Kronach mit ihrer Stadtmauer, Toren und Fachwerkhäusern liegt unterhalb der Festung und gehört zu den schönsten in Oberfranken. Für Festung und Altstadt sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "lichtenfels-die-deutsche-korbstadt"
+    ],
+    "titel": "Deutsche Korbstadt Lichtenfels",
+    "kategorie": "stadt",
+    "ort": "Lichtenfels",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "Lichtenfels ist die Kreisstadt des Landkreises Lichtenfels am Obermain. Die Stadt ist seit Langem das Zentrum der Korbflechterei in Deutschland und trägt deshalb den Beinamen Deutsche Korbstadt. Im 19. Jahrhundert lebten in der Region Tausende Menschen vom Flechten von Körben, Möbeln und anderen Waren aus Weiden.\n\nBis heute gibt es in Lichtenfels die einzige staatliche Fachschule für Flechtwerkgestaltung in Deutschland. Jedes Jahr im September findet der Korbmarkt statt, bei dem Flechter aus vielen Ländern ihre Arbeiten zeigen und verkaufen. Im nahen Michelau zeigt das Deutsche Korbmuseum die Geschichte und Vielfalt des Handwerks.\n\nDie Altstadt von Lichtenfels hat Reste der Stadtmauer, Tore und einen Marktplatz. Die Basilika Vierzehnheiligen und Kloster Banz liegen nur wenige Kilometer entfernt. Für einen Besuch sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "staffelberg"
+    ],
+    "titel": "Staffelberg",
+    "kategorie": "natur",
+    "ort": "Bad Staffelstein",
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "beschreibung": "Der Staffelberg ist ein gut 530 Meter hoher Zeugenberg bei Bad Staffelstein, der der Fränkischen Alb vorgelagert ist. Er ist der Hausberg der Stadt und mit seinem flachen Plateau und den steilen Flanken schon von Weitem zu erkennen.\n\nAuf dem Plateau lag in keltischer Zeit eine große befestigte Siedlung, die von Wällen geschützt war und als Menosgada gedeutet wird. Heute steht dort die kleine Adelgundiskapelle, und eine Gaststätte lädt zur Einkehr ein. Von oben hat man einen der schönsten Ausblicke Frankens: über den Gottesgarten am Main, auf Kloster Banz und die Basilika Vierzehnheiligen und weit ins Land.\n\nDer Staffelberg wurde durch das Frankenlied von Joseph Victor von Scheffel berühmt, das hier spielt und bis heute gesungen wird. Ein Wanderweg führt von Bad Staffelstein hinauf. Für den Aufstieg mit Pause sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "veitsberg-markt-ebensfeld"
+    ],
+    "titel": "Veitsberg bei Ebensfeld",
+    "kategorie": "kirche",
+    "ort": "Ebensfeld",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Der Veitsberg, eigentlich Ansberg, ist eine Anhöhe bei Ebensfeld im Landkreis Lichtenfels, oberhalb des Maintals. Auf seinem Gipfel steht die St.-Veit-Kapelle an der Stelle einer mittelalterlichen Burg, von der nur noch Reste erhalten sind.\n\nDie Kapelle ist ein beliebtes Wallfahrts- und Ausflugsziel. Vom Gipfel hat man einen weiten Blick über das Maintal mit seinen Dörfern, auf den Staffelberg, Kloster Banz und die Basilika Vierzehnheiligen. An klaren Tagen reicht die Sicht bis zum Thüringer Wald. Rund um den Berg führen Wanderwege durch Wiesen und Wälder.\n\nEbensfeld selbst ist ein Markt am Main mit einer Kirche und einigen alten Häusern. Für Reisende auf der A73 ist ein Spaziergang auf den Veitsberg eine schöne Pause mit Aussicht, für die man ein bis zwei Stunden einplanen sollte."
+  },
+  {
+    "kandidaten": [
+      "historisches-baunach"
+    ],
+    "titel": "Historisches Baunach",
+    "kategorie": "stadt",
+    "ort": "Baunach",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Baunach ist eine kleine Stadt im Landkreis Bamberg mit rund 4000 Einwohnern. Sie liegt an der Mündung der Baunach in den Main, nördlich von Bamberg, und gehört zur Metropolregion Nürnberg.\n\nDie Stadt hat einen historischen Kern mit Fachwerkhäusern, Resten der Stadtbefestigung und einer Stadtpfarrkirche. Das Rathaus und alte Bürgerhäuser rund um den Marktplatz erinnern an die Zeit, als Baunach ein wichtiger Ort an der Handelsstraße zwischen Bamberg und Thüringen war. Kleine Gassen laden zu einem Spaziergang ein.\n\nRund um Baunach liegen die Haßberge und das Maintal mit Rad- und Wanderwegen. Die Weltkulturerbestadt Bamberg ist nur wenige Kilometer entfernt. Für Reisende auf der A73 ist Baunach ein ruhiger, kurzer Halt abseits der großen Städte."
+  },
+  {
+    "kandidaten": [
+      "altstadt-bamberg-weltkulturerbe"
+    ],
+    "titel": "Welterbe Altstadt Bamberg",
+    "kategorie": "stadt",
+    "ort": "Bamberg",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": true,
+    "beschreibung": "Bamberg in Oberfranken hat eine der größten unversehrt erhaltenen historischen Altstädte in Europa. Seit 1993 gehört sie zum UNESCO-Welterbe. Die Stadt ist wie Rom auf sieben Hügeln erbaut und war im Mittelalter Sitz eines mächtigen Bistums, das Kaiser Heinrich II. gegründet hatte.\n\nAuf dem Domberg steht der Kaiserdom mit vier Türmen, in dem Heinrich II. und seine Frau Kunigunde begraben sind. Berühmt ist der Bamberger Reiter, eine Steinfigur aus dem 13. Jahrhundert. Daneben liegen die Alte Hofhaltung und die Neue Residenz mit ihrem Rosengarten. Mitten in der Regnitz steht das Alte Rathaus auf einer Insel, mit bemalten Fassaden. Am Ufer reihen sich die Fischerhäuser von Klein-Venedig.\n\nBamberg ist auch eine Bierstadt mit vielen Brauereien; bekannt ist das Rauchbier. Für einen Rundgang sollte man mindestens einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "markt-buttenheim-geburtshaus-levi-s"
+    ],
+    "titel": "Levi Strauss Museum Buttenheim",
+    "kategorie": "museum",
+    "ort": "Buttenheim",
+    "besuchsdauer": "1 Std.",
+    "eintritt": true,
+    "beschreibung": "Buttenheim ist ein Markt im Landkreis Bamberg im Regnitztal zwischen Bamberg und Nürnberg. Hier wurde 1829 Löb Strauß geboren, der als Levi Strauss weltberühmt werden sollte. Als junger Mann wanderte er mit seiner Familie in die USA aus.\n\nIn San Francisco gründete er einen Großhandel für Stoffe und Kleidung. Zusammen mit dem Schneider Jacob Davis ließ er 1873 eine Hose mit Nieten an den Taschen patentieren, die besonders strapazierfähig war. Daraus wurde die Jeans, die zuerst Goldsucher und Arbeiter trugen und später zum Kleidungsstück für Menschen auf der ganzen Welt wurde.\n\nSein Geburtshaus, ein Fachwerkhaus aus dem 17. Jahrhundert, ist heute das Levi Strauss Museum. Es erzählt von seiner Familie, dem Leben der Juden auf dem Land in Franken, der Auswanderung und der Geschichte der Jeans. Für den Besuch sollte man etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "forchheim-fraenkische-koenigsstadt"
+    ],
+    "titel": "Fränkische Königsstadt Forchheim",
+    "kategorie": "stadt",
+    "ort": "Forchheim",
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "beschreibung": "Forchheim ist eine Große Kreisstadt im Süden Oberfrankens und das Tor zur Fränkischen Schweiz. Den Beinamen Königsstadt verdankt sie ihrer Geschichte: Im frühen Mittelalter stand hier eine Pfalz der fränkischen Könige, und 911 wurde in Forchheim Konrad I. zum ostfränkischen König gewählt.\n\nDie Kaiserpfalz, ein Bau aus dem 14. Jahrhundert, der auf diese Tradition zurückgeht, beherbergt heute ein Museum mit Stadtgeschichte und Archäologie. Die Altstadt hat ein prächtiges Fachwerkrathaus, Bürgerhäuser und Reste der barocken Festungsanlagen. Durch die Stadt fließt die Wiesent mit kleinen Brücken.\n\nBekannt ist Forchheim auch für das Annafest im Juli, ein großes Volksfest im Kellerwald, wo Bier in Felsenkellern gelagert wird. Für einen Rundgang durch die Altstadt sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "wildpark-hundshaupten"
+    ],
+    "titel": "Wildpark Hundshaupten",
+    "kategorie": "natur",
+    "ort": "Egloffstein-Hundshaupten",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Der Wildpark Hundshaupten liegt bei Hundshaupten, einem Ortsteil von Egloffstein im Landkreis Forchheim, mitten in der Fränkischen Schweiz. Er erstreckt sich über ein rund 40 Hektar großes Gelände mit Wald, Wiesen und Felsen.\n\nIn großzügigen Gehegen leben vor allem heimische Wildtiere und solche, die früher in Mitteleuropa verbreitet waren: Rot- und Damwild, Wildschweine, Wisente, Elche, Luchse, Murmeltiere und Wölfe. Auf den Wegen kann man die Tiere aus der Nähe beobachten, und an einigen Stellen dürfen Kinder Rehe und Ziegen füttern. Der Park liegt an einem Hang, und von manchen Stellen hat man einen schönen Blick über die Landschaft.\n\nRund um Hundshaupten laden die Felsen, Täler und Burgen der Fränkischen Schweiz zu weiteren Ausflügen ein, etwa nach Egloffstein mit seiner Burg. Für den Wildpark sollte man etwa zwei Stunden einplanen."
+  }
+]

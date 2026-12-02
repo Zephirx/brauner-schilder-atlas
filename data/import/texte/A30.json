@@ -1,0 +1,97 @@
+[
+  {
+    "kandidaten": [
+      "burg-bentheim"
+    ],
+    "titel": "Burg Bentheim",
+    "kategorie": "burg",
+    "ort": "Bad Bentheim",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Burg Bentheim ist das Wahrzeichen der Stadt Bad Bentheim in der Grafschaft Bentheim, nahe der niederländischen Grenze. Sie steht auf einem Sandsteinfelsen, der sich deutlich aus dem flachen Land erhebt, und gilt als eine der größten und schönsten Burganlagen Nordwestdeutschlands. Ihr Bau begann im frühen Mittelalter.\n\nDie Burg war Sitz der Grafen von Bentheim und ist bis heute im Besitz der fürstlichen Familie zu Bentheim und Steinfurt. Sie wurde über die Jahrhunderte ausgebaut und vereint Bauten aus verschiedenen Epochen, darunter den mächtigen Pulverturm und die Katharinenkirche. Bei einem Rundgang sieht man Wohnräume, eine Waffenkammer, Gefängniszellen und eine Ausstellung zur Geschichte der Grafen. Vom Turm reicht der Blick weit in die Niederlande.\n\nAus dem Bentheimer Sandstein wurden einst viele Bauten in Nordwesteuropa errichtet, etwa in den Niederlanden. Bad Bentheim ist zudem Kurort mit Schwefelquellen. Für die Burg sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "kloster-bentlage"
+    ],
+    "titel": "Kloster Bentlage",
+    "kategorie": "museum",
+    "ort": "Rheine",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "Kloster Bentlage liegt am Ufer der Ems nördlich der Stadt Rheine im Münsterland. Es war von 1437 bis 1803 ein Kloster der Kreuzherren, eines Ordens regulierter Chorherren. Nach der Aufhebung im Zuge der Säkularisation wurde es zum Schloss der Fürsten von Looz-Corswarem umgebaut.\n\nHeute ist das ehemalige Kloster ein Kulturzentrum. Zu sehen sind unter anderem Reliquiengärten, kunstvoll gestaltete Reliquienschreine aus dem späten Mittelalter, die mit Stoffblumen, Perlen und Pergament verziert sind und zu den seltenen erhaltenen Beispielen ihrer Art zählen. Außerdem zeigt das Kloster Kunstausstellungen, und in der Galerie werden Werke westfälischer Künstler präsentiert.\n\nRund um das Kloster liegt der Bentlager Wald mit dem Naturzoo Rheine und der Saline Gottesgabe, einem historischen Gradierwerk, an dem man spazieren gehen kann. Die Ems lädt zu Radtouren ein. Für Kloster und Umgebung sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "unterirdischer-zoo-osnabrueck"
+    ],
+    "titel": "Zoo Osnabrück mit unterirdischem Zoo",
+    "kategorie": "natur",
+    "ort": "Osnabrück",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "beschreibung": "Der Zoo Osnabrück liegt im Süden der Stadt an den Hängen des Schölerbergs mitten in einem Wald, weshalb er auch Waldzoo genannt wird. Er wurde 1935 als Heimattiergarten gegründet und ist seitdem stark gewachsen. Heute leben hier Tausende Tiere aus allen Kontinenten.\n\nDer Zoo ist in Themenwelten gegliedert, etwa eine afrikanische Savanne, Samburu, eine nordamerikanische Landschaft, Kajanaland mit Tieren Skandinaviens und eine Tempelanlage mit Tieren aus Asien. Bekannt sind die Elefanten, Löwen, Nashörner und Schimpansen.\n\nEine Besonderheit, auf die die Tafel hinweist, ist der unterirdische Zoo. In unterirdischen Gängen, die an einen Bau erinnern, kann man Tiere beobachten, die unter der Erde leben, wie Nacktmulle, Präriehunde, Erdmännchen, Füchse und Dachse, und sieht in ihre Höhlen und Gänge hinein. Für den Besuch sollte man mindestens einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "osnabruecker-land"
+    ],
+    "titel": "Osnabrücker Land",
+    "kategorie": "natur",
+    "ort": "Osnabrück",
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 52.28,
+      "lng": 8.1
+    },
+    "bundesland": "Niedersachsen",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Das Osnabrücker Land ist eine Region im Südwesten Niedersachsens, die in nordrhein-westfälisches Gebiet hineinragt. Mittelpunkt ist die Stadt Osnabrück. Die Region umfasst den Landkreis Osnabrück und wird vom Teutoburger Wald und vom Wiehengebirge durchzogen, die eine abwechslungsreiche Landschaft mit Höhen, Tälern und Wäldern bilden.\n\nIm Norden liegen flachere Gebiete mit Mooren und dem Dümmer, einem großen Flachsee. Typisch sind Bauernhöfe, Wassermühlen, Schlösser und Kirchen. Bad Iburg mit seinem Schloss, Bad Essen mit seinen Fachwerkhäusern, Bad Rothenfelde mit seinen Gradierwerken und Bramsche mit dem Museum und Park Kalkriese, wo die Varusschlacht stattgefunden haben soll, gehören zu den Ausflugszielen.\n\nDer Natur- und Geopark TERRA.vita lädt zum Wandern und Radfahren ein, mit Dinosaurierspuren und Aussichtstürmen. Für einen Abstecher sollte man einen ganzen Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "automuseum-melle"
+    ],
+    "titel": "Automuseum Melle",
+    "kategorie": "museum",
+    "ort": "Melle",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Das Automuseum Melle hat seinen Sitz in Melle im Landkreis Osnabrück, zwischen Osnabrück und Bielefeld. Es ist in den denkmalgeschützten Hallen einer alten Möbelfabrik untergebracht und zeigt auf drei Etagen eine große Sammlung von Fahrzeugen.\n\nAusgestellt sind Hunderte Autos und Motorräder aus über hundert Jahren, von frühen Wagen aus den Anfängen der Motorisierung bis zu bekannten Modellen der Nachkriegszeit und Sportwagen. Viele Besucher entdecken Fahrzeuge wieder, mit denen sie selbst oder ihre Eltern unterwegs waren, etwa Kleinwagen der Wirtschaftswunderzeit. Dazu kommen Traktoren, Fahrräder, Motorroller und Kleinkrafträder.\n\nNeben den Fahrzeugen zeigt das Museum Spielzeug, Werbeschilder, Zapfsäulen und Werkstatteinrichtungen, die die Atmosphäre früherer Jahrzehnte lebendig machen. Für den Besuch sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "wiehengebirge"
+    ],
+    "titel": "Wiehengebirge",
+    "kategorie": "natur",
+    "ort": "Bad Essen",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 52.29,
+      "lng": 8.55
+    },
+    "bundesland": "Niedersachsen",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Das Wiehengebirge ist ein schmaler, bis 320 Meter hoher Höhenzug im Südwesten Niedersachsens und im Nordosten Nordrhein-Westfalens. Es erstreckt sich über etwa 95 Kilometer von Bramsche bei Osnabrück bis zur Porta Westfalica, wo die Weser es durchbricht. Es gehört zu den nördlichsten Ausläufern der deutschen Mittelgebirge.\n\nDer Kamm ist dicht bewaldet, vor allem mit Buchen. Ein Kammweg, der Wittekindsweg, führt über die ganze Länge, mit Aussichtspunkten in die norddeutsche Tiefebene im Norden und das Ravensberger Hügelland im Süden. Im Wiehengebirge finden sich Saurierfährten, alte Steinbrüche, Burgruinen und Schutzhütten.\n\nAm Fuß des Gebirges liegen Orte wie Bad Essen, Preußisch Oldendorf und Lübbecke. An der Porta Westfalica steht das Kaiser-Wilhelm-Denkmal hoch über der Weser. Für eine Wanderung sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "industrieland-nrw-moebelregion-ostwestfalen-lippe"
+    ],
+    "titel": "Möbelregion Ostwestfalen-Lippe",
+    "kategorie": "industrie",
+    "ort": "Ostwestfalen-Lippe",
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "koordinaten_ziel": {
+      "lat": 52.15,
+      "lng": 8.65
+    },
+    "bundesland": "Nordrhein-Westfalen",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Ostwestfalen-Lippe, kurz OWL, ist eine Region im Nordosten Nordrhein-Westfalens mit Städten wie Bielefeld, Paderborn, Herford, Minden, Gütersloh und Detmold. Die Tafel weist auf ihre Bedeutung als Industrieregion hin, besonders für die Möbelherstellung.\n\nEin großer Teil der in Deutschland produzierten Möbel stammt aus Ostwestfalen-Lippe. Vor allem rund um Herford, Löhne, Bünde und Rahden haben sich viele Hersteller von Küchen, Polstermöbeln und Schlafzimmern angesiedelt. Die Tradition geht auf Tischlereien und Holzverarbeitung im 19. Jahrhundert zurück. Bünde war außerdem lange ein Zentrum der Zigarrenherstellung, woran das Deutsche Tabak- und Zigarrenmuseum erinnert.\n\nWer mehr erfahren will, findet Museen zur Industriegeschichte, etwa das Möbelmuseum oder Fabrikverkäufe. Daneben bietet die Region Natur mit dem Teutoburger Wald und Kurorte wie Bad Oeynhausen. Für einen Abstecher sollte man einen halben Tag einplanen."
+  }
+]

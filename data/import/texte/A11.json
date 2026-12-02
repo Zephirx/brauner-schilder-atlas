@@ -1,0 +1,193 @@
+[
+  {
+    "kandidaten": [
+      "naturpark-barnim-barnim-panorama",
+      "naturpark-barnim"
+    ],
+    "slug": "naturpark-barnim",
+    "titel": "Naturpark Barnim",
+    "kategorie": "natur",
+    "ort": "Wandlitz",
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "koordinaten_ziel": {
+      "lat": 52.74,
+      "lng": 13.45
+    },
+    "bundesland": "Brandenburg",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Der Naturpark Barnim wurde 1998 gegründet und liegt nördlich von Berlin zwischen Oranienburg, Liebenwalde, Eberswalde und Bernau. Er reicht im Süden bis in das Berliner Stadtgebiet hinein. Die Landschaft wurde von der letzten Eiszeit geformt und besteht aus Wäldern, Seen, Mooren, Feldern und kleinen Dörfern.\n\nBesonders bekannt sind die Seen rund um Wandlitz, etwa der Wandlitzer See und der Liepnitzsee mit seinem klaren Wasser, die im Sommer viele Berliner zum Baden anziehen. Dazu kommen Bachtäler, Fließe und Buchenwälder, in denen Kraniche, Biber und Seeadler leben.\n\nEine der Tafeln weist auf das Barnim Panorama in Wandlitz hin, ein Besucherzentrum, das Naturpark und Agrarmuseum verbindet. Dort erfährt man, wie die Landschaft entstand und wie die Menschen sie über Jahrhunderte bewirtschafteten. Wander- und Radwege führen durch den Park. Für einen Abstecher sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "bernauer-stadtmauer"
+    ],
+    "titel": "Bernauer Stadtmauer",
+    "kategorie": "stadt",
+    "ort": "Bernau bei Berlin",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Bernau bei Berlin liegt wenige Kilometer nordöstlich der Berliner Stadtgrenze im Landkreis Barnim. Die Stadt wurde im 13. Jahrhundert gegründet und ist vor allem für ihre mittelalterliche Stadtbefestigung bekannt, auf die die Tafel hinweist.\n\nGroße Teile der Stadtmauer aus Feldsteinen sind erhalten, dazu Wall und Graben. Besonders eindrucksvoll ist das Steintor mit dem benachbarten Hungerturm, in dem sich ein Heimatmuseum befindet. Die Bernauer wehrten sich im 15. Jahrhundert erfolgreich gegen die Hussiten, woran ein jährliches Fest erinnert. Ein Spaziergang an der Mauer entlang führt einmal um die Altstadt.\n\nIn der Mitte steht die große Marienkirche, eine gotische Backsteinhalle mit wertvollen Altären aus dem Mittelalter. Bernau hat zudem ein bedeutendes Baudenkmal der Moderne: die Bundesschule des ADGB, die zum UNESCO-Welterbe Bauhaus gehört. Für Stadtmauer und Altstadt sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "bauhaus-denkmal-bernau"
+    ],
+    "titel": "Bauhaus-Denkmal Bernau",
+    "kategorie": "museum",
+    "ort": "Bernau bei Berlin",
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "unesco": true,
+    "beschreibung": "Die ehemalige Bundesschule des Allgemeinen Deutschen Gewerkschaftsbundes liegt im Wald im Bernauer Ortsteil Waldfrieden. Sie wurde von 1928 bis 1930 nach Plänen von Hannes Meyer, dem zweiten Direktor des Bauhauses, und Hans Wittwer gebaut. Studierende des Bauhauses wirkten an der Gestaltung mit.\n\nDie Gewerkschaften bildeten hier ihre Funktionäre aus. Der Komplex aus Lehrgebäude, Wohntrakten, Speisesaal und Turnhalle ist streng funktional geplant und fügt sich mit verglasten Gängen in das Gelände am Hang ein. Die Wohnhäuser sind gestaffelt, sodass jedes Zimmer Licht und Blick ins Grüne hat. Nach 1933 nutzten die Nationalsozialisten die Anlage, später diente sie in der DDR wieder als Gewerkschaftsschule.\n\nNach einer sorgfältigen Sanierung wurde die Schule 2017 in das UNESCO-Welterbe Bauhaus aufgenommen. Heute wird sie von einer Bildungseinrichtung genutzt; das Gelände kann man bei Führungen kennenlernen. Für den Besuch sollte man etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "biosphaerenreservat-schorfheide-chorin"
+    ],
+    "titel": "Biosphärenreservat Schorfheide-Chorin",
+    "kategorie": "natur",
+    "ort": "Schorfheide",
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 52.95,
+      "lng": 13.8
+    },
+    "bundesland": "Brandenburg",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "unesco": false,
+    "beschreibung": "Das Biosphärenreservat Schorfheide-Chorin liegt rund sechzig Kilometer nordöstlich von Berlin. Es wurde 1990 gegründet und gehört mit über 1000 Quadratkilometern zu den größten Schutzgebieten Deutschlands. Die UNESCO hat es als Biosphärenreservat anerkannt, eine Modellregion, in der Mensch und Natur im Einklang leben sollen.\n\nDie Landschaft ist von der Eiszeit geprägt: weite Wälder, über zweihundert Seen, Moore, Hügel und Felder. Die Schorfheide war über Jahrhunderte ein Jagdgebiet der brandenburgischen Herrscher. Hier leben Seeadler, Fischadler, Kraniche, Biber und Fischotter. Ein Teil des Reservats, der Buchenwald Grumsin, gehört zum Weltnaturerbe der alten Buchenwälder Europas.\n\nIm Reservat liegen auch das Kloster Chorin und das Schiffshebewerk Niederfinow. Besucherzentren informieren über die Natur. Für Wanderungen, Radtouren oder eine Kanufahrt sollte man einen ganzen Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "zoo-eberswalde"
+    ],
+    "titel": "Zoo Eberswalde",
+    "kategorie": "natur",
+    "ort": "Eberswalde",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "beschreibung": "Der Zoologische Garten Eberswalde liegt am Südrand der Stadt Eberswalde im Landkreis Barnim. Er wurde 1958 gegründet und ist etwa fünfzehn Hektar groß. Die Anlage ist in einen alten Wald eingebettet, durch den die Wege zwischen den Gehegen führen.\n\nDer Zoo zeigt Tiere aus allen Kontinenten, darunter Löwen, Tiger, Bären, Wölfe, Kängurus, Affen, Erdmännchen und viele Vogelarten. Viele Gehege sind naturnah gestaltet und groß angelegt. Bekannt ist der Zoo für seine liebevoll gestalteten Themenbereiche und eine Abenteuerlandschaft für Kinder mit Spielplätzen und Baumhäusern. Er gilt als einer der beliebtesten Zoos in Brandenburg.\n\nEberswalde selbst ist eine alte Industriestadt am Finowkanal, in der Forstwissenschaft eine lange Tradition hat. Das Schiffshebewerk Niederfinow und das Kloster Chorin liegen in der Nähe. Für den Zoo sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "historischer-stadtkern-templin"
+    ],
+    "titel": "Historischer Stadtkern Templin",
+    "kategorie": "stadt",
+    "ort": "Templin",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Templin ist die flächengrößte Stadt im Landkreis Uckermark und ein Kurort mit einer Therme, die von Thermalsole gespeist wird. Die Stadt liegt inmitten von Seen und Wäldern und wird wegen ihrer Lage auch Perle der Uckermark genannt.\n\nTemplin besitzt eine der besterhaltenen Stadtmauern in Deutschland. Die Mauer aus Feldsteinen umschließt die Altstadt fast vollständig auf rund 1700 Metern Länge, mit drei Stadttoren, dem Berliner, dem Prenzlauer und dem Mühlentor, sowie zahlreichen Wiekhäusern und Türmen. Man kann sie auf einem Spaziergang umrunden. Innerhalb der Mauer stehen das barocke Rathaus, die Maria-Magdalenen-Kirche und gepflegte Bürgerhäuser.\n\nTemplin gehört zur Arbeitsgemeinschaft der Städte mit historischen Stadtkernen in Brandenburg. Rund um die Stadt laden Seen zum Baden und Paddeln ein, und die Naturtherme ist ein Ziel für Regentage. Für die Altstadt sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "historischer-stadtkern-angermuende"
+    ],
+    "titel": "Historischer Stadtkern Angermünde",
+    "kategorie": "stadt",
+    "ort": "Angermünde",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Angermünde ist eine Kleinstadt in der Uckermark am Mündesee. Sie entstand im 13. Jahrhundert und gehört zur Arbeitsgemeinschaft der Städte mit historischen Stadtkernen in Brandenburg. Die Kernstadt und einige Ortsteile sind staatlich anerkannte Erholungsorte.\n\nDie Altstadt hat ihren mittelalterlichen Grundriss bewahrt. Am Marktplatz steht das Rathaus, und darüber ragt die große Marienkirche aus Feldstein und Backstein auf, in der eine bedeutende Wagner-Orgel aus dem 18. Jahrhundert erklingt. Weitere Sehenswürdigkeiten sind die Reste der Stadtmauer, der Pulverturm und die Franziskanerklosterkirche. Im Museum erfährt man mehr über die Geschichte der Stadt und der Region.\n\nAngermünde ist ein guter Ausgangspunkt für Ausflüge in das Biosphärenreservat Schorfheide-Chorin und den Nationalpark Unteres Odertal. Rund um die Stadt liegen zahlreiche Seen. Für einen Bummel durch die Altstadt sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "weltnaturerbe-buchenwald-grumsin"
+    ],
+    "titel": "Weltnaturerbe Buchenwald Grumsin",
+    "kategorie": "natur",
+    "ort": "Angermünde-Altkünkendorf",
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 53.0167,
+      "lng": 13.9333
+    },
+    "bundesland": "Brandenburg",
+    "unesco": true,
+    "artikel": {
+      "titel": "Grumsiner Forst",
+      "url": "https://de.wikipedia.org/wiki/Grumsiner_Forst"
+    },
+    "beschreibung": "Der Buchenwald Grumsin liegt im Biosphärenreservat Schorfheide-Chorin westlich von Angermünde. Seit 2011 gehört er zum UNESCO-Weltnaturerbe der alten Buchenwälder und Buchenurwälder Europas, das Buchenwälder in vielen Ländern umfasst. In Deutschland zählen fünf Gebiete dazu.\n\nDer Grumsin ist ein Tieflandbuchenwald, der sich seit langer Zeit weitgehend ungestört entwickeln kann. Die Landschaft ist hügelig, mit Senken, Mooren und kleinen Seen, die die letzte Eiszeit hinterließ. Viele Bäume sind sehr alt, und totes Holz bleibt liegen, wo es Pilzen, Käfern und Spechten Lebensraum bietet. Die Kernzone darf nicht betreten werden, damit die Natur sich selbst überlassen bleibt.\n\nVom Ort Altkünkendorf aus führen markierte Wanderwege am Rand des Schutzgebiets entlang, und es gibt geführte Wanderungen. Besonders im Frühjahr mit frischem Grün und im Herbst mit buntem Laub ist der Wald schön. Für eine Wanderung sollte man zwei bis drei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "barnimer-land"
+    ],
+    "titel": "Barnimer Land",
+    "kategorie": "natur",
+    "ort": "Eberswalde",
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 52.8,
+      "lng": 13.75
+    },
+    "bundesland": "Brandenburg",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Der Barnim ist eine eiszeitlich geformte Hochfläche und eine historische Landschaft nordöstlich von Berlin. Er liegt etwa zwischen Oranienburg im Westen und der Oder im Osten und reicht von der Spree bis zum Eberswalder Urstromtal. Heute bildet der größte Teil den Landkreis Barnim.\n\nDie Landschaft ist abwechslungsreich: Kiefern- und Buchenwälder, Seen, Moore, Felder und Alleen verbinden kleine Dörfer und Städte. Am Rand der Hochfläche liegen das Oderbruch und das Tal des Finowkanals, eines der ältesten noch befahrenen Kanäle Deutschlands. Sehenswert sind das Schiffshebewerk Niederfinow, das Kloster Chorin, der Zoo Eberswalde, die Stadtmauer von Bernau und die Seen um Wandlitz.\n\nFür Radfahrer gibt es gut ausgebaute Wege, etwa den Radweg Berlin–Usedom. Wassersportler paddeln auf dem Finowkanal. Für einen Abstecher sollte man einen ganzen Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "schloss-boitzenburg"
+    ],
+    "titel": "Schloss Boitzenburg",
+    "kategorie": "burg",
+    "ort": "Boitzenburger Land",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "Schloss Boitzenburg in der Uckermark ist eines der größten Schlösser der Region. Über Jahrhunderte war es Stammsitz der Familie von Arnim, einer der bedeutendsten Adelsfamilien in Brandenburg. Die Arnims bauten eine mittelalterliche Burg zu einem prächtigen Schloss aus, das im 19. Jahrhundert seine heutige Gestalt im Stil der Neorenaissance mit Türmen und Giebeln erhielt.\n\nNach 1945 wurde die Familie enteignet, und das Schloss diente unterschiedlichen Zwecken. Nach der Wende wurde es aufwendig saniert. Heute beherbergt es ein Kinder- und Familienhotel; das Innere ist daher nur eingeschränkt zugänglich, aber Schloss und Park lassen sich von außen gut erleben.\n\nDer große Schlosspark wurde nach Plänen von Peter Joseph Lenné gestaltet. In der Nähe liegen die Ruine des Klosters Marienpforte, eine alte Klostermühle und mehrere Seen mit Wanderwegen. Für Park und Umgebung sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "schloss-wartin"
+    ],
+    "titel": "Schloss Wartin",
+    "kategorie": "burg",
+    "ort": "Casekow-Wartin",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Wartin ist ein Ortsteil der Gemeinde Casekow im Landkreis Uckermark, nahe der Grenze zu Polen. Das Dorf hat rund 500 Einwohner und liegt im Tal der Randow. Die Tafel weist auf das Schloss hin, ein früheres Herrenhaus eines Gutes, wie es sie in der Uckermark häufig gibt.\n\nDas Herrenhaus wurde in der Zeit des Barocks gebaut und später verändert. Es liegt in einem kleinen Park mit alten Bäumen. Wie viele Gutshäuser der Region erlebte es nach 1945 einen Wechsel der Nutzung und wurde nach der Wende Schritt für Schritt instand gesetzt. Heute wird es für Kultur und Veranstaltungen genutzt; ob und wann es innen zugänglich ist, sollte man vorher erfragen.\n\nIm Dorf steht außerdem eine Feldsteinkirche aus dem 13. Jahrhundert. Die ruhige Landschaft mit Feldern, Alleen und dem Randowbruch eignet sich für Radtouren. Für einen kurzen Abstecher sollte man etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "randow-bruch"
+    ],
+    "titel": "Randowbruch",
+    "kategorie": "natur",
+    "ort": "Casekow",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 53.3,
+      "lng": 14.05
+    },
+    "bundesland": "Brandenburg",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "artikel": {
+      "titel": "Randow",
+      "url": "https://de.wikipedia.org/wiki/Randow"
+    },
+    "beschreibung": "Die Randow ist ein Fluss im Nordosten Deutschlands, der durch eine breite, feuchte Niederung fließt, das Randowbruch. Sie entspringt in der Uckermark und hat eine Besonderheit: Sie mündet an beiden Enden, nach Norden über die Uecker ins Stettiner Haff und nach Süden über die Welse in die Oder.\n\nDas Bruch ist eine flache Landschaft aus Wiesen, Weiden, Gräben und Erlenwäldern, die im Laufe der Jahrhunderte entwässert wurde, um sie landwirtschaftlich nutzen zu können. Trotzdem ist sie bis heute Lebensraum für viele Vögel, etwa Störche, Kraniche, Wiesenbrüter und Greifvögel. Im Frühjahr und Herbst rasten hier Zugvögel.\n\nAm Rand des Bruchs liegen kleine Dörfer mit Feldsteinkirchen und Gutshäusern. Radwege führen durch die Niederung, und es gibt Aussichtspunkte für Vogelbeobachter. Für einen Abstecher sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "uckermark"
+    ],
+    "titel": "Uckermark",
+    "kategorie": "natur",
+    "ort": "Prenzlau",
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 53.2,
+      "lng": 13.8
+    },
+    "bundesland": "Brandenburg",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Die Uckermark ist eine historische Landschaft im Nordosten Brandenburgs, die heute weitgehend den Landkreis Uckermark bildet. Er ist einer der flächengrößten Landkreise in Deutschland und zugleich einer der am dünnsten besiedelten.\n\nDie Landschaft wurde von der letzten Eiszeit geformt: sanfte Hügel, weite Felder, Hunderte Seen, Moore und Wälder. Typisch sind lange Alleen, Feldsteinkirchen in fast jedem Dorf und zahlreiche Guts- und Herrenhäuser. Prenzlau ist die Kreisstadt mit einer großen gotischen Marienkirche. Templin und Angermünde haben gut erhaltene Altstädte, und Schwedt liegt an der Oder.\n\nZur Uckermark gehören der Nationalpark Unteres Odertal, Teile des Biosphärenreservats Schorfheide-Chorin und der Buchenwald Grumsin, der zum Weltnaturerbe zählt. Die ruhige Region ist bei Radfahrern, Wanderern und Paddlern beliebt. Für einen Abstecher sollte man einen ganzen Tag einplanen."
+  }
+]

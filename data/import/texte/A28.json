@@ -1,0 +1,105 @@
+[
+  {
+    "kandidaten": [
+      "schloss-evenburg"
+    ],
+    "titel": "Schloss Evenburg",
+    "kategorie": "burg",
+    "ort": "Leer-Loga",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "Die Evenburg ist ein Wasserschloss im Ortsteil Loga der ostfriesischen Stadt Leer. Ihren heutigen neugotischen Charakter mit Türmen, Zinnen und Spitzbogenfenstern erhielt sie im 19. Jahrhundert. Der Vorgängerbau stammt aus dem 17. Jahrhundert und wurde nach Eva von Ehrentreuter benannt, der Frau des Erbauers.\n\nDas Schloss war lange im Besitz der Grafen von Wedel, einer ostfriesischen Adelsfamilie. Nach wechselnden Nutzungen im 20. Jahrhundert wurde es aufwendig restauriert. Heute ist es ein Ort für Kultur und Bildung, unter anderem mit Ausstellungen zur Geschichte der Gärten und des Schlosses sowie mit Veranstaltungen. Öffnungszeiten der Innenräume sollte man vorher prüfen.\n\nRund um das Schloss erstreckt sich ein großer Landschaftspark mit alten Bäumen, Wassergräben, Brücken und Teichen. Er ist frei zugänglich und lädt zu Spaziergängen ein. Im Frühjahr blühen hier Rhododendren. Die Altstadt von Leer ist nicht weit. Für Schloss und Park sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "eisenhuette-augustfehn"
+    ],
+    "titel": "Eisenhütte Augustfehn",
+    "kategorie": "industrie",
+    "ort": "Apen-Augustfehn",
+    "besuchsdauer": "1 Std.",
+    "eintritt": true,
+    "koordinaten_ziel": {
+      "lat": 53.2185,
+      "lng": 7.744
+    },
+    "bundesland": "Niedersachsen",
+    "artikel": {
+      "titel": "Augustfehn",
+      "url": "https://de.wikipedia.org/wiki/Augustfehn"
+    },
+    "beschreibung": "Augustfehn ist ein Ortsteil der Gemeinde Apen im Landkreis Ammerland, am Übergang zu Ostfriesland. Der Ort entstand im 19. Jahrhundert als Fehnsiedlung: Moore wurden durch Kanäle entwässert, der Torf abgebaut und auf Schiffen abtransportiert. Benannt wurde der Ort nach dem oldenburgischen Großherzog August.\n\n1856 wurde in Augustfehn eine Eisenhütte gegründet, die das Bild des Ortes über mehr als ein Jahrhundert prägte. Rohstoffe und Erzeugnisse wurden über den Fehnkanal transportiert, und die Hütte bot vielen Menschen in der dünn besiedelten Moorgegend Arbeit.\n\nAn die Industriegeschichte erinnern erhaltene Gebäude und eine Ausstellung im Ort, die vom Werk und vom Leben der Arbeiter erzählt. Öffnungszeiten sollte man vorher prüfen. Für den Besuch sollte man etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "parklandschaft-ammerland"
+    ],
+    "titel": "Parklandschaft Ammerland",
+    "kategorie": "natur",
+    "ort": "Westerstede",
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 53.23,
+      "lng": 8.0
+    },
+    "bundesland": "Niedersachsen",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Das Ammerland ist eine Landschaft auf der Oldenburger Geest unmittelbar nordwestlich der Stadt Oldenburg und Namensgeber des Landkreises Ammerland mit der Kreisstadt Westerstede. Die Region wird gern als Parklandschaft bezeichnet, weil Wiesen, Wälder, Wallhecken und Gärten wie ein großer Park ineinander übergehen.\n\nDas Ammerland ist bekannt für seine Baumschulen und vor allem für Rhododendren. Im Mai, wenn die Rhododendren blühen, leuchten Gärten und Parks in Rot, Rosa, Lila und Weiß. In Westerstede findet alle paar Jahre eine Rhododendronschau statt. Mittelpunkt ist das Zwischenahner Meer, ein See mit Uferpromenade und Ausflugsschiffen, an dem das Kurbad Bad Zwischenahn liegt.\n\nTypisch sind auch alte Bauernhäuser, Windmühlen und der Ammerländer Schinken, der traditionell geräuchert wird. Radwege durchziehen die flache Landschaft. Für einen Abstecher sollte man einen ganzen Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "park-der-gaerten-bad-zwischenahn"
+    ],
+    "titel": "Park der Gärten Bad Zwischenahn",
+    "kategorie": "natur",
+    "ort": "Bad Zwischenahn",
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": true,
+    "beschreibung": "Der Park der Gärten liegt im Ortsteil Rostrup der Gemeinde Bad Zwischenahn im Ammerland. Er entstand auf dem Gelände der Landesgartenschau Niedersachsen von 2002 und ist eine rund 14 Hektar große Anlage mit über vierzig Mustergärten.\n\nDie Mustergärten zeigen, wie vielfältig Gärten sein können: Bauerngarten, Rosengarten, Steingarten, Wassergarten, japanischer Garten, Heidegarten, moderne Wohngärten und viele mehr. Sie sollen Besuchern Anregungen für den eigenen Garten geben. Tausende Pflanzensorten wachsen hier, darunter eine große Sammlung von Rhododendren, die für das Ammerland typisch sind. Im Frühjahr blühen sie besonders prächtig.\n\nDaneben gibt es einen Spielplatz, Teiche, Pavillons und ein Café. Im Sommer finden Konzerte und Märkte statt. Das Zwischenahner Meer mit Promenade und Freilichtmuseum liegt nicht weit entfernt. Für den Besuch sollte man zwei bis drei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "museen-in-oldenburg"
+    ],
+    "titel": "Museen in Oldenburg",
+    "kategorie": "museum",
+    "ort": "Oldenburg (Oldb)",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "beschreibung": "Oldenburg ist eine kreisfreie Großstadt im Nordwesten Niedersachsens und war bis 1918 Hauptstadt des Großherzogtums Oldenburg. Aus dieser Zeit stammen ein Schloss, Gärten und mehrere Museen, auf die die Tafel hinweist.\n\nIm Oldenburger Schloss, der früheren Residenz der Herzöge und Großherzöge, ist das Landesmuseum für Kunst und Kulturgeschichte untergebracht. Es zeigt prunkvolle Räume, Gemälde und die Geschichte des Oldenburger Landes. Zum Landesmuseum gehören auch das Prinzenpalais mit Malerei des 19. und 20. Jahrhunderts und das Augusteum. Das Landesmuseum Natur und Mensch erzählt von der Natur und frühen Besiedlung der Region, mit Moorleichen und Funden aus der Steinzeit. Das Horst-Janssen-Museum ist dem Zeichner Horst Janssen gewidmet, der in Oldenburg aufwuchs.\n\nDie Innenstadt war eine der ersten Fußgängerzonen Deutschlands. Der Schlossgarten lädt zum Spazieren ein. Für die Museen sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "wild-freizeitpark-ostrittrum"
+    ],
+    "titel": "Wild- und Freizeitpark Ostrittrum",
+    "kategorie": "natur",
+    "ort": "Dötlingen-Ostrittrum",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "beschreibung": "Der Wild- und Freizeitpark Ostrittrum ist eine etwa 18 Hektar große Anlage in Ostrittrum, einem Ortsteil der Gemeinde Dötlingen im Naturpark Wildeshauser Geest. Er verbindet einen Wildpark mit einem Spielpark und richtet sich vor allem an Familien mit Kindern.\n\nIm Park leben einheimische und exotische Tiere, darunter Rot- und Damwild, Wildschweine, Ziegen, Esel und Vögel. Viele Tiere sind zahm und können gefüttert und gestreichelt werden. Dazu kommen Spielplätze, Rutschen, Trampoline, eine Sommerrodelbahn und kleine Fahrgeschäfte, die bei Kindern beliebt sind.\n\nDer Park liegt in einem Waldgebiet, sodass man auch an warmen Tagen Schatten findet. Er ist kleiner und ruhiger als große Freizeitparks. Öffnungszeiten und Saison sollte man vorher prüfen. In der Umgebung laden das Dorf Dötlingen mit seinen Bauernhäusern und die Hunte zum Spazieren ein. Für den Besuch sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "klosterruine-hude"
+    ],
+    "titel": "Klosterruine Hude",
+    "kategorie": "kirche",
+    "ort": "Hude (Oldb)",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Das Kloster Hude war eine Zisterzienserabtei in der Gemeinde Hude im Landkreis Oldenburg. Es wurde im 13. Jahrhundert gegründet und war im Mittelalter ein bedeutendes Kloster im Oldenburger Land. Nach der Reformation wurde es aufgehoben, und die Gebäude verfielen oder wurden als Baumaterial genutzt.\n\nErhalten ist die Ruine der Klosterkirche, eine eindrucksvolle Wand aus rotem Backstein mit hohen gotischen Spitzbogenfenstern, die heute frei im Grünen steht. Sie gehört zu den schönsten Zeugnissen der Backsteingotik in Norddeutschland. Erhalten ist auch die frühere Torkapelle, die heute als evangelische Kirche St. Elisabeth genutzt wird, sowie ein Gebäude, in dem lange die Familie von Witzleben wohnte.\n\nDie Ruine liegt in einem Park mit alten Bäumen und einer Wassermühle. Im Sommer finden hier Konzerte statt. Für einen Besuch sollte man etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "industriekultur-delmenhorst"
+    ],
+    "titel": "Industriekultur Delmenhorst – Nordwolle",
+    "kategorie": "industrie",
+    "ort": "Delmenhorst",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Die Norddeutsche Wollkämmerei und Kammgarnspinnerei, kurz Nordwolle, war ein bedeutendes Unternehmen in Delmenhorst, das von 1884 bis 1981 bestand. Es verarbeitete Schafwolle aus aller Welt zu Garn und war einer der größten Arbeitgeber der Stadt und zeitweise eines der größten Textilunternehmen Europas.\n\nDas riesige Fabrikgelände mit Backsteinhallen, Schornsteinen, Wohnhäusern für Arbeiter und Villen für Direktoren gilt heute als bedeutendes Denkmal der Industriekultur. Nach der Schließung wurde es umgebaut: Es entstanden Wohnungen, Geschäfte, Behörden und Kultureinrichtungen. Im Nordwestdeutschen Museum für IndustrieKultur sieht man historische Maschinen, die zum Teil noch vorgeführt werden, und erfährt, wie aus Rohwolle feines Garn wurde.\n\nDas Museum erzählt auch vom Leben der Arbeiterinnen und Arbeiter, die oft aus Osteuropa kamen. Zum Ensemble gehört ein Fabrikmuseum mit Werkstätten. Für den Besuch sollte man etwa zwei Stunden einplanen."
+  }
+]

@@ -1,0 +1,136 @@
+[
+  {
+    "kandidaten": [
+      "schneifel"
+    ],
+    "titel": "Schneifel",
+    "kategorie": "natur",
+    "ort": "Bleialf",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 50.27,
+      "lng": 6.38
+    },
+    "bundesland": "Rheinland-Pfalz",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Die Schneifel ist ein bis gut 700 Meter hoher Gebirgszug in der westlichen Eifel nahe der belgischen Grenze, im Eifelkreis Bitburg-Prüm. Ihr Name wird oft als Schnee-Eifel gedeutet, denn hier bleibt der Schnee im Winter länger liegen als in der Umgebung.\n\nDer Höhenrücken ist dicht bewaldet, vor allem mit Fichten und Buchen. Auf dem Kamm verläuft ein Wanderweg mit Blicken bis nach Belgien und Luxemburg. Am Schwarzen Mann, der höchsten Erhebung, gibt es im Winter Skilifte und Loipen. Entlang der Schneifel verlief im Zweiten Weltkrieg der Westwall; Reste von Bunkern liegen noch im Wald.\n\nAm Fuß der Schneifel liegen kleine Dörfer mit Bauernhäusern aus Bruchstein sowie Prüm mit seiner Basilika. Für eine Wanderung auf dem Kamm sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "ehemalige-abtei-pruem"
+    ],
+    "titel": "Ehemalige Abtei Prüm",
+    "kategorie": "kirche",
+    "ort": "Prüm",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Die Abtei Prüm in der Westeifel wurde im Jahr 721 gegründet. Die Karolinger förderten sie stark, und sie wurde eine der reichsten und mächtigsten Abteien des Frankenreichs. Kaiser Lothar I., ein Enkel Karls des Großen, zog sich hierher zurück und ist hier begraben. Später wurde die Abtei zur Fürstabtei.\n\nDie heutige Basilika St. Salvator wurde im 18. Jahrhundert im Barockstil neu gebaut. In der Kirche wird eine bedeutende Reliquie verehrt: Sandalen, die der Überlieferung nach Jesus gehört haben sollen und die Pippin der Jüngere der Abtei geschenkt haben soll. Die Basilika hat eine prächtige barocke Ausstattung mit Hochaltar und Kanzel.\n\nDie Klostergebäude neben der Kirche beherbergen heute ein Gymnasium. Prüm ist eine kleine Stadt mit Fachwerkhäusern und guter Ausgangspunkt für Wanderungen in die Schneifel. Für die Basilika sollte man etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "naturpark-hohes-venn-eifel"
+    ],
+    "titel": "Naturpark Hohes Venn – Eifel",
+    "kategorie": "natur",
+    "ort": "Nordeifel",
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 50.4,
+      "lng": 6.3
+    },
+    "bundesland": "Rheinland-Pfalz",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Der deutsch-belgische Naturpark Hohes Venn – Eifel ist ein grenzüberschreitender Naturpark, dessen deutscher Teil als Naturpark Nordeifel gegründet wurde. Er reicht von der Eifel in Nordrhein-Westfalen und Rheinland-Pfalz bis in die belgischen Ostkantone und gehört zu den großen Schutzgebieten in Mitteleuropa.\n\nNamensgebend ist das Hohe Venn, eine Hochmoorlandschaft auf belgischer Seite mit Heide, Wollgras und Bohlenstegen, auf denen man durch das Moor wandern kann. Auf deutscher Seite liegen dichte Wälder, Bachtäler mit wilden Narzissen im Frühjahr, Talsperren wie der Rursee und Städtchen wie Monschau. Auch der Nationalpark Eifel liegt im Gebiet des Naturparks.\n\nWanderwege wie der Eifelsteig führen durch die Landschaft. Für einen Abstecher sollte man einen ganzen Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "naturpark-suedeifel"
+    ],
+    "titel": "Naturpark Südeifel",
+    "kategorie": "natur",
+    "ort": "Irrel",
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 49.86,
+      "lng": 6.4
+    },
+    "bundesland": "Rheinland-Pfalz",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Der Naturpark Südeifel ist Teil des Deutsch-Luxemburgischen Naturparks, der 1964 durch einen Staatsvertrag zwischen Rheinland-Pfalz und Luxemburg gegründet wurde. Es war der erste grenzüberschreitende Naturpark in Europa. Er liegt nordwestlich von Trier an der Grenze zu Luxemburg entlang von Sauer und Our.\n\nDie Landschaft ist von Buntsandstein geprägt. Bekannt sind die Felsen und Schluchten bei Irrel, die Teufelsschlucht mit ihren engen Spalten, und die Irreler Wasserfälle an der Prüm. Auf der luxemburgischen Seite liegt das Müllerthal mit ähnlichen Felsenlandschaften. Dazu kommen Burgen, Römerstraßen und kleine Weinorte an der Sauer.\n\nDer Naturpark ist ein Wanderparadies, etwa auf dem Felsenweg, und an der Sauer kann man Kanu fahren oder Rad fahren. Für einen Abstecher sollte man einen ganzen Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "stausee-bitburg"
+    ],
+    "titel": "Stausee Bitburg",
+    "kategorie": "natur",
+    "ort": "Biersdorf am See",
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "beschreibung": "Der Stausee Bitburg liegt an der Prüm bei Biersdorf am See und Wiersdorf, etwa zwölf Kilometer nordwestlich von Bitburg. Er wurde als Hochwasserrückhaltebecken angelegt und ist heute zugleich ein beliebtes Ausflugsziel in der Eifel.\n\nDer See ist von Wäldern und Wiesen umgeben. Ein Rundweg führt um den See und eignet sich für Spaziergänge, Jogging und Radtouren. Im Sommer kann man an Badestellen schwimmen, Tretboot fahren oder angeln. Am Ufer gibt es Campingplätze, ein Hotel und Gaststätten. Wasservögel lassen sich gut beobachten.\n\nIn der Umgebung liegen kleine Eifeldörfer und Wanderwege durch das Tal der Prüm. Bitburg mit seiner bekannten Brauerei ist nicht weit. Für einen Spaziergang um den See sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "stiftskirche-kyllburg"
+    ],
+    "titel": "Stiftskirche Kyllburg",
+    "kategorie": "kirche",
+    "ort": "Kyllburg",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Kyllburg ist eine kleine Stadt im Eifelkreis Bitburg-Prüm, die malerisch auf einem Bergsporn über einer Schleife der Kyll liegt. Hoch über dem Fluss steht die ehemalige Stiftskirche, heute die katholische Pfarrkirche Unserer Lieben Frau.\n\nDie Kirche wurde im 13. und 14. Jahrhundert im gotischen Stil errichtet und gehörte zu einem Kollegiatstift, das der Trierer Erzbischof gegründet hatte. Besonders sehenswert sind die Glasfenster aus dem 16. Jahrhundert im Chor, die zu den schönsten Renaissancefenstern in Deutschland zählen. Daneben ist ein gotischer Kreuzgang erhalten, der einen ruhigen Innenhof umschließt.\n\nVom Stiftsberg hat man einen schönen Blick in das Kylltal. Kyllburg ist ein Luftkurort und Ausgangspunkt für Wanderungen, etwa auf dem Eifelsteig. Für Kirche und Kreuzgang sollte man etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "eifelpark-gondorf"
+    ],
+    "titel": "Eifelpark Gondorf",
+    "kategorie": "natur",
+    "ort": "Gondorf",
+    "besuchsdauer": "ein Tag",
+    "eintritt": true,
+    "koordinaten_ziel": {
+      "lat": 49.9805,
+      "lng": 6.556
+    },
+    "bundesland": "Rheinland-Pfalz",
+    "artikel": null,
+    "beschreibung": "Der Eifelpark liegt bei Gondorf im Eifelkreis Bitburg-Prüm, nicht weit von Bitburg. Er verbindet einen Freizeitpark mit einem Wildpark und ist ein beliebtes Ausflugsziel für Familien in der Südeifel.\n\nIm Wildgehege leben heimische Tiere wie Rotwild, Wildschweine, Braunbären, Luchse und Wölfe in großen Gehegen im Wald. Dazu kommen Fahrgeschäfte für Kinder und Jugendliche, etwa Achterbahnen, Wildwasserbahn und Karussells, außerdem große Spielplätze und Shows. Der Park ist eher übersichtlich und naturnah, mit viel Wald und Schatten.\n\nÖffnungszeiten und Saison sollte man vor dem Besuch prüfen. In der Umgebung laden das Kylltal und kleine Eifeldörfer zu Ausflügen ein, und die Burg Dudeldorf liegt in der Nähe. Für den Besuch sollte man einen ganzen Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "burg-dudeldorf"
+    ],
+    "titel": "Burg Dudeldorf",
+    "kategorie": "burg",
+    "ort": "Dudeldorf",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Die Burg Dudeldorf, auch Schloss Dudeldorf oder Nassauisches Haus genannt, ist das bedeutendste Baudenkmal des Ortes Dudeldorf im Eifelkreis Bitburg-Prüm. Dudeldorf war im Mittelalter ein befestigter Ort mit Stadtrechten, und Teile der Ortsmauer mit zwei Toren sind bis heute erhalten.\n\nDie Burg entstand im 14. Jahrhundert und wurde später zu einem Wohnschloss umgebaut. Sie besteht aus einem schlichten Hauptbau mit Treppenturm und Nebengebäuden um einen Hof. Die Burg ist in Privatbesitz und kann in der Regel nur von außen betrachtet werden.\n\nDudeldorf hat seinen mittelalterlichen Charakter bewahrt und gilt als eines der schönsten Dörfer der Südeifel, mit Bruchsteinhäusern, einer Kirche und einem kleinen Platz. Ein Spaziergang durch den Ort, durch die beiden Tore und entlang der Mauer, lohnt sich. Für den Besuch sollte man etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "abtei-himmerod"
+    ],
+    "titel": "Abtei Himmerod",
+    "kategorie": "kirche",
+    "ort": "Großlittgen",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Kloster Himmerod liegt im abgeschiedenen Tal der Salm in der Südeifel. Es wurde 1134/1135 von Bernhard von Clairvaux gegründet, dem berühmten Abt der Zisterzienser, und gehörte zu den frühen Zisterzienserklöstern im Rheinland. 1802 wurde es aufgehoben und verfiel; im 20. Jahrhundert siedelten sich wieder Mönche an und bauten es auf. 2017 wurde die Abtei aufgelöst, das Kloster wird seitdem anders genutzt.\n\nDie Klosterkirche wurde nach dem Vorbild der barocken Kirche des 18. Jahrhunderts wieder aufgebaut. Der helle, schlichte Innenraum mit einer großen Orgel ist eindrucksvoll. Kirche und Klosteranlage sind weiterhin für Besucher zugänglich; welche Angebote wie Gaststätte oder Klosterladen gerade geöffnet sind, sollte man vorher prüfen.\n\nBekannt wurde Himmerod auch durch die Himmeroder Denkschrift von 1950, in der hier ehemalige Offiziere Pläne für die spätere Bundeswehr ausarbeiteten. Das Tal lädt zu Wanderungen ein. Für den Besuch sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "ehem-synagoge-wittlich"
+    ],
+    "titel": "Ehemalige Synagoge Wittlich",
+    "kategorie": "museum",
+    "ort": "Wittlich",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Die ehemalige Synagoge in Wittlich wurde 1909/10 gebaut und liegt in der Himmeroder Straße. Sie zeugt von einer großen jüdischen Gemeinde, die über Jahrhunderte in Wittlich lebte. Viele Juden der Stadt waren als Viehhändler, Metzger und Kaufleute tätig.\n\nDas Gebäude mit seiner Kuppel und orientalisch anmutenden Formen ist ein Beispiel für den Synagogenbau zu Beginn des 20. Jahrhunderts. In der Pogromnacht 1938 wurde die Synagoge verwüstet, aber nicht zerstört. Die jüdischen Bürger Wittlichs wurden in der NS-Zeit vertrieben oder ermordet. Nach dem Krieg diente das Gebäude verschiedenen Zwecken, bis es restauriert wurde.\n\nHeute ist die ehemalige Synagoge eine Kultur- und Begegnungsstätte. Eine Ausstellung erinnert an die Geschichte der jüdischen Gemeinde, und es finden Konzerte, Lesungen und Ausstellungen statt. Öffnungszeiten sollte man vorher prüfen. Für den Besuch sollte man etwa eine Stunde einplanen."
+  }
+]

@@ -1,0 +1,233 @@
+[
+  {
+    "kandidaten": [
+      "balthasar-neumann-schlossanlage-werneck"
+    ],
+    "titel": "Schloss Werneck",
+    "kategorie": "burg",
+    "ort": "Werneck",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Schloss Werneck im Landkreis Schweinfurt war eine Sommerresidenz der Fürstbischöfe von Würzburg. Fürstbischof Friedrich Karl von Schönborn ließ die barocke Dreiflügelanlage zwischen 1731 und 1747 von Balthasar Neumann erbauen, dem berühmten Baumeister der Würzburger Residenz.\n\nDas Schloss ist ein eleganter Bau mit einer prächtigen Gartenfassade, die sich zu einem Park hin öffnet. Die Schlosskapelle mit ihrer kunstvollen Raumgestaltung gilt als ein Meisterwerk Neumanns. Im 19. Jahrhundert wurde in dem Schloss eine Heil- und Pflegeanstalt eingerichtet, und bis heute befindet sich hier ein Krankenhaus. Die Innenräume sind deshalb meist nicht zugänglich.\n\nDer Schlosspark, der später im englischen Stil umgestaltet wurde, ist öffentlich und lädt mit alten Bäumen, einem See und Wegen zu einem Spaziergang ein. Für Reisende auf der A70 ist Werneck ein kurzer, ruhiger Halt."
+  },
+  {
+    "kandidaten": [
+      "gochsheim-und-sennfeld-kaiserlich-freie-reichsdoerfer"
+    ],
+    "titel": "Reichsdörfer Gochsheim und Sennfeld",
+    "kategorie": "stadt",
+    "ort": "Gochsheim",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Gochsheim und Sennfeld sind zwei Gemeinden im Landkreis Schweinfurt, wenige Kilometer südöstlich der Stadt. Sie haben eine besondere Geschichte: Als kaiserlich freie Reichsdörfer unterstanden sie direkt dem Kaiser und keinem Landesherrn. Sie waren die letzten Dörfer im Reich, die diesen Status bis zum Beginn des 19. Jahrhunderts behielten.\n\nDie Bauern regierten sich weitgehend selbst und verteidigten ihre Freiheit über Jahrhunderte gegen die Ansprüche benachbarter Fürsten. Davon zeugen in Gochsheim die Kirchenburg, eine befestigte Anlage um die Kirche, in die sich die Bewohner bei Gefahr zurückziehen konnten, und das Rathaus. Ein Museum erzählt die Geschichte der Reichsdörfer.\n\nIn Gochsheim und Sennfeld werden bis heute Traditionen gepflegt, etwa ein Friedensfest. Für Reisende auf der A70 ist ein kurzer Rundgang durch einen der Orte ein Einblick in eine ungewöhnliche Geschichte."
+  },
+  {
+    "kandidaten": [
+      "historisches-mainberg-grossgemeinde-schonungen"
+    ],
+    "titel": "Schloss Mainberg",
+    "kategorie": "burg",
+    "ort": "Schonungen-Mainberg",
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "beschreibung": "Schloss Mainberg liegt im gleichnamigen Ortsteil der Großgemeinde Schonungen bei Schweinfurt, auf einem Hang über dem Main. Die Burg geht auf das Mittelalter zurück und war im 14. und 15. Jahrhundert ein Sitz der Grafen von Henneberg. Später gehörte sie dem Hochstift Würzburg.\n\nIm 19. Jahrhundert kaufte ein Schweinfurter Fabrikant das Schloss und ließ es im Geschmack der Romantik umgestalten, mit prächtig ausgestatteten Räumen. In den folgenden Jahrzehnten wechselte das Schloss mehrfach den Besitzer und verfiel teilweise. Heute wird es schrittweise saniert und zu bestimmten Anlässen für Besucher geöffnet.\n\nVon der Anlage hat man einen schönen Blick über das Maintal. Der Ort Mainberg mit seinen alten Häusern liegt unterhalb. Für Reisende auf der A70 ist Mainberg ein kurzer Abstecher, nur wenige Minuten von der Autobahn entfernt."
+  },
+  {
+    "kandidaten": [
+      "fraenkisches-weinland"
+    ],
+    "titel": "Fränkisches Weinland",
+    "kategorie": "natur",
+    "ort": "Mainfranken",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 49.86,
+      "lng": 10.22
+    },
+    "bundesland": "Bayern",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "artikel": null,
+    "beschreibung": "Das Fränkische Weinland liegt an den Hängen des Mains und des Steigerwalds in Unterfranken. Es ist das Weinanbaugebiet Franken, das sich vom Spessart bis zum Steigerwald erstreckt und dessen Zentrum Würzburg ist. Typisch für Franken ist der Bocksbeutel, eine bauchige, flache Flasche, in der die Weine abgefüllt werden.\n\nAngebaut werden vor allem Silvaner, Müller-Thurgau und Bacchus. Der Silvaner gilt als die Rebsorte Frankens schlechthin. Weinorte wie Volkach, Sommerach, Escherndorf und Nordheim liegen an der Mainschleife, umgeben von Weinbergen. Fachwerkhäuser, Weinstuben und Heckenwirtschaften, in denen Winzer ihren eigenen Wein ausschenken, prägen das Bild.\n\nFür einen Abstecher eignen sich eine Weinwanderung, eine Fahrt mit der Fähre über den Main oder eine Einkehr in einer Heckenwirtschaft. Man sollte einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "ritterkapelle-hassfurt"
+    ],
+    "titel": "Ritterkapelle Haßfurt",
+    "kategorie": "kirche",
+    "ort": "Haßfurt",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Die Ritterkapelle in Haßfurt, eigentlich Marienkapelle, gilt als eines der wichtigsten spätgotischen Bauwerke in Unterfranken. Haßfurt ist die Kreisstadt des Landkreises Haßberge und liegt am Main zwischen Schweinfurt und Bamberg.\n\nIhren Namen verdankt die Kapelle einer Besonderheit: Am Chor zieht sich ein dreifacher Wappenfries entlang, mit über zweihundert Wappen fränkischer Adelsfamilien, die zum Bau beigetragen haben sollen. Der hohe, schlanke Chor ist ein Meisterwerk der Gotik. Im Inneren ist die Kapelle schlicht, mit einigen bemerkenswerten Kunstwerken.\n\nHaßfurt hat außerdem eine Altstadt mit Stadttoren, dem Rathaus und der Stadtpfarrkirche, in der eine Figur von Tilman Riemenschneider steht. Am Mainufer lädt eine Promenade zum Spazieren ein. Für die Kapelle und einen Bummel durch die Altstadt sollte man etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "romantisches-koenigsberg-i-bay"
+    ],
+    "titel": "Romantisches Königsberg in Bayern",
+    "kategorie": "stadt",
+    "ort": "Königsberg in Bayern",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Königsberg in Bayern ist eine kleine Landstadt im Landkreis Haßberge zwischen Coburg und Schweinfurt. Bis 1920 hieß sie Königsberg in Franken. Die Stadt gehörte lange zum Herzogtum Sachsen-Coburg und kam erst 1920 zu Bayern.\n\nKönigsberg hat eine der schönsten Fachwerkaltstädte Frankens. Rund um den Salzmarkt stehen prächtige Fachwerkhäuser, das Rathaus und die Marienkirche. Über der Stadt liegt die Ruine einer Burg, von der man einen Blick über die Dächer hat. Die Gassen sind ruhig und ein wenig verträumt, daher die Bezeichnung romantisch.\n\nIn Königsberg wurde 1436 Johannes Müller geboren, der sich Regiomontanus nannte und einer der bedeutendsten Astronomen und Mathematiker des 15. Jahrhunderts war. Ein Denkmal und ein Museum erinnern an ihn. Für einen Bummel durch die Altstadt sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "zeiler-hexenturm-dokumentationszentrum"
+    ],
+    "titel": "Zeiler Hexenturm",
+    "kategorie": "museum",
+    "ort": "Zeil am Main",
+    "besuchsdauer": "1 Std.",
+    "eintritt": true,
+    "beschreibung": "Zeil am Main ist eine Stadt im Landkreis Haßberge. Sie hat einen hübschen Marktplatz mit alten Fachwerkhäusern und Reste der mittelalterlichen Stadtbefestigung. Einer der Türme, der Hexenturm, erinnert an ein düsteres Kapitel der Geschichte.\n\nIm 17. Jahrhundert fanden im Hochstift Bamberg, zu dem Zeil gehörte, schlimme Hexenverfolgungen statt. Hunderte Menschen wurden der Hexerei beschuldigt, gefoltert und hingerichtet. In Zeil gab es ein Hexengefängnis, in dem die Beschuldigten festgehalten wurden. Im Hexenturm ist heute ein Dokumentationszentrum eingerichtet, das über die Verfolgung, ihre Ursachen und die Schicksale der Opfer informiert.\n\nDie Ausstellung ist nachdenklich und zeigt, wie Angst, Aberglaube und Machtinteressen zusammenwirkten. Rund um Zeil liegen Weinberge und das Maintal. Für den Besuch sollte man etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "mainaue-flussparadies-franken"
+    ],
+    "titel": "Mainaue – Flussparadies Franken",
+    "kategorie": "natur",
+    "ort": "Maintal",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 49.97,
+      "lng": 10.7
+    },
+    "bundesland": "Bayern",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "artikel": null,
+    "beschreibung": "Zwischen Schweinfurt und Bamberg fließt der Main durch eine breite Aue. Unter dem Namen Flussparadies Franken weist eine Tafel auf diese Landschaft hin, in der Naturschutz und Erholung miteinander verbunden werden.\n\nIn der Mainaue wurde über Jahrzehnte Kies abgebaut, und so entstanden zahlreiche Baggerseen. Viele von ihnen wurden der Natur überlassen und sind heute wertvolle Lebensräume. Auf den Wasserflächen und in den Uferbereichen rasten und brüten zahlreiche Vögel, etwa Kormorane, Graureiher, Eisvögel und viele Entenarten. Auwälder, Wiesen und Altarme ergänzen die Landschaft. Einige Seen werden auch zum Baden genutzt.\n\nDer Main-Radweg führt durch die Aue und verbindet die Seen und Orte. Beobachtungstürme ermöglichen einen Blick auf die Vögel. Für einen Spaziergang oder eine Radtour sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "steigerwald-zentrum-baumwipfelpfad"
+    ],
+    "titel": "Baumwipfelpfad Steigerwald",
+    "kategorie": "natur",
+    "ort": "Ebrach",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "koordinaten_ziel": {
+      "lat": 49.846,
+      "lng": 10.487
+    },
+    "bundesland": "Bayern",
+    "artikel": {
+      "titel": "Wikipedia: Baumwipfelpfad Steigerwald",
+      "url": "https://de.wikipedia.org/wiki/Baumwipfelpfad_Steigerwald"
+    },
+    "beschreibung": "Der Baumwipfelpfad Steigerwald liegt bei Ebrach im Landkreis Bamberg, mitten in einem großen Buchenwald. Er wurde 2016 eröffnet und führt auf einem Holzsteg über rund einen Kilometer durch die Kronen der Bäume. Die Tafel weist zusammen mit dem Steigerwald-Zentrum auf ihn hin, einem Informationszentrum zum nachhaltigen Umgang mit dem Wald.\n\nDer Pfad steigt sanft an und ist auch mit Kinderwagen und Rollstuhl befahrbar. Unterwegs erklären Stationen den Lebensraum Wald, seine Tiere und Pflanzen. Höhepunkt ist ein Aussichtsturm, der über die Baumwipfel hinausragt und einen weiten Blick über die bewaldeten Höhen des Steigerwalds bietet.\n\nDer Steigerwald ist für seine alten Buchenwälder bekannt. Ganz in der Nähe liegt das frühere Zisterzienserkloster Ebrach mit seiner prächtigen Kirche. Für den Pfad und einen Spaziergang im Wald sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "bamberg-symphonikerstadt"
+    ],
+    "titel": "Symphonikerstadt Bamberg",
+    "kategorie": "museum",
+    "ort": "Bamberg",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "koordinaten_ziel": {
+      "lat": 49.8972,
+      "lng": 10.8971
+    },
+    "bundesland": "Bayern",
+    "artikel": {
+      "titel": "Wikipedia: Bamberger Symphoniker",
+      "url": "https://de.wikipedia.org/wiki/Bamberger_Symphoniker"
+    },
+    "beschreibung": "Bamberg ist nicht nur für seine Altstadt bekannt, die zum UNESCO-Welterbe gehört, sondern auch für sein Orchester. Die Bamberger Symphoniker wurden 1946 von Musikern gegründet, die nach dem Krieg aus Prag und anderen Orten in Böhmen vertrieben worden waren. Heute tragen sie den Titel Bayerische Staatsphilharmonie und gehören zu den bekanntesten Orchestern Deutschlands.\n\nDas Orchester ist viel auf Reisen und hat in zahlreichen Ländern gastiert. Zu Hause spielt es in der Konzerthalle Bamberg an der Regnitz, deren großer Saal nach dem früheren Chefdirigenten Joseph Keilberth benannt ist und für seine Akustik geschätzt wird. Das Programm reicht von klassischen Sinfonien bis zu zeitgenössischer Musik.\n\nWer ein Konzert erleben möchte, sollte Karten vorher buchen. Vor oder nach dem Konzert lohnt sich ein Bummel durch die Altstadt mit Dom, Altem Rathaus und Klein-Venedig."
+  },
+  {
+    "kandidaten": [
+      "genussregion-oberfranken-land-der-brauereien"
+    ],
+    "titel": "Genussregion Oberfranken – Land der Brauereien",
+    "kategorie": "industrie",
+    "ort": "Oberfranken",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 49.95,
+      "lng": 11.15
+    },
+    "bundesland": "Bayern",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Oberfranken gilt als die Region mit der höchsten Brauereidichte der Welt. Rund zweihundert Brauereien gibt es hier, viele davon kleine Familienbetriebe in Dörfern, die ihr Bier nur in der eigenen Gaststätte oder im Umkreis verkaufen. Mehrere Tafeln an den Autobahnen weisen auf diese Genussregion hin.\n\nDie Vielfalt ist groß: helle und dunkle Biere, Kellerbier, Bockbier und das Bamberger Rauchbier, dessen Malz über Buchenholzfeuer getrocknet wird und das deshalb rauchig schmeckt. Im Sommer sitzt man auf den Bierkellern, schattigen Biergärten über alten Felsenkellern, in denen früher das Bier gekühlt wurde. Dazu gibt es fränkische Spezialitäten wie Bratwürste, Schäufele und Brotzeiten.\n\nFür einen Abstecher eignen sich eine Einkehr in einer Dorfbrauerei, ein Besuch auf einem Bierkeller oder eine Wanderung auf einem der Brauereiwanderwege. Fahrer bleiben bei alkoholfreien Getränken."
+  },
+  {
+    "kandidaten": [
+      "schloss-und-park-seehof"
+    ],
+    "titel": "Schloss und Park Seehof",
+    "kategorie": "burg",
+    "ort": "Memmelsdorf",
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "beschreibung": "Schloss Seehof in Memmelsdorf bei Bamberg war die Sommerresidenz und das Jagdschloss der Fürstbischöfe von Bamberg. Es wurde zwischen 1687 und 1696 vom Architekten Antonio Petrini errichtet. Mit seinen vier Ecktürmen und dem hellen Sandstein ist es ein schönes Beispiel des fränkischen Barock.\n\nBei Führungen kann man einen Teil der prunkvollen Räume besichtigen. Berühmt ist der Park, der im 18. Jahrhundert zu einem der prächtigsten Rokokogärten Deutschlands ausgebaut wurde. Hunderte Sandsteinfiguren schmückten ihn, von denen viele erhalten oder ersetzt sind. Die große Wasserkaskade, ein Wasserspiel mit Figuren und Fontänen, wurde nach alten Plänen rekonstruiert und wird zu bestimmten Zeiten in Betrieb genommen.\n\nIm Schloss sind auch Einrichtungen der bayerischen Denkmalpflege untergebracht. Für Schloss und Park sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "giechburg-guegel-schesslitz"
+    ],
+    "titel": "Giechburg und Gügel",
+    "kategorie": "burg",
+    "ort": "Scheßlitz",
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "beschreibung": "Bei Scheßlitz im Landkreis Bamberg liegen zwei Wahrzeichen der Fränkischen Schweiz nahe beieinander. Die Giechburg ist eine Höhenburg auf einem Bergkegel, deren Ursprünge ins 12. Jahrhundert zurückreichen. Sie wurde mehrfach zerstört und wieder aufgebaut, teils als Ruine erhalten, teils wiederhergestellt. Heute gibt es dort eine Gaststätte, und vom Turm hat man einen weiten Blick bis Bamberg.\n\nWenige Kilometer entfernt steht auf einem steilen Felsen die Wallfahrtskirche St. Pankratius, im Volksmund der Gügel genannt. Die Kirche scheint mit dem Felsen verwachsen zu sein und ist über Treppen zu erreichen. Auch hier gibt es eine Wirtschaft, und der Blick über das Land ist eindrucksvoll.\n\nEin Wanderweg verbindet Giechburg und Gügel und führt über Wiesen und durch Wälder. Für die Wanderung mit Einkehr sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "felsengarten-sanspareil"
+    ],
+    "titel": "Felsengarten Sanspareil",
+    "kategorie": "natur",
+    "ort": "Wonsees-Sanspareil",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "Der Felsengarten Sanspareil liegt in der Gemeinde Wonsees im Landkreis Kulmbach. Er wurde zwischen 1744 und 1748 für Markgräfin Wilhelmine von Bayreuth angelegt, die Schwester Friedrichs des Großen. Sein französischer Name bedeutet ohnegleichen, und tatsächlich ist der Garten einzigartig.\n\nStatt Blumenbeeten und Hecken bildet ein Buchenwald mit bizarren Felsen aus Dolomitgestein den Garten. Die Felsen und Grotten wurden nach Szenen aus einem damals berühmten Roman benannt, und kleine Bauten wie eine Ruinentheater-Kulisse und Pavillons ergänzten die Inszenierung. Ein Rundweg führt durch den schattigen Wald und zwischen den Felsen hindurch.\n\nAm Eingang steht der Morgenländische Bau, ein Gartenschlösschen, und gleich daneben die Burg Zwernitz, eine mittelalterliche Burg, die besichtigt werden kann. Für Garten und Burg sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "schloss-thurnau"
+    ],
+    "titel": "Schloss Thurnau",
+    "kategorie": "burg",
+    "ort": "Thurnau",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "Schloss Thurnau im Landkreis Kulmbach ist eine Burg- und Schlossanlage, die zu den größten und bedeutendsten in Franken gehört. Ihre Bauteile stammen aus vielen Jahrhunderten, vom 13. bis zum 18. Jahrhundert, und zeigen Stilformen von der Romanik bis zum Barock.\n\nDas Schloss war Sitz der Familien Förtsch von Thurnau und Giech. Mächtige Türme, Wohnbauten und Höfe gruppieren sich um den Burgberg mitten im Ort. Eine Brücke verbindet das Schloss mit der Kirche. Heute nutzt die Universität Bayreuth Teile des Schlosses, und es finden Tagungen und Veranstaltungen statt. Bei Führungen kann man einige Räume sehen.\n\nThurnau ist außerdem ein Töpferort mit einer langen Tradition; ein Töpfermuseum zeigt die Geschichte des Handwerks, und in Werkstätten wird noch getöpfert. Für einen Besuch sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "therme-obernsees"
+    ],
+    "titel": "Therme Obernsees",
+    "kategorie": "stadt",
+    "ort": "Mistelgau-Obernsees",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "koordinaten_ziel": {
+      "lat": 49.9406,
+      "lng": 11.3633
+    },
+    "bundesland": "Bayern",
+    "artikel": null,
+    "beschreibung": "Obernsees ist ein Ortsteil der Gemeinde Mistelgau im Landkreis Bayreuth, am Rand der Fränkischen Schweiz. Hier liegt eine Therme, auf die die Tafel hinweist. Sie wird aus einer Thermalquelle gespeist und bietet Gelegenheit, sich nach einer langen Autofahrt zu erholen.\n\nZur Therme gehören Becken innen und außen mit warmem Thermalwasser, eine Saunalandschaft und Ruhebereiche. Angebote für Gesundheit und Wellness ergänzen das Bad. Rund um die Therme liegt eine ruhige, hügelige Landschaft mit Feldern und Wäldern. Öffnungszeiten und Angebote sollte man vorher prüfen.\n\nIn der Umgebung laden die Fränkische Schweiz mit Felsen, Burgen und Höhlen sowie der Felsengarten Sanspareil zu Ausflügen ein. Bayreuth mit seinem Opernhaus ist nicht weit entfernt. Für einen Besuch der Therme sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "plassenburg"
+    ],
+    "titel": "Plassenburg Kulmbach",
+    "kategorie": "burg",
+    "ort": "Kulmbach",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Die Plassenburg thront über der Stadt Kulmbach in Oberfranken. Sie war Residenz der Markgrafen von Brandenburg-Kulmbach und eine Landesfestung. Nach einer Zerstörung im 16. Jahrhundert wurde sie ab 1557 nach Plänen von Caspar Vischer neu errichtet und gehört zu den bedeutendsten Renaissancebauten in Deutschland.\n\nBesonders eindrucksvoll ist der Schöne Hof, ein Innenhof, dessen Arkaden reich mit Reliefs verziert sind, mit Porträts, Wappen und Ornamenten. In der Burg sind mehrere Museen untergebracht, darunter das Deutsche Zinnfigurenmuseum mit Hunderttausenden kleiner Figuren, die ganze Schlachten, Landschaften und historische Szenen darstellen. Andere Museen zeigen Waffen, Gemälde und die Geschichte der Hohenzollern in Franken.\n\nKulmbach ist außerdem eine Bierstadt. Von der Burg hat man einen weiten Blick über die Stadt und das Tal des Weißen Mains. Für den Besuch sollte man etwa zwei Stunden einplanen."
+  }
+]
