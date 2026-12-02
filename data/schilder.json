@@ -40719,5 +40719,2100 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-727",
+    "slug": "waldhessen",
+    "titel": "Waldhessen",
+    "schildtext": "Waldhessen",
+    "autobahn": "A5",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 384.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "natur",
+    "ort": "Landkreis Hersfeld-Rotenburg",
+    "koordinaten_schild": {
+      "lat": 50.81346,
+      "lng": 9.54288,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.87,
+      "lng": 9.71
+    },
+    "beschreibung": "Waldhessen ist der Name, unter dem sich der Landkreis Hersfeld-Rotenburg im Nordosten Hessens touristisch vorstellt. Der Name passt: Mehr als ein Drittel der Fläche ist bewaldet, und die Landschaft wird von Mittelgebirgen wie dem Knüll, dem Seulingswald und den Ausläufern der Rhön geprägt.\n\nDurch die Region fließt die Fulda, an deren Ufer Städte wie Bad Hersfeld und Rotenburg an der Fulda liegen. Bad Hersfeld ist bekannt für die Stiftsruine, eine der größten romanischen Kirchenruinen der Welt, in der jeden Sommer die Bad Hersfelder Festspiele stattfinden. Rotenburg hat eine hübsche Fachwerkaltstadt mit einem Schloss am Fluss.\n\nFür einen Abstecher eignen sich eine Radtour auf dem Fulda-Radweg, eine Wanderung in den Wäldern oder ein Bummel durch eine der Fachwerkstädte. Waldhessen liegt rund um das Hattenbacher Dreieck, wo sich A5 und A7 treffen.\n\nDie braune Tafel für „Waldhessen“ steht laut unserer Quelle an der A5 bei Kilometer 384,5 in Fahrtrichtung Norden. Von der Autobahn bis Landkreis Hersfeld-Rotenburg sind es nach unserer Schätzung rund 17 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 17,
+    "abstecher_min": 15,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-728",
+    "slug": "europaeische-modellstadt-alsfeld",
+    "titel": "Europäische Modellstadt Alsfeld",
+    "schildtext": "Europäische Modellstadt Alsfeld",
+    "autobahn": "A5",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 389.3
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 398.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "stadt",
+    "ort": "Alsfeld",
+    "koordinaten_schild": {
+      "lat": 50.74235,
+      "lng": 9.27566,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.7508,
+      "lng": 9.271
+    },
+    "beschreibung": "Alsfeld im Vogelsbergkreis erhielt schon vor rund 800 Jahren das Stadtrecht. An einer wichtigen Handelsstraße gelegen, war die Stadt vom Mittelalter bis in die frühe Neuzeit ein bedeutender Handelsplatz. Danach verlor sie an Bedeutung – und gerade deshalb blieb die Altstadt weitgehend unverändert erhalten.\n\nIm Europäischen Denkmalschutzjahr 1975 wurde Alsfeld als eine von wenigen deutschen Städten zur Europäischen Modellstadt für Denkmalschutz ernannt. Mittelpunkt ist der Marktplatz mit dem Fachwerk-Rathaus aus dem frühen 16. Jahrhundert, dem Weinhaus und dem Hochzeitshaus. Dahinter erhebt sich die Walpurgiskirche. In den Gassen stehen Hunderte Fachwerkhäuser aus verschiedenen Jahrhunderten.\n\nAlsfeld liegt direkt an der A5 und eignet sich gut für eine Pause mit einem Bummel über den Marktplatz. Das Regionalmuseum im Neurath-Haus zeigt Geschichte und Volkskunde der Region.\n\nAn der A5 gibt es laut unserer Quelle zwei Tafeln für „Europäische Modellstadt Alsfeld“: bei Kilometer 389,3 in Fahrtrichtung Süden und bei Kilometer 398,7 in Fahrtrichtung Norden. Von der Autobahn bis Alsfeld sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Alsfeld01_2010-07-03.jpg/1920px-Alsfeld01_2010-07-03.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Alsfeld01_2010-07-03.jpg",
+      "urheber": "KlausFoehl",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Alsfeld (Alsfeld01 2010 07 03)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Alsfeld",
+        "url": "https://de.wikipedia.org/wiki/Alsfeld"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-729",
+    "slug": "schloss-romrod",
+    "titel": "Schloss Romrod",
+    "schildtext": "Schloss Romrod",
+    "autobahn": "A5",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 393.3
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 405.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "burg",
+    "ort": "Romrod",
+    "koordinaten_schild": {
+      "lat": 50.73609,
+      "lng": 9.24508,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.7133,
+      "lng": 9.2194
+    },
+    "beschreibung": "Schloss Romrod liegt in der kleinen Stadt Romrod bei Alsfeld im Vogelsbergkreis. Die Anlage geht auf eine Wasserburg der Herren von Romrod zurück, die wahrscheinlich im 12. Jahrhundert entstand.\n\nSpäter kam die Burg an die Landgrafen von Hessen-Darmstadt, die sie zu einem Jagdschloss umbauen ließen. Danach diente das Schloss unterschiedlichen Zwecken und verfiel zeitweise. In den vergangenen Jahrzehnten wurde es aufwendig restauriert; dabei fanden Archäologen zahlreiche Spuren der mittelalterlichen Burg. Heute wird das Schloss für Veranstaltungen und Tagungen genutzt.\n\nDie Anlage mit ihren Mauern, dem Hof und den Fachwerkbauten ist auch von außen sehenswert. Für Reisende auf der A5 ist Romrod ein ruhiger Halt, der sich gut mit einem Besuch der Altstadt von Alsfeld verbinden lässt. Ringsum liegen die Ausläufer des Vogelsbergs.\n\nAn der A5 gibt es laut unserer Quelle zwei Tafeln für „Schloss Romrod“: bei Kilometer 393,3 in Fahrtrichtung Süden und bei Kilometer 405,2 in Fahrtrichtung Norden. Von der Autobahn bis Romrod sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 4,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Romrod_Schloss_2295.JPG/1920px-Romrod_Schloss_2295.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Romrod_Schloss_2295.JPG",
+      "urheber": "Reinhardhauke",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Schloss Romrod (Romrod Schloss 2295)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Schloss Romrod",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Romrod"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-730",
+    "slug": "burg-herzberg",
+    "titel": "Burg Herzberg",
+    "schildtext": "Burg Herzberg",
+    "autobahn": "A5",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 394.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "burg",
+    "ort": "Breitenbach am Herzberg",
+    "koordinaten_schild": {
+      "lat": 50.7901,
+      "lng": 9.46494,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.77,
+      "lng": 9.4594
+    },
+    "beschreibung": "Die Burg Herzberg steht auf einem Bergkegel in der Gemeinde Breitenbach am Herzberg im Landkreis Hersfeld-Rotenburg. Sie ist die größte Höhenburg in Hessen und weithin sichtbar.\n\nDie Burg entstand im Mittelalter und wurde später zu einer Festung ausgebaut. Erhalten sind mächtige Mauern, Türme und Torbauten; Teile der Anlage sind Ruine, andere wurden wieder hergerichtet. Die Burg ist in Privatbesitz, beherbergt eine Gastronomie und kann besichtigt werden. Vom Burgberg hat man einen weiten Blick über die Hügel Nordhessens.\n\nBekannt wurde der Name auch durch das Burg-Herzberg-Festival, das 1968 an der Burg begann und heute in der Nähe stattfindet. Es gilt als eines der ältesten Open-Air-Festivals in Deutschland und ist für Musik im Stil der Hippie-Ära bekannt. Für Reisende auf der A5 ist die Burg ein lohnender kurzer Abstecher.\n\nDie braune Tafel für „Burg Herzberg“ steht laut unserer Quelle an der A5 bei Kilometer 394,5 in Fahrtrichtung Norden. Von der Autobahn bis Breitenbach am Herzberg sind es nach unserer Schätzung rund 24 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 24,
+    "abstecher_min": 26,
+    "abstecher_index": 2,
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Burg Herzberg",
+        "url": "https://de.wikipedia.org/wiki/Burg_Herzberg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-731",
+    "slug": "schloss-laubach",
+    "titel": "Schloss Laubach",
+    "schildtext": "Schloss Laubach",
+    "autobahn": "A5",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 410.7
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 445.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "burg",
+    "ort": "Laubach",
+    "koordinaten_schild": {
+      "lat": 50.64026,
+      "lng": 8.96736,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.5443,
+      "lng": 8.9919
+    },
+    "beschreibung": "Schloss Laubach liegt in der kleinen Stadt Laubach am Rand des Vogelsbergs im Landkreis Gießen. Es ist bis heute Wohnsitz der Grafen zu Solms-Laubach, die es seit Jahrhunderten bewohnen und bewirtschaften.\n\nDie Anlage besteht aus drei ineinander verzahnten Gebäudeteilen, die sich hufeisenförmig um einen Hof gruppieren. Von den einst vier Rundtürmen mit barocken Hauben sind drei erhalten. Zum Schloss gehört eine bedeutende Bibliothek, die als eine der größten privaten Bibliotheken in Deutschland gilt. Ein großer Schlosspark lädt zu Spaziergängen ein.\n\nDas Schloss selbst ist meist nur bei Führungen zugänglich. Laubach hat außerdem eine schöne Altstadt mit Fachwerkhäusern und ist ein Luftkurort. Für Reisende auf der A5 bietet sich ein Spaziergang durch Park und Ort an.\n\nAn der A5 gibt es laut unserer Quelle zwei Tafeln für „Schloss Laubach“: bei Kilometer 410,7 in Fahrtrichtung Süden und bei Kilometer 445,2 in Fahrtrichtung Norden. Von der Autobahn bis Laubach sind es nach unserer Schätzung rund 16 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 16,
+    "abstecher_min": 17,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Schloss_Laubach.jpg/1920px-Schloss_Laubach.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schloss_Laubach.jpg",
+      "urheber": "Carl Hannig",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Schloss Laubach (Schloss Laubach)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Schloss Laubach",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Laubach"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-732",
+    "slug": "naturpark-vulkanregion-vogelsberg",
+    "titel": "Naturpark Vulkanregion Vogelsberg",
+    "schildtext": "Naturpark Hoher Vogelsberg",
+    "autobahn": "A5",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 412.4
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 416.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "natur",
+    "ort": "Vogelsberg",
+    "koordinaten_schild": {
+      "lat": 50.64334,
+      "lng": 8.98819,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.5167,
+      "lng": 9.2333
+    },
+    "beschreibung": "Der Naturpark Vulkanregion Vogelsberg, auf der Tafel noch Hoher Vogelsberg genannt, liegt in den höheren Lagen des Vogelsbergs mitten in Hessen. Der Vogelsberg ist ein erloschener Vulkan und gilt als das größte zusammenhängende Basaltgebiet Mitteleuropas.\n\nDer Naturpark umfasst elf Gemeinden rund um den Oberwald, den bewaldeten Gipfelbereich des Gebirges. Höchster Punkt ist der Taufstein mit rund 770 Metern; viel besucht ist der benachbarte Hoherodskopf mit Aussichtsturm, Infozentrum und Sommerrodelbahn. Die Landschaft ist von Wäldern, Bergwiesen, Mooren und Quellen geprägt, und überall findet man Basaltfelsen als Spuren des Vulkanismus.\n\nFür einen Abstecher eignen sich Wanderungen auf dem Vulkanring oder eine Radtour auf dem Vulkanradweg, einer früheren Bahnstrecke. Im Winter wird auf dem Hoherodskopf Ski gefahren.\n\nAn der A5 gibt es laut unserer Quelle zwei Tafeln für „Naturpark Vulkanregion Vogelsberg“: bei Kilometer 412,4 in Fahrtrichtung Süden und bei Kilometer 416,5 in Fahrtrichtung Norden. Von der Autobahn bis Vogelsberg sind es nach unserer Schätzung rund 30 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 30,
+    "abstecher_min": 31,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Schotten_Kaulstoss_Hoher_Vogelsberg_SCI_555520798_S.png/1920px-Schotten_Kaulstoss_Hoher_Vogelsberg_SCI_555520798_S.png",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schotten_Kaulstoss_Hoher_Vogelsberg_SCI_555520798_S.png",
+      "urheber": "UuMUfQ",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Naturpark Vulkanregion Vogelsberg (Schotten Kaulstoss Hoher Vogelsberg SCI 555520798 S)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Naturpark Vulkanregion Vogelsberg",
+        "url": "https://de.wikipedia.org/wiki/Naturpark_Vulkanregion_Vogelsberg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-733",
+    "slug": "fachwerkstadt-gruenberg",
+    "titel": "Fachwerkstadt Grünberg",
+    "schildtext": "Fachwerkstadt Grünberg",
+    "autobahn": "A5",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 415.4
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 428.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "stadt",
+    "ort": "Grünberg (Hessen)",
+    "koordinaten_schild": {
+      "lat": 50.63353,
+      "lng": 8.92759,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.5911,
+      "lng": 8.9601
+    },
+    "beschreibung": "Grünberg ist eine Kleinstadt im Landkreis Gießen, auf einem Bergsporn am Rand des Vogelsbergs gelegen. Die Stadt ist ein staatlich anerkannter Luftkurort und für ihre Fachwerkaltstadt bekannt.\n\nRund um den Marktplatz stehen prächtige Fachwerkhäuser, darunter das Rathaus. Grünberg war im Mittelalter eine wichtige Stadt der Landgrafen von Hessen. Aus dieser Zeit stammen Reste der Stadtbefestigung mit dem Diebsturm und das ehemalige Antoniterkloster, eine Niederlassung des Antoniter-Ordens, der sich um Kranke kümmerte. Enge Gassen mit Fachwerkhäusern führen vom Marktplatz zu den Resten der Stadtmauer.\n\nFür Reisende auf der A5 ist ein Bummel durch die Gassen und über den Marktplatz eine schöne Pause. Vom Diebsturm aus hat man einen Blick über die Dächer der Altstadt.\n\nAn der A5 gibt es laut unserer Quelle zwei Tafeln für „Fachwerkstadt Grünberg“: bei Kilometer 415,4 in Fahrtrichtung Süden und bei Kilometer 428,7 in Fahrtrichtung Norden. Von der Autobahn bis Grünberg (Hessen) sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Gruenberg_markt_1.jpg/1920px-Gruenberg_markt_1.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Gruenberg_markt_1.jpg",
+      "urheber": "Dirk Ingo Franke",
+      "lizenz": "CC BY-SA 2.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "alt": "Foto: Grünberg (Hessen) (Gruenberg markt 1)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Grünberg (Hessen)",
+        "url": "https://de.wikipedia.org/wiki/Gr%C3%BCnberg_(Hessen)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-734",
+    "slug": "historische-altstadt-lich",
+    "titel": "Historische Altstadt Lich",
+    "schildtext": "Lich · Historische Altstadt",
+    "autobahn": "A5",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 436.2
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 441.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "stadt",
+    "ort": "Lich",
+    "koordinaten_schild": {
+      "lat": 50.54018,
+      "lng": 8.77696,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.5217,
+      "lng": 8.8208
+    },
+    "beschreibung": "Lich ist eine Stadt im Landkreis Gießen, 15 Kilometer südöstlich von Gießen. Vielen ist der Name durch die Brauerei bekannt, die hier seit dem 19. Jahrhundert Bier braut. Die Tafel weist aber auf die historische Altstadt hin.\n\nMittelpunkt ist die Marienstiftskirche, eine spätgotische Kirche mit einem markanten Turm, die einst zu einem Kanonikerstift gehörte. Ringsum stehen Fachwerkhäuser, und die Stadt ist von Resten der alten Stadtmauer umgeben. Am Rand der Altstadt liegt das Schloss der Fürsten zu Solms-Hohensolms-Lich, die es noch bewohnen.\n\nLich ist ein ruhiges Städtchen für einen Spaziergang. In der Nähe liegen das Kloster Arnsburg, eine Zisterzienserklosterruine mit Friedhof, und die Wälder am Rand des Vogelsbergs. Für eine Pause von der A5 eignet sich ein Bummel durch die Gassen.\n\nAn der A5 gibt es laut unserer Quelle zwei Tafeln für „Historische Altstadt Lich“: bei Kilometer 436,2 in Fahrtrichtung Süden und bei Kilometer 441,7 in Fahrtrichtung Norden. Von der Autobahn bis Lich sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Lich%2C_Oberstadt.JPG/1920px-Lich%2C_Oberstadt.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Lich,_Oberstadt.JPG",
+      "urheber": "Christine Türpitz",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Lich (Lich, Oberstadt)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Lich",
+        "url": "https://de.wikipedia.org/wiki/Lich"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-735",
+    "slug": "historische-fachwerkstadt-butzbach",
+    "titel": "Historische Fachwerkstadt Butzbach",
+    "schildtext": "Butzbach · Historische Fachwerkstadt",
+    "autobahn": "A5",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 451.3
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 455.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "stadt",
+    "ort": "Butzbach",
+    "koordinaten_schild": {
+      "lat": 50.43928,
+      "lng": 8.69477,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.4367,
+      "lng": 8.6622
+    },
+    "beschreibung": "Butzbach liegt im Wetteraukreis am Übergang vom Taunus zur Wetterau. Die Altstadt mit ihrem Marktplatz gehört zu den schönsten Fachwerkensembles in Hessen.\n\nRund um den Marktplatz stehen eng aneinander gebaute Fachwerkhäuser aus mehreren Jahrhunderten, dazu das Rathaus und der Marktbrunnen. Die Markuskirche und das Landgrafenschloss ergänzen das Stadtbild. Teile der Stadtmauer mit Türmen sind erhalten.\n\nSeit 2011 trägt Butzbach den Beinamen Friedrich-Ludwig-Weidig-Stadt. Weidig war im 19. Jahrhundert Lehrer und Pfarrer in Butzbach und verfasste zusammen mit Georg Büchner die Flugschrift Der Hessische Landbote, die zum Aufstand gegen die Obrigkeit aufrief. Er wurde verhaftet und starb in Haft. Für eine Pause von der A5 ist ein Bummel über den Marktplatz lohnend.\n\nAn der A5 gibt es laut unserer Quelle zwei Tafeln für „Historische Fachwerkstadt Butzbach“: bei Kilometer 451,3 in Fahrtrichtung Süden und bei Kilometer 455,4 in Fahrtrichtung Norden. Von der Autobahn bis Butzbach sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Butzbach_Aerial_fg029.jpg/1920px-Butzbach_Aerial_fg029.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Butzbach_Aerial_fg029.jpg",
+      "urheber": "Fritz Geller-Grimm",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Butzbach (Butzbach Aerial fg029)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Butzbach",
+        "url": "https://de.wikipedia.org/wiki/Butzbach"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-736",
+    "slug": "naturpark-taunus",
+    "titel": "Naturpark Taunus",
+    "schildtext": "Naturpark Hochtaunus",
+    "autobahn": "A5",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 457.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "natur",
+    "ort": "Taunus",
+    "koordinaten_schild": {
+      "lat": 50.18345,
+      "lng": 8.61775,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.232,
+      "lng": 8.457
+    },
+    "beschreibung": "Der Naturpark Taunus, bis 2012 Naturpark Hochtaunus genannt, ist mit rund 1350 Quadratkilometern der zweitgrößte Naturpark in Hessen. Er umfasst den östlichen Teil des Taunus, eines Mittelgebirges nordwestlich von Frankfurt.\n\nHöchster Berg ist der Große Feldberg mit knapp 880 Metern. Von seinem Gipfel blickt man weit über das Rhein-Main-Gebiet bis zur Frankfurter Skyline. Der Naturpark besteht zum großen Teil aus Wald, durchzogen von Tälern, Bächen und Wiesen. Am Limes, der durch den Taunus verlief, liegen die Saalburg und weitere Reste römischer Anlagen. Auch das Freilichtmuseum Hessenpark liegt im Naturpark.\n\nWegen der Nähe zu Frankfurt ist der Taunus ein beliebtes Ausflugsziel. Für einen Abstecher eignen sich eine Wanderung auf den Feldberg oder ein Spaziergang am Limes.\n\nDie braune Tafel für „Naturpark Taunus“ steht laut unserer Quelle an der A5 bei Kilometer 457,5 in Fahrtrichtung Süden. Von der Autobahn bis Taunus sind es nach unserer Schätzung rund 23 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 23,
+    "abstecher_min": 20,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Blick_vom_Atzelberg_in_den_Hochtaunus.jpg/1920px-Blick_vom_Atzelberg_in_den_Hochtaunus.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Blick_vom_Atzelberg_in_den_Hochtaunus.jpg",
+      "urheber": "Jörg Braukmann",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Naturpark Taunus (Blick vom Atzelberg in den Hochtaunus)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Naturpark Taunus",
+        "url": "https://de.wikipedia.org/wiki/Naturpark_Taunus"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-737",
+    "slug": "friedberg-burg-und-adolfsturm",
+    "titel": "Friedberg: Burg und Adolfsturm",
+    "schildtext": "Friedberg · Burg und Adolfsturm",
+    "autobahn": "A5",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 462.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "burg",
+    "ort": "Friedberg (Hessen)",
+    "koordinaten_schild": {
+      "lat": 50.33677,
+      "lng": 8.69615,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.3353,
+      "lng": 8.755
+    },
+    "beschreibung": "Friedberg ist die Kreisstadt des Wetteraukreises am nördlichen Rand des Rhein-Main-Gebiets. Im Mittelalter war die Freie Reichsstadt eine der wichtigsten Städte im heutigen Hessen, und ihr Reichtum ist am Stadtbild noch abzulesen.\n\nAm Nordende der Altstadt liegt die Burg Friedberg, eine der größten Burganlagen in Deutschland. In ihr lebte eine eigene Burgmannschaft, die lange unabhängig von der Stadt war. Wahrzeichen ist der Adolfsturm, ein hoher Bergfried aus dem 14. Jahrhundert. Die Burg ist frei zugänglich, und im Burggarten kann man spazieren gehen.\n\nIn der Altstadt steht die Stadtkirche, eine bedeutende gotische Hallenkirche, und das Judenbad, ein tiefes mittelalterliches Ritualbad aus dem 13. Jahrhundert. Bekannt ist Friedberg auch, weil Elvis Presley hier Ende der 1950er-Jahre als Soldat stationiert war.\n\nDie braune Tafel für „Friedberg: Burg und Adolfsturm“ steht laut unserer Quelle an der A5 bei Kilometer 462,5 in Fahrtrichtung Süden. Von der Autobahn bis Friedberg (Hessen) sind es nach unserer Schätzung rund 15 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 15,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Friedberg (Hessen)",
+        "url": "https://de.wikipedia.org/wiki/Friedberg_(Hessen)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-738",
+    "slug": "freizeitpark-lochmuehle",
+    "titel": "Freizeitpark Lochmühle",
+    "schildtext": "Freizeitpark Lochmühle",
+    "autobahn": "A5",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 464.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "natur",
+    "ort": "Wehrheim",
+    "koordinaten_schild": {
+      "lat": 50.27248,
+      "lng": 8.66522,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.2837,
+      "lng": 8.5835
+    },
+    "beschreibung": "Der Freizeitpark Lochmühle liegt in Wehrheim im Taunus, nicht weit von Bad Homburg und nur wenige Kilometer von der Saalburg entfernt. Er ist ein Familienpark mit ländlichem Charakter, der aus einem Bauernhof hervorgegangen ist.\n\nAuf rund 16 Hektar gibt es Fahrgeschäfte, Spielplätze, Rutschen und Wasserspiele, aber auch viele Tiere: Auf Koppeln und in Gehegen leben Ziegen, Schafe, Esel und Ponys, die Kinder füttern und streicheln können. Ein landwirtschaftlicher Lehrpfad und ein kleines Museum zeigen, wie früher auf dem Land gearbeitet wurde.\n\nDer Park ist vor allem für Familien mit kleineren Kindern gedacht und weniger hektisch als große Freizeitparks. Für eine Pause auf der Fahrt mit Kindern ist er ein gutes Ziel, für das man einen halben Tag einplanen sollte.\n\nDie braune Tafel für „Freizeitpark Lochmühle“ steht laut unserer Quelle an der A5 bei Kilometer 464,5 in Fahrtrichtung Süden. Von der Autobahn bis Wehrheim sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Freizeitpark Lochmühle",
+        "url": "https://de.wikipedia.org/wiki/Freizeitpark_Lochm%C3%BChle"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-739",
+    "slug": "rosendorf-steinfurth",
+    "titel": "Rosendorf Steinfurth",
+    "schildtext": "Rosendorf Steinfurth",
+    "autobahn": "A5",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 464.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "natur",
+    "ort": "Bad Nauheim-Steinfurth",
+    "koordinaten_schild": {
+      "lat": 50.40637,
+      "lng": 8.70052,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.3993,
+      "lng": 8.7462
+    },
+    "beschreibung": "Steinfurth ist ein Stadtteil von Bad Nauheim im Wetteraukreis und eines der bekanntesten Rosendörfer in Deutschland. Seit dem 19. Jahrhundert werden hier Rosen gezüchtet und angebaut, und viele Betriebe im Ort leben bis heute davon.\n\nIm Sommer blühen auf den Feldern rund um das Dorf Rosen in allen Farben. Das Rosenmuseum in Steinfurth erzählt die Geschichte der Rose als Kulturpflanze und der Rosenzucht im Ort. Alle zwei Jahre findet das Rosenfest mit einem Korso geschmückter Wagen statt, das viele Besucher anzieht.\n\nFür Gartenfreunde ist ein Besuch im Frühsommer am schönsten. Bad Nauheim selbst ist ein Kurort mit großem Kurpark und Jugendstilbauten, dem Sprudelhof. Für einen kurzen Halt von der A5 bietet sich ein Spaziergang durch die Rosenfelder oder ein Besuch des Museums an.\n\nDie braune Tafel für „Rosendorf Steinfurth“ steht laut unserer Quelle an der A5 bei Kilometer 464,9 in Fahrtrichtung Norden. Von der Autobahn bis Bad Nauheim-Steinfurth sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Steinfurth_DJI_0589.JPG/1920px-Steinfurth_DJI_0589.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Steinfurth_DJI_0589.JPG",
+      "urheber": "Michael Wolf ( Webseite )",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Steinfurth (Bad Nauheim) (Steinfurth DJI 0589)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Steinfurth (Bad Nauheim)",
+        "url": "https://de.wikipedia.org/wiki/Steinfurth_(Bad_Nauheim)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-740",
+    "slug": "freilichtmuseum-hessenpark",
+    "titel": "Freilichtmuseum Hessenpark",
+    "schildtext": "Freilichtmuseum Hessenpark",
+    "autobahn": "A5",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 468
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 474.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "museum",
+    "ort": "Neu-Anspach",
+    "koordinaten_schild": {
+      "lat": 50.26485,
+      "lng": 8.66276,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.275,
+      "lng": 8.5311
+    },
+    "beschreibung": "Der Hessenpark ist ein Freilichtmuseum in Neu-Anspach im Taunus. Auf rund 65 Hektar und in mehr als hundert historischen Gebäuden zeigt er die Geschichte des Lebens auf dem Land in Hessen während der letzten Jahrhunderte.\n\nDie Häuser stammen aus allen Teilen des Landes. Sie wurden an ihren ursprünglichen Orten abgebaut und hier nach Regionen gruppiert wieder aufgebaut: Bauernhäuser, Scheunen, Werkstätten, Kirchen, eine Schule und sogar ein ganzer Marktplatz mit Gasthaus. In vielen Gebäuden wird gezeigt, wie die Menschen früher lebten und arbeiteten. Auf den Feldern und in den Ställen gibt es alte Nutzpflanzen und Haustierrassen.\n\nAn vielen Tagen führen Handwerker ihr Können vor, und es finden Märkte und Feste statt. Für Familien ist der Hessenpark ein Ziel für einen halben Tag oder länger. Die Saalburg liegt ganz in der Nähe.\n\nAn der A5 gibt es laut unserer Quelle zwei Tafeln für „Freilichtmuseum Hessenpark“: bei Kilometer 468 in Fahrtrichtung Süden und bei Kilometer 474,7 in Fahrtrichtung Norden. Von der Autobahn bis Neu-Anspach sind es nach unserer Schätzung rund 14 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 14,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Hessenpark-weinberg%2Brhein-main-001.jpg/1920px-Hessenpark-weinberg%2Brhein-main-001.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Hessenpark-weinberg%2Brhein-main-001.jpg",
+      "urheber": "Dontworry",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Hessenpark (Hessenpark weinberg+rhein main 001)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Hessenpark",
+        "url": "https://de.wikipedia.org/wiki/Hessenpark"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-741",
+    "slug": "roemerkastell-saalburg",
+    "titel": "Römerkastell Saalburg",
+    "schildtext": "UNESCO-Welterbe Limes · Römerkastell Saalburg",
+    "autobahn": "A5",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 472.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "museum",
+    "ort": "Bad Homburg vor der Höhe",
+    "koordinaten_schild": {
+      "lat": 50.26485,
+      "lng": 8.66276,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.2718,
+      "lng": 8.5665
+    },
+    "beschreibung": "Die Saalburg ist ein römisches Kastell am Limes im Taunus, nördlich von Bad Homburg. Hier lag eine Kohorte von rund 500 Soldaten, die einen Abschnitt der Grenze des Römischen Reichs bewachte. Der Limes, der vom Rhein bis zur Donau reichte, gehört seit 2005 zum UNESCO-Welterbe.\n\nDie Saalburg ist das einzige römische Kastell, das in Deutschland weitgehend wieder aufgebaut wurde. Kaiser Wilhelm II. ließ es Anfang des 20. Jahrhunderts auf den alten Grundmauern rekonstruieren. Mauern, Tore, das Stabsgebäude und Speicherbauten vermitteln einen Eindruck davon, wie ein Kastell aussah. Im Museum werden Funde aus dem Alltag der Soldaten und Zivilisten gezeigt.\n\nVor dem Kastell kann man die Spuren des Limes im Wald erkennen, mit Graben und Wall. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Römerkastell Saalburg“ steht laut unserer Quelle an der A5 bei Kilometer 472,9 in Fahrtrichtung Norden. Von der Autobahn bis Bad Homburg vor der Höhe sind es nach unserer Schätzung rund 12 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 12,
+    "abstecher_min": 12,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": true,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Holzwachturm_am_r%C3%A4tischen_Limes_%28Rekonstruktion%29_-_Wp12_77.jpg/1920px-Holzwachturm_am_r%C3%A4tischen_Limes_%28Rekonstruktion%29_-_Wp12_77.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Holzwachturm_am_r%C3%A4tischen_Limes_(Rekonstruktion)_-_Wp12_77.jpg",
+      "urheber": "Haselburg-müller",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Obergermanisch-Raetischer Limes (Holzwachturm am rätischen Limes (Rekonstruktion)   Wp12 77)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Obergermanisch-Raetischer Limes",
+        "url": "https://de.wikipedia.org/wiki/Obergermanisch-Raetischer_Limes"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-742",
+    "slug": "europastadt-frankfurt-am-main",
+    "titel": "Europastadt Frankfurt am Main",
+    "schildtext": "Europastadt Frankfurt am Main",
+    "autobahn": "A5",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 483.8
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 497.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "stadt",
+    "ort": "Frankfurt am Main",
+    "koordinaten_schild": {
+      "lat": 50.09514,
+      "lng": 8.61545,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.1106,
+      "lng": 8.6822
+    },
+    "beschreibung": "Frankfurt am Main ist die größte Stadt Hessens und das Zentrum des Rhein-Main-Gebiets. Mit dem Sitz der Europäischen Zentralbank, vielen Banken und der Börse ist sie ein Finanzzentrum Europas; daher nennt die Tafel sie Europastadt. Die Skyline mit ihren Hochhäusern gibt ihr den Spitznamen Mainhattan.\n\nGleichzeitig hat Frankfurt eine lange Geschichte. Im Dom wurden die deutschen Könige gewählt und später gekrönt. Am Römerberg stehen das Rathaus und Fachwerkhäuser, und in der Neuen Altstadt wurden Häuser nach historischem Vorbild wieder aufgebaut. In der Paulskirche tagte 1848 das erste frei gewählte deutsche Parlament. Johann Wolfgang von Goethe wurde in Frankfurt geboren; sein Elternhaus ist ein Museum.\n\nAm Museumsufer liegen zahlreiche Museen, darunter das Städel. Für Frankfurt sollte man mindestens einen Tag einplanen.\n\nAn der A5 gibt es laut unserer Quelle zwei Tafeln für „Europastadt Frankfurt am Main“: bei Kilometer 483,8 in Fahrtrichtung Süden und bei Kilometer 497,6 in Fahrtrichtung Norden. Von der Autobahn bis Frankfurt am Main sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 10,
+    "abstecher_index": 4,
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Blick_vom_Kaiserdom_%C3%BCber_Frankfurt_zur_Skyline.jpg/1920px-Blick_vom_Kaiserdom_%C3%BCber_Frankfurt_zur_Skyline.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Blick_vom_Kaiserdom_%C3%BCber_Frankfurt_zur_Skyline.jpg",
+      "urheber": "Jörg Braukmann",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Frankfurt am Main (Blick vom Kaiserdom über Frankfurt zur Skyline)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Frankfurt am Main",
+        "url": "https://de.wikipedia.org/wiki/Frankfurt_am_Main"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-743",
+    "slug": "luftbrueckendenkmal-frankfurt",
+    "titel": "Luftbrückendenkmal Frankfurt",
+    "schildtext": "Luftbrückendenkmal",
+    "autobahn": "A5",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 503.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "museum",
+    "ort": "Frankfurt am Main",
+    "koordinaten_schild": {
+      "lat": 50.03962,
+      "lng": 8.59733,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.0405,
+      "lng": 8.5935
+    },
+    "beschreibung": "Das Luftbrückendenkmal am Frankfurter Flughafen erinnert an die Berliner Luftbrücke von 1948 und 1949. Als die Sowjetunion damals alle Land- und Wasserwege nach West-Berlin sperrte, versorgten amerikanische und britische Flugzeuge die Stadt fast ein Jahr lang aus der Luft. Viele Flüge starteten auf der Rhein-Main Air Base in Frankfurt.\n\nDas Denkmal ist eine Betonskulptur mit drei aufragenden Rippen, die für die drei Luftkorridore nach Berlin stehen. Es ist ein Gegenstück zu dem bekannten Denkmal am Flughafen Tempelhof in Berlin, das die Berliner Hungerharke nennen. Die Inschrift erinnert an die Piloten und Helfer, die bei der Luftbrücke ihr Leben verloren.\n\nNeben dem Denkmal stehen zwei Flugzeuge der Typen, die damals eingesetzt wurden. Das Denkmal liegt direkt an der A5 und eignet sich für einen kurzen Halt.\n\nDie braune Tafel für „Luftbrückendenkmal Frankfurt“ steht laut unserer Quelle an der A5 bei Kilometer 503,3 in Fahrtrichtung Norden. Von der Autobahn bis Frankfurt am Main sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "30 Min.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/09055091_Berlin_Tempelhof%2C_Platz_der_Luftbr%C3%BCcke_003.JPG/1920px-09055091_Berlin_Tempelhof%2C_Platz_der_Luftbr%C3%BCcke_003.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:09055091_Berlin_Tempelhof,_Platz_der_Luftbr%C3%BCcke_003.JPG",
+      "urheber": "Sekamor",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Luftbrückendenkmal (09055091 Berlin Tempelhof, Platz der Luftbrücke 003)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Luftbrückendenkmal",
+        "url": "https://de.wikipedia.org/wiki/Luftbr%C3%BCckendenkmal"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-744",
+    "slug": "zeppelin-museum-zeppelinheim",
+    "titel": "Zeppelin-Museum Zeppelinheim",
+    "schildtext": "Zeppelinmuseum Neu-Isenburg",
+    "autobahn": "A5",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 510.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "museum",
+    "ort": "Neu-Isenburg-Zeppelinheim",
+    "koordinaten_schild": {
+      "lat": 50.03917,
+      "lng": 8.5971,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.035,
+      "lng": 8.6146
+    },
+    "beschreibung": "Zeppelinheim ist ein Stadtteil von Neu-Isenburg südlich des Frankfurter Flughafens. Der Ort entstand in den 1930er-Jahren als Siedlung für die Besatzungen und Mitarbeiter der Zeppelin-Luftschiffe, die damals vom neuen Flug- und Luftschiffhafen Rhein-Main aus starteten.\n\nVon hier aus fuhren die großen Luftschiffe Graf Zeppelin und Hindenburg über den Atlantik nach Nord- und Südamerika. 1937 verunglückte die Hindenburg bei der Landung in Lakehurst in den USA, was das Ende der Luftschiff-Passagierfahrt bedeutete. Die Hallen in Frankfurt wurden 1940 gesprengt.\n\nDas kleine Zeppelin-Museum zeigt auf rund 300 Quadratmetern die Geschichte der Zeppeline in Frankfurt, mit Modellen, Fotos, Originalteilen und Ausstattungsstücken aus den Passagierräumen. Für Technikinteressierte ist es ein lohnender kurzer Halt nahe der A5. Die Öffnungszeiten sind eingeschränkt.\n\nDie braune Tafel für „Zeppelin-Museum Zeppelinheim“ steht laut unserer Quelle an der A5 bei Kilometer 510,3 in Fahrtrichtung Norden. Von der Autobahn bis Neu-Isenburg-Zeppelinheim sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/df/Zeppelin_museum_Frankfurt.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Zeppelin_museum_Frankfurt.jpg",
+      "urheber": "Andy Dingley",
+      "lizenz": "Public domain",
+      "alt": "Foto: Zeppelin-Museum Zeppelinheim (Zeppelin museum Frankfurt)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Zeppelin-Museum Zeppelinheim",
+        "url": "https://de.wikipedia.org/wiki/Zeppelin-Museum_Zeppelinheim"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-745",
+    "slug": "dreieichenhain-burg-und-altstadt",
+    "titel": "Dreieichenhain: Burg und Altstadt",
+    "schildtext": "Dreieichenhain · Burg und Altstadt",
+    "autobahn": "A5",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 510.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "burg",
+    "ort": "Dreieich-Dreieichenhain",
+    "koordinaten_schild": {
+      "lat": 49.98886,
+      "lng": 8.59982,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.9998,
+      "lng": 8.7119
+    },
+    "beschreibung": "Dreieichenhain ist ein Stadtteil von Dreieich im Landkreis Offenbach, südlich von Frankfurt. Der Ort hat eine kleine, gut erhaltene Altstadt mit Fachwerkhäusern und den Ruinen der Burg Hayn.\n\nDie Burg wurde im Mittelalter von den Herren von Hagen-Münzenberg gebaut, die als Vögte über den Wildbann Dreieich wachten, ein großes königliches Jagdgebiet. Erhalten sind Teile der Mauern, ein Turm und die Reste eines Palas. Im Burghof finden im Sommer die Burgfestspiele Dreieichenhain mit Theater und Konzerten statt. Ein Museum erzählt die Geschichte des Wildbanns und des Ortes.\n\nRund um die Burg liegen enge Gassen mit Fachwerkhäusern, Stadttoren und Resten der Stadtmauer. Dreieichenhain ist ein ruhiger Ort für einen Spaziergang, nur wenige Minuten von der A5 und vom Frankfurter Flughafen entfernt.\n\nDie braune Tafel für „Dreieichenhain: Burg und Altstadt“ steht laut unserer Quelle an der A5 bei Kilometer 510,7 in Fahrtrichtung Norden. Von der Autobahn bis Dreieich-Dreieichenhain sind es nach unserer Schätzung rund 11 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 11,
+    "abstecher_min": 13,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Burg_Hayn%2C_Dreieichenhain%2C_Dreieich.jpg/1920px-Burg_Hayn%2C_Dreieichenhain%2C_Dreieich.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Burg_Hayn,_Dreieichenhain,_Dreieich.jpg",
+      "urheber": "Manumerik",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Dreieichenhain (Burg Hayn, Dreieichenhain, Dreieich)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Dreieichenhain",
+        "url": "https://de.wikipedia.org/wiki/Dreieichenhain"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-746",
+    "slug": "wissenschaftsstadt-darmstadt",
+    "titel": "Wissenschaftsstadt Darmstadt",
+    "schildtext": "Wissenschaftsstadt Darmstadt",
+    "autobahn": "A5",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 511.7
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 524
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "stadt",
+    "ort": "Darmstadt",
+    "koordinaten_schild": {
+      "lat": 49.87683,
+      "lng": 8.60185,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.8728,
+      "lng": 8.6512
+    },
+    "beschreibung": "Darmstadt ist eine Großstadt im Süden Hessens. Seit 1997 darf sie sich offiziell Wissenschaftsstadt nennen, denn hier sind eine Technische Universität, mehrere Hochschulen und zahlreiche Forschungseinrichtungen angesiedelt. Von Darmstadt aus steuert die Europäische Weltraumorganisation ihre Satelliten, und im Forschungszentrum GSI wurden neue chemische Elemente entdeckt, darunter das Darmstadtium.\n\nDarmstadt war lange Residenzstadt der Landgrafen und Großherzöge von Hessen-Darmstadt. Im Zentrum stehen das Residenzschloss, der Herrngarten und das Hessische Landesmuseum mit bedeutenden Sammlungen. Das Wahrzeichen ist der Lange Ludwig, eine Säule mit dem Standbild eines Großherzogs. Auf der Mathildenhöhe liegt die Künstlerkolonie des Jugendstils, die zum UNESCO-Welterbe gehört.\n\nFür einen Abstecher von der A5 sollte man einen halben Tag einplanen.\n\nAn der A5 gibt es laut unserer Quelle zwei Tafeln für „Wissenschaftsstadt Darmstadt“: bei Kilometer 511,7 in Fahrtrichtung Süden und bei Kilometer 524 in Fahrtrichtung Norden. Von der Autobahn bis Darmstadt sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 9,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Luisenplatz%2C_Darmstadt.jpg/1920px-Luisenplatz%2C_Darmstadt.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Luisenplatz,_Darmstadt.jpg",
+      "urheber": "Heidas",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Darmstadt (Luisenplatz, Darmstadt)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Darmstadt",
+        "url": "https://de.wikipedia.org/wiki/Darmstadt"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-747",
+    "slug": "welterbe-grube-messel",
+    "titel": "Welterbe Grube Messel",
+    "schildtext": "Weltnaturerbe Grube Messel",
+    "autobahn": "A5",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 514.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "natur",
+    "ort": "Messel",
+    "koordinaten_schild": {
+      "lat": 49.92687,
+      "lng": 8.61285,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.9175,
+      "lng": 8.7567
+    },
+    "beschreibung": "Die Grube Messel bei Darmstadt ist ein stillgelegter Tagebau, in dem früher Ölschiefer abgebaut wurde. Heute ist sie eine der bedeutendsten Fossilfundstätten der Welt und gehört seit 1995 zum UNESCO-Welterbe.\n\nVor rund 48 Millionen Jahren lag hier ein tiefer Maarsee, der aus einem Vulkanausbruch entstanden war. Tiere und Pflanzen, die in den sauerstoffarmen See sanken, blieben im Schlamm außergewöhnlich gut erhalten – oft mit Haut, Federn, Fell und sogar Mageninhalt. Berühmt sind die Urpferdchen, die kaum größer als ein Fuchs waren, und das Fossil Ida, ein früher Primat.\n\nIm Besucherzentrum wird die Entstehung der Grube und die Welt vor 48 Millionen Jahren anschaulich erklärt. Bei Führungen geht es hinunter in die Grube. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Welterbe Grube Messel“ steht laut unserer Quelle an der A5 bei Kilometer 514,5 in Fahrtrichtung Süden. Von der Autobahn bis Messel sind es nach unserer Schätzung rund 18 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 18,
+    "abstecher_min": 29,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": true,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/MesselFossilPit081310.JPG/1920px-MesselFossilPit081310.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:MesselFossilPit081310.JPG",
+      "urheber": "Wilson44691",
+      "lizenz": "Public domain",
+      "alt": "Foto: Grube Messel (MesselFossilPit081310)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Grube Messel",
+        "url": "https://de.wikipedia.org/wiki/Grube_Messel"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-748",
+    "slug": "mathildenhoehe-darmstadt",
+    "titel": "Mathildenhöhe Darmstadt",
+    "schildtext": "Mathildenhöhe Darmstadt · Zentrum des Jugendstils",
+    "autobahn": "A5",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 522.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "museum",
+    "ort": "Darmstadt",
+    "koordinaten_schild": {
+      "lat": 49.88211,
+      "lng": 8.60271,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.8764,
+      "lng": 8.6665
+    },
+    "beschreibung": "Die Mathildenhöhe in Darmstadt ist ein Ensemble aus Gebäuden und Parkanlagen, das zwischen 1897 und 1914 auf einer Anhöhe im Osten der Stadt entstand. Großherzog Ernst Ludwig von Hessen gründete hier eine Künstlerkolonie, in der Architekten, Maler und Kunsthandwerker gemeinsam lebten und arbeiteten. Seit 2021 gehört die Mathildenhöhe zum UNESCO-Welterbe.\n\nWahrzeichen ist der Hochzeitsturm mit seinem fünffingrigen Dach, ein Geschenk der Stadt zur Hochzeit des Großherzogs. Daneben stehen das Ausstellungsgebäude, die Künstlerhäuser und die Russische Kapelle mit ihren vergoldeten Kuppeln. Im Museum Künstlerkolonie im Ernst-Ludwig-Haus sind Werke des Jugendstils zu sehen.\n\nDie Mathildenhöhe zeigt, wie Kunst, Architektur und Alltag zu einem Gesamtkunstwerk verbunden werden sollten. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Mathildenhöhe Darmstadt“ steht laut unserer Quelle an der A5 bei Kilometer 522,6 in Fahrtrichtung Norden. Von der Autobahn bis Darmstadt sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 13,
+    "abstecher_index": 5,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": true,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Mathildenh%C3%B6he_-_Darmstadt.JPG/1920px-Mathildenh%C3%B6he_-_Darmstadt.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Mathildenh%C3%B6he_-_Darmstadt.JPG",
+      "urheber": "Lacura",
+      "lizenz": "CC BY-SA 3.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "alt": "Foto: Mathildenhöhe (Mathildenhöhe   Darmstadt)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Mathildenhöhe",
+        "url": "https://de.wikipedia.org/wiki/Mathildenh%C3%B6he"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-749",
+    "slug": "unesco-geopark-bergstrasse-odenwald",
+    "titel": "UNESCO-Geopark Bergstraße-Odenwald",
+    "schildtext": "UNESCO Geopark Bergstraße-Odenwald",
+    "autobahn": "A5",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 525
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 545.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "natur",
+    "ort": "Odenwald",
+    "koordinaten_schild": {
+      "lat": 49.69478,
+      "lng": 8.60301,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.7,
+      "lng": 8.8
+    },
+    "beschreibung": "Der Geo-Naturpark Bergstraße-Odenwald liegt zwischen Rhein, Main und Neckar und umfasst rund 3800 Quadratkilometer in Hessen, Bayern und Baden-Württemberg. Seit 2015 gehört er zu den UNESCO Global Geoparks, einem Netzwerk von Gebieten mit besonderer erdgeschichtlicher Bedeutung. Ein Welterbe im engeren Sinn ist er nicht, wohl aber liegen zwei Welterbestätten darin: die Grube Messel und das Kloster Lorsch.\n\nDie Landschaft zeigt Gesteine aus mehreren Hundert Millionen Jahren Erdgeschichte, vom Granit des Vorderen Odenwalds bis zum Buntsandstein im Osten. Bekannt ist das Felsenmeer bei Lautertal, ein Hang aus riesigen Granitblöcken, über den man klettern kann. An der Bergstraße wachsen Wein und Mandeln.\n\nFür einen Abstecher eignen sich der Besuch des Felsenmeers oder eine Wanderung auf einem der Geopfade.\n\nAn der A5 gibt es laut unserer Quelle zwei Tafeln für „UNESCO-Geopark Bergstraße-Odenwald“: bei Kilometer 525 in Fahrtrichtung Süden und bei Kilometer 545,2 in Fahrtrichtung Norden. Von der Autobahn bis Odenwald sind es nach unserer Schätzung rund 29 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 29,
+    "abstecher_min": 41,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": true,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Geo-Naturpark-Bergstra%C3%9Fe-Odenwald.jpg/1920px-Geo-Naturpark-Bergstra%C3%9Fe-Odenwald.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Geo-Naturpark-Bergstra%C3%9Fe-Odenwald.jpg",
+      "urheber": "Sabine Fanny Karpf",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Geo-Naturpark Bergstraße-Odenwald (Geo Naturpark Bergstraße Odenwald)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Geo-Naturpark Bergstraße-Odenwald",
+        "url": "https://de.wikipedia.org/wiki/Geo-Naturpark_Bergstra%C3%9Fe-Odenwald"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-750",
+    "slug": "auerbacher-schloss",
+    "titel": "Auerbacher Schloss",
+    "schildtext": "Schloß Auerbach",
+    "autobahn": "A5",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 526.2
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 539.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "burg",
+    "ort": "Bensheim-Auerbach",
+    "koordinaten_schild": {
+      "lat": 49.70192,
+      "lng": 8.60099,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.7092,
+      "lng": 8.6319
+    },
+    "beschreibung": "Das Auerbacher Schloss ist die Ruine einer großen Burg an der Bergstraße oberhalb von Auerbach, einem Stadtteil von Bensheim. Sie gilt als eine der mächtigsten Burgen in Südhessen und ist schon von der Autobahn aus zu sehen.\n\nDie Burg wurde im 13. Jahrhundert von den Grafen von Katzenelnbogen errichtet und im 17. Jahrhundert zerstört. Erhalten sind die Ringmauern, zwei Türme und Teile der Wohngebäude. Die Ruine ist frei zugänglich, und von den Türmen hat man einen weiten Blick über die Rheinebene bis zum Pfälzerwald. In der Burg gibt es eine Gastwirtschaft, und im Sommer finden Veranstaltungen statt, etwa Ritterspiele.\n\nUnterhalb der Burg liegt der Staatspark Fürstenlager, ein Landschaftsgarten mit kleinen Gebäuden aus dem 18. Jahrhundert. Für Reisende auf der A5 ist ein Aufstieg zur Burg ein lohnender Halt.\n\nAn der A5 gibt es laut unserer Quelle zwei Tafeln für „Auerbacher Schloss“: bei Kilometer 526,2 in Fahrtrichtung Süden und bei Kilometer 539,9 in Fahrtrichtung Norden. Von der Autobahn bis Bensheim-Auerbach sind es nach unserer Schätzung rund 10 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 10,
+    "abstecher_min": 16,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Auerbacher_Schloss_-_Blick_von_unten.jpg/1920px-Auerbacher_Schloss_-_Blick_von_unten.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Auerbacher_Schloss_-_Blick_von_unten.jpg",
+      "urheber": "Philipp Hayer",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Schloss Auerbach (Auerbacher Schloss   Blick von unten)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Schloss Auerbach",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Auerbach"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-751",
+    "slug": "weinland-hessische-bergstrasse",
+    "titel": "Weinland Hessische Bergstraße",
+    "schildtext": "Weinland Hessische Bergstraße",
+    "autobahn": "A5",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 529.2
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 549.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "natur",
+    "ort": "Bensheim",
+    "koordinaten_schild": {
+      "lat": 49.68492,
+      "lng": 8.60071,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.68,
+      "lng": 8.63
+    },
+    "beschreibung": "Die Hessische Bergstraße ist mit rund 460 Hektar eines der kleinsten Weinanbaugebiete Deutschlands. Es liegt am Westhang des Odenwalds zur Rheinebene hin, zwischen Darmstadt und Heppenheim.\n\nDie Bergstraße ist für ihr mildes Klima bekannt. Der Frühling beginnt hier früher als anderswo in Deutschland, und die Mandelbäume blühen schon im März. An den Hängen wird vor allem Riesling angebaut, daneben Grauburgunder und andere Sorten. Zwischen den Weinbergen liegen Orte wie Bensheim, Heppenheim und Zwingenberg mit Fachwerkhäusern und Weinstuben. Über den Orten stehen Burgen wie das Auerbacher Schloss und die Starkenburg.\n\nFür einen Abstecher eignen sich eine Wanderung auf dem Blütenweg, eine Weinprobe oder ein Bummel durch eine der Altstädte. Die A5 führt am Rand des Weinlands entlang.\n\nAn der A5 gibt es laut unserer Quelle zwei Tafeln für „Weinland Hessische Bergstraße“: bei Kilometer 529,2 in Fahrtrichtung Süden und bei Kilometer 549,6 in Fahrtrichtung Norden. Von der Autobahn bis Bensheim sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/01/Hessische_Bergstrasse.png",
+      "seite": "https://commons.wikimedia.org/wiki/File:Hessische_Bergstrasse.png",
+      "urheber": "Kuebi = Armin Kübelbeck, made with Inkscape",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Hessische Bergstraße (Hessische Bergstrasse)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Hessische Bergstraße",
+        "url": "https://de.wikipedia.org/wiki/Hessische_Bergstra%C3%9Fe"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-752",
+    "slug": "welterbe-kloster-lorsch",
+    "titel": "Welterbe Kloster Lorsch",
+    "schildtext": "Weltkulturerbe Kloster Lorsch",
+    "autobahn": "A5",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 541.8
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 548.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "kirche",
+    "ort": "Lorsch",
+    "koordinaten_schild": {
+      "lat": 49.66299,
+      "lng": 8.60523,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.6539,
+      "lng": 8.5689
+    },
+    "beschreibung": "Das Kloster Lorsch wurde um 764 gegründet und war über Jahrhunderte eines der bedeutendsten Klöster im Frankenreich. Als Reichskloster stand es unter dem Schutz der Könige und war ein Zentrum von Macht, Wissen und Kultur. Seit 1991 gehört es zum UNESCO-Welterbe.\n\nWahrzeichen ist die Torhalle, oft Königshalle genannt, ein kleines Bauwerk aus der Zeit der Karolinger. Mit ihrer Fassade aus roten und weißen Steinplatten gehört sie zu den ältesten erhaltenen Bauten in Deutschland. Von der großen Klosterkirche ist nur ein Teil erhalten. Das Klostergelände ist als Park gestaltet, und das Museumszentrum zeigt Funde und erklärt die Geschichte. Im Lorscher Kloster entstand auch das Lorscher Arzneibuch, eines der ältesten medizinischen Bücher.\n\nNicht weit entfernt liegt das Freilichtlabor Lauresham, ein nachgebauter karolingischer Herrenhof. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nAn der A5 gibt es laut unserer Quelle zwei Tafeln für „Welterbe Kloster Lorsch“: bei Kilometer 541,8 in Fahrtrichtung Süden und bei Kilometer 548,7 in Fahrtrichtung Norden. Von der Autobahn bis Lorsch sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 6,
+    "abstecher_index": 5,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": true,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Lorsch.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Lorsch.jpg",
+      "urheber": "Elswhs in der Wikipedia auf Niederländisch ( Originaltext: Els Slots )",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Kloster Lorsch (Lorsch)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Kloster Lorsch",
+        "url": "https://de.wikipedia.org/wiki/Kloster_Lorsch"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-753",
+    "slug": "starkenburg-heppenheim",
+    "titel": "Starkenburg Heppenheim",
+    "schildtext": "Starkenburg · Heppenheim",
+    "autobahn": "A5",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 547.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "burg",
+    "ort": "Heppenheim",
+    "koordinaten_schild": {
+      "lat": 49.64775,
+      "lng": 8.60956,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.6461,
+      "lng": 8.6486
+    },
+    "beschreibung": "Die Starkenburg ist eine Höhenburg auf dem Schlossberg über Heppenheim an der Bergstraße. Sie wurde im 11. Jahrhundert vom Kloster Lorsch errichtet und gab später einer ganzen Provinz des Großherzogtums Hessen ihren Namen.\n\nErhalten sind Mauern und ein Bergfried, der nach einem Einsturz im 20. Jahrhundert neu aufgebaut wurde. In der Burg ist eine Jugendherberge untergebracht. Vom Turm und den Mauern hat man einen weiten Blick über die Rheinebene, die Weinberge der Bergstraße und den Odenwald. Der Weg vom Parkplatz oder durch die Weinberge hinauf ist kurz.\n\nHeppenheim selbst hat eine sehenswerte Altstadt mit Fachwerkhäusern und dem Marktplatz. Die große katholische Kirche St. Peter wird wegen ihrer Größe Dom der Bergstraße genannt. Für Reisende auf der A5 ist ein Halt in Heppenheim mit Burgbesuch lohnend.\n\nDie braune Tafel für „Starkenburg Heppenheim“ steht laut unserer Quelle an der A5 bei Kilometer 547,4 in Fahrtrichtung Süden. Von der Autobahn bis Heppenheim sind es nach unserer Schätzung rund 11 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 11,
+    "abstecher_min": 15,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Starkenburg_Schlossberg.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Starkenburg_Schlossberg.jpg",
+      "urheber": "Lutz Igiel",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Starkenburg (Burg) (Starkenburg Schlossberg)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Starkenburg (Burg)",
+        "url": "https://de.wikipedia.org/wiki/Starkenburg_(Burg)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-754",
+    "slug": "weinland-badische-bergstrasse",
+    "titel": "Weinland Badische Bergstraße",
+    "schildtext": "Weinland Badische Bergstraße",
+    "autobahn": "A5",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 553.4
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 583.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "natur",
+    "ort": "Badische Bergstraße",
+    "koordinaten_schild": {
+      "lat": 49.4782,
+      "lng": 8.63997,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.47,
+      "lng": 8.67
+    },
+    "beschreibung": "Die Badische Bergstraße ist der nördlichste Weinbaubereich des Weinbaugebiets Baden. Sie liegt im Rhein-Neckar-Kreis am Westhang des Odenwalds, zwischen Laudenbach an der hessischen Grenze und Heidelberg. Bis 1971 bildete sie zusammen mit der Hessischen Bergstraße ein gemeinsames Weinbaugebiet.\n\nDas Klima ist mild, und die Bergstraße gilt als einer der ersten Orte in Deutschland, an denen im Frühjahr die Blüte beginnt. An den Hängen wachsen Riesling, Burgundersorten und andere Reben. Zwischen den Weinbergen liegen Orte wie Weinheim, Schriesheim und Leutershausen mit Weinstuben und Straußwirtschaften. Über ihnen stehen Burgen wie die Windeck, die Wachenburg und die Strahlenburg.\n\nFür einen Abstecher eignen sich eine Wanderung auf dem Burgensteig Bergstraße oder eine Weinprobe in einem der Orte.\n\nAn der A5 gibt es laut unserer Quelle zwei Tafeln für „Weinland Badische Bergstraße“: bei Kilometer 553,4 in Fahrtrichtung Süden und bei Kilometer 583,8 in Fahrtrichtung Norden. Von der Autobahn bis Badische Bergstraße sind es nach unserer Schätzung rund 4 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 4,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Bergstra%C3%9Fe%28gwz%29.jpg/1920px-Bergstra%C3%9Fe%28gwz%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bergstra%C3%9Fe(gwz).jpg",
+      "urheber": "Gerd W. Zinke",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Badische Bergstraße (Bergstraße(gwz))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Badische Bergstraße",
+        "url": "https://de.wikipedia.org/wiki/Badische_Bergstra%C3%9Fe"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-755",
+    "slug": "zweiburgenstadt-weinheim",
+    "titel": "Zweiburgenstadt Weinheim",
+    "schildtext": "Weinheim · Zweiburgenstadt",
+    "autobahn": "A5",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 555.9
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 562.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "stadt",
+    "ort": "Weinheim",
+    "koordinaten_schild": {
+      "lat": 49.56249,
+      "lng": 8.63033,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.5561,
+      "lng": 8.6697
+    },
+    "beschreibung": "Weinheim ist die größte Stadt des Rhein-Neckar-Kreises und liegt an der Badischen Bergstraße, etwa 18 Kilometer nördlich von Heidelberg. Den Beinamen Zweiburgenstadt verdankt sie den beiden Burgen, die über der Stadt stehen.\n\nDie Burg Windeck ist eine mittelalterliche Burgruine, die Wachenburg dagegen wurde erst Anfang des 20. Jahrhunderts im Stil einer mittelalterlichen Burg gebaut. Von beiden hat man einen weiten Blick über die Rheinebene. In der Altstadt stehen Fachwerkhäuser, der Marktplatz und das Gerberviertel an einem kleinen Bach. Das Schloss mit seinem Schlosspark und der berühmten Zeder dient heute als Rathaus.\n\nWeinheim ist außerdem für seine Gärten bekannt: Der Exotenwald mit Bäumen aus aller Welt und der Schau- und Sichtungsgarten Hermannshof sind beliebte Ziele. Für einen Abstecher von der A5 sollte man etwa zwei Stunden einplanen.\n\nAn der A5 gibt es laut unserer Quelle zwei Tafeln für „Zweiburgenstadt Weinheim“: bei Kilometer 555,9 in Fahrtrichtung Süden und bei Kilometer 562,1 in Fahrtrichtung Norden. Von der Autobahn bis Weinheim sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Weinheim",
+        "url": "https://de.wikipedia.org/wiki/Weinheim"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-756",
+    "slug": "strahlenburg-schriesheim",
+    "titel": "Strahlenburg Schriesheim",
+    "schildtext": "Strahlenburg Schriesheim",
+    "autobahn": "A5",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 561.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "burg",
+    "ort": "Schriesheim",
+    "koordinaten_schild": {
+      "lat": 49.4782,
+      "lng": 8.63997,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.475,
+      "lng": 8.6692
+    },
+    "beschreibung": "Die Strahlenburg ist eine Burgruine über Schriesheim im Rhein-Neckar-Kreis, an der Badischen Bergstraße nördlich von Heidelberg. Sie wurde im 13. Jahrhundert von den Herren von Strahlenberg errichtet und später zerstört.\n\nErhalten sind der Bergfried, Mauern und Teile der Wohngebäude. Die Ruine gehört einer gemeinnützigen Bürgerstiftung, die sie erhält. Im Burghof gibt es eine Gastwirtschaft, in der man mit Blick über die Rheinebene einkehren kann. Der Weg hinauf führt durch Weinberge.\n\nSchriesheim selbst ist ein Weinort mit einer kleinen Altstadt, Fachwerkhäusern und dem Mathaisemarkt, einem Weinfest, das jedes Jahr im Frühjahr stattfindet. Für Reisende auf der A5 ist der Aufstieg zur Strahlenburg eine schöne Pause, verbunden mit Aussicht und einem Glas Wein von der Bergstraße.\n\nDie braune Tafel für „Strahlenburg Schriesheim“ steht laut unserer Quelle an der A5 bei Kilometer 561,9 in Fahrtrichtung Süden. Von der Autobahn bis Schriesheim sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Schriesheim_Strahlenburg2.JPG/1920px-Schriesheim_Strahlenburg2.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schriesheim_Strahlenburg2.JPG",
+      "urheber": "MSeses",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Strahlenburg (Schriesheim Strahlenburg2)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Strahlenburg",
+        "url": "https://de.wikipedia.org/wiki/Strahlenburg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-757",
+    "slug": "eremitage-waghaeusel",
+    "titel": "Eremitage Waghäusel",
+    "schildtext": "Eremitage Waghäusel",
+    "autobahn": "A5",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 592.9
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 600.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "burg",
+    "ort": "Waghäusel",
+    "koordinaten_schild": {
+      "lat": 49.25074,
+      "lng": 8.60016,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.2525,
+      "lng": 8.5086
+    },
+    "beschreibung": "Die Eremitage in Waghäusel im Landkreis Karlsruhe ist ein barockes Jagd- und Lustschloss. Der Speyerer Fürstbischof Damian Hugo von Schönborn ließ es ab 1724 errichten, also zur gleichen Zeit wie seine Residenz in Bruchsal.\n\nDer Bau ist ungewöhnlich: Ein runder Mittelbau ist von vier Flügeln umgeben, sodass der Grundriss an ein Kreuz oder einen Stern erinnert. Der Name Eremitage spielt auf ein Einsiedlerleben an, doch das Schloss diente vor allem der Erholung und der Jagd. Später gehörte es zu einer Zuckerfabrik, die rund um das Schloss gebaut wurde und das Ortsbild lange prägte.\n\nHeute steht die Eremitage allein auf dem früheren Fabrikgelände und wird für Veranstaltungen genutzt. Gleich nebenan steht die Wallfahrtskirche Waghäusel. Für einen kurzen Halt nahe der A5 ist ein Blick auf das ungewöhnliche Schloss lohnend.\n\nAn der A5 gibt es laut unserer Quelle zwei Tafeln für „Eremitage Waghäusel“: bei Kilometer 592,9 in Fahrtrichtung Süden und bei Kilometer 600,5 in Fahrtrichtung Norden. Von der Autobahn bis Waghäusel sind es nach unserer Schätzung rund 13 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 13,
+    "abstecher_min": 11,
+    "abstecher_index": 3,
+    "besuchsdauer": "30 Min.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/20110812Waghaeusel17.jpg/1920px-20110812Waghaeusel17.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:20110812Waghaeusel17.jpg",
+      "urheber": "AnRo0002",
+      "lizenz": "CC0",
+      "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt": "Foto: Eremitage (Waghäusel) (20110812Waghaeusel17)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Eremitage (Waghäusel)",
+        "url": "https://de.wikipedia.org/wiki/Eremitage_(Wagh%C3%A4usel)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-758",
+    "slug": "thermen-bad-schoenborn",
+    "titel": "Thermen Bad Schönborn",
+    "schildtext": "Thermen Bad Schönborn",
+    "autobahn": "A5",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 593.7
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 601.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "stadt",
+    "ort": "Bad Schönborn",
+    "koordinaten_schild": {
+      "lat": 49.2177,
+      "lng": 8.60333,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.2103,
+      "lng": 8.6552
+    },
+    "beschreibung": "Bad Schönborn ist eine Gemeinde im nördlichen Landkreis Karlsruhe am Rand des Kraichgaus. Sie entstand 1971 aus den beiden Orten Mingolsheim und Langenbrücken und ist ein anerkannter Kurort. Benannt ist sie nach den Fürstbischöfen von Schönborn, die im 18. Jahrhundert in der Gegend herrschten.\n\nIn Langenbrücken gibt es Schwefelquellen, die schon im 18. Jahrhundert genutzt wurden. In Mingolsheim wird Thermalwasser gefördert. Die Thermen von Bad Schönborn bieten Becken innen und außen, Saunen und Anwendungen. Ein Kurpark lädt zu Spaziergängen ein.\n\nFür Reisende, die eine längere Pause von der A5 einlegen möchten, bietet sich ein Bad im warmen Wasser an. Bad Schönborn liegt direkt an der Autobahn. Das Barockschloss in Bruchsal ist nur wenige Kilometer entfernt.\n\nAn der A5 gibt es laut unserer Quelle zwei Tafeln für „Thermen Bad Schönborn“: bei Kilometer 593,7 in Fahrtrichtung Süden und bei Kilometer 601,5 in Fahrtrichtung Norden. Von der Autobahn bis Bad Schönborn sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Bad_Sch%C3%B6nborn_%2855%29.jpg/1920px-Bad_Sch%C3%B6nborn_%2855%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bad_Sch%C3%B6nborn_(55).jpg",
+      "urheber": "LoKiLeCh",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Bad Schönborn (Bad Schönborn (55))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Bad Schönborn",
+        "url": "https://de.wikipedia.org/wiki/Bad_Sch%C3%B6nborn"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-759",
+    "slug": "barockschloss-bruchsal",
+    "titel": "Barockschloss Bruchsal",
+    "schildtext": "Barockschloss Bruchsal",
+    "autobahn": "A5",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 601.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "burg",
+    "ort": "Bruchsal",
+    "koordinaten_schild": {
+      "lat": 49.14073,
+      "lng": 8.55543,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.13,
+      "lng": 8.5942
+    },
+    "beschreibung": "Schloss Bruchsal war die Residenz der Fürstbischöfe von Speyer. Damian Hugo von Schönborn ließ die barocke Dreiflügelanlage ab 1722 errichten. An den Plänen wirkten Maximilian von Welsch und Balthasar Neumann mit.\n\nBerühmt ist vor allem das Treppenhaus von Balthasar Neumann, das als eines der schönsten des Barock gilt: Zwei Treppen winden sich um einen ovalen Raum und führen zu einem prächtigen Festsaal. Daneben sind der Fürstensaal und der Marmorsaal besonders sehenswert. Im Zweiten Weltkrieg wurde das Schloss fast vollständig zerstört und danach aufwendig wieder aufgebaut.\n\nIm Schloss ist auch das Deutsche Musikautomaten-Museum untergebracht, das mechanische Musikinstrumente von der Spieluhr bis zur großen Orchestrion zeigt, viele davon spielbereit. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Barockschloss Bruchsal“ steht laut unserer Quelle an der A5 bei Kilometer 601,2 in Fahrtrichtung Süden. Von der Autobahn bis Bruchsal sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Bruchsal-Schloss-120-Ehrenhof-2026-gje.jpg/1920px-Bruchsal-Schloss-120-Ehrenhof-2026-gje.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bruchsal-Schloss-120-Ehrenhof-2026-gje.jpg",
+      "urheber": "Gerd Eichmann",
+      "lizenz": "CC BY 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt": "Foto: Schloss Bruchsal (Bruchsal Schloss 120 Ehrenhof 2026 gje)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Schloss Bruchsal",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Bruchsal"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-760",
+    "slug": "schloss-ettlingen",
+    "titel": "Schloss Ettlingen",
+    "schildtext": "Schloss Ettlingen",
+    "autobahn": "A5",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 628
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 634
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "burg",
+    "ort": "Ettlingen",
+    "koordinaten_schild": {
+      "lat": 48.95941,
+      "lng": 8.39763,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.9403,
+      "lng": 8.4058
+    },
+    "beschreibung": "Ettlingen liegt südlich von Karlsruhe am Rand des Schwarzwalds. Mitten in der Altstadt steht das Barockschloss, das nach den Zerstörungen des Pfälzischen Erbfolgekriegs im 18. Jahrhundert für Markgräfin Sibylla Augusta von Baden-Baden ausgebaut wurde.\n\nHöhepunkt ist der Asamsaal, die frühere Schlosskapelle, deren Decke Cosmas Damian Asam mit Fresken ausmalte. Im Schloss befinden sich heute Museen zu Stadtgeschichte und Kunst. Im Sommer finden im Schlosshof die Schlossfestspiele mit Theater und Musik statt.\n\nDie Altstadt von Ettlingen ist sehenswert: Das Flüsschen Alb fließt mitten hindurch, gesäumt von Fachwerk- und Barockhäusern, und am Marktplatz steht das Rathaus mit seinem Turm. Für Reisende auf der A5 eignet sich Ettlingen gut für einen Bummel und eine Pause in einem der Cafés.\n\nAn der A5 gibt es laut unserer Quelle zwei Tafeln für „Schloss Ettlingen“: bei Kilometer 628 in Fahrtrichtung Süden und bei Kilometer 634 in Fahrtrichtung Norden. Von der Autobahn bis Ettlingen sind es nach unserer Schätzung rund 4 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 4,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Aerial_image_of_the_Ettlingen_Palace_%28view_from_the_southwest%29.jpg/1920px-Aerial_image_of_the_Ettlingen_Palace_%28view_from_the_southwest%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Ettlingen_Palace_(view_from_the_southwest).jpg",
+      "urheber": "Carsten Steger",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Schloss Ettlingen (Aerial image of the Ettlingen Palace (view from the southwest))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Schloss Ettlingen",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Ettlingen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-761",
+    "slug": "schloesser-rastatt",
+    "titel": "Schlösser Rastatt",
+    "schildtext": "Schlösser Rastatt · Badische Revolution 1849",
+    "autobahn": "A5",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 645.3
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 649.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "burg",
+    "ort": "Rastatt",
+    "koordinaten_schild": {
+      "lat": 48.84727,
+      "lng": 8.23303,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.8589,
+      "lng": 8.2056
+    },
+    "beschreibung": "Rastatt war die Residenz der Markgrafen von Baden-Baden. Markgraf Ludwig Wilhelm, wegen seiner Erfolge gegen die Osmanen Türkenlouis genannt, ließ ab 1697 eine prächtige Dreiflügelanlage errichten, eines der ersten barocken Residenzschlösser nach dem Vorbild von Versailles in Deutschland. Sehenswert sind die Treppenhäuser, der Ahnensaal und die Schlosskirche.\n\nWenige Kilometer entfernt liegt Schloss Favorite, das Lustschloss seiner Witwe Sibylla Augusta. Es ist berühmt für seine Sammlung von Porzellan und Fayencen und seine unveränderte Ausstattung.\n\nDie Tafel erinnert außerdem an die Badische Revolution von 1848/49. In der Festung Rastatt kapitulierten im Juli 1849 die letzten Revolutionäre, die für Demokratie und Freiheit gekämpft hatten. Im Schloss erinnert eine Gedenkstätte an die Freiheitsbewegungen in der deutschen Geschichte. Für Rastatt sollte man einen halben Tag einplanen.\n\nAn der A5 gibt es laut unserer Quelle zwei Tafeln für „Schlösser Rastatt“: bei Kilometer 645,3 in Fahrtrichtung Süden und bei Kilometer 649,9 in Fahrtrichtung Norden. Von der Autobahn bis Rastatt sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 10,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Aerial_image_of_Schloss_Rastatt_%28view_from_the_southwest%29.jpg/1920px-Aerial_image_of_Schloss_Rastatt_%28view_from_the_southwest%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Schloss_Rastatt_(view_from_the_southwest).jpg",
+      "urheber": "Carsten Steger",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Schloss Rastatt (Aerial image of Schloss Rastatt (view from the southwest))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Schloss Rastatt",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Rastatt"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-762",
+    "slug": "wallfahrtskirche-maria-bickesheim",
+    "titel": "Wallfahrtskirche Maria Bickesheim",
+    "schildtext": "Wallfahrtskirche Durmersheim",
+    "autobahn": "A5",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 651
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "kirche",
+    "ort": "Durmersheim",
+    "koordinaten_schild": {
+      "lat": 48.89079,
+      "lng": 8.29664,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.9383,
+      "lng": 8.2729
+    },
+    "beschreibung": "Maria Bickesheim ist eine katholische Wallfahrts- und Pfarrkirche in Durmersheim im Landkreis Rastatt, zwischen Karlsruhe und Rastatt. Die Wallfahrt zur Muttergottes von Bickesheim gilt als eine der ältesten in Baden und reicht bis ins Mittelalter zurück.\n\nDie Kirche verbindet Bauteile aus mehreren Epochen. Mittelpunkt ist ein Gnadenbild der Muttergottes, das von Pilgern verehrt wird. Auch die Markgrafen von Baden-Baden, besonders Markgräfin Sibylla Augusta, förderten die Wallfahrt. Neben der Kirche steht ein Kloster, das von Ordensleuten betreut wird.\n\nFür Reisende auf der A5 ist die Kirche ein ruhiger Ort zum Innehalten, nur wenige Minuten von der Autobahn entfernt. Wer mehr Zeit hat, kann den Halt mit einem Besuch der Schlösser in Rastatt verbinden.\n\nDie braune Tafel für „Wallfahrtskirche Maria Bickesheim“ steht laut unserer Quelle an der A5 bei Kilometer 651 in Fahrtrichtung Norden. Von der Autobahn bis Durmersheim sind es nach unserer Schätzung rund 15 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 15,
+    "abstecher_min": 16,
+    "abstecher_index": 3,
+    "besuchsdauer": "30 Min.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Kloster_Maria_Bickesheim.JPG/1920px-Kloster_Maria_Bickesheim.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Kloster_Maria_Bickesheim.JPG",
+      "urheber": "Gerhard Alberts",
+      "lizenz": "CC BY 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by/2.5",
+      "alt": "Foto: Maria Bickesheim (Kloster Maria Bickesheim)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Maria Bickesheim",
+        "url": "https://de.wikipedia.org/wiki/Maria_Bickesheim"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-763",
+    "slug": "festspielhaus-und-museum-frieder-burda",
+    "titel": "Festspielhaus und Museum Frieder Burda",
+    "schildtext": "FESTSPIELHAUS · MUSEUM FRIEDER BURDA",
+    "autobahn": "A5",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 654.1
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 661.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "museum",
+    "ort": "Baden-Baden",
+    "koordinaten_schild": {
+      "lat": 48.80198,
+      "lng": 8.17341,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.7669,
+      "lng": 8.2323
+    },
+    "beschreibung": "Die Tafel weist auf zwei Kulturhäuser in Baden-Baden hin. Das Festspielhaus wurde 1998 eröffnet und gilt mit rund 2500 Plätzen als das größte Opern- und Konzerthaus in Deutschland. Es hat kein eigenes Ensemble; stattdessen treten hier Orchester, Opernensembles und Ballettkompanien aus aller Welt auf. Der Eingang liegt im ehemaligen Stadtbahnhof.\n\nDas Museum Frieder Burda liegt an der Lichtentaler Allee, der berühmten Parkallee von Baden-Baden. Der helle Bau des amerikanischen Architekten Richard Meier wurde 2004 eröffnet. Gezeigt werden Werke aus der Sammlung des Verlegers Frieder Burda, etwa von Picasso, Gerhard Richter und Sigmar Polke, sowie wechselnde Ausstellungen moderner und zeitgenössischer Kunst.\n\nFür Kunstinteressierte lohnt sich ein Besuch des Museums; ein Abend im Festspielhaus verlangt eine vorherige Kartenbuchung. Baden-Baden selbst lädt zu einem Spaziergang ein.\n\nAn der A5 gibt es laut unserer Quelle zwei Tafeln für „Festspielhaus und Museum Frieder Burda“: bei Kilometer 654,1 in Fahrtrichtung Süden und bei Kilometer 661,6 in Fahrtrichtung Norden. Von der Autobahn bis Baden-Baden sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 10,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Baden-Baden%2C_Festspielhaus_am_Ernst-Schlapper-Platz.jpg/1920px-Baden-Baden%2C_Festspielhaus_am_Ernst-Schlapper-Platz.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Baden-Baden,_Festspielhaus_am_Ernst-Schlapper-Platz.jpg",
+      "urheber": "Franzfoto",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Festspielhaus Baden-Baden (Baden Baden, Festspielhaus am Ernst Schlapper Platz)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Festspielhaus Baden-Baden",
+        "url": "https://de.wikipedia.org/wiki/Festspielhaus_Baden-Baden"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-764",
+    "slug": "welterbe-baden-baden",
+    "titel": "Welterbe Baden-Baden",
+    "schildtext": "Baden-Baden · UNESCO-Welterbe · The Great Spa Towns of Europe",
+    "autobahn": "A5",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 655.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "stadt",
+    "ort": "Baden-Baden",
+    "koordinaten_schild": {
+      "lat": 48.80198,
+      "lng": 8.17341,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.7619,
+      "lng": 8.2408
+    },
+    "beschreibung": "Baden-Baden am Rand des Nordschwarzwalds ist einer der berühmtesten Kurorte Europas. Schon die Römer badeten in den heißen Quellen. Im 19. Jahrhundert wurde die Stadt zur Sommerhauptstadt Europas, in der sich Adel, Künstler und reiche Reisende aus aller Welt trafen. Seit 2021 gehört sie mit zehn weiteren Kurorten zum UNESCO-Welterbe Bedeutende Kurstädte Europas.\n\nMittelpunkt ist das Kurhaus mit der Spielbank, die zu den schönsten der Welt gezählt wird. Die Trinkhalle, das Friedrichsbad im Stil eines römisch-irischen Bades und die moderne Caracalla-Therme zeigen die lange Badetradition. Entlang der Oos führt die Lichtentaler Allee, eine Parkanlage mit alten Bäumen.\n\nÜber der Stadt liegt der Merkur, ein Hausberg mit Bergbahn und Aussicht. Für Baden-Baden sollte man mindestens einen halben Tag einplanen, idealerweise mit einem Bad in einer der Thermen.\n\nDie braune Tafel für „Welterbe Baden-Baden“ steht laut unserer Quelle an der A5 bei Kilometer 655,1 in Fahrtrichtung Süden. Von der Autobahn bis Baden-Baden sind es nach unserer Schätzung rund 12 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 12,
+    "abstecher_min": 16,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": true,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Baden-Baden_10-2015_img24_Stiftskirche.jpg/1920px-Baden-Baden_10-2015_img24_Stiftskirche.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Baden-Baden_10-2015_img24_Stiftskirche.jpg",
+      "urheber": "A.Savin",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Baden-Baden (Baden Baden 10 2015 img24 Stiftskirche)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Baden-Baden",
+        "url": "https://de.wikipedia.org/wiki/Baden-Baden"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
   }
 ]
