@@ -18,7 +18,8 @@ for (const s of schilder) {
   if (s.anschlussstellen && !neu) continue;
   let best = null;
   for (const a of osm.anschlussstellen) {
-    if (!a.name || !a.autobahnen.includes(s.autobahn)) continue;
+    // Autobahnkreuze und -dreiecke sind keine Ausfahrten zum Ziel
+    if (!a.name || !a.autobahnen.includes(s.autobahn) || /(^|\s)(Kreuz|Dreieck|Autobahnkreuz|Autobahndreieck|AK|AD)(\s|$)/i.test(a.name)) continue;
     const d = distKm(s.koordinaten_ziel, a);
     if (!best || d < best.d) best = { d, a };
   }
