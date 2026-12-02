@@ -85316,5 +85316,717 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1532",
+    "slug": "weisseritztalbahn",
+    "titel": "Weißeritztalbahn",
+    "schildtext": "Weißeritztalbahn",
+    "autobahn": "A17",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 1.4
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 14.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "industrie",
+    "ort": "Freital-Hainsberg",
+    "koordinaten_schild": {
+      "lat": 50.96704,
+      "lng": 13.80261,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.891,
+      "lng": 13.6645
+    },
+    "beschreibung": "Die Weißeritztalbahn ist eine Schmalspurbahn im Osterzgebirge und gilt als älteste öffentliche Schmalspurbahn Deutschlands, die noch in Betrieb ist. Sie wurde 1882 eröffnet und führt von Freital-Hainsberg am Rand von Dresden durch das Tal der Roten Weißeritz hinauf nach Kurort Kipsdorf.\n\nGezogen werden die Züge meist von Dampflokomotiven, die mit lautem Pfeifen durch das enge, bewaldete Tal schnaufen. Die Strecke führt an Felsen, Wiesen und dem Fluss entlang, vorbei an der Talsperre Malter und durch den Rabenauer Grund, eine wildromantische Schlucht. Das Hochwasser von 2002 zerstörte große Teile der Bahn; sie wurde danach in mehreren Abschnitten wieder aufgebaut.\n\nDie Fahrt ist ein Erlebnis für Familien und Eisenbahnfreunde. An Bahnhöfen wie Dippoldiswalde oder Seifersdorf kann man aussteigen und wandern. Fahrplan vorher prüfen. Für eine Fahrt hin und zurück sollte man einen halben Tag einplanen.\n\nAn der A17 gibt es laut unserer Quelle zwei Tafeln für „Weißeritztalbahn“: bei Kilometer 1,4 in Fahrtrichtung Süden und bei Kilometer 14,7 in Fahrtrichtung Norden. Von der Autobahn bis Freital-Hainsberg sind es nach unserer Schätzung rund 18 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 18,
+    "abstecher_min": 19,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Wei%C3%9Feritztalbahn_10.JPG/1920px-Wei%C3%9Feritztalbahn_10.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Wei%C3%9Feritztalbahn_10.JPG",
+      "urheber": "Dr. Bernd Gross",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Schmalspurbahn Freital-Hainsberg–Kurort Kipsdorf (Weißeritztalbahn 10)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Schmalspurbahn Freital-Hainsberg–Kurort Kipsdorf",
+        "url": "https://de.wikipedia.org/wiki/Schmalspurbahn_Freital-Hainsberg%E2%80%93Kurort_Kipsdorf"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1533",
+    "slug": "schwebebahn-dresden",
+    "titel": "Schwebebahn Dresden",
+    "schildtext": "Dresdner Schwebebahn",
+    "autobahn": "A17",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "industrie",
+    "ort": "Dresden-Loschwitz",
+    "koordinaten_schild": {
+      "lat": 50.98843,
+      "lng": 13.81399,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.054,
+      "lng": 13.8181
+    },
+    "beschreibung": "Die Schwebebahn Dresden verbindet den Körnerplatz im Stadtteil Loschwitz mit Oberloschwitz am Elbhang. Sie wurde 1901 eröffnet und gilt als älteste Bergschwebebahn der Welt. Die Wagen hängen an einer Schiene, die auf eisernen Stützen ruht, und werden von einem Seil den Hang hinaufgezogen.\n\nDie Fahrt dauert nur wenige Minuten, aber sie ist ein Erlebnis: Die Bahn überwindet auf rund 270 Metern Länge einen Höhenunterschied von etwa 84 Metern und schwebt dabei über Gärten und Dächer. An der Bergstation kann man den Maschinenraum besichtigen und einen Turm besteigen, von dem man einen herrlichen Blick über das Elbtal und Dresden hat.\n\nIn der Nähe fährt außerdem die Standseilbahn hinauf zum Weißen Hirsch. Unten am Körnerplatz überspannt die Brücke Blaues Wunder die Elbe, und am Elbufer laden Wiesen zum Spazierengehen ein. Für die Fahrt und die Aussicht sollte man etwa eine Stunde einplanen.\n\nDie braune Tafel für „Schwebebahn Dresden“ steht laut unserer Quelle an der A17 bei Kilometer 4 in Fahrtrichtung Süden. Von der Autobahn bis Dresden-Loschwitz sind es nach unserer Schätzung rund 10 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 10,
+    "abstecher_min": 17,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Dresden_Bergbahn_129.JPG/1920px-Dresden_Bergbahn_129.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Dresden_Bergbahn_129.JPG",
+      "urheber": "Norbert Aepli, Switzerland ( noebu )",
+      "lizenz": "CC BY 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by/2.5",
+      "alt": "Foto: Schwebebahn Dresden (Dresden Bergbahn 129)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Schwebebahn Dresden",
+        "url": "https://de.wikipedia.org/wiki/Schwebebahn_Dresden"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1534",
+    "slug": "schloss-burgk-in-freital",
+    "titel": "Schloss Burgk in Freital",
+    "schildtext": "Freital · Schloss Burgk",
+    "autobahn": "A17",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 4.4
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 6.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "museum",
+    "ort": "Freital",
+    "koordinaten_schild": {
+      "lat": 51.01864,
+      "lng": 13.69112,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.0056,
+      "lng": 13.6703
+    },
+    "beschreibung": "Freital ist eine Große Kreisstadt südwestlich von Dresden im Tal der Weißeritz. Die Stadt entstand erst 1921 aus mehreren Industriedörfern und war lange vom Steinkohlenbergbau und von Eisenhütten geprägt. Die Tafel weist auf Schloss Burgk hin, das kulturelle Zentrum der Stadt.\n\nDas Schloss war ursprünglich ein Rittergut und wurde später von einem Kohlewerksbesitzer erworben. Heute beherbergt es die Städtischen Sammlungen Freital. Ausgestellt sind Werke von Dresdner Künstlern des 20. Jahrhunderts, etwa von Otto Dix und Malern der Neuen Sachlichkeit, außerdem historische Möbel und eine Ausstellung zur Stadtgeschichte.\n\nEin besonderer Teil ist das Bergbaumuseum. Hier erfährt man, wie im Döhlener Becken über Jahrhunderte Steinkohle abgebaut wurde, und ein Schaustollen vermittelt die Arbeit unter Tage. Der Schlosspark lädt zum Spazieren ein. Für den Besuch sollte man ein bis zwei Stunden einplanen.\n\nAn der A17 gibt es laut unserer Quelle zwei Tafeln für „Schloss Burgk in Freital“: bei Kilometer 4,4 in Fahrtrichtung Süden und bei Kilometer 6,9 in Fahrtrichtung Norden. Von der Autobahn bis Freital sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 12,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Schloss Burgk (Freital)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Burgk_(Freital)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1535",
+    "slug": "deutsches-hygiene-museum",
+    "titel": "Deutsches Hygiene-Museum",
+    "schildtext": "Deutsches Hygiene-Museum",
+    "autobahn": "A17",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 5.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "museum",
+    "ort": "Dresden",
+    "koordinaten_schild": {
+      "lat": 51.01271,
+      "lng": 13.71784,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.0443,
+      "lng": 13.7466
+    },
+    "beschreibung": "Das Deutsche Hygiene-Museum in Dresden wurde 1912 gegründet, angeregt durch den Unternehmer Karl August Lingner, der mit dem Mundwasser Odol reich geworden war. Ziel war es, die Bevölkerung über Gesundheit, Körper und Ernährung aufzuklären. Der heutige Bau am Großen Garten wurde 1930 eröffnet.\n\nHeute versteht sich das Museum als Forum für Wissenschaft, Kultur und Gesellschaft. Die Dauerausstellung Abenteuer Mensch beschäftigt sich mit dem menschlichen Körper, mit Essen und Trinken, Sexualität, Erinnern und Vergessen, Schönheit und Sterben. Ein berühmtes Ausstellungsstück ist der Gläserne Mensch, eine durchsichtige Figur, in der man Organe, Adern und Nerven sieht. Wechselausstellungen greifen aktuelle Themen auf.\n\nFür Kinder gibt es ein eigenes Kindermuseum, in dem sie die fünf Sinne spielerisch erkunden. Die Geschichte des Museums in der Zeit des Nationalsozialismus wird kritisch beleuchtet. Für den Besuch sollte man zwei bis drei Stunden einplanen.\n\nDie braune Tafel für „Deutsches Hygiene-Museum“ steht laut unserer Quelle an der A17 bei Kilometer 5,9 in Fahrtrichtung Süden. Von der Autobahn bis Dresden sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 11,
+    "abstecher_index": 4,
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Deutsches_Hygienemuseum%2C_mit_Plastik_Ballwerfer_von_Richard_Daniel_Fabricius-9716.jpg/1920px-Deutsches_Hygienemuseum%2C_mit_Plastik_Ballwerfer_von_Richard_Daniel_Fabricius-9716.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Deutsches_Hygienemuseum,_mit_Plastik_Ballwerfer_von_Richard_Daniel_Fabricius-9716.jpg",
+      "urheber": "Raimond Spekking",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Deutsches Hygiene-Museum (Deutsches Hygienemuseum, mit Plastik Ballwerfer von Richard Daniel Fabricius 9716)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Deutsches Hygiene-Museum",
+        "url": "https://de.wikipedia.org/wiki/Deutsches_Hygiene-Museum"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1536",
+    "slug": "schloss-weesenstein",
+    "titel": "Schloss Weesenstein",
+    "schildtext": "Schloss Weesenstein",
+    "autobahn": "A17",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 14.1
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 32.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "burg",
+    "ort": "Müglitztal",
+    "koordinaten_schild": {
+      "lat": 50.94172,
+      "lng": 13.87684,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.9326,
+      "lng": 13.8594
+    },
+    "beschreibung": "Schloss Weesenstein erhebt sich auf einem Felsvorsprung über dem Tal der Müglitz, etwa drei Kilometer südlich von Dohna in der Gemeinde Müglitztal. Es entstand aus einer mittelalterlichen Burg, die im Laufe von über 700 Jahren immer wieder um- und ausgebaut wurde.\n\nDas Besondere an Weesenstein ist seine Bauweise: Weil der Platz auf dem Felsen knapp war, wurde nicht in die Breite, sondern in die Höhe und Tiefe gebaut. So liegen die Pferdeställe im fünften Stock und die Keller unter dem Dach, und Räume unterschiedlicher Epochen sind auf eigentümliche Weise verschachtelt. Später war das Schloss Wohnsitz von Prinz Johann von Sachsen, der hier Dantes Göttliche Komödie übersetzte.\n\nBei einem Rundgang sieht man prächtige Wohnräume mit Tapeten aus Leder und Papier, eine Schlosskapelle und Ausstellungen zur Geschichte. Unterhalb liegt ein barocker Schlosspark an der Müglitz. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nAn der A17 gibt es laut unserer Quelle zwei Tafeln für „Schloss Weesenstein“: bei Kilometer 14,1 in Fahrtrichtung Süden und bei Kilometer 32,3 in Fahrtrichtung Norden. Von der Autobahn bis Müglitztal sind es nach unserer Schätzung rund 4 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 4,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Schloss_Weesenstein%2C_3.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schloss_Weesenstein,_3.jpg",
+      "urheber": "Rainer Lippert",
+      "lizenz": "Public domain",
+      "alt": "Foto: Schloss Weesenstein (Schloss Weesenstein, 3)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Schloss Weesenstein",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Weesenstein"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1537",
+    "slug": "barockgarten-grosssedlitz",
+    "titel": "Barockgarten Großsedlitz",
+    "schildtext": "Barockgarten Großsedlitz",
+    "autobahn": "A17",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 16.8
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 23
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "natur",
+    "ort": "Heidenau-Großsedlitz",
+    "koordinaten_schild": {
+      "lat": 50.9497,
+      "lng": 13.87197,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.9513,
+      "lng": 13.8901
+    },
+    "beschreibung": "Der Barockgarten Großsedlitz liegt auf einer Anhöhe am linken Elbufer südöstlich von Dresden, im Ortsteil Großsedlitz der Stadt Heidenau. Er wurde ab 1719 für Graf Wackerbarth angelegt und kurz darauf von August dem Starken erworben, der ihn zu einem Festgarten nach französischem Vorbild ausbauen wollte.\n\nDer Garten wurde nie ganz fertiggestellt, doch er gilt als einer der schönsten erhaltenen Barockgärten in Sachsen. Er ist in Terrassen am Hang angelegt, mit breiten Treppen wie der Stillen Musik, Wasserbecken, Fontänen, Rasenparterres und Alleen. Zahlreiche Sandsteinfiguren schmücken die Anlage. Im Friedrichschlösschen und in den Orangerien werden im Winter Hunderte Kübelpflanzen untergebracht, darunter Orangenbäume.\n\nVon den Terrassen hat man einen Blick ins Elbtal und auf die Berge der Sächsischen Schweiz. Im Sommer finden im Garten Konzerte und Feste statt. Für einen Spaziergang sollte man ein bis zwei Stunden einplanen.\n\nAn der A17 gibt es laut unserer Quelle zwei Tafeln für „Barockgarten Großsedlitz“: bei Kilometer 16,8 in Fahrtrichtung Süden und bei Kilometer 23 in Fahrtrichtung Norden. Von der Autobahn bis Heidenau-Großsedlitz sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 11,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/0_238_Barockgarten_Gro%C3%9Fsedlitz_-_Heidenau%2C_Deutschland.jpg/1920px-0_238_Barockgarten_Gro%C3%9Fsedlitz_-_Heidenau%2C_Deutschland.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:0_238_Barockgarten_Gro%C3%9Fsedlitz_-_Heidenau,_Deutschland.jpg",
+      "urheber": "W. Bulach",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Barockgarten Großsedlitz (0 238 Barockgarten Großsedlitz   Heidenau, Deutschland)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Barockgarten Großsedlitz",
+        "url": "https://de.wikipedia.org/wiki/Barockgarten_Gro%C3%9Fsedlitz"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1538",
+    "slug": "bastei-und-festung-koenigstein",
+    "titel": "Bastei und Festung Königstein",
+    "schildtext": "Bastei · Festung Königstein · Sächsische Schweiz",
+    "autobahn": "A17",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 21.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "natur",
+    "ort": "Lohmen",
+    "koordinaten_schild": {
+      "lat": 50.92996,
+      "lng": 13.88907,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.9622,
+      "lng": 14.0714
+    },
+    "beschreibung": "Die Tafel nennt zwei der bekanntesten Ziele der Sächsischen Schweiz, des Elbsandsteingebirges südöstlich von Dresden. Die Bastei ist eine Felsformation mit Aussichtsplattform am rechten Elbufer zwischen Kurort Rathen und Stadt Wehlen. Von hier blickt man rund 190 Meter tief hinunter auf die Elbe und über die bizarren Sandsteinfelsen.\n\nBerühmt ist die Basteibrücke, eine steinerne Brücke von 1851, die über eine Schlucht zwischen den Felsen führt. Daneben liegen die Reste der mittelalterlichen Felsenburg Neurathen. Seit über zweihundert Jahren kommen Besucher hierher; Maler der Romantik hielten die Landschaft in Bildern fest.\n\nDie Festung Königstein liegt auf einem Tafelberg am linken Elbufer und gehört zu den größten Bergfestungen Europas. Sie wurde nie erobert und diente als Zufluchtsort, Gefängnis und Schatzkammer der sächsischen Herrscher. Ausstellungen, ein tiefer Brunnen und die Aussicht lohnen den Besuch. Für beide Ziele sollte man einen ganzen Tag einplanen.\n\nDie braune Tafel für „Bastei und Festung Königstein“ steht laut unserer Quelle an der A17 bei Kilometer 21,2 in Fahrtrichtung Süden. Von der Autobahn bis Lohmen sind es nach unserer Schätzung rund 22 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 22,
+    "abstecher_min": 26,
+    "abstecher_index": 2,
+    "besuchsdauer": "ein Tag",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Basteibr%C3%BCcke_morgens_%28Zuschnitt%29.jpg/1920px-Basteibr%C3%BCcke_morgens_%28Zuschnitt%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Basteibr%C3%BCcke_morgens_(Zuschnitt).jpg",
+      "urheber": "Thomas Wolf , www.foto-tw.de",
+      "lizenz": "CC BY-SA 3.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "alt": "Foto: Bastei (Fels) (Basteibrücke morgens (Zuschnitt))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Bastei (Fels)",
+        "url": "https://de.wikipedia.org/wiki/Bastei_(Fels)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1539",
+    "slug": "pirna",
+    "titel": "Pirna",
+    "schildtext": "Pirna",
+    "autobahn": "A17",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 23
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 26.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "stadt",
+    "ort": "Pirna",
+    "koordinaten_schild": {
+      "lat": 50.93578,
+      "lng": 13.8849,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.9578,
+      "lng": 13.94
+    },
+    "beschreibung": "Pirna ist die Kreisstadt des Landkreises Sächsische Schweiz-Osterzgebirge und liegt an der Elbe, wo das Tal der Sächsischen Schweiz beginnt. Deshalb wird Pirna auch das Tor zur Sächsischen Schweiz genannt.\n\nDie Altstadt hat ihr historisches Bild weitgehend bewahrt. Um den Marktplatz stehen Bürgerhäuser aus Gotik und Renaissance mit Erkern und Sitznischen in den Portalen. Den Marktplatz kennt man von einem Gemälde des Malers Canaletto, der ihn im 18. Jahrhundert so detailgetreu malte, dass man viele Häuser wiedererkennt. Die Stadtkirche St. Marien ist eine spätgotische Hallenkirche mit einem prächtigen Gewölbe, das mit Malereien geschmückt ist.\n\nÜber der Stadt liegt das Schloss Sonnenstein, das an ein dunkles Kapitel erinnert: Hier wurden in der NS-Zeit Tausende kranke und behinderte Menschen ermordet; eine Gedenkstätte erinnert daran. Von Pirna fahren Dampfer der Sächsischen Dampfschiffahrt die Elbe hinauf. Für die Altstadt sollte man etwa zwei Stunden einplanen.\n\nAn der A17 gibt es laut unserer Quelle zwei Tafeln für „Pirna“: bei Kilometer 23 in Fahrtrichtung Süden und bei Kilometer 26,5 in Fahrtrichtung Norden. Von der Autobahn bis Pirna sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Pirna",
+        "url": "https://de.wikipedia.org/wiki/Pirna"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1540",
+    "slug": "bad-schandau-und-toskana-therme",
+    "titel": "Bad Schandau und Toskana Therme",
+    "schildtext": "Bad Schandau · Toskana Therme",
+    "autobahn": "A17",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 27.7
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 29.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "stadt",
+    "ort": "Bad Schandau",
+    "koordinaten_schild": {
+      "lat": 50.90693,
+      "lng": 13.89366,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.9167,
+      "lng": 14.15
+    },
+    "beschreibung": "Bad Schandau ist eine Kleinstadt an der Elbe mitten in der Sächsischen Schweiz und ein beliebter Ausgangspunkt für Ausflüge in den Nationalpark. Der Ort ist ein Kurort mit eisenhaltigen Quellen und hat eine lange Tradition als Ferienort.\n\nDie Tafel weist auf die Toskana Therme hin, ein Thermalbad mit Solebecken, in denen man wie im Meer schwebt. In einigen Becken laufen Musik und Lichtspiele unter Wasser. Von den Außenbecken blickt man auf die Elbe und die Felsen. Dazu gibt es eine Saunalandschaft.\n\nIn Bad Schandau gibt es außerdem einen historischen Personenaufzug von 1904, der auf den Ostrauer Berg fährt, und die Kirnitzschtalbahn, eine Straßenbahn, die durch das enge Kirnitzschtal zum Lichtenhainer Wasserfall fährt. Wanderwege führen in die Schrammsteine und zu anderen Felsgebieten. Für Therme und Ort sollte man einen halben Tag einplanen.\n\nAn der A17 gibt es laut unserer Quelle zwei Tafeln für „Bad Schandau und Toskana Therme“: bei Kilometer 27,7 in Fahrtrichtung Süden und bei Kilometer 29,2 in Fahrtrichtung Norden. Von der Autobahn bis Bad Schandau sind es nach unserer Schätzung rund 24 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 24,
+    "abstecher_min": 30,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bad_schandau_elbansicht_ds_wv_06_2010.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bad_schandau_elbansicht_ds_wv_06_2010.jpg",
+      "urheber": "Dirk Schmidt (Celsius auf Wikivoyage)",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Bad Schandau (Bad schandau elbansicht ds wv 06 2010)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Bad Schandau",
+        "url": "https://de.wikipedia.org/wiki/Bad_Schandau"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1541",
+    "slug": "kamelienschloss-zuschendorf",
+    "titel": "Kamelienschloss Zuschendorf",
+    "schildtext": "Kamelienschluss Zuschendorf",
+    "autobahn": "A17",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 28.5
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 36.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "natur",
+    "ort": "Pirna-Zuschendorf",
+    "koordinaten_schild": {
+      "lat": 50.93677,
+      "lng": 13.88381,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.9435,
+      "lng": 13.8962
+    },
+    "beschreibung": "Zuschendorf ist ein Ortsteil der Stadt Pirna. Das Landschloss Zuschendorf liegt in einem kleinen Tal zwischen Pirna und Dohna und ist als Kamelienschloss bekannt. Es war über Jahrhunderte Sitz eines Rittergutes. Später wurde es für den Gartenbau genutzt; im 20. Jahrhundert betrieb die Technische Universität Dresden hier einen Versuchsbetrieb für Zierpflanzen.\n\nDaraus entstand eine bedeutende Sammlung historischer Zierpflanzen, die heute in den botanischen Sammlungen des Schlosses gezeigt wird. Herzstück sind die Kamelien: Zuschendorf besitzt eine der größten Kameliensammlungen Europas mit Hunderten Sorten. Während der Blütezeit im Frühjahr findet eine Kamelienschau statt, bei der die Pflanzen in voller Pracht zu sehen sind. Daneben gibt es Sammlungen von Hortensien, Azaleen, Bonsai und Efeu.\n\nDas Schloss selbst ist ein Renaissancebau mit Park. Öffnungszeiten sind saisonal unterschiedlich und sollten vorher geprüft werden. Für den Besuch sollte man ein bis zwei Stunden einplanen.\n\nAn der A17 gibt es laut unserer Quelle zwei Tafeln für „Kamelienschloss Zuschendorf“: bei Kilometer 28,5 in Fahrtrichtung Süden und bei Kilometer 36,4 in Fahrtrichtung Norden. Von der Autobahn bis Pirna-Zuschendorf sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Landschloss Pirna-Zuschendorf",
+        "url": "https://de.wikipedia.org/wiki/Landschloss_Pirna-Zuschendorf"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1542",
+    "slug": "deutsches-uhrenmuseum-glashuette",
+    "titel": "Deutsches Uhrenmuseum Glashütte",
+    "schildtext": "Uhren- · Museum Glashütte",
+    "autobahn": "A17",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 32.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "museum",
+    "ort": "Glashütte",
+    "koordinaten_schild": {
+      "lat": 50.89781,
+      "lng": 13.89135,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.852,
+      "lng": 13.7795
+    },
+    "beschreibung": "Das Deutsche Uhrenmuseum Glashütte liegt in der kleinen Stadt Glashütte im Osterzgebirge, die seit dem 19. Jahrhundert weltweit für ihre feinen Uhren bekannt ist. Das Museum ist im Gebäude der früheren Deutschen Uhrmacherschule untergebracht.\n\nDie Uhrenindustrie begann 1845, als Ferdinand Adolph Lange mit Unterstützung des sächsischen Staates in der damals armen Bergbaustadt eine Werkstatt gründete, um neue Arbeitsplätze zu schaffen. Bald folgten weitere Manufakturen, und Glashütte wurde zum Zentrum der deutschen Uhrmacherkunst. Bis heute haben hier bekannte Uhrenmarken ihren Sitz.\n\nDas Museum zeigt die Geschichte der Glashütter Uhren mit Taschenuhren, Präzisionspendeluhren, Armbanduhren und Marinechronometern, die auf Schiffen die genaue Zeit für die Navigation lieferten. Eine Werkstatt zeigt, wie Uhrmacher arbeiten, und eine besonders komplizierte Uhr gilt als Höhepunkt der Sammlung. Für den Besuch sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Deutsches Uhrenmuseum Glashütte“ steht laut unserer Quelle an der A17 bei Kilometer 32,6 in Fahrtrichtung Norden. Von der Autobahn bis Glashütte sind es nach unserer Schätzung rund 22 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 22,
+    "abstecher_min": 22,
+    "abstecher_index": 2,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Deutsches_Uhrenmuseum_Glash%C3%BCtte.jpg/1920px-Deutsches_Uhrenmuseum_Glash%C3%BCtte.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Deutsches_Uhrenmuseum_Glash%C3%BCtte.jpg",
+      "urheber": "Conny",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Deutsches Uhrenmuseum Glashütte (Deutsches Uhrenmuseum Glashütte)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Deutsches Uhrenmuseum Glashütte",
+        "url": "https://de.wikipedia.org/wiki/Deutsches_Uhrenmuseum_Glash%C3%BCtte"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1543",
+    "slug": "ski-und-wanderwelt-altenberg",
+    "titel": "Ski- und Wanderwelt Altenberg",
+    "schildtext": "Ski- und Wanderwelt Altenberg",
+    "autobahn": "A17",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 34.8
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 42.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "natur",
+    "ort": "Altenberg",
+    "koordinaten_schild": {
+      "lat": 50.89781,
+      "lng": 13.89135,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.7644,
+      "lng": 13.7578
+    },
+    "beschreibung": "Altenberg ist eine Stadt im Osterzgebirge nahe der Grenze zu Tschechien. Sie liegt hoch auf dem Kamm des Gebirges und gehört zu den schneesichersten Orten in Sachsen. Ihre Ortsteile Oberbärenburg, Schellerhau, Zinnwald-Georgenfeld und Geising sind anerkannte Kurorte.\n\nIm Winter ist Altenberg ein Wintersportzentrum mit Skiliften, Langlaufloipen und einer Bob- und Rodelbahn, auf der Weltcups und Weltmeisterschaften ausgetragen werden. Im Sommer kann man auf gut markierten Wegen wandern, etwa zum Kahleberg, dem höchsten Berg im Osterzgebirge, oder durch die Hochmoore bei Zinnwald. Im Botanischen Garten Schellerhau wachsen Pflanzen des Gebirges.\n\nAltenberg hat eine lange Bergbaugeschichte. Über Jahrhunderte wurde hier Zinn abgebaut, und die Altenberger Pinge, ein riesiger Einsturztrichter, zeugt davon. Ein Bergbaumuseum und ein Besucherbergwerk erzählen die Geschichte. Für einen Abstecher sollte man einen halben Tag einplanen.\n\nAn der A17 gibt es laut unserer Quelle zwei Tafeln für „Ski- und Wanderwelt Altenberg“: bei Kilometer 34,8 in Fahrtrichtung Süden und bei Kilometer 42,1 in Fahrtrichtung Norden. Von der Autobahn bis Altenberg sind es nach unserer Schätzung rund 26 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 26,
+    "abstecher_min": 23,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Altenberg_Panorama_%2804%29_2006-10-30.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Altenberg_Panorama_(04)_2006-10-30.jpg",
+      "urheber": "Norbert Kaiser",
+      "lizenz": "CC BY-SA 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt": "Foto: Altenberg (Erzgebirge) (Altenberg Panorama (04) 2006 10 30)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Altenberg (Erzgebirge)",
+        "url": "https://de.wikipedia.org/wiki/Altenberg_(Erzgebirge)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1544",
+    "slug": "erzgebirge",
+    "titel": "Erzgebirge",
+    "schildtext": "Erzgebirge",
+    "autobahn": "A17",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 36.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "natur",
+    "ort": "Erzgebirge",
+    "koordinaten_schild": {
+      "lat": 50.89781,
+      "lng": 13.89135,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.82,
+      "lng": 13.76
+    },
+    "beschreibung": "Das Erzgebirge ist ein Mittelgebirge an der Grenze zwischen Sachsen und Böhmen. Knapp nördlich der Kammlinie verläuft die Grenze zu Tschechien. Die höchsten Berge sind der Keilberg auf tschechischer Seite und der Fichtelberg bei Oberwiesenthal, der höchste Berg Sachsens.\n\nSeinen Namen verdankt das Gebirge den Erzen, die hier seit dem Mittelalter abgebaut wurden: Silber, Zinn, Eisen, Kobalt und später Uran. Der Bergbau brachte Sachsen großen Reichtum und prägte die Kultur. Seit 2019 gehört die Montanregion Erzgebirge/Krušnohoří zum UNESCO-Welterbe. Aus der Zeit, als der Bergbau zurückging, stammt die Tradition der Holzkunst: Schwibbögen, Räuchermännchen, Nussknacker und Weihnachtspyramiden.\n\nIm Osterzgebirge, auf das die Tafel an der A17 weist, liegen Altenberg, Glashütte und die Weißeritztalbahn. Für einen Abstecher eignen sich Wanderungen, Besucherbergwerke oder in der Adventszeit die Weihnachtsmärkte. Man sollte einen ganzen Tag einplanen.\n\nDie braune Tafel für „Erzgebirge“ steht laut unserer Quelle an der A17 bei Kilometer 36,9 in Fahrtrichtung Süden. Von der Autobahn bis Erzgebirge sind es nach unserer Schätzung rund 25 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 25,
+    "abstecher_min": 37,
+    "abstecher_index": 2,
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Auersberg_panorama_%28aka%29.jpg/1920px-Auersberg_panorama_%28aka%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Auersberg_panorama_(aka).jpg",
+      "urheber": "André Karwath aka Aka",
+      "lizenz": "CC BY-SA 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt": "Foto: Erzgebirge (Auersberg panorama (aka))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Erzgebirge",
+        "url": "https://de.wikipedia.org/wiki/Erzgebirge"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
   }
 ]
