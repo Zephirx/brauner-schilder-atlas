@@ -1,0 +1,136 @@
+[
+  {
+    "kandidaten": [
+      "burg-storkow-mark"
+    ],
+    "titel": "Burg Storkow",
+    "kategorie": "burg",
+    "ort": "Storkow (Mark)",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Die Burg Storkow liegt in der Kleinstadt Storkow im Landkreis Oder-Spree, an einer alten Wasserstraße zwischen Seen südöstlich von Berlin. Sie wurde im Mittelalter errichtet, um einen wichtigen Übergang zu sichern, und gehört zu den ältesten Burgen in der Mark Brandenburg.\n\nIm Laufe der Jahrhunderte wechselte die Burg oft den Besitzer, wurde umgebaut und verfiel später teilweise. Nach einem Brand im 20. Jahrhundert stand sie lange als Ruine. In den 2000er-Jahren wurde sie umfassend saniert und mit modernen Elementen ergänzt. Heute ist sie ein Kultur- und Besucherzentrum.\n\nIn der Burg zeigt eine Ausstellung die Geschichte von Burg und Stadt, außerdem ist hier ein Besucherzentrum des Naturparks Dahme-Heideseen untergebracht, das über die Natur der Seenlandschaft informiert. Im Sommer finden im Burghof Konzerte und Feste statt. Die Storkower Schleuse und die Seen laden zum Bootfahren ein. Für den Besuch sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "dahme-seengebiet"
+    ],
+    "titel": "Dahme-Seengebiet",
+    "kategorie": "natur",
+    "ort": "Heidesee",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 52.24,
+      "lng": 13.76
+    },
+    "bundesland": "Brandenburg",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "artikel": null,
+    "beschreibung": "Das Dahme-Seengebiet liegt südöstlich von Berlin rund um Königs Wusterhausen. Es ist nach der Dahme benannt, einem etwa 95 Kilometer langen Nebenfluss der Spree, der durch eine Kette von Seen fließt und in Berlin-Köpenick in die Spree mündet.\n\nDie Landschaft wurde von der Eiszeit geformt. Zahlreiche Seen, Fließe und Kanäle sind miteinander verbunden, sodass man mit Boot, Kanu oder Paddelboot lange Touren unternehmen kann. Dazwischen liegen Kiefernwälder, Wiesen und kleine Orte mit Badestellen. Viele Berliner kommen am Wochenende zum Baden, Segeln und Radfahren hierher.\n\nIn Königs Wusterhausen steht ein Jagdschloss, in dem der Soldatenkönig Friedrich Wilhelm I. gern weilte. Auf dem Funkerberg wurde 1920 die erste Rundfunksendung in Deutschland ausgestrahlt; ein Museum erinnert daran. Für einen Ausflug aufs Wasser oder an einen See sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "historischer-stadtkern-beeskow"
+    ],
+    "titel": "Historischer Stadtkern Beeskow",
+    "kategorie": "stadt",
+    "ort": "Beeskow",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Beeskow ist die Kreisstadt des Landkreises Oder-Spree und liegt an der Spree. Die Stadt wurde im Mittelalter gegründet und gehört zur Arbeitsgemeinschaft der Städte mit historischen Stadtkernen in Brandenburg.\n\nWeite Teile der mittelalterlichen Stadtmauer mit Wiekhäusern und dem Luckauer Torturm sind erhalten. Überragt wird die Altstadt von der großen Marienkirche, einer spätgotischen Backsteinhallenkirche, die im Zweiten Weltkrieg schwer beschädigt und lange als Ruine belassen wurde; heute ist sie wieder hergerichtet, und man kann den Turm besteigen. Am Markt stehen Bürgerhäuser mit unterschiedlichen Fassaden.\n\nAm Rand der Altstadt liegt auf einer Spreeinsel die Burg Beeskow, eine mittelalterliche Burganlage, die heute ein Kulturzentrum mit Museum, Konzerten und Ausstellungen ist. Die Spree lädt zu Paddeltouren ein. Für einen Rundgang sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "domstadt-fuerstenwalde-spree"
+    ],
+    "titel": "Domstadt Fürstenwalde",
+    "kategorie": "kirche",
+    "ort": "Fürstenwalde/Spree",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Fürstenwalde an der Spree war vom 14. bis zum 16. Jahrhundert Sitz der Bischöfe von Lebus. Daher trägt die Stadt den Beinamen Domstadt. Der Dom St. Marien ist eine große spätgotische Backsteinkirche im Zentrum der Stadt, die heute evangelisch ist.\n\nDer Dom wurde nach einer Zerstörung im 15. Jahrhundert neu gebaut. Im Zweiten Weltkrieg brannte er aus und blieb jahrzehntelang beschädigt. Nach der Wende wurde er auf besondere Weise wiederhergestellt: In das Kirchenschiff wurde ein modernes Gebäude eingefügt, das Gemeinderäume, eine Bibliothek und einen Kirchenraum vereint. Erhalten sind wertvolle Ausstattungsstücke wie ein Sakramentshaus aus Sandstein und Grabplatten der Bischöfe.\n\nDen Turm kann man besteigen und hat von oben einen schönen Blick über die Stadt und das Spreetal. Fürstenwalde hat außerdem ein Altes Rathaus und eine Brauereitradition. Für einen Besuch sollte man etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "bad-saarow-anerkannter-kurort"
+    ],
+    "titel": "Kurort Bad Saarow",
+    "kategorie": "stadt",
+    "ort": "Bad Saarow",
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "beschreibung": "Bad Saarow ist eine Gemeinde im Landkreis Oder-Spree am Nordufer des Scharmützelsees, des größten Sees in Brandenburg. Seit dem frühen 20. Jahrhundert ist der Ort ein Kurort, und 1923 erhielt er den Zusatz Bad. Heilkräftig sind eine Thermalsolequelle und Moor.\n\nIn den 1920er-Jahren war Bad Saarow ein beliebter Rückzugsort für Künstler, Schauspieler und Schriftsteller aus Berlin. Maxim Gorki lebte hier eine Zeit lang, und auch der Boxer Max Schmeling hatte ein Haus am See. Aus dieser Zeit stammen zahlreiche Villen und Landhäuser, die dem Ort ein elegantes Bild geben.\n\nHeute laden die Saarow Therme mit Solebecken, die Uferpromenade, Badestellen und Golfplätze zur Erholung ein. Schiffe fahren über den Scharmützelsee, dessen Ufer von Wäldern gesäumt sind. Radwege führen um den See. Für einen Besuch sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "schloss-park-steinhoefel"
+    ],
+    "titel": "Schloss und Park Steinhöfel",
+    "kategorie": "burg",
+    "ort": "Steinhöfel",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Schloss Steinhöfel ist ein spätklassizistisches Schloss in der Gemeinde Steinhöfel im Landkreis Oder-Spree. Es gehörte über lange Zeit der Familie von Massow und wurde im 18. und 19. Jahrhundert um- und ausgebaut.\n\nBesonders bekannt ist der Park, der zu den bedeutenden Landschaftsgärten in Brandenburg zählt. Er wurde im englischen Stil gestaltet, mit weiten Wiesen, Baumgruppen, einem Teich und Sichtachsen. Kleine Bauten wie ein Mausoleum, eine Grotte und Brücken setzen Akzente. Der Park ist frei zugänglich und lädt zu Spaziergängen ein.\n\nNach 1945 diente das Schloss unter anderem als Schule. In den 1990er-Jahren wurde es saniert und ist heute ein Hotel mit Restaurant. Das Innere ist daher nur für Gäste zugänglich, doch das Ensemble aus Schloss und Park lässt sich gut von außen erleben. Für einen Spaziergang sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "erholungsort-muellrose-schlaubetal"
+    ],
+    "titel": "Erholungsort Müllrose",
+    "kategorie": "stadt",
+    "ort": "Müllrose",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Müllrose ist eine kleine Stadt im Landkreis Oder-Spree und ein staatlich anerkannter Erholungsort. Sie liegt am Großen Müllroser See am Nordrand des Naturparks Schlaubetal, dessen Verwaltung hier ihren Sitz hat. Die Tafel nennt Müllrose daher als Tor zum Schlaubetal.\n\nDurch Müllrose führt der Oder-Spree-Kanal, ein historischer Wasserweg, der im 17. Jahrhundert als Friedrich-Wilhelm-Kanal angelegt wurde und die Oder mit der Spree verband. Damit wurde eine Schiffsverbindung zwischen Breslau und Berlin geschaffen. Am Kanal und am See liegen Badestellen, Bootsverleihe und Campingplätze.\n\nDie kleine Altstadt hat eine Stadtkirche und eine historische Mühle. Von Müllrose aus führen Wander- und Radwege in das Schlaubetal mit seinen Seen, Bächen und Wäldern. Für einen Spaziergang am See und durch den Ort sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "kloster-neuzelle"
+    ],
+    "titel": "Kloster Neuzelle",
+    "kategorie": "kirche",
+    "ort": "Neuzelle",
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "beschreibung": "Das Kloster Neuzelle ist ein ehemaliges Zisterzienserkloster im Osten Brandenburgs, nicht weit von der Oder. Es wurde im 13. Jahrhundert gegründet und blieb über Jahrhunderte katholisch, auch als die Umgebung evangelisch wurde, weil die Niederlausitz lange zu Böhmen gehörte. 1817 wurde das Kloster aufgehoben; seit 2018 leben hier wieder Zisterziensermönche.\n\nNeuzelle gilt als eines der wenigen vollständig erhaltenen Klöster in Europa und als bedeutendstes Barockensemble in Brandenburg. Die Stiftskirche wurde im 17. und 18. Jahrhundert prachtvoll barockisiert, mit üppigem Stuck, Deckengemälden und Altären. Die Pracht wird auch als Barockwunder Brandenburgs bezeichnet. Daneben steht die evangelische Kirche zum Heiligen Kreuz.\n\nZur Anlage gehören ein barocker Klostergarten mit Terrassen, ein Museum mit den Heiligen Gräbern, kunstvollen Kulissen für Passionsspiele, und eine Klosterbrauerei. Für den Besuch sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "naturpark-schlaubetal"
+    ],
+    "titel": "Naturpark Schlaubetal",
+    "kategorie": "natur",
+    "ort": "Müllrose",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 52.18,
+      "lng": 14.45
+    },
+    "bundesland": "Brandenburg",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Der Naturpark Schlaubetal wurde 1995 gegründet und liegt südöstlich von Berlin zwischen Frankfurt an der Oder und Eisenhüttenstadt. Er erstreckt sich von Müllrose im Norden über die Reicherskreuzer Heide bis in die Gegend von Lieberose. Herzstück ist das Tal der Schlaube, eines kleinen Flusses.\n\nDie Schlaube fließt durch eine enge, bewaldete Rinne, in der sie sich zu mehreren Seen erweitert. Die Landschaft wirkt fast wie im Mittelgebirge, mit steilen Hängen, Erlenbrüchen, alten Buchen und Quellen. An den Seen und Mühlen entlang führen Wanderwege, die zu den schönsten in Brandenburg zählen. Hier leben Eisvögel, Fischotter, Biber und Kraniche.\n\nHistorische Wassermühlen wie die Kieselwitzer Mühle und die Bremsdorfer Mühle sind heute Einkehrstätten. Badestellen an klaren Seen laden im Sommer zum Schwimmen ein. Für eine Wanderung sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "planstadt-eisenhuettenstadt"
+    ],
+    "titel": "Planstadt Eisenhüttenstadt",
+    "kategorie": "stadt",
+    "ort": "Eisenhüttenstadt",
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "beschreibung": "Eisenhüttenstadt liegt am Westufer der Oder an der Grenze zu Polen. Die Stadt entstand ab 1950 als erste sozialistische Planstadt der DDR. Sie sollte die Arbeiter des neu gebauten Eisenhüttenkombinats Ost aufnehmen und zugleich zeigen, wie die Stadt der Zukunft im Sozialismus aussehen sollte. Bis 1961 hieß sie Stalinstadt.\n\nDie Wohnkomplexe der ersten Jahre wurden im Stil des sozialistischen Klassizismus gebaut, mit großzügigen Straßen, Innenhöfen, Grünflächen, Schulen und Kindergärten. Die Magistrale führt direkt auf das Werkstor des Stahlwerks zu. Die Planstadt gilt als eines der größten Flächendenkmäler Deutschlands.\n\nIm Museum Utopie und Alltag, früher Dokumentationszentrum Alltagskultur der DDR, sieht man Möbel, Kleidung, Haushaltsgeräte und Spielzeug aus der DDR. Zur Stadt gehört auch das alte Fürstenberg mit seiner Kirche an der Oder. Für einen Rundgang sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "st-marien-frankfurt-oder"
+    ],
+    "titel": "St. Marien Frankfurt (Oder)",
+    "kategorie": "kirche",
+    "ort": "Frankfurt (Oder)",
+    "besuchsdauer": "1 Std.",
+    "eintritt": true,
+    "beschreibung": "Die Marienkirche in Frankfurt an der Oder war die Hauptpfarrkirche der Stadt und wurde in über 250 Jahren mittelalterlicher Bautätigkeit errichtet. Sie gehört zu den größten Backsteinkirchen Norddeutschlands und ist ein bedeutendes Beispiel der Backsteingotik.\n\nIm Zweiten Weltkrieg wurde die Kirche schwer zerstört und blieb jahrzehntelang eine Ruine. Erst nach der Wende wurde sie wieder aufgebaut. Heute dient sie als soziokulturelles Zentrum für Konzerte, Ausstellungen und Veranstaltungen. Ihr größter Schatz sind drei mittelalterliche Glasfenster im Chor mit Szenen aus der Bibel und der Legende vom Antichristen. Die Fenster wurden nach dem Krieg in die Sowjetunion gebracht und erst 2002 an Frankfurt zurückgegeben.\n\nFrankfurt (Oder) liegt direkt an der Grenze; über die Stadtbrücke erreicht man das polnische Słubice. Die Konzerthalle C. P. E. Bach und das Kleist-Museum sind weitere Ziele. Für die Kirche sollte man etwa eine Stunde einplanen."
+  }
+]

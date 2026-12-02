@@ -87578,5 +87578,605 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1573",
+    "slug": "burg-storkow",
+    "titel": "Burg Storkow",
+    "schildtext": "Burg Storkow/Mark",
+    "autobahn": "A12",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "burg",
+    "ort": "Storkow (Mark)",
+    "koordinaten_schild": {
+      "lat": 52.33469,
+      "lng": 14.07911,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.2528,
+      "lng": 13.9333
+    },
+    "beschreibung": "Die Burg Storkow liegt in der Kleinstadt Storkow im Landkreis Oder-Spree, an einer alten Wasserstraße zwischen Seen südöstlich von Berlin. Sie wurde im Mittelalter errichtet, um einen wichtigen Übergang zu sichern, und gehört zu den ältesten Burgen in der Mark Brandenburg.\n\nIm Laufe der Jahrhunderte wechselte die Burg oft den Besitzer, wurde umgebaut und verfiel später teilweise. Nach einem Brand im 20. Jahrhundert stand sie lange als Ruine. In den 2000er-Jahren wurde sie umfassend saniert und mit modernen Elementen ergänzt. Heute ist sie ein Kultur- und Besucherzentrum.\n\nIn der Burg zeigt eine Ausstellung die Geschichte von Burg und Stadt, außerdem ist hier ein Besucherzentrum des Naturparks Dahme-Heideseen untergebracht, das über die Natur der Seenlandschaft informiert. Im Sommer finden im Burghof Konzerte und Feste statt. Die Storkower Schleuse und die Seen laden zum Bootfahren ein. Für den Besuch sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Burg Storkow“ steht laut unserer Quelle an der A12 bei Kilometer 5 in Fahrtrichtung Osten. Von der Autobahn bis Storkow (Mark) sind es nach unserer Schätzung rund 21 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 21,
+    "abstecher_min": 18,
+    "abstecher_index": 2,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LOS_08-13_img09_Storkow.jpg/1920px-LOS_08-13_img09_Storkow.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:LOS_08-13_img09_Storkow.jpg",
+      "urheber": "A.Savin",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Burg Storkow (LOS 08 13 img09 Storkow)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Burg Storkow",
+        "url": "https://de.wikipedia.org/wiki/Burg_Storkow"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1574",
+    "slug": "dahme-seengebiet",
+    "titel": "Dahme-Seengebiet",
+    "schildtext": "Dahme-Seengebiet",
+    "autobahn": "A12",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 6.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "natur",
+    "ort": "Heidesee",
+    "koordinaten_schild": {
+      "lat": 52.33469,
+      "lng": 14.07911,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.24,
+      "lng": 13.76
+    },
+    "beschreibung": "Das Dahme-Seengebiet liegt südöstlich von Berlin rund um Königs Wusterhausen. Es ist nach der Dahme benannt, einem etwa 95 Kilometer langen Nebenfluss der Spree, der durch eine Kette von Seen fließt und in Berlin-Köpenick in die Spree mündet.\n\nDie Landschaft wurde von der Eiszeit geformt. Zahlreiche Seen, Fließe und Kanäle sind miteinander verbunden, sodass man mit Boot, Kanu oder Paddelboot lange Touren unternehmen kann. Dazwischen liegen Kiefernwälder, Wiesen und kleine Orte mit Badestellen. Viele Berliner kommen am Wochenende zum Baden, Segeln und Radfahren hierher.\n\nIn Königs Wusterhausen steht ein Jagdschloss, in dem der Soldatenkönig Friedrich Wilhelm I. gern weilte. Auf dem Funkerberg wurde 1920 die erste Rundfunksendung in Deutschland ausgestrahlt; ein Museum erinnert daran. Für einen Ausflug aufs Wasser oder an einen See sollte man einen halben Tag einplanen.\n\nDie braune Tafel für „Dahme-Seengebiet“ steht laut unserer Quelle an der A12 bei Kilometer 6,5 in Fahrtrichtung Westen. Von der Autobahn bis Heidesee sind es nach unserer Schätzung rund 37 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 37,
+    "abstecher_min": 36,
+    "abstecher_index": 1,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1575",
+    "slug": "historischer-stadtkern-beeskow",
+    "titel": "Historischer Stadtkern Beeskow",
+    "schildtext": "Historischer Stadtkern Beeskow",
+    "autobahn": "A12",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 7
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 39.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "stadt",
+    "ort": "Beeskow",
+    "koordinaten_schild": {
+      "lat": 52.32429,
+      "lng": 14.29105,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.1722,
+      "lng": 14.2466
+    },
+    "beschreibung": "Beeskow ist die Kreisstadt des Landkreises Oder-Spree und liegt an der Spree. Die Stadt wurde im Mittelalter gegründet und gehört zur Arbeitsgemeinschaft der Städte mit historischen Stadtkernen in Brandenburg.\n\nWeite Teile der mittelalterlichen Stadtmauer mit Wiekhäusern und dem Luckauer Torturm sind erhalten. Überragt wird die Altstadt von der großen Marienkirche, einer spätgotischen Backsteinhallenkirche, die im Zweiten Weltkrieg schwer beschädigt und lange als Ruine belassen wurde; heute ist sie wieder hergerichtet, und man kann den Turm besteigen. Am Markt stehen Bürgerhäuser mit unterschiedlichen Fassaden.\n\nAm Rand der Altstadt liegt auf einer Spreeinsel die Burg Beeskow, eine mittelalterliche Burganlage, die heute ein Kulturzentrum mit Museum, Konzerten und Ausstellungen ist. Die Spree lädt zu Paddeltouren ein. Für einen Rundgang sollte man ein bis zwei Stunden einplanen.\n\nAn der A12 gibt es laut unserer Quelle zwei Tafeln für „Historischer Stadtkern Beeskow“: bei Kilometer 7 in Fahrtrichtung Osten und bei Kilometer 39,5 in Fahrtrichtung Westen. Von der Autobahn bis Beeskow sind es nach unserer Schätzung rund 30 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 30,
+    "abstecher_min": 28,
+    "abstecher_index": 2,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Beeskow_Marktplatz_02.jpg/1920px-Beeskow_Marktplatz_02.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Beeskow_Marktplatz_02.jpg",
+      "urheber": "J.-H. Janßen",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Beeskow (Beeskow Marktplatz 02)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Beeskow",
+        "url": "https://de.wikipedia.org/wiki/Beeskow"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1576",
+    "slug": "domstadt-fuerstenwalde",
+    "titel": "Domstadt Fürstenwalde",
+    "schildtext": "Domstadt Fürstenwalde/Spree",
+    "autobahn": "A12",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 14
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 27.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "kirche",
+    "ort": "Fürstenwalde/Spree",
+    "koordinaten_schild": {
+      "lat": 52.33469,
+      "lng": 14.07911,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.3581,
+      "lng": 14.0653
+    },
+    "beschreibung": "Fürstenwalde an der Spree war vom 14. bis zum 16. Jahrhundert Sitz der Bischöfe von Lebus. Daher trägt die Stadt den Beinamen Domstadt. Der Dom St. Marien ist eine große spätgotische Backsteinkirche im Zentrum der Stadt, die heute evangelisch ist.\n\nDer Dom wurde nach einer Zerstörung im 15. Jahrhundert neu gebaut. Im Zweiten Weltkrieg brannte er aus und blieb jahrzehntelang beschädigt. Nach der Wende wurde er auf besondere Weise wiederhergestellt: In das Kirchenschiff wurde ein modernes Gebäude eingefügt, das Gemeinderäume, eine Bibliothek und einen Kirchenraum vereint. Erhalten sind wertvolle Ausstattungsstücke wie ein Sakramentshaus aus Sandstein und Grabplatten der Bischöfe.\n\nDen Turm kann man besteigen und hat von oben einen schönen Blick über die Stadt und das Spreetal. Fürstenwalde hat außerdem ein Altes Rathaus und eine Brauereitradition. Für einen Besuch sollte man etwa eine Stunde einplanen.\n\nAn der A12 gibt es laut unserer Quelle zwei Tafeln für „Domstadt Fürstenwalde“: bei Kilometer 14 in Fahrtrichtung Osten und bei Kilometer 27,5 in Fahrtrichtung Westen. Von der Autobahn bis Fürstenwalde/Spree sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 9,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Fuerstenwalde_St_Marien.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Fuerstenwalde_St_Marien.jpg",
+      "urheber": "Doris Antony , Berlin",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Dom St. Marien (Fürstenwalde) (Fuerstenwalde St Marien)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Dom St. Marien (Fürstenwalde)",
+        "url": "https://de.wikipedia.org/wiki/Dom_St._Marien_(F%C3%BCrstenwalde)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1577",
+    "slug": "kurort-bad-saarow",
+    "titel": "Kurort Bad Saarow",
+    "schildtext": "Bad Saarow · anerkannter Kurort",
+    "autobahn": "A12",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 17.5
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 30
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "stadt",
+    "ort": "Bad Saarow",
+    "koordinaten_schild": {
+      "lat": 52.33469,
+      "lng": 14.07911,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.2931,
+      "lng": 14.0636
+    },
+    "beschreibung": "Bad Saarow ist eine Gemeinde im Landkreis Oder-Spree am Nordufer des Scharmützelsees, des größten Sees in Brandenburg. Seit dem frühen 20. Jahrhundert ist der Ort ein Kurort, und 1923 erhielt er den Zusatz Bad. Heilkräftig sind eine Thermalsolequelle und Moor.\n\nIn den 1920er-Jahren war Bad Saarow ein beliebter Rückzugsort für Künstler, Schauspieler und Schriftsteller aus Berlin. Maxim Gorki lebte hier eine Zeit lang, und auch der Boxer Max Schmeling hatte ein Haus am See. Aus dieser Zeit stammen zahlreiche Villen und Landhäuser, die dem Ort ein elegantes Bild geben.\n\nHeute laden die Saarow Therme mit Solebecken, die Uferpromenade, Badestellen und Golfplätze zur Erholung ein. Schiffe fahren über den Scharmützelsee, dessen Ufer von Wäldern gesäumt sind. Radwege führen um den See. Für einen Besuch sollte man einen halben Tag einplanen.\n\nAn der A12 gibt es laut unserer Quelle zwei Tafeln für „Kurort Bad Saarow“: bei Kilometer 17,5 in Fahrtrichtung Osten und bei Kilometer 30 in Fahrtrichtung Westen. Von der Autobahn bis Bad Saarow sind es nach unserer Schätzung rund 11 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 11,
+    "abstecher_min": 10,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/20-04-23-Fotoflug-Ostbrandenburg-RalfR-_DSF6692.jpg/1920px-20-04-23-Fotoflug-Ostbrandenburg-RalfR-_DSF6692.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:20-04-23-Fotoflug-Ostbrandenburg-RalfR-_DSF6692.jpg",
+      "urheber": "Ralf Roletschek",
+      "lizenz": "FAL",
+      "lizenz_url": "https://artlibre.org/licence/lal/en",
+      "alt": "Foto: Bad Saarow (20 04 23 Fotoflug Ostbrandenburg RalfR  DSF6692)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Bad Saarow",
+        "url": "https://de.wikipedia.org/wiki/Bad_Saarow"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1578",
+    "slug": "schloss-und-park-steinhoefel",
+    "titel": "Schloss und Park Steinhöfel",
+    "schildtext": "Schloss & Park Steinhöfel",
+    "autobahn": "A12",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 30.5
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 40.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "burg",
+    "ort": "Steinhöfel",
+    "koordinaten_schild": {
+      "lat": 52.34382,
+      "lng": 14.1786,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.3972,
+      "lng": 14.1658
+    },
+    "beschreibung": "Schloss Steinhöfel ist ein spätklassizistisches Schloss in der Gemeinde Steinhöfel im Landkreis Oder-Spree. Es gehörte über lange Zeit der Familie von Massow und wurde im 18. und 19. Jahrhundert um- und ausgebaut.\n\nBesonders bekannt ist der Park, der zu den bedeutenden Landschaftsgärten in Brandenburg zählt. Er wurde im englischen Stil gestaltet, mit weiten Wiesen, Baumgruppen, einem Teich und Sichtachsen. Kleine Bauten wie ein Mausoleum, eine Grotte und Brücken setzen Akzente. Der Park ist frei zugänglich und lädt zu Spaziergängen ein.\n\nNach 1945 diente das Schloss unter anderem als Schule. In den 1990er-Jahren wurde es saniert und ist heute ein Hotel mit Restaurant. Das Innere ist daher nur für Gäste zugänglich, doch das Ensemble aus Schloss und Park lässt sich gut von außen erleben. Für einen Spaziergang sollte man ein bis zwei Stunden einplanen.\n\nAn der A12 gibt es laut unserer Quelle zwei Tafeln für „Schloss und Park Steinhöfel“: bei Kilometer 30,5 in Fahrtrichtung Osten und bei Kilometer 40,5 in Fahrtrichtung Westen. Von der Autobahn bis Steinhöfel sind es nach unserer Schätzung rund 17 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 17,
+    "abstecher_min": 15,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Steinhoefel_Schloss_und_Landschaftspark_02.jpg/1920px-Steinhoefel_Schloss_und_Landschaftspark_02.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Steinhoefel_Schloss_und_Landschaftspark_02.jpg",
+      "urheber": "A.Savin",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Schloss Steinhöfel (Steinhoefel Schloss und Landschaftspark 02)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Schloss Steinhöfel",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Steinh%C3%B6fel"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1579",
+    "slug": "erholungsort-muellrose",
+    "titel": "Erholungsort Müllrose",
+    "schildtext": "Erholungsort Müllrose-Schlaubetal",
+    "autobahn": "A12",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 34
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "stadt",
+    "ort": "Müllrose",
+    "koordinaten_schild": {
+      "lat": 52.29795,
+      "lng": 14.473,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.25,
+      "lng": 14.4167
+    },
+    "beschreibung": "Müllrose ist eine kleine Stadt im Landkreis Oder-Spree und ein staatlich anerkannter Erholungsort. Sie liegt am Großen Müllroser See am Nordrand des Naturparks Schlaubetal, dessen Verwaltung hier ihren Sitz hat. Die Tafel nennt Müllrose daher als Tor zum Schlaubetal.\n\nDurch Müllrose führt der Oder-Spree-Kanal, ein historischer Wasserweg, der im 17. Jahrhundert als Friedrich-Wilhelm-Kanal angelegt wurde und die Oder mit der Spree verband. Damit wurde eine Schiffsverbindung zwischen Breslau und Berlin geschaffen. Am Kanal und am See liegen Badestellen, Bootsverleihe und Campingplätze.\n\nDie kleine Altstadt hat eine Stadtkirche und eine historische Mühle. Von Müllrose aus führen Wander- und Radwege in das Schlaubetal mit seinen Seen, Bächen und Wäldern. Für einen Spaziergang am See und durch den Ort sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Erholungsort Müllrose“ steht laut unserer Quelle an der A12 bei Kilometer 34 in Fahrtrichtung Osten. Von der Autobahn bis Müllrose sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Gro%C3%9Fer_M%C3%BCllroser_See_4.JPG/1920px-Gro%C3%9Fer_M%C3%BCllroser_See_4.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_M%C3%BCllroser_See_4.JPG",
+      "urheber": "Lienhard Schulz",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Müllrose (Großer Müllroser See 4)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Müllrose",
+        "url": "https://de.wikipedia.org/wiki/M%C3%BCllrose"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1580",
+    "slug": "kloster-neuzelle",
+    "titel": "Kloster Neuzelle",
+    "schildtext": "Kloster Neuzelle",
+    "autobahn": "A12",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 38
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "kirche",
+    "ort": "Neuzelle",
+    "koordinaten_schild": {
+      "lat": 52.31633,
+      "lng": 14.58913,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.0906,
+      "lng": 14.6522
+    },
+    "beschreibung": "Das Kloster Neuzelle ist ein ehemaliges Zisterzienserkloster im Osten Brandenburgs, nicht weit von der Oder. Es wurde im 13. Jahrhundert gegründet und blieb über Jahrhunderte katholisch, auch als die Umgebung evangelisch wurde, weil die Niederlausitz lange zu Böhmen gehörte. 1817 wurde das Kloster aufgehoben; seit 2018 leben hier wieder Zisterziensermönche.\n\nNeuzelle gilt als eines der wenigen vollständig erhaltenen Klöster in Europa und als bedeutendstes Barockensemble in Brandenburg. Die Stiftskirche wurde im 17. und 18. Jahrhundert prachtvoll barockisiert, mit üppigem Stuck, Deckengemälden und Altären. Die Pracht wird auch als Barockwunder Brandenburgs bezeichnet. Daneben steht die evangelische Kirche zum Heiligen Kreuz.\n\nZur Anlage gehören ein barocker Klostergarten mit Terrassen, ein Museum mit den Heiligen Gräbern, kunstvollen Kulissen für Passionsspiele, und eine Klosterbrauerei. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Kloster Neuzelle“ steht laut unserer Quelle an der A12 bei Kilometer 38 in Fahrtrichtung Osten. Von der Autobahn bis Neuzelle sind es nach unserer Schätzung rund 37 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 37,
+    "abstecher_min": 38,
+    "abstecher_index": 1,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Neuzelle_Klosterkirche_SW.jpg/1920px-Neuzelle_Klosterkirche_SW.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Neuzelle_Klosterkirche_SW.jpg",
+      "urheber": "PetrusSilesius",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Kloster Neuzelle (Neuzelle Klosterkirche SW)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Kloster Neuzelle",
+        "url": "https://de.wikipedia.org/wiki/Kloster_Neuzelle"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1581",
+    "slug": "naturpark-schlaubetal",
+    "titel": "Naturpark Schlaubetal",
+    "schildtext": "Naturpark Schlaubetal",
+    "autobahn": "A12",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 40
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 48
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "natur",
+    "ort": "Müllrose",
+    "koordinaten_schild": {
+      "lat": 52.29795,
+      "lng": 14.473,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.18,
+      "lng": 14.45
+    },
+    "beschreibung": "Der Naturpark Schlaubetal wurde 1995 gegründet und liegt südöstlich von Berlin zwischen Frankfurt an der Oder und Eisenhüttenstadt. Er erstreckt sich von Müllrose im Norden über die Reicherskreuzer Heide bis in die Gegend von Lieberose. Herzstück ist das Tal der Schlaube, eines kleinen Flusses.\n\nDie Schlaube fließt durch eine enge, bewaldete Rinne, in der sie sich zu mehreren Seen erweitert. Die Landschaft wirkt fast wie im Mittelgebirge, mit steilen Hängen, Erlenbrüchen, alten Buchen und Quellen. An den Seen und Mühlen entlang führen Wanderwege, die zu den schönsten in Brandenburg zählen. Hier leben Eisvögel, Fischotter, Biber und Kraniche.\n\nHistorische Wassermühlen wie die Kieselwitzer Mühle und die Bremsdorfer Mühle sind heute Einkehrstätten. Badestellen an klaren Seen laden im Sommer zum Schwimmen ein. Für eine Wanderung sollte man einen halben Tag einplanen.\n\nAn der A12 gibt es laut unserer Quelle zwei Tafeln für „Naturpark Schlaubetal“: bei Kilometer 40 in Fahrtrichtung Osten und bei Kilometer 48 in Fahrtrichtung Westen. Von der Autobahn bis Müllrose sind es nach unserer Schätzung rund 18 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 18,
+    "abstecher_min": 31,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/03_LSG_Schlaubetal_Langesee_AG.jpg/1920px-03_LSG_Schlaubetal_Langesee_AG.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:03_LSG_Schlaubetal_Langesee_AG.jpg",
+      "urheber": "Altglienicker",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Naturpark Schlaubetal (03 LSG Schlaubetal Langesee AG)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Naturpark Schlaubetal",
+        "url": "https://de.wikipedia.org/wiki/Naturpark_Schlaubetal"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1582",
+    "slug": "planstadt-eisenhuettenstadt",
+    "titel": "Planstadt Eisenhüttenstadt",
+    "schildtext": "Planstadt Eisenhüttenstadt",
+    "autobahn": "A12",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 47
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "stadt",
+    "ort": "Eisenhüttenstadt",
+    "koordinaten_schild": {
+      "lat": 52.31633,
+      "lng": 14.58913,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.1456,
+      "lng": 14.6311
+    },
+    "beschreibung": "Eisenhüttenstadt liegt am Westufer der Oder an der Grenze zu Polen. Die Stadt entstand ab 1950 als erste sozialistische Planstadt der DDR. Sie sollte die Arbeiter des neu gebauten Eisenhüttenkombinats Ost aufnehmen und zugleich zeigen, wie die Stadt der Zukunft im Sozialismus aussehen sollte. Bis 1961 hieß sie Stalinstadt.\n\nDie Wohnkomplexe der ersten Jahre wurden im Stil des sozialistischen Klassizismus gebaut, mit großzügigen Straßen, Innenhöfen, Grünflächen, Schulen und Kindergärten. Die Magistrale führt direkt auf das Werkstor des Stahlwerks zu. Die Planstadt gilt als eines der größten Flächendenkmäler Deutschlands.\n\nIm Museum Utopie und Alltag, früher Dokumentationszentrum Alltagskultur der DDR, sieht man Möbel, Kleidung, Haushaltsgeräte und Spielzeug aus der DDR. Zur Stadt gehört auch das alte Fürstenberg mit seiner Kirche an der Oder. Für einen Rundgang sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Planstadt Eisenhüttenstadt“ steht laut unserer Quelle an der A12 bei Kilometer 47 in Fahrtrichtung Osten. Von der Autobahn bis Eisenhüttenstadt sind es nach unserer Schätzung rund 28 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 28,
+    "abstecher_min": 25,
+    "abstecher_index": 2,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Eisenhüttenstadt",
+        "url": "https://de.wikipedia.org/wiki/Eisenh%C3%BCttenstadt"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1583",
+    "slug": "st-marien-frankfurt-oder",
+    "titel": "St. Marien Frankfurt (Oder)",
+    "schildtext": "St. Marien Frankfurt (Oder)",
+    "autobahn": "A12",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 48
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 56.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "kirche",
+    "ort": "Frankfurt (Oder)",
+    "koordinaten_schild": {
+      "lat": 52.31461,
+      "lng": 14.55508,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.3431,
+      "lng": 14.5544
+    },
+    "beschreibung": "Die Marienkirche in Frankfurt an der Oder war die Hauptpfarrkirche der Stadt und wurde in über 250 Jahren mittelalterlicher Bautätigkeit errichtet. Sie gehört zu den größten Backsteinkirchen Norddeutschlands und ist ein bedeutendes Beispiel der Backsteingotik.\n\nIm Zweiten Weltkrieg wurde die Kirche schwer zerstört und blieb jahrzehntelang eine Ruine. Erst nach der Wende wurde sie wieder aufgebaut. Heute dient sie als soziokulturelles Zentrum für Konzerte, Ausstellungen und Veranstaltungen. Ihr größter Schatz sind drei mittelalterliche Glasfenster im Chor mit Szenen aus der Bibel und der Legende vom Antichristen. Die Fenster wurden nach dem Krieg in die Sowjetunion gebracht und erst 2002 an Frankfurt zurückgegeben.\n\nFrankfurt (Oder) liegt direkt an der Grenze; über die Stadtbrücke erreicht man das polnische Słubice. Die Konzerthalle C. P. E. Bach und das Kleist-Museum sind weitere Ziele. Für die Kirche sollte man etwa eine Stunde einplanen.\n\nAn der A12 gibt es laut unserer Quelle zwei Tafeln für „St. Marien Frankfurt (Oder)“: bei Kilometer 48 in Fahrtrichtung Osten und bei Kilometer 56,5 in Fahrtrichtung Westen. Von der Autobahn bis Frankfurt (Oder) sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 10,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/59/Marienkirche_FFO.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Marienkirche_FFO.jpg",
+      "urheber": "Der ursprünglich hochladende Benutzer war Oge68 in der Wikipedia auf Deutsch",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Marienkirche Frankfurt (Oder) (Marienkirche FFO)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Marienkirche Frankfurt (Oder)",
+        "url": "https://de.wikipedia.org/wiki/Marienkirche_Frankfurt_(Oder)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
   }
 ]
