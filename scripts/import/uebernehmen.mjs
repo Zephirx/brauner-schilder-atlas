@@ -47,6 +47,7 @@ async function abstecher(von, nach) {
 
 const index = (km, unesco) => Math.min(5, (km < 10 ? 4 : km <= 20 ? 3 : km <= 35 ? 2 : 1) + (unesco ? 1 : 0));
 
+const KEIN_FOTO = /wappen|coat[ _]of[ _]arms|logo|(?<!ansichts)karte|\bmap\b|locator|lageplan|flagge|flag[ _]of|siegel/i;
 let naechsteId = Math.max(...schilder.map((s) => Number(s.id.slice(4)))) + 1;
 const fehler = [];
 
@@ -79,7 +80,9 @@ for (const ab of process.argv.slice(2)) {
     const weg = await abstecher({ lat: tafelpunkt.lat, lng: tafelpunkt.lng }, ziel);
     const unesco = t.unesco ?? liste.some((x) => x.unesco);
     const km = Math.max(1, Math.round(weg.km)), min = Math.max(1, Math.round(weg.min));
-    const quellen = [...new Map([...liste.flatMap((x) => x.quellen), ...liste.filter((x) => x.artikel).map((x) => ({ titel: `Wikipedia: ${x.artikel.titel}`, url: x.artikel.url }))].map((q) => [q.url, q])).values()];
+    // t.artikel überschreibt einen falsch zugeordneten Artikel (z. B. gleichnamiger Ort): {titel, url} oder null
+    const artikelQuellen = t.artikel !== undefined ? (t.artikel ? [t.artikel] : []) : liste.filter((x) => x.artikel).map((x) => ({ titel: `Wikipedia: ${x.artikel.titel}`, url: x.artikel.url }));
+    const quellen = [...new Map([...liste.flatMap((x) => x.quellen), ...artikelQuellen].map((q) => [q.url, q])).values()];
     const quelleListe = quellen.find((q) => q.url.includes("Liste_der_Unterrichtungstafeln"));
     const listeRev = wp.seiten.find((s) => quelleListe?.url.includes(`oldid=${s.revid}`));
     if (quelleListe && listeRev) quelleListe.titel = `Wikipedia: ${listeRev.titel} (Version ${listeRev.revid})`;
@@ -95,7 +98,8 @@ for (const ab of process.argv.slice(2)) {
       beschreibung: t.beschreibung.trim(),
       abstecher_km: km, abstecher_min: min, abstecher_index: index(km, unesco),
       besuchsdauer: t.besuchsdauer ?? null, eintritt: t.eintritt ?? null, unesco,
-      bild: liste.map((x) => x.bild).find(Boolean) ?? null,
+      // "bild" im Text überschreibt (null = kein Bild); sonst Artikelbild, aber keine Karten, Wappen, Logos
+      bild: "bild" in t ? t.bild : t.artikel !== undefined ? null : liste.map((x) => x.bild).find((b) => b && !KEIN_FOTO.test(b.seite)) ?? null,
       quellen: [...quellen, ...(vorhanden?.quellen ?? []).filter((q) => q.url.includes("openstreetmap.org"))],
       status: "ungeprüft",
       hinweis: t.hinweis ?? "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt.",

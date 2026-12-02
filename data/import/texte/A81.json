@@ -1,0 +1,279 @@
+[
+  {
+    "kandidaten": [
+      "liebliches-taubertal"
+    ],
+    "titel": "Liebliches Taubertal",
+    "kategorie": "natur",
+    "ort": "Taubertal",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 49.55,
+      "lng": 9.72
+    },
+    "bundesland": "Baden-Württemberg",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Die Tauber entspringt am Fuß der Frankenhöhe und fließt rund 130 Kilometer in nordwestlicher Richtung, bis sie in Wertheim in den Main mündet. Ihr Tal wird touristisch als Liebliches Taubertal vermarktet, und der Name passt: Das Tal ist sanft, grün und von Weinbergen, Wiesen und kleinen Städten gesäumt.\n\nEntlang der Tauber liegen zahlreiche Sehenswürdigkeiten. In Creglingen steht in der Herrgottskirche der berühmte Marienaltar von Tilman Riemenschneider, in Weikersheim ein Renaissanceschloss mit Barockgarten. Bad Mergentheim war Sitz des Deutschen Ordens, Tauberbischofsheim hat eine hübsche Altstadt, und Wertheim wird von einer großen Burgruine überragt. Weiter oben am Fluss liegt Rothenburg ob der Tauber.\n\nDer Radweg Liebliches Taubertal gehört zu den bekanntesten Radwegen Deutschlands. Für einen Abstecher eignen sich eine Radtour, eine Weinprobe oder der Besuch eines der Orte."
+  },
+  {
+    "kandidaten": [
+      "bauland-heimat-des-gruenkerns"
+    ],
+    "titel": "Bauland – Heimat des Grünkerns",
+    "kategorie": "natur",
+    "ort": "Bauland",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 49.47,
+      "lng": 9.42
+    },
+    "bundesland": "Baden-Württemberg",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Das Bauland ist eine Landschaft im Nordosten Baden-Württembergs, zwischen Odenwald, Taubertal und Jagst. Es ist eine sanft gewellte Hochfläche aus Muschelkalk mit Feldern, kleinen Wäldern und Dörfern. Der Name hat nichts mit Bauen zu tun, sondern bezieht sich vermutlich auf die landwirtschaftliche Nutzung, den Ackerbau.\n\nDie Tafel nennt das Bauland die Heimat des Grünkerns. Grünkern ist Dinkel, der halbreif geerntet und dann über Buchenholzfeuer gedarrt, also getrocknet, wird. So bekommt er seinen nussigen, würzigen Geschmack. Ursprünglich soll man ihn aus der Not heraus erfunden haben, als schlechtes Wetter die Ernte bedrohte. Heute wird Grünkern als Suppe, in Bratlingen oder als Beilage gegessen. In einigen Dörfern sind noch alte Darren zu sehen.\n\nFür einen Abstecher eignen sich eine Radtour durch die ruhige Landschaft oder eine Einkehr, bei der man Grünkerngerichte probieren kann."
+  },
+  {
+    "kandidaten": [
+      "unesco-welterbe-limes-roemerkastelle-osterburken"
+    ],
+    "slug": "roemerkastelle-osterburken",
+    "titel": "Römerkastelle Osterburken",
+    "kategorie": "museum",
+    "ort": "Osterburken",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": true,
+    "koordinaten_ziel": {
+      "lat": 49.4297,
+      "lng": 9.4253
+    },
+    "bundesland": "Baden-Württemberg",
+    "beschreibung": "Osterburken im Neckar-Odenwald-Kreis lag zur Römerzeit direkt am Obergermanisch-Raetischen Limes, der Grenze des Römischen Reichs. Der Limes gehört seit 2005 zum UNESCO-Welterbe. In Osterburken standen ein Kohortenkastell und ein später angebautes Annexkastell, deren Mauern noch gut zu erkennen sind.\n\nDas Römermuseum Osterburken zeigt Funde aus den Kastellen und dem zugehörigen Dorf. Besonders bekannt ist ein Weihebezirk der Benefiziarier, römischer Soldaten mit Sonderaufgaben, die hier Altarsteine für die Götter aufstellten. Viele dieser Steine wurden bei Ausgrabungen gefunden und sind im Museum zu sehen. Auch die Reste eines römischen Bades werden gezeigt.\n\nDie Kastellmauern liegen am Rand der Stadt und sind frei zugänglich. In der Umgebung führen Wege an weiteren Spuren des Limes entlang. Für den Besuch sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "bad-mergentheim-deutscher-orden-wildpark"
+    ],
+    "titel": "Bad Mergentheim: Deutscher Orden und Wildpark",
+    "kategorie": "stadt",
+    "ort": "Bad Mergentheim",
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "beschreibung": "Bad Mergentheim an der Tauber war fast 300 Jahre lang, von 1525 bis 1809, Sitz des Hoch- und Deutschmeisters des Deutschen Ordens. Das Deutschordensschloss mit seinem Renaissanceinnenhof, der barocken Schlosskirche und den Prunkräumen ist heute ein Museum, das die Geschichte des Ordens erzählt.\n\nIm 19. Jahrhundert entdeckte ein Schäfer eine Heilquelle, und die Stadt wurde zum Kurort. Rund um den großen Kurpark mit Wandelhalle stehen Bauten aus dieser Zeit, und noch heute kommen viele Kurgäste. Die Altstadt mit Marktplatz, Rathaus und Fachwerkhäusern lädt zu einem Bummel ein.\n\nAm Stadtrand liegt der Wildpark Bad Mergentheim, einer der artenreichsten Wildparks Europas, mit Wölfen, Bären, Luchsen und vielen heimischen Tierarten. Für Stadt und Wildpark sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "kloster-schoental"
+    ],
+    "titel": "Kloster Schöntal",
+    "kategorie": "kirche",
+    "ort": "Schöntal",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Kloster Schöntal liegt an der Jagst im Hohenlohekreis. Die frühere Zisterzienserabtei wurde im 12. Jahrhundert gegründet und im 18. Jahrhundert prächtig im Barockstil ausgebaut. Der lateinische Name Speciosa Vallis bedeutet schönes Tal.\n\nDie Klosterkirche wurde nach Plänen von Johann Leonhard Dientzenhofer errichtet und gehört zu den bedeutendsten Barockkirchen im Südwesten. Ihr heller Innenraum ist reich mit Altären, Stuck und Figuren ausgestattet. Sehenswert ist auch das Treppenhaus der Neuen Abtei. Im Kreuzgang liegt das Grab des Ritters Götz von Berlichingen, der in der Nähe lebte und in Schöntal bestattet wurde.\n\nHeute ist das Kloster ein Bildungshaus der Diözese Rottenburg-Stuttgart. Kirche, Kreuzgang und Außenanlagen können besichtigt werden. Für Reisende auf der A81 ist Schöntal ein lohnender Abstecher in das ruhige Jagsttal."
+  },
+  {
+    "kandidaten": [
+      "moeckmuehl-historische-altstadt"
+    ],
+    "titel": "Historische Altstadt Möckmühl",
+    "kategorie": "stadt",
+    "ort": "Möckmühl",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Möckmühl ist eine kleine Stadt im Landkreis Heilbronn an der Mündung der Seckach in die Jagst. Sie liegt im fränkisch geprägten Nordosten Baden-Württembergs und hat eine gut erhaltene historische Altstadt.\n\nAm Hang über der Stadt steht die Burg Möckmühl, deren runder Bergfried weithin zu sehen ist. Hier war im frühen 16. Jahrhundert Götz von Berlichingen Amtmann; 1519 wurde er in Möckmühl belagert und gefangen genommen. Die Altstadt hat Fachwerkhäuser, ein Rathaus mit Fachwerkobergeschoss und Teile der Stadtmauer mit dem Götzenturm.\n\nRund um Möckmühl führt das Jagsttal mit Wiesen, Wäldern und Weinbergen. Der Jagsttal-Radweg verbindet den Ort mit Schöntal und Jagsthausen. Für Reisende auf der A81 ist ein kurzer Spaziergang durch die Altstadt ein angenehmer Halt."
+  },
+  {
+    "kandidaten": [
+      "goetzenburg-jagsthausen"
+    ],
+    "titel": "Götzenburg Jagsthausen",
+    "kategorie": "burg",
+    "ort": "Jagsthausen",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "Die Burg Jagsthausen im Landkreis Heilbronn ist einer der Stammsitze der Herren von Berlichingen. Ihr bekanntester Vertreter war Götz von Berlichingen, der Ritter mit der eisernen Hand, der um 1480 hier geboren wurde. Weil Goethe ihm mit seinem Drama Götz von Berlichingen ein Denkmal setzte, heißt die Burg heute meist Götzenburg.\n\nGötz verlor im Kampf seine rechte Hand und ließ sich eine eiserne Prothese anfertigen, deren Finger beweglich waren. Eine dieser eisernen Hände ist im Museum der Burg zu sehen. Die Burg ist bis heute im Besitz der Familie von Berlichingen und beherbergt ein Hotel und ein Restaurant.\n\nSeit 1950 finden im Burghof jeden Sommer die Burgfestspiele Jagsthausen statt, bei denen Goethes Götz von Berlichingen fester Bestandteil des Programms ist. Für einen Besuch mit Museum sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "moerike-cleversulzbach"
+    ],
+    "titel": "Mörike in Cleversulzbach",
+    "kategorie": "museum",
+    "ort": "Neuenstadt-Cleversulzbach",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Cleversulzbach ist ein kleiner Ortsteil von Neuenstadt am Kocher im Landkreis Heilbronn mit rund 800 Einwohnern. Von 1834 bis 1843 war hier der Dichter Eduard Mörike Pfarrer, einer der bedeutendsten Lyriker der deutschen Romantik und des Biedermeier.\n\nIn Cleversulzbach schrieb Mörike einige seiner bekanntesten Gedichte, etwa Der alte Turmhahn, in dem er den Hahn der Dorfkirche erzählen lässt. Er lebte hier mit seiner Mutter und Schwester. Das Pfarrhaus, die Kirche und der Friedhof erinnern an diese Zeit. Auf dem Friedhof liegt auch die Mutter von Friedrich Schiller begraben; Mörike ließ ihr ein Grabkreuz setzen.\n\nEin kleines Mörike-Museum und ein Rundweg erzählen von seinem Leben im Dorf. Für literarisch Interessierte ist Cleversulzbach ein stiller, besonderer Ort nahe der A81."
+  },
+  {
+    "kandidaten": [
+      "stettenfels-burg-schloss-park"
+    ],
+    "titel": "Burg Stettenfels",
+    "kategorie": "burg",
+    "ort": "Untergruppenbach",
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "beschreibung": "Die Burg Stettenfels steht auf einem Bergsporn über Untergruppenbach im Landkreis Heilbronn. Sie ist eine Höhenburg aus dem Mittelalter, die später zu einem Schloss ausgebaut wurde. Die Tafel nennt Burg, Schloss und Park.\n\nÜber die Jahrhunderte wechselte die Anlage häufig den Besitzer, darunter die Grafen von Württemberg und die Fugger. Erhalten sind Mauern, Türme und Wohngebäude, die einen Burghof umschließen. Heute wird Stettenfels für kulturelle Veranstaltungen genutzt, etwa Konzerte, Theater und Feste, und es gibt eine Gastronomie.\n\nRund um die Burg liegen ein Park und Weinberge, und von der Anlage hat man einen weiten Blick über das Heilbronner Land und die Löwensteiner Berge. Für Reisende auf der A81 ist Stettenfels ein kurzer Abstecher mit Aussicht, nur wenige Minuten von der Autobahn entfernt."
+  },
+  {
+    "kandidaten": [
+      "hoelderlinstadt-lauffen"
+    ],
+    "titel": "Hölderlinstadt Lauffen am Neckar",
+    "kategorie": "stadt",
+    "ort": "Lauffen am Neckar",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "Lauffen am Neckar im Landkreis Heilbronn ist die Geburtsstadt des Dichters Friedrich Hölderlin, der hier 1770 zur Welt kam. Seit 2022 trägt die Stadt offiziell den Beinamen Hölderlinstadt. In seinem Geburtshaus ist ein Museum eingerichtet, das sein Leben und Werk vorstellt.\n\nLauffen ist außerdem die zweitgrößte Weinbaugemeinde Württembergs. Rund um die Stadt wachsen auf steilen Hängen über dem Neckar Reben, vor allem Schwarzriesling, Trollinger und Lemberger. Die Stadt liegt an einer Neckarschleife, und ihr Bild prägen die Regiswindiskirche auf einem Felsen über dem Fluss und die Burg auf einer Insel gegenüber.\n\nFür einen Abstecher eignen sich ein Spaziergang zur Kirche und über die Neckarbrücke, ein Besuch des Hölderlinhauses und eine Weinprobe. Der Neckartal-Radweg führt durch die Stadt."
+  },
+  {
+    "kandidaten": [
+      "besigheim-fachwerk-und-wein"
+    ],
+    "titel": "Besigheim – Fachwerk und Wein",
+    "kategorie": "stadt",
+    "ort": "Besigheim",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Besigheim liegt im Landkreis Ludwigsburg auf einem Bergsporn zwischen Enz und Neckar, die hier zusammenfließen. Die kleine Stadt gilt als eine der schönsten Weinstädte Württembergs und trägt das Motto Fachwerk und Wein.\n\nDie Altstadt hat sich ihr mittelalterliches Bild bewahrt. Zwei runde Staufertürme stehen an ihren Enden, dazwischen das Fachwerkrathaus und viele Fachwerkhäuser, die sich über die steilen Gassen ziehen. Die Stadtkirche besitzt einen bedeutenden spätgotischen Schnitzaltar.\n\nRund um Besigheim wachsen die Reben auf steilen Terrassen, die von Trockenmauern gestützt werden und das Landschaftsbild prägen. Besonders eindrucksvoll sind die Felsengärten bei Hessigheim, wo Weinberge an Kalksteinfelsen über dem Neckar liegen. Für einen Bummel durch die Altstadt und einen Blick auf die Weinberge sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "erlebnispark-tripsdrill"
+    ],
+    "titel": "Erlebnispark Tripsdrill",
+    "kategorie": "natur",
+    "ort": "Cleebronn",
+    "besuchsdauer": "ein Tag",
+    "eintritt": true,
+    "beschreibung": "Der Erlebnispark Tripsdrill bei Cleebronn im Landkreis Heilbronn wurde 1929 gegründet und gilt als ältester Freizeitpark Deutschlands. Er liegt am Rand des Strombergs inmitten von Weinbergen und Wäldern.\n\nDer Park ist im Stil eines schwäbischen Dorfes um 1880 gestaltet, mit viel Humor und Liebe zum Detail. Bekannt ist die Altweibermühle, in der der Legende nach alte Frauen wieder jung gemahlen werden. Dazu kommen Achterbahnen wie die Holzachterbahn Mammut und die Startbahn Karacho, Wasserbahnen und viele Fahrgeschäfte für kleinere Kinder.\n\nZum Park gehört ein großes Wildparadies mit heimischen Tieren wie Wölfen, Bären, Luchsen und Wildschweinen, das man auch separat besuchen kann. Insgesamt umfasst das Gelände rund 77 Hektar. Für Tripsdrill sollte man einen ganzen Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "bottwartal-loewensteiner-berge"
+    ],
+    "titel": "Bottwartal und Löwensteiner Berge",
+    "kategorie": "natur",
+    "ort": "Großbottwar",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 49.0,
+      "lng": 9.29
+    },
+    "bundesland": "Baden-Württemberg",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Die Bottwar ist ein kleiner Fluss im Landkreis Ludwigsburg, der in den Löwensteiner Bergen entspringt und in die Murr mündet. Ihr Tal, das Bottwartal, ist eine der bekanntesten Weinlandschaften Württembergs.\n\nAn den Hängen wachsen Trollinger, Lemberger, Riesling und andere Sorten, und Weinorte wie Großbottwar, Oberstenfeld und Beilstein liegen zwischen den Reben. Großbottwar hat ein schönes Fachwerkrathaus, Oberstenfeld eine romanische Stiftskirche. Über dem Tal stehen Burgen wie die Burg Lichtenberg, eine der besterhaltenen Stauferburgen, und die Burg Hohenbeilstein mit einer Greifvogelstation.\n\nDie Löwensteiner Berge im Norden sind bewaldet und gehören zum Naturpark Schwäbisch-Fränkischer Wald. Für einen Abstecher eignen sich eine Weinwanderung, ein Burgbesuch oder eine Radtour durch das Tal."
+  },
+  {
+    "kandidaten": [
+      "schillerstadt-marbach"
+    ],
+    "titel": "Schillerstadt Marbach",
+    "kategorie": "museum",
+    "ort": "Marbach am Neckar",
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "beschreibung": "Marbach am Neckar im Landkreis Ludwigsburg ist die Geburtsstadt von Friedrich Schiller, der hier 1759 zur Welt kam. Sein Geburtshaus, ein kleines Fachwerkhaus in der Altstadt, ist heute ein Museum.\n\nAuf der Schillerhöhe über dem Neckar liegt das Deutsche Literaturarchiv Marbach, eines der bedeutendsten Literaturarchive der Welt. Es bewahrt Nachlässe und Handschriften zahlreicher Schriftsteller vom 18. Jahrhundert bis heute. Im Schiller-Nationalmuseum und im Literaturmuseum der Moderne werden Teile davon in Ausstellungen gezeigt, etwa Originalmanuskripte bekannter Werke.\n\nDie Altstadt von Marbach hat Fachwerkhäuser, ein Stadttor mit Turm und die spätgotische Alexanderkirche. Von der Schillerhöhe hat man einen schönen Blick über das Neckartal. Für einen Besuch mit Museum und Spaziergang sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "bluehendes-barock-schloss-ludwigsburg"
+    ],
+    "titel": "Blühendes Barock und Schloss Ludwigsburg",
+    "kategorie": "burg",
+    "ort": "Ludwigsburg",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "beschreibung": "Das Residenzschloss Ludwigsburg ist eines der größten Barockschlösser Deutschlands. Herzog Eberhard Ludwig von Württemberg ließ es ab 1704 errichten, und rund um das Schloss entstand die Stadt Ludwigsburg. Mit Hunderten Räumen, Innenhöfen, einem Schlosstheater und mehreren Kapellen ist es riesig.\n\nBei Führungen sieht man Prunkräume aus Barock, Rokoko und Klassizismus. Im Schloss befinden sich außerdem Museen für Keramik, Mode und barocke Galerie. Die Gärten rund um das Schloss heißen Blühendes Barock. Sie wurden 1954 zu einer Gartenschau neu angelegt und sind seither für ihre Blumenpracht bekannt, mit barocken Beeten, einem Rosengarten und jedes Jahr einer großen Kürbisausstellung im Herbst.\n\nIm Märchengarten werden Märchen mit Figuren und Szenen nachgestellt, was ihn für Kinder besonders beliebt macht. Für Schloss und Gärten sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "altstadt-bietigheim"
+    ],
+    "slug": "altstadt-bietigheim-bissingen",
+    "titel": "Altstadt Bietigheim",
+    "kategorie": "stadt",
+    "ort": "Bietigheim-Bissingen",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 48.9585,
+      "lng": 9.131
+    },
+    "bundesland": "Baden-Württemberg",
+    "beschreibung": "Bietigheim ist der ältere Teil der Stadt Bietigheim-Bissingen im Landkreis Ludwigsburg, nördlich von Stuttgart. Die Altstadt liegt an der Mündung der Metter in die Enz und gehört zu den schönsten Fachwerkaltstädten in Württemberg.\n\nRund um den Marktplatz mit dem Marktbrunnen stehen prächtige Fachwerkhäuser, das Rathaus und das Hornmoldhaus, ein Renaissancebau mit bemalten Räumen, in dem heute das Stadtmuseum untergebracht ist. Teile der Stadtmauer mit dem Unteren Tor sind erhalten. Durch die Gassen lässt sich die Altstadt gut zu Fuß erkunden.\n\nAm Rand der Stadt überspannt der Enzviadukt das Tal, eine Eisenbahnbrücke aus Sandstein aus der Mitte des 19. Jahrhunderts mit zahlreichen Bögen. Sie ist eines der Wahrzeichen der Stadt und auch vom Enzufer aus gut zu sehen. Für einen Bummel sollte man ein bis zwei Stunden einplanen.",
+    "artikel": {
+      "titel": "Wikipedia: Bietigheim-Bissingen",
+      "url": "https://de.wikipedia.org/wiki/Bietigheim-Bissingen"
+    }
+  },
+  {
+    "kandidaten": [
+      "festung-hohenasperg"
+    ],
+    "titel": "Festung Hohenasperg",
+    "kategorie": "museum",
+    "ort": "Asperg",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Der Hohenasperg ist ein Berg bei der Stadt Asperg im Landkreis Ludwigsburg, der weit über das flache Land ringsum aufragt. Von 1535 bis 1693 war hier eine Festung des Landes Württemberg. Seit dem frühen 18. Jahrhundert dient sie als Gefängnis und war im Volksmund als Tränenberg gefürchtet.\n\nBekannte Gefangene waren der Dichter Christian Friedrich Daniel Schubart, der hier zehn Jahre ohne Prozess eingesperrt war, weil er den Herzog kritisiert hatte, und später Demokraten der Revolution von 1848. Heute befindet sich auf dem Berg ein Justizvollzugskrankenhaus.\n\nIn einem Teil der Festung zeigt das Museum Hohenasperg – Ein deutsches Gefängnis die Schicksale von Gefangenen aus mehreren Jahrhunderten. Vom Berg hat man einen weiten Blick über Ludwigsburg und das Neckarland. Für Museum und Rundgang sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "keltenmuseum-hochdorf-enz"
+    ],
+    "titel": "Keltenmuseum Hochdorf",
+    "kategorie": "museum",
+    "ort": "Eberdingen-Hochdorf",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Am Rand von Hochdorf, einem Ortsteil von Eberdingen westlich von Ludwigsburg, entdeckten Archäologen 1978 ein unberührtes keltisches Fürstengrab. Es stammt aus der Zeit um 530 vor Christus und gehört zu den bedeutendsten Funden der keltischen Archäologie in Europa.\n\nDer Tote, ein Fürst, lag auf einem bronzenen Liegesofa, das auf kleinen Figuren mit Rädern stand. Er trug goldene Schuhbeschläge, einen goldenen Halsreif und weiteren Schmuck. Im Grab fanden sich außerdem ein großer Bronzekessel aus Griechenland, Trinkhörner und ein vierrädriger Wagen. Die Funde zeigen, wie reich und weit vernetzt die keltischen Herrscher waren.\n\nDas Keltenmuseum Hochdorf zeigt eine originalgetreue Rekonstruktion der Grabkammer mit Repliken der Funde und erklärt das Leben der Kelten. Daneben wurde der Grabhügel wieder aufgeschüttet, und ein keltisches Gehöft ist nachgebaut. Für den Besuch sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "schaeferlaufstadt-markgroeningen"
+    ],
+    "titel": "Schäferlaufstadt Markgröningen",
+    "kategorie": "stadt",
+    "ort": "Markgröningen",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Markgröningen ist eine Stadt im Landkreis Ludwigsburg an der Deutschen Fachwerkstraße. Die frühere Reichs- und Residenzstadt hat eine gut erhaltene Altstadt mit zahlreichen Fachwerkhäusern.\n\nBesonders eindrucksvoll ist das Rathaus, eines der größten und schönsten Fachwerkrathäuser in Süddeutschland. Ringsum stehen Bürgerhäuser, und die Bartholomäuskirche mit ihren zwei Türmen überragt die Stadt. Das Wimpelinhaus und andere Bauten zeigen, wie wohlhabend Markgröningen einst war.\n\nDen Beinamen Schäferlaufstadt verdankt die Stadt dem Schäferlauf, einem der ältesten Volksfeste in Württemberg. Er wird seit Jahrhunderten jedes Jahr im August gefeiert. Höhepunkt ist ein Wettlauf von Schäfern barfuß über ein Stoppelfeld, dazu gibt es einen Festumzug und Schäfertänze. Für einen Bummel durch die Altstadt sollte man etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "engelberg"
+    ],
+    "titel": "Engelberg Leonberg",
+    "kategorie": "natur",
+    "ort": "Leonberg",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Der Engelberg ist ein 481 Meter hoher Bergsporn östlich der Leonberger Altstadt, etwa elf Kilometer westlich von Stuttgart. Auf ihm steht ein Aussichtsturm, von dem man über Leonberg, das Strohgäu und bis zum Schwarzwald blicken kann.\n\nUnter dem Engelberg verläuft der Engelbergbasistunnel der A81, einer der wichtigsten Autobahntunnel in der Region Stuttgart. Wer hier durchfährt, ahnt meist nicht, dass oben ein Wald mit Wanderwegen und Aussicht liegt. Ein Weg führt durch den Wald zum Turm, der nicht weit vom Ortsrand entfernt ist.\n\nDie Altstadt von Leonberg liegt direkt nebenan und lohnt einen Abstecher. Sie hat einen schönen Marktplatz mit Fachwerkhäusern. Am Schloss liegt der Pomeranzengarten, einer der wenigen erhaltenen Terrassengärten der Renaissance in Deutschland. Für den Aufstieg zum Turm und einen Bummel durch die Altstadt sollte man etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "martinskirche-sindelfingen"
+    ],
+    "titel": "Martinskirche Sindelfingen",
+    "kategorie": "kirche",
+    "ort": "Sindelfingen",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Die Martinskirche ist die evangelische Hauptkirche von Sindelfingen im Landkreis Böblingen. Sie wurde im späten 11. Jahrhundert als romanische Basilika gebaut und gehört zu den ältesten Kirchen in Baden-Württemberg. Bis zur Reformation war sie die Kirche eines Chorherrenstifts.\n\nDer Bau ist schlicht und eindrucksvoll. Säulen mit Würfelkapitellen tragen die Arkaden des Mittelschiffs, und der Innenraum vermittelt noch gut den Eindruck einer romanischen Kirche. Der freistehende Glockenturm ist später hinzugekommen. Bei Renovierungen wurden Reste mittelalterlicher Wandmalereien freigelegt.\n\nSindelfingen ist heute vor allem als Standort eines großen Mercedes-Benz-Werks bekannt. Die Altstadt mit Fachwerkhäusern rund um die Martinskirche zeigt aber eine andere, ältere Seite der Stadt. Für einen kurzen Halt ist ein Besuch der Kirche und ein Spaziergang durch die Gassen lohnend."
+  },
+  {
+    "kandidaten": [
+      "historische-altstadt-waldenbuch"
+    ],
+    "titel": "Historische Altstadt Waldenbuch",
+    "kategorie": "stadt",
+    "ort": "Waldenbuch",
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "beschreibung": "Waldenbuch ist eine Kleinstadt im Landkreis Böblingen am Rand des Schönbuchs, eines großen Waldgebiets südlich von Stuttgart. Die kleine Altstadt liegt auf einem Hügel über dem Aichtal und hat Fachwerkhäuser und ein Rathaus aus dem 16. Jahrhundert.\n\nÜber der Altstadt steht das Schloss Waldenbuch, ein früheres Jagdschloss der württembergischen Herzöge. Heute ist darin das Museum der Alltagskultur untergebracht, eine Abteilung des Landesmuseums Württemberg, das zeigt, wie Menschen im Südwesten früher gewohnt, gearbeitet und ihre Freizeit verbracht haben.\n\nBekannt ist Waldenbuch aber vor allem als Sitz des Schokoladenherstellers Ritter Sport. Neben dem Firmensitz gibt es ein Schokoladengeschäft, ein Schokomuseum und das Museum Ritter, ein Kunstmuseum mit Werken der abstrakten, quadratischen Kunst, passend zur Form der Schokolade. Für einen Besuch sollte man etwa zwei Stunden einplanen."
+  }
+]

@@ -38779,14 +38779,7 @@
     "besuchsdauer": "halber Tag",
     "eintritt": false,
     "unesco": false,
-    "bild": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Pfaelzerwaldkarte_Leiningerland.png/1920px-Pfaelzerwaldkarte_Leiningerland.png",
-      "seite": "https://commons.wikimedia.org/wiki/File:Pfaelzerwaldkarte_Leiningerland.png",
-      "urheber": "Elop , based on work by Lencer",
-      "lizenz": "GFDL",
-      "lizenz_url": "https://www.gnu.org/copyleft/fdl.html",
-      "alt": "Foto: Leiningerland (Pfaelzerwaldkarte Leiningerland)"
-    },
+    "bild": null,
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
@@ -45513,14 +45506,7 @@
     "besuchsdauer": "halber Tag",
     "eintritt": false,
     "unesco": false,
-    "bild": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Naturraumkarte_Noerdliches_Harzvorland.png/1920px-Naturraumkarte_Noerdliches_Harzvorland.png",
-      "seite": "https://commons.wikimedia.org/wiki/File:Naturraumkarte_Noerdliches_Harzvorland.png",
-      "urheber": "Elop Abgeleitet von File:Flussgebietskarte Deutschland.png (für weitere Referenzen siehe dort) Relief: Alexrk2",
-      "lizenz": "CC BY 3.0",
-      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
-      "alt": "Foto: Magdeburger Börde (Naturraumkarte Noerdliches Harzvorland)"
-    },
+    "bild": null,
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
@@ -50991,5 +50977,1213 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-912",
+    "slug": "liebliches-taubertal",
+    "titel": "Liebliches Taubertal",
+    "schildtext": "Liebliches Taubertal",
+    "autobahn": "A81",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 469.8
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 475.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "natur",
+    "ort": "Taubertal",
+    "koordinaten_schild": {
+      "lat": 49.58588,
+      "lng": 9.66372,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.55,
+      "lng": 9.72
+    },
+    "beschreibung": "Die Tauber entspringt am Fuß der Frankenhöhe und fließt rund 130 Kilometer in nordwestlicher Richtung, bis sie in Wertheim in den Main mündet. Ihr Tal wird touristisch als Liebliches Taubertal vermarktet, und der Name passt: Das Tal ist sanft, grün und von Weinbergen, Wiesen und kleinen Städten gesäumt.\n\nEntlang der Tauber liegen zahlreiche Sehenswürdigkeiten. In Creglingen steht in der Herrgottskirche der berühmte Marienaltar von Tilman Riemenschneider, in Weikersheim ein Renaissanceschloss mit Barockgarten. Bad Mergentheim war Sitz des Deutschen Ordens, Tauberbischofsheim hat eine hübsche Altstadt, und Wertheim wird von einer großen Burgruine überragt. Weiter oben am Fluss liegt Rothenburg ob der Tauber.\n\nDer Radweg Liebliches Taubertal gehört zu den bekanntesten Radwegen Deutschlands. Für einen Abstecher eignen sich eine Radtour, eine Weinprobe oder der Besuch eines der Orte.\n\nAn der A81 gibt es laut unserer Quelle zwei Tafeln für „Liebliches Taubertal“: bei Kilometer 469,8 in Fahrtrichtung Süden und bei Kilometer 475,3 in Fahrtrichtung Norden. Von der Autobahn bis Taubertal sind es nach unserer Schätzung rund 13 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 13,
+    "abstecher_min": 15,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Tauber_bei_Waldenhausen_220505.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Tauber_bei_Waldenhausen_220505.jpg",
+      "urheber": "Bernd Haynold",
+      "lizenz": "CC BY 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by/2.5",
+      "alt": "Foto: Tauber (Tauber bei Waldenhausen 220505)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Tauber",
+        "url": "https://de.wikipedia.org/wiki/Tauber"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-913",
+    "slug": "bauland-heimat-des-gruenkerns",
+    "titel": "Bauland – Heimat des Grünkerns",
+    "schildtext": "Bauland · Heimat des Grünkerns",
+    "autobahn": "A81",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 480.4
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 506.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "natur",
+    "ort": "Bauland",
+    "koordinaten_schild": {
+      "lat": 49.42399,
+      "lng": 9.48591,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.47,
+      "lng": 9.42
+    },
+    "beschreibung": "Das Bauland ist eine Landschaft im Nordosten Baden-Württembergs, zwischen Odenwald, Taubertal und Jagst. Es ist eine sanft gewellte Hochfläche aus Muschelkalk mit Feldern, kleinen Wäldern und Dörfern. Der Name hat nichts mit Bauen zu tun, sondern bezieht sich vermutlich auf die landwirtschaftliche Nutzung, den Ackerbau.\n\nDie Tafel nennt das Bauland die Heimat des Grünkerns. Grünkern ist Dinkel, der halbreif geerntet und dann über Buchenholzfeuer gedarrt, also getrocknet, wird. So bekommt er seinen nussigen, würzigen Geschmack. Ursprünglich soll man ihn aus der Not heraus erfunden haben, als schlechtes Wetter die Ernte bedrohte. Heute wird Grünkern als Suppe, in Bratlingen oder als Beilage gegessen. In einigen Dörfern sind noch alte Darren zu sehen.\n\nFür einen Abstecher eignen sich eine Radtour durch die ruhige Landschaft oder eine Einkehr, bei der man Grünkerngerichte probieren kann.\n\nAn der A81 gibt es laut unserer Quelle zwei Tafeln für „Bauland – Heimat des Grünkerns“: bei Kilometer 480,4 in Fahrtrichtung Süden und bei Kilometer 506,6 in Fahrtrichtung Norden. Von der Autobahn bis Bauland sind es nach unserer Schätzung rund 13 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 13,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Bauland (Landschaft)",
+        "url": "https://de.wikipedia.org/wiki/Bauland_(Landschaft)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-914",
+    "slug": "roemerkastelle-osterburken",
+    "titel": "Römerkastelle Osterburken",
+    "schildtext": "UNESCO-Welterbe Limes · Römerkastelle Osterburken",
+    "autobahn": "A81",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 493.5
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 504.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "museum",
+    "ort": "Osterburken",
+    "koordinaten_schild": {
+      "lat": 49.41508,
+      "lng": 9.47658,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.4297,
+      "lng": 9.4253
+    },
+    "beschreibung": "Osterburken im Neckar-Odenwald-Kreis lag zur Römerzeit direkt am Obergermanisch-Raetischen Limes, der Grenze des Römischen Reichs. Der Limes gehört seit 2005 zum UNESCO-Welterbe. In Osterburken standen ein Kohortenkastell und ein später angebautes Annexkastell, deren Mauern noch gut zu erkennen sind.\n\nDas Römermuseum Osterburken zeigt Funde aus den Kastellen und dem zugehörigen Dorf. Besonders bekannt ist ein Weihebezirk der Benefiziarier, römischer Soldaten mit Sonderaufgaben, die hier Altarsteine für die Götter aufstellten. Viele dieser Steine wurden bei Ausgrabungen gefunden und sind im Museum zu sehen. Auch die Reste eines römischen Bades werden gezeigt.\n\nDie Kastellmauern liegen am Rand der Stadt und sind frei zugänglich. In der Umgebung führen Wege an weiteren Spuren des Limes entlang. Für den Besuch sollte man ein bis zwei Stunden einplanen.\n\nAn der A81 gibt es laut unserer Quelle zwei Tafeln für „Römerkastelle Osterburken“: bei Kilometer 493,5 in Fahrtrichtung Süden und bei Kilometer 504,2 in Fahrtrichtung Norden. Von der Autobahn bis Osterburken sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 6,
+    "abstecher_index": 5,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": true,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Holzwachturm_am_r%C3%A4tischen_Limes_%28Rekonstruktion%29_-_Wp12_77.jpg/1920px-Holzwachturm_am_r%C3%A4tischen_Limes_%28Rekonstruktion%29_-_Wp12_77.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Holzwachturm_am_r%C3%A4tischen_Limes_(Rekonstruktion)_-_Wp12_77.jpg",
+      "urheber": "Haselburg-müller",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Obergermanisch-Raetischer Limes (Holzwachturm am rätischen Limes (Rekonstruktion)   Wp12 77)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Obergermanisch-Raetischer Limes",
+        "url": "https://de.wikipedia.org/wiki/Obergermanisch-Raetischer_Limes"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-915",
+    "slug": "bad-mergentheim-deutscher-orden-und-wildpark",
+    "titel": "Bad Mergentheim: Deutscher Orden und Wildpark",
+    "schildtext": "Bad Mergentheim · Deutscher Orden | Wildpark",
+    "autobahn": "A81",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 494
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 498.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "stadt",
+    "ort": "Bad Mergentheim",
+    "koordinaten_schild": {
+      "lat": 49.56664,
+      "lng": 9.63654,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.4902,
+      "lng": 9.7732
+    },
+    "beschreibung": "Bad Mergentheim an der Tauber war fast 300 Jahre lang, von 1525 bis 1809, Sitz des Hoch- und Deutschmeisters des Deutschen Ordens. Das Deutschordensschloss mit seinem Renaissanceinnenhof, der barocken Schlosskirche und den Prunkräumen ist heute ein Museum, das die Geschichte des Ordens erzählt.\n\nIm 19. Jahrhundert entdeckte ein Schäfer eine Heilquelle, und die Stadt wurde zum Kurort. Rund um den großen Kurpark mit Wandelhalle stehen Bauten aus dieser Zeit, und noch heute kommen viele Kurgäste. Die Altstadt mit Marktplatz, Rathaus und Fachwerkhäusern lädt zu einem Bummel ein.\n\nAm Stadtrand liegt der Wildpark Bad Mergentheim, einer der artenreichsten Wildparks Europas, mit Wölfen, Bären, Luchsen und vielen heimischen Tierarten. Für Stadt und Wildpark sollte man einen halben Tag einplanen.\n\nAn der A81 gibt es laut unserer Quelle zwei Tafeln für „Bad Mergentheim: Deutscher Orden und Wildpark“: bei Kilometer 494 in Fahrtrichtung Norden und bei Kilometer 498,2 in Fahrtrichtung Süden. Von der Autobahn bis Bad Mergentheim sind es nach unserer Schätzung rund 22 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 22,
+    "abstecher_min": 23,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/MGH-Marktplatz_Zwillingsh%C3%A4user_2019-06-03.jpg/1920px-MGH-Marktplatz_Zwillingsh%C3%A4user_2019-06-03.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:MGH-Marktplatz_Zwillingsh%C3%A4user_2019-06-03.jpg",
+      "urheber": "Hubert Berberich ( HubiB )",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Bad Mergentheim (MGH Marktplatz Zwillingshäuser 2019 06 03)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Bad Mergentheim",
+        "url": "https://de.wikipedia.org/wiki/Bad_Mergentheim"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-916",
+    "slug": "kloster-schoental",
+    "titel": "Kloster Schöntal",
+    "schildtext": "Kloster Schöntal",
+    "autobahn": "A81",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 498.1
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 520.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "kirche",
+    "ort": "Schöntal",
+    "koordinaten_schild": {
+      "lat": 49.4075,
+      "lng": 9.47269,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.3281,
+      "lng": 9.5047
+    },
+    "beschreibung": "Kloster Schöntal liegt an der Jagst im Hohenlohekreis. Die frühere Zisterzienserabtei wurde im 12. Jahrhundert gegründet und im 18. Jahrhundert prächtig im Barockstil ausgebaut. Der lateinische Name Speciosa Vallis bedeutet schönes Tal.\n\nDie Klosterkirche wurde nach Plänen von Johann Leonhard Dientzenhofer errichtet und gehört zu den bedeutendsten Barockkirchen im Südwesten. Ihr heller Innenraum ist reich mit Altären, Stuck und Figuren ausgestattet. Sehenswert ist auch das Treppenhaus der Neuen Abtei. Im Kreuzgang liegt das Grab des Ritters Götz von Berlichingen, der in der Nähe lebte und in Schöntal bestattet wurde.\n\nHeute ist das Kloster ein Bildungshaus der Diözese Rottenburg-Stuttgart. Kirche, Kreuzgang und Außenanlagen können besichtigt werden. Für Reisende auf der A81 ist Schöntal ein lohnender Abstecher in das ruhige Jagsttal.\n\nAn der A81 gibt es laut unserer Quelle zwei Tafeln für „Kloster Schöntal“: bei Kilometer 498,1 in Fahrtrichtung Süden und bei Kilometer 520,4 in Fahrtrichtung Norden. Von der Autobahn bis Schöntal sind es nach unserer Schätzung rund 14 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 14,
+    "abstecher_min": 15,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Kloster_Schoental_20080725_2.jpg/1920px-Kloster_Schoental_20080725_2.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Kloster_Schoental_20080725_2.jpg",
+      "urheber": "Rosenzweig",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Kloster Schöntal (Kloster Schoental 20080725 2)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Kloster Schöntal",
+        "url": "https://de.wikipedia.org/wiki/Kloster_Sch%C3%B6ntal"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-917",
+    "slug": "historische-altstadt-moeckmuehl",
+    "titel": "Historische Altstadt Möckmühl",
+    "schildtext": "Möckmühl · Historische Altstadt",
+    "autobahn": "A81",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 508.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "stadt",
+    "ort": "Möckmühl",
+    "koordinaten_schild": {
+      "lat": 49.27994,
+      "lng": 9.35461,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.3231,
+      "lng": 9.3608
+    },
+    "beschreibung": "Möckmühl ist eine kleine Stadt im Landkreis Heilbronn an der Mündung der Seckach in die Jagst. Sie liegt im fränkisch geprägten Nordosten Baden-Württembergs und hat eine gut erhaltene historische Altstadt.\n\nAm Hang über der Stadt steht die Burg Möckmühl, deren runder Bergfried weithin zu sehen ist. Hier war im frühen 16. Jahrhundert Götz von Berlichingen Amtmann; 1519 wurde er in Möckmühl belagert und gefangen genommen. Die Altstadt hat Fachwerkhäuser, ein Rathaus mit Fachwerkobergeschoss und Teile der Stadtmauer mit dem Götzenturm.\n\nRund um Möckmühl führt das Jagsttal mit Wiesen, Wäldern und Weinbergen. Der Jagsttal-Radweg verbindet den Ort mit Schöntal und Jagsthausen. Für Reisende auf der A81 ist ein kurzer Spaziergang durch die Altstadt ein angenehmer Halt.\n\nDie braune Tafel für „Historische Altstadt Möckmühl“ steht laut unserer Quelle an der A81 bei Kilometer 508,2 in Fahrtrichtung Süden. Von der Autobahn bis Möckmühl sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Moeckmuehl-burgbergblick.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Moeckmuehl-burgbergblick.jpg",
+      "urheber": "peter schmelzle",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Möckmühl (Moeckmuehl burgbergblick)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Möckmühl",
+        "url": "https://de.wikipedia.org/wiki/M%C3%B6ckm%C3%BChl"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-918",
+    "slug": "goetzenburg-jagsthausen",
+    "titel": "Götzenburg Jagsthausen",
+    "schildtext": "Götzenburg Jagsthausen",
+    "autobahn": "A81",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 515
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "burg",
+    "ort": "Jagsthausen",
+    "koordinaten_schild": {
+      "lat": 49.27994,
+      "lng": 9.35461,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.3122,
+      "lng": 9.4692
+    },
+    "beschreibung": "Die Burg Jagsthausen im Landkreis Heilbronn ist einer der Stammsitze der Herren von Berlichingen. Ihr bekanntester Vertreter war Götz von Berlichingen, der Ritter mit der eisernen Hand, der um 1480 hier geboren wurde. Weil Goethe ihm mit seinem Drama Götz von Berlichingen ein Denkmal setzte, heißt die Burg heute meist Götzenburg.\n\nGötz verlor im Kampf seine rechte Hand und ließ sich eine eiserne Prothese anfertigen, deren Finger beweglich waren. Eine dieser eisernen Hände ist im Museum der Burg zu sehen. Die Burg ist bis heute im Besitz der Familie von Berlichingen und beherbergt ein Hotel und ein Restaurant.\n\nSeit 1950 finden im Burghof jeden Sommer die Burgfestspiele Jagsthausen statt, bei denen Goethes Götz von Berlichingen fester Bestandteil des Programms ist. Für einen Besuch mit Museum sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Götzenburg Jagsthausen“ steht laut unserer Quelle an der A81 bei Kilometer 515 in Fahrtrichtung Süden. Von der Autobahn bis Jagsthausen sind es nach unserer Schätzung rund 14 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 14,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/83/Jagsthausen-goetzenburg-web.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Jagsthausen-goetzenburg-web.jpg",
+      "urheber": "p.schmelzle",
+      "lizenz": "CC BY-SA 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt": "Foto: Burg Jagsthausen (Jagsthausen goetzenburg web)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Burg Jagsthausen",
+        "url": "https://de.wikipedia.org/wiki/Burg_Jagsthausen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-919",
+    "slug": "moerike-in-cleversulzbach",
+    "titel": "Mörike in Cleversulzbach",
+    "schildtext": "Mörike Cleversulzbach",
+    "autobahn": "A81",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 519.9
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 526
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "museum",
+    "ort": "Neuenstadt-Cleversulzbach",
+    "koordinaten_schild": {
+      "lat": 49.21721,
+      "lng": 9.34787,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.2144,
+      "lng": 9.3569
+    },
+    "beschreibung": "Cleversulzbach ist ein kleiner Ortsteil von Neuenstadt am Kocher im Landkreis Heilbronn mit rund 800 Einwohnern. Von 1834 bis 1843 war hier der Dichter Eduard Mörike Pfarrer, einer der bedeutendsten Lyriker der deutschen Romantik und des Biedermeier.\n\nIn Cleversulzbach schrieb Mörike einige seiner bekanntesten Gedichte, etwa Der alte Turmhahn, in dem er den Hahn der Dorfkirche erzählen lässt. Er lebte hier mit seiner Mutter und Schwester. Das Pfarrhaus, die Kirche und der Friedhof erinnern an diese Zeit. Auf dem Friedhof liegt auch die Mutter von Friedrich Schiller begraben; Mörike ließ ihr ein Grabkreuz setzen.\n\nEin kleines Mörike-Museum und ein Rundweg erzählen von seinem Leben im Dorf. Für literarisch Interessierte ist Cleversulzbach ein stiller, besonderer Ort nahe der A81.\n\nAn der A81 gibt es laut unserer Quelle zwei Tafeln für „Mörike in Cleversulzbach“: bei Kilometer 519,9 in Fahrtrichtung Süden und bei Kilometer 526 in Fahrtrichtung Norden. Von der Autobahn bis Neuenstadt-Cleversulzbach sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Cleversulzbach",
+        "url": "https://de.wikipedia.org/wiki/Cleversulzbach"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-920",
+    "slug": "burg-stettenfels",
+    "titel": "Burg Stettenfels",
+    "schildtext": "STETTENFELS · Burg Schloss Park",
+    "autobahn": "A81",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 539.5
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 545.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "burg",
+    "ort": "Untergruppenbach",
+    "koordinaten_schild": {
+      "lat": 49.08904,
+      "lng": 9.29131,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.0894,
+      "lng": 9.2817
+    },
+    "beschreibung": "Die Burg Stettenfels steht auf einem Bergsporn über Untergruppenbach im Landkreis Heilbronn. Sie ist eine Höhenburg aus dem Mittelalter, die später zu einem Schloss ausgebaut wurde. Die Tafel nennt Burg, Schloss und Park.\n\nÜber die Jahrhunderte wechselte die Anlage häufig den Besitzer, darunter die Grafen von Württemberg und die Fugger. Erhalten sind Mauern, Türme und Wohngebäude, die einen Burghof umschließen. Heute wird Stettenfels für kulturelle Veranstaltungen genutzt, etwa Konzerte, Theater und Feste, und es gibt eine Gastronomie.\n\nRund um die Burg liegen ein Park und Weinberge, und von der Anlage hat man einen weiten Blick über das Heilbronner Land und die Löwensteiner Berge. Für Reisende auf der A81 ist Stettenfels ein kurzer Abstecher mit Aussicht, nur wenige Minuten von der Autobahn entfernt.\n\nAn der A81 gibt es laut unserer Quelle zwei Tafeln für „Burg Stettenfels“: bei Kilometer 539,5 in Fahrtrichtung Süden und bei Kilometer 545,9 in Fahrtrichtung Norden. Von der Autobahn bis Untergruppenbach sind es nach unserer Schätzung rund 2 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 2,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Untergruppenbach_-_Burg_Stettenfels_-_Ansicht_von_SSW_%281%29.jpg/1920px-Untergruppenbach_-_Burg_Stettenfels_-_Ansicht_von_SSW_%281%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Untergruppenbach_-_Burg_Stettenfels_-_Ansicht_von_SSW_(1).jpg",
+      "urheber": "Roman Eisele",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Burg Stettenfels (Untergruppenbach   Burg Stettenfels   Ansicht von SSW (1))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Burg Stettenfels",
+        "url": "https://de.wikipedia.org/wiki/Burg_Stettenfels"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-921",
+    "slug": "hoelderlinstadt-lauffen-am-neckar",
+    "titel": "Hölderlinstadt Lauffen am Neckar",
+    "schildtext": "Hölderlinstadt Lauffen",
+    "autobahn": "A81",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 543.4
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 549.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "stadt",
+    "ort": "Lauffen am Neckar",
+    "koordinaten_schild": {
+      "lat": 49.05802,
+      "lng": 9.26884,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.0764,
+      "lng": 9.1568
+    },
+    "beschreibung": "Lauffen am Neckar im Landkreis Heilbronn ist die Geburtsstadt des Dichters Friedrich Hölderlin, der hier 1770 zur Welt kam. Seit 2022 trägt die Stadt offiziell den Beinamen Hölderlinstadt. In seinem Geburtshaus ist ein Museum eingerichtet, das sein Leben und Werk vorstellt.\n\nLauffen ist außerdem die zweitgrößte Weinbaugemeinde Württembergs. Rund um die Stadt wachsen auf steilen Hängen über dem Neckar Reben, vor allem Schwarzriesling, Trollinger und Lemberger. Die Stadt liegt an einer Neckarschleife, und ihr Bild prägen die Regiswindiskirche auf einem Felsen über dem Fluss und die Burg auf einer Insel gegenüber.\n\nFür einen Abstecher eignen sich ein Spaziergang zur Kirche und über die Neckarbrücke, ein Besuch des Hölderlinhauses und eine Weinprobe. Der Neckartal-Radweg führt durch die Stadt.\n\nAn der A81 gibt es laut unserer Quelle zwei Tafeln für „Hölderlinstadt Lauffen am Neckar“: bei Kilometer 543,4 in Fahrtrichtung Süden und bei Kilometer 549,6 in Fahrtrichtung Norden. Von der Autobahn bis Lauffen am Neckar sind es nach unserer Schätzung rund 10 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 10,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Lauffen am Neckar",
+        "url": "https://de.wikipedia.org/wiki/Lauffen_am_Neckar"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-922",
+    "slug": "besigheim-fachwerk-und-wein",
+    "titel": "Besigheim – Fachwerk und Wein",
+    "schildtext": "Besigheim · Fachwerk und Wein",
+    "autobahn": "A81",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 548.8
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 557
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "stadt",
+    "ort": "Besigheim",
+    "koordinaten_schild": {
+      "lat": 48.98556,
+      "lng": 9.23029,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.9989,
+      "lng": 9.1414
+    },
+    "beschreibung": "Besigheim liegt im Landkreis Ludwigsburg auf einem Bergsporn zwischen Enz und Neckar, die hier zusammenfließen. Die kleine Stadt gilt als eine der schönsten Weinstädte Württembergs und trägt das Motto Fachwerk und Wein.\n\nDie Altstadt hat sich ihr mittelalterliches Bild bewahrt. Zwei runde Staufertürme stehen an ihren Enden, dazwischen das Fachwerkrathaus und viele Fachwerkhäuser, die sich über die steilen Gassen ziehen. Die Stadtkirche besitzt einen bedeutenden spätgotischen Schnitzaltar.\n\nRund um Besigheim wachsen die Reben auf steilen Terrassen, die von Trockenmauern gestützt werden und das Landschaftsbild prägen. Besonders eindrucksvoll sind die Felsengärten bei Hessigheim, wo Weinberge an Kalksteinfelsen über dem Neckar liegen. Für einen Bummel durch die Altstadt und einen Blick auf die Weinberge sollte man ein bis zwei Stunden einplanen.\n\nAn der A81 gibt es laut unserer Quelle zwei Tafeln für „Besigheim – Fachwerk und Wein“: bei Kilometer 548,8 in Fahrtrichtung Süden und bei Kilometer 557 in Fahrtrichtung Norden. Von der Autobahn bis Besigheim sind es nach unserer Schätzung rund 11 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 11,
+    "abstecher_min": 12,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/BesigheimMarktplatz_2010-05.jpg/1920px-BesigheimMarktplatz_2010-05.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:BesigheimMarktplatz_2010-05.jpg",
+      "urheber": "Mussklprozz",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Besigheim (BesigheimMarktplatz 2010 05)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Besigheim",
+        "url": "https://de.wikipedia.org/wiki/Besigheim"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-923",
+    "slug": "erlebnispark-tripsdrill",
+    "titel": "Erlebnispark Tripsdrill",
+    "schildtext": "Erlebnispark Tripsdrill",
+    "autobahn": "A81",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 550
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 555.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "natur",
+    "ort": "Cleebronn",
+    "koordinaten_schild": {
+      "lat": 48.99987,
+      "lng": 9.23373,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.0353,
+      "lng": 9.0525
+    },
+    "beschreibung": "Der Erlebnispark Tripsdrill bei Cleebronn im Landkreis Heilbronn wurde 1929 gegründet und gilt als ältester Freizeitpark Deutschlands. Er liegt am Rand des Strombergs inmitten von Weinbergen und Wäldern.\n\nDer Park ist im Stil eines schwäbischen Dorfes um 1880 gestaltet, mit viel Humor und Liebe zum Detail. Bekannt ist die Altweibermühle, in der der Legende nach alte Frauen wieder jung gemahlen werden. Dazu kommen Achterbahnen wie die Holzachterbahn Mammut und die Startbahn Karacho, Wasserbahnen und viele Fahrgeschäfte für kleinere Kinder.\n\nZum Park gehört ein großes Wildparadies mit heimischen Tieren wie Wölfen, Bären, Luchsen und Wildschweinen, das man auch separat besuchen kann. Insgesamt umfasst das Gelände rund 77 Hektar. Für Tripsdrill sollte man einen ganzen Tag einplanen.\n\nAn der A81 gibt es laut unserer Quelle zwei Tafeln für „Erlebnispark Tripsdrill“: bei Kilometer 550 in Fahrtrichtung Süden und bei Kilometer 555,5 in Fahrtrichtung Norden. Von der Autobahn bis Cleebronn sind es nach unserer Schätzung rund 19 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 19,
+    "abstecher_min": 22,
+    "abstecher_index": 3,
+    "besuchsdauer": "ein Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Trippsdrill.jpg/1920px-Trippsdrill.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Trippsdrill.jpg",
+      "urheber": "Freak-Line-Community",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Erlebnispark Tripsdrill (Trippsdrill)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Erlebnispark Tripsdrill",
+        "url": "https://de.wikipedia.org/wiki/Erlebnispark_Tripsdrill"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-924",
+    "slug": "bottwartal-und-loewensteiner-berge",
+    "titel": "Bottwartal und Löwensteiner Berge",
+    "schildtext": "Bottwartal · Löwensteiner Berge",
+    "autobahn": "A81",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 552.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "natur",
+    "ort": "Großbottwar",
+    "koordinaten_schild": {
+      "lat": 49.01275,
+      "lng": 9.24534,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49,
+      "lng": 9.29
+    },
+    "beschreibung": "Die Bottwar ist ein kleiner Fluss im Landkreis Ludwigsburg, der in den Löwensteiner Bergen entspringt und in die Murr mündet. Ihr Tal, das Bottwartal, ist eine der bekanntesten Weinlandschaften Württembergs.\n\nAn den Hängen wachsen Trollinger, Lemberger, Riesling und andere Sorten, und Weinorte wie Großbottwar, Oberstenfeld und Beilstein liegen zwischen den Reben. Großbottwar hat ein schönes Fachwerkrathaus, Oberstenfeld eine romanische Stiftskirche. Über dem Tal stehen Burgen wie die Burg Lichtenberg, eine der besterhaltenen Stauferburgen, und die Burg Hohenbeilstein mit einer Greifvogelstation.\n\nDie Löwensteiner Berge im Norden sind bewaldet und gehören zum Naturpark Schwäbisch-Fränkischer Wald. Für einen Abstecher eignen sich eine Weinwanderung, ein Burgbesuch oder eine Radtour durch das Tal.\n\nDie braune Tafel für „Bottwartal und Löwensteiner Berge“ steht laut unserer Quelle an der A81 bei Kilometer 552,5 in Fahrtrichtung Norden. Von der Autobahn bis Großbottwar sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Bottwar",
+        "url": "https://de.wikipedia.org/wiki/Bottwar"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-925",
+    "slug": "schillerstadt-marbach",
+    "titel": "Schillerstadt Marbach",
+    "schildtext": "Schillerstadt Marbach",
+    "autobahn": "A81",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 553.7
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 562.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "museum",
+    "ort": "Marbach am Neckar",
+    "koordinaten_schild": {
+      "lat": 48.95939,
+      "lng": 9.21786,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.9406,
+      "lng": 9.2647
+    },
+    "beschreibung": "Marbach am Neckar im Landkreis Ludwigsburg ist die Geburtsstadt von Friedrich Schiller, der hier 1759 zur Welt kam. Sein Geburtshaus, ein kleines Fachwerkhaus in der Altstadt, ist heute ein Museum.\n\nAuf der Schillerhöhe über dem Neckar liegt das Deutsche Literaturarchiv Marbach, eines der bedeutendsten Literaturarchive der Welt. Es bewahrt Nachlässe und Handschriften zahlreicher Schriftsteller vom 18. Jahrhundert bis heute. Im Schiller-Nationalmuseum und im Literaturmuseum der Moderne werden Teile davon in Ausstellungen gezeigt, etwa Originalmanuskripte bekannter Werke.\n\nDie Altstadt von Marbach hat Fachwerkhäuser, ein Stadttor mit Turm und die spätgotische Alexanderkirche. Von der Schillerhöhe hat man einen schönen Blick über das Neckartal. Für einen Besuch mit Museum und Spaziergang sollte man etwa zwei Stunden einplanen.\n\nAn der A81 gibt es laut unserer Quelle zwei Tafeln für „Schillerstadt Marbach“: bei Kilometer 553,7 in Fahrtrichtung Süden und bei Kilometer 562,1 in Fahrtrichtung Norden. Von der Autobahn bis Marbach am Neckar sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Geburtshaus_Friedrich_Schiller_in_Marbach.JPG/1920px-Geburtshaus_Friedrich_Schiller_in_Marbach.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Geburtshaus_Friedrich_Schiller_in_Marbach.JPG",
+      "urheber": "Usien",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Marbach am Neckar (Geburtshaus Friedrich Schiller in Marbach)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Marbach am Neckar",
+        "url": "https://de.wikipedia.org/wiki/Marbach_am_Neckar"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-926",
+    "slug": "bluehendes-barock-und-schloss-ludwigsburg",
+    "titel": "Blühendes Barock und Schloss Ludwigsburg",
+    "schildtext": "Blühendes Barock · Schloss Ludwigsburg",
+    "autobahn": "A81",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 555.2
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 567.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "burg",
+    "ort": "Ludwigsburg",
+    "koordinaten_schild": {
+      "lat": 48.90294,
+      "lng": 9.15429,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.9,
+      "lng": 9.198
+    },
+    "beschreibung": "Das Residenzschloss Ludwigsburg ist eines der größten Barockschlösser Deutschlands. Herzog Eberhard Ludwig von Württemberg ließ es ab 1704 errichten, und rund um das Schloss entstand die Stadt Ludwigsburg. Mit Hunderten Räumen, Innenhöfen, einem Schlosstheater und mehreren Kapellen ist es riesig.\n\nBei Führungen sieht man Prunkräume aus Barock, Rokoko und Klassizismus. Im Schloss befinden sich außerdem Museen für Keramik, Mode und barocke Galerie. Die Gärten rund um das Schloss heißen Blühendes Barock. Sie wurden 1954 zu einer Gartenschau neu angelegt und sind seither für ihre Blumenpracht bekannt, mit barocken Beeten, einem Rosengarten und jedes Jahr einer großen Kürbisausstellung im Herbst.\n\nIm Märchengarten werden Märchen mit Figuren und Szenen nachgestellt, was ihn für Kinder besonders beliebt macht. Für Schloss und Gärten sollte man einen halben Tag einplanen.\n\nAn der A81 gibt es laut unserer Quelle zwei Tafeln für „Blühendes Barock und Schloss Ludwigsburg“: bei Kilometer 555,2 in Fahrtrichtung Süden und bei Kilometer 567,5 in Fahrtrichtung Norden. Von der Autobahn bis Ludwigsburg sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 9,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Springbrunnen_Schloss_Ludwigsburg.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Springbrunnen_Schloss_Ludwigsburg.jpg",
+      "urheber": "Immanuel Giel",
+      "lizenz": "Public domain",
+      "alt": "Foto: Blühendes Barock (Springbrunnen Schloss Ludwigsburg)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Blühendes Barock",
+        "url": "https://de.wikipedia.org/wiki/Bl%C3%BChendes_Barock"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-927",
+    "slug": "altstadt-bietigheim-bissingen",
+    "titel": "Altstadt Bietigheim",
+    "schildtext": "Altstadt Bietigheim",
+    "autobahn": "A81",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 559.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "stadt",
+    "ort": "Bietigheim-Bissingen",
+    "koordinaten_schild": {
+      "lat": 48.9263,
+      "lng": 9.16539,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.9585,
+      "lng": 9.131
+    },
+    "beschreibung": "Bietigheim ist der ältere Teil der Stadt Bietigheim-Bissingen im Landkreis Ludwigsburg, nördlich von Stuttgart. Die Altstadt liegt an der Mündung der Metter in die Enz und gehört zu den schönsten Fachwerkaltstädten in Württemberg.\n\nRund um den Marktplatz mit dem Marktbrunnen stehen prächtige Fachwerkhäuser, das Rathaus und das Hornmoldhaus, ein Renaissancebau mit bemalten Räumen, in dem heute das Stadtmuseum untergebracht ist. Teile der Stadtmauer mit dem Unteren Tor sind erhalten. Durch die Gassen lässt sich die Altstadt gut zu Fuß erkunden.\n\nAm Rand der Stadt überspannt der Enzviadukt das Tal, eine Eisenbahnbrücke aus Sandstein aus der Mitte des 19. Jahrhunderts mit zahlreichen Bögen. Sie ist eines der Wahrzeichen der Stadt und auch vom Enzufer aus gut zu sehen. Für einen Bummel sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Altstadt Bietigheim“ steht laut unserer Quelle an der A81 bei Kilometer 559,1 in Fahrtrichtung Süden. Von der Autobahn bis Bietigheim-Bissingen sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 9,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Bietigheim-Bissingen",
+        "url": "https://de.wikipedia.org/wiki/Bietigheim-Bissingen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-928",
+    "slug": "festung-hohenasperg",
+    "titel": "Festung Hohenasperg",
+    "schildtext": "Festung Hohenasperg",
+    "autobahn": "A81",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 564
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "museum",
+    "ort": "Asperg",
+    "koordinaten_schild": {
+      "lat": 48.91042,
+      "lng": 9.15438,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.9103,
+      "lng": 9.1383
+    },
+    "beschreibung": "Der Hohenasperg ist ein Berg bei der Stadt Asperg im Landkreis Ludwigsburg, der weit über das flache Land ringsum aufragt. Von 1535 bis 1693 war hier eine Festung des Landes Württemberg. Seit dem frühen 18. Jahrhundert dient sie als Gefängnis und war im Volksmund als Tränenberg gefürchtet.\n\nBekannte Gefangene waren der Dichter Christian Friedrich Daniel Schubart, der hier zehn Jahre ohne Prozess eingesperrt war, weil er den Herzog kritisiert hatte, und später Demokraten der Revolution von 1848. Heute befindet sich auf dem Berg ein Justizvollzugskrankenhaus.\n\nIn einem Teil der Festung zeigt das Museum Hohenasperg – Ein deutsches Gefängnis die Schicksale von Gefangenen aus mehreren Jahrhunderten. Vom Berg hat man einen weiten Blick über Ludwigsburg und das Neckarland. Für Museum und Rundgang sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Festung Hohenasperg“ steht laut unserer Quelle an der A81 bei Kilometer 564 in Fahrtrichtung Süden. Von der Autobahn bis Asperg sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Aerial_image_of_the_Hohenasperg_fortress.jpg/1920px-Aerial_image_of_the_Hohenasperg_fortress.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Hohenasperg_fortress.jpg",
+      "urheber": "Carsten Steger",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Festung Hohenasperg (Aerial image of the Hohenasperg fortress)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Festung Hohenasperg",
+        "url": "https://de.wikipedia.org/wiki/Festung_Hohenasperg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-929",
+    "slug": "keltenmuseum-hochdorf",
+    "titel": "Keltenmuseum Hochdorf",
+    "schildtext": "Keltenmuseum Hochdorf/Enz",
+    "autobahn": "A81",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 570.3
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 575.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "museum",
+    "ort": "Eberdingen-Hochdorf",
+    "koordinaten_schild": {
+      "lat": 48.83261,
+      "lng": 9.08829,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.8892,
+      "lng": 9.0035
+    },
+    "beschreibung": "Am Rand von Hochdorf, einem Ortsteil von Eberdingen westlich von Ludwigsburg, entdeckten Archäologen 1978 ein unberührtes keltisches Fürstengrab. Es stammt aus der Zeit um 530 vor Christus und gehört zu den bedeutendsten Funden der keltischen Archäologie in Europa.\n\nDer Tote, ein Fürst, lag auf einem bronzenen Liegesofa, das auf kleinen Figuren mit Rädern stand. Er trug goldene Schuhbeschläge, einen goldenen Halsreif und weiteren Schmuck. Im Grab fanden sich außerdem ein großer Bronzekessel aus Griechenland, Trinkhörner und ein vierrädriger Wagen. Die Funde zeigen, wie reich und weit vernetzt die keltischen Herrscher waren.\n\nDas Keltenmuseum Hochdorf zeigt eine originalgetreue Rekonstruktion der Grabkammer mit Repliken der Funde und erklärt das Leben der Kelten. Daneben wurde der Grabhügel wieder aufgeschüttet, und ein keltisches Gehöft ist nachgebaut. Für den Besuch sollte man ein bis zwei Stunden einplanen.\n\nAn der A81 gibt es laut unserer Quelle zwei Tafeln für „Keltenmuseum Hochdorf“: bei Kilometer 570,3 in Fahrtrichtung Süden und bei Kilometer 575,3 in Fahrtrichtung Norden. Von der Autobahn bis Eberdingen-Hochdorf sind es nach unserer Schätzung rund 15 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 15,
+    "abstecher_min": 13,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Keltengrabhuegel_Hochdorf.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Keltengrabhuegel_Hochdorf.jpg",
+      "urheber": "Detlef Meissner",
+      "lizenz": "CC BY 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by/2.5",
+      "alt": "Foto: Keltenmuseum Hochdorf (Keltengrabhuegel Hochdorf)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Keltenmuseum Hochdorf",
+        "url": "https://de.wikipedia.org/wiki/Keltenmuseum_Hochdorf"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-930",
+    "slug": "schaeferlaufstadt-markgroeningen",
+    "titel": "Schäferlaufstadt Markgröningen",
+    "schildtext": "Schäferlaufstadt Markgröningen",
+    "autobahn": "A81",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 571.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "stadt",
+    "ort": "Markgröningen",
+    "koordinaten_schild": {
+      "lat": 48.88894,
+      "lng": 9.14753,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.9047,
+      "lng": 9.0808
+    },
+    "beschreibung": "Markgröningen ist eine Stadt im Landkreis Ludwigsburg an der Deutschen Fachwerkstraße. Die frühere Reichs- und Residenzstadt hat eine gut erhaltene Altstadt mit zahlreichen Fachwerkhäusern.\n\nBesonders eindrucksvoll ist das Rathaus, eines der größten und schönsten Fachwerkrathäuser in Süddeutschland. Ringsum stehen Bürgerhäuser, und die Bartholomäuskirche mit ihren zwei Türmen überragt die Stadt. Das Wimpelinhaus und andere Bauten zeigen, wie wohlhabend Markgröningen einst war.\n\nDen Beinamen Schäferlaufstadt verdankt die Stadt dem Schäferlauf, einem der ältesten Volksfeste in Württemberg. Er wird seit Jahrhunderten jedes Jahr im August gefeiert. Höhepunkt ist ein Wettlauf von Schäfern barfuß über ein Stoppelfeld, dazu gibt es einen Festumzug und Schäfertänze. Für einen Bummel durch die Altstadt sollte man etwa eine Stunde einplanen.\n\nDie braune Tafel für „Schäferlaufstadt Markgröningen“ steht laut unserer Quelle an der A81 bei Kilometer 571,5 in Fahrtrichtung Norden. Von der Autobahn bis Markgröningen sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 9,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Markgr%C3%B6ningen_Evang._Bartholom%C3%A4uskirche.JPG/1920px-Markgr%C3%B6ningen_Evang._Bartholom%C3%A4uskirche.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Markgr%C3%B6ningen_Evang._Bartholom%C3%A4uskirche.JPG",
+      "urheber": "Bear62",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Markgröningen (Markgröningen Evang. Bartholomäuskirche)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Markgröningen",
+        "url": "https://de.wikipedia.org/wiki/Markgr%C3%B6ningen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-931",
+    "slug": "engelberg-leonberg",
+    "titel": "Engelberg Leonberg",
+    "schildtext": "Engelberg",
+    "autobahn": "A81",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 579.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "natur",
+    "ort": "Leonberg",
+    "koordinaten_schild": {
+      "lat": 48.82194,
+      "lng": 9.07636,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.8019,
+      "lng": 9.0253
+    },
+    "beschreibung": "Der Engelberg ist ein 481 Meter hoher Bergsporn östlich der Leonberger Altstadt, etwa elf Kilometer westlich von Stuttgart. Auf ihm steht ein Aussichtsturm, von dem man über Leonberg, das Strohgäu und bis zum Schwarzwald blicken kann.\n\nUnter dem Engelberg verläuft der Engelbergbasistunnel der A81, einer der wichtigsten Autobahntunnel in der Region Stuttgart. Wer hier durchfährt, ahnt meist nicht, dass oben ein Wald mit Wanderwegen und Aussicht liegt. Ein Weg führt durch den Wald zum Turm, der nicht weit vom Ortsrand entfernt ist.\n\nDie Altstadt von Leonberg liegt direkt nebenan und lohnt einen Abstecher. Sie hat einen schönen Marktplatz mit Fachwerkhäusern. Am Schloss liegt der Pomeranzengarten, einer der wenigen erhaltenen Terrassengärten der Renaissance in Deutschland. Für den Aufstieg zum Turm und einen Bummel durch die Altstadt sollte man etwa eine Stunde einplanen.\n\nDie braune Tafel für „Engelberg Leonberg“ steht laut unserer Quelle an der A81 bei Kilometer 579,2 in Fahrtrichtung Süden. Von der Autobahn bis Leonberg sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 11,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Engelbergturm_HDR2.jpg/1920px-Engelbergturm_HDR2.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Engelbergturm_HDR2.jpg",
+      "urheber": "Packnhat",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Engelberg (Leonberg) (Engelbergturm HDR2)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Engelberg (Leonberg)",
+        "url": "https://de.wikipedia.org/wiki/Engelberg_(Leonberg)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-932",
+    "slug": "martinskirche-sindelfingen",
+    "titel": "Martinskirche Sindelfingen",
+    "schildtext": "Martinskirche Sindelfingen",
+    "autobahn": "A81",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 592.1
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 596.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "kirche",
+    "ort": "Sindelfingen",
+    "koordinaten_schild": {
+      "lat": 48.69375,
+      "lng": 9.00056,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.7109,
+      "lng": 9.0014
+    },
+    "beschreibung": "Die Martinskirche ist die evangelische Hauptkirche von Sindelfingen im Landkreis Böblingen. Sie wurde im späten 11. Jahrhundert als romanische Basilika gebaut und gehört zu den ältesten Kirchen in Baden-Württemberg. Bis zur Reformation war sie die Kirche eines Chorherrenstifts.\n\nDer Bau ist schlicht und eindrucksvoll. Säulen mit Würfelkapitellen tragen die Arkaden des Mittelschiffs, und der Innenraum vermittelt noch gut den Eindruck einer romanischen Kirche. Der freistehende Glockenturm ist später hinzugekommen. Bei Renovierungen wurden Reste mittelalterlicher Wandmalereien freigelegt.\n\nSindelfingen ist heute vor allem als Standort eines großen Mercedes-Benz-Werks bekannt. Die Altstadt mit Fachwerkhäusern rund um die Martinskirche zeigt aber eine andere, ältere Seite der Stadt. Für einen kurzen Halt ist ein Besuch der Kirche und ein Spaziergang durch die Gassen lohnend.\n\nAn der A81 gibt es laut unserer Quelle zwei Tafeln für „Martinskirche Sindelfingen“: bei Kilometer 592,1 in Fahrtrichtung Süden und bei Kilometer 596,3 in Fahrtrichtung Norden. Von der Autobahn bis Sindelfingen sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 10,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Martinskirche_Sindelfingen_20-04-2019_13.jpg/1920px-Martinskirche_Sindelfingen_20-04-2019_13.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Martinskirche_Sindelfingen_20-04-2019_13.jpg",
+      "urheber": "Giftzwerg 88",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Martinskirche (Sindelfingen) (Martinskirche Sindelfingen 20 04 2019 13)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Martinskirche (Sindelfingen)",
+        "url": "https://de.wikipedia.org/wiki/Martinskirche_(Sindelfingen)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-933",
+    "slug": "historische-altstadt-waldenbuch",
+    "titel": "Historische Altstadt Waldenbuch",
+    "schildtext": "Historische Altstadt Waldenbuch",
+    "autobahn": "A81",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 593.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "stadt",
+    "ort": "Waldenbuch",
+    "koordinaten_schild": {
+      "lat": 48.70557,
+      "lng": 9.04887,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.6372,
+      "lng": 9.1317
+    },
+    "beschreibung": "Waldenbuch ist eine Kleinstadt im Landkreis Böblingen am Rand des Schönbuchs, eines großen Waldgebiets südlich von Stuttgart. Die kleine Altstadt liegt auf einem Hügel über dem Aichtal und hat Fachwerkhäuser und ein Rathaus aus dem 16. Jahrhundert.\n\nÜber der Altstadt steht das Schloss Waldenbuch, ein früheres Jagdschloss der württembergischen Herzöge. Heute ist darin das Museum der Alltagskultur untergebracht, eine Abteilung des Landesmuseums Württemberg, das zeigt, wie Menschen im Südwesten früher gewohnt, gearbeitet und ihre Freizeit verbracht haben.\n\nBekannt ist Waldenbuch aber vor allem als Sitz des Schokoladenherstellers Ritter Sport. Neben dem Firmensitz gibt es ein Schokoladengeschäft, ein Schokomuseum und das Museum Ritter, ein Kunstmuseum mit Werken der abstrakten, quadratischen Kunst, passend zur Form der Schokolade. Für einen Besuch sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Historische Altstadt Waldenbuch“ steht laut unserer Quelle an der A81 bei Kilometer 593,7 in Fahrtrichtung Norden. Von der Autobahn bis Waldenbuch sind es nach unserer Schätzung rund 20 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 20,
+    "abstecher_min": 26,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Waldenbuch_vm01.jpg/1920px-Waldenbuch_vm01.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Waldenbuch_vm01.jpg",
+      "urheber": "Veit Mueller / Veitmueller in der Wikipedia auf Deutsch",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Waldenbuch (Waldenbuch vm01)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_8xx&oldid=249323645"
+      },
+      {
+        "titel": "Wikipedia: Waldenbuch",
+        "url": "https://de.wikipedia.org/wiki/Waldenbuch"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
   }
 ]
