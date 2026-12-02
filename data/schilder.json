@@ -84109,5 +84109,596 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1510",
+    "slug": "schloss-waechtersbach",
+    "titel": "Schloss Wächtersbach",
+    "schildtext": "Schloss Wächtersbach",
+    "autobahn": "A66",
+    "richtung": null,
+    "tafeln": [],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "burg",
+    "ort": "Wächtersbach",
+    "koordinaten_schild": {
+      "lat": 50.24066,
+      "lng": 9.29918,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.2589,
+      "lng": 9.2861
+    },
+    "beschreibung": "Schloss Wächtersbach ist eine frühere Wasserburg in der Stadt Wächtersbach im Main-Kinzig-Kreis. Die Anlage entstand im Mittelalter als Jagdhof und Burg in der Niederung der Kinzig und wurde später zum Schloss ausgebaut. Über Jahrhunderte war sie Residenz der Grafen und späteren Fürsten zu Ysenburg-Büdingen-Wächtersbach.\n\nDas Schloss besteht aus mehreren Flügeln um einen Hof, mit Türmen und einem Wassergraben, der die frühere Wehrfunktion erkennen lässt. Die Gebäude stammen aus unterschiedlichen Epochen, von der Gotik bis zum 19. Jahrhundert. Nach langem Leerstand wurde das Schloss in den letzten Jahren saniert und wird für Wohnungen, Veranstaltungen und Gastronomie genutzt; die Innenräume sind daher nicht wie ein Museum zugänglich.\n\nRund um das Schloss liegt ein Park, und die kleine Altstadt von Wächtersbach mit Fachwerkhäusern lädt zum Bummeln ein. Bekannt war der Ort lange für seine Steingutfabrik. Für einen Spaziergang sollte man etwa eine Stunde einplanen.\n\nDie braune Tafel für „Schloss Wächtersbach“ steht laut unserer Quelle an der A66; Kilometer und Fahrtrichtung haben wir noch nicht erfasst. Von der Autobahn bis Wächtersbach sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Schloss_W%C3%A4chtersbach.JPG/1920px-Schloss_W%C3%A4chtersbach.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schloss_W%C3%A4chtersbach.JPG",
+      "urheber": "BXXXD in der Wikipedia auf Deutsch",
+      "lizenz": "Public domain",
+      "alt": "Foto: Schloss Wächtersbach (Schloss Wächtersbach)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Schloss Wächtersbach",
+        "url": "https://de.wikipedia.org/wiki/Schloss_W%C3%A4chtersbach"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1511",
+    "slug": "historische-altstadt-hofheim-am-taunus",
+    "titel": "Historische Altstadt Hofheim am Taunus",
+    "schildtext": "Historische Altstadt · Hofheim am Taunus",
+    "autobahn": "A66",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 7.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "stadt",
+    "ort": "Hofheim am Taunus",
+    "koordinaten_schild": {
+      "lat": 50.07005,
+      "lng": 8.47075,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.0876,
+      "lng": 8.4447
+    },
+    "beschreibung": "Hofheim am Taunus ist die Kreisstadt des Main-Taunus-Kreises und liegt am Südrand des Taunus zwischen Frankfurt und Wiesbaden. Trotz der Nähe zu den Großstädten hat sich Hofheim eine gemütliche Altstadt bewahrt, auf die die Tafel hinweist.\n\nIn den Gassen stehen zahlreiche Fachwerkhäuser aus mehreren Jahrhunderten, dazu Reste der Stadtmauer mit einem Turm und das alte Rathaus. Die katholische Pfarrkirche St. Peter und Paul hat einen gotischen Turm. Das Stadtmuseum zeigt neben der Stadtgeschichte Werke von Künstlern, die in Hofheim lebten, darunter die Malerin Marianne von Werefkin, die zum Umfeld des Blauen Reiters gehörte.\n\nOberhalb der Stadt liegt der Kapellenberg mit der Wallfahrtskapelle Maria vom Berge und dem Meisterturm, einem Aussichtsturm. Von dort blickt man weit über das Rhein-Main-Gebiet. Wanderwege führen in den Taunus. Für die Altstadt sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Historische Altstadt Hofheim am Taunus“ steht laut unserer Quelle an der A66 bei Kilometer 7,6 in Fahrtrichtung Westen. Von der Autobahn bis Hofheim am Taunus sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 9,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Hofheim_Altes_Rathaus_20091008.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Hofheim_Altes_Rathaus_20091008.jpg",
+      "urheber": "Rudolf Stricker",
+      "lizenz": "Attribution",
+      "alt": "Foto: Hofheim am Taunus (Hofheim Altes Rathaus 20091008)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Hofheim am Taunus",
+        "url": "https://de.wikipedia.org/wiki/Hofheim_am_Taunus"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1512",
+    "slug": "historische-altstadt-hoechst",
+    "titel": "Historische Altstadt Höchst",
+    "schildtext": "Höchst · Historische Altstadt",
+    "autobahn": "A66",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 8.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "stadt",
+    "ort": "Frankfurt-Höchst",
+    "koordinaten_schild": {
+      "lat": 50.10144,
+      "lng": 8.53318,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.0989,
+      "lng": 8.5467
+    },
+    "beschreibung": "Höchst ist ein Stadtteil im Westen von Frankfurt am Main, an der Mündung der Nidda in den Main. Bis 1928 war Höchst eine eigene Stadt, und anders als die Frankfurter Altstadt wurde die Höchster Altstadt im Zweiten Weltkrieg kaum zerstört. Sie gilt daher als eines der größten erhaltenen Fachwerkensembles im Rhein-Main-Gebiet.\n\nZu den Sehenswürdigkeiten gehört die Justinuskirche, deren Kern aus dem 9. Jahrhundert stammt; sie ist eines der ältesten erhaltenen Gebäude in Frankfurt. Das Höchster Schloss mit seinem markanten Turm war Sitz der Mainzer Erzbischöfe, und der Bolongaropalast ist ein prächtiger Barockbau einer Kaufmannsfamilie. Am Schlossplatz und in den Gassen stehen viele Fachwerkhäuser.\n\nHöchst war außerdem Sitz der Farbwerke Hoechst, eines großen Chemiekonzerns. Bekannt ist die Höchster Porzellanmanufaktur, deren Ware man in einem Museum sehen kann. Für die Altstadt sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Historische Altstadt Höchst“ steht laut unserer Quelle an der A66 bei Kilometer 8,1 in Fahrtrichtung Osten. Von der Autobahn bis Frankfurt-Höchst sind es nach unserer Schätzung rund 1 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 1,
+    "abstecher_min": 4,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/H%C3%B6chster_Mainufer_Batterie_2.jpg/1920px-H%C3%B6chster_Mainufer_Batterie_2.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:H%C3%B6chster_Mainufer_Batterie_2.jpg",
+      "urheber": "EvaK",
+      "lizenz": "CC BY-SA 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt": "Foto: Frankfurt-Höchst (Höchster Mainufer Batterie 2)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Frankfurt-Höchst",
+        "url": "https://de.wikipedia.org/wiki/Frankfurt-H%C3%B6chst"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1513",
+    "slug": "weinland-rheingau",
+    "titel": "Weinland Rheingau",
+    "schildtext": "Weinland Rheingau",
+    "autobahn": "A66",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 34.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "natur",
+    "ort": "Eltville am Rhein",
+    "koordinaten_schild": {
+      "lat": 50.05272,
+      "lng": 8.21228,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.01,
+      "lng": 8.05
+    },
+    "beschreibung": "Der Rheingau ist eines der bekanntesten Weinanbaugebiete Deutschlands. Er erstreckt sich westlich von Wiesbaden auf einem schmalen Streifen am Nordufer des Rheins bis nach Lorchhausen. Weil der Rhein hier von Ost nach West fließt, liegen die Weinberge an Südhängen, die viel Sonne bekommen, geschützt vom Taunus im Norden.\n\nVor allem Riesling wird hier angebaut, außerdem Spätburgunder. Die Weinorte wie Eltville, Oestrich-Winkel, Geisenheim, Rüdesheim und Assmannshausen haben Fachwerkhäuser, Gutshöfe und zahlreiche Weinstuben. Das frühere Zisterzienserkloster Eberbach, in dem Szenen des Films Der Name der Rose gedreht wurden, und Schloss Johannisberg gehören zu den berühmtesten Weingütern.\n\nDer Rheingauer Rieslingpfad führt durch die Weinberge mit weiten Blicken auf den Rhein. Die Drosselgasse in Rüdesheim und das Niederwalddenkmal sind beliebte Ziele. Für einen Abstecher sollte man einen ganzen Tag einplanen.\n\nDie braune Tafel für „Weinland Rheingau“ steht laut unserer Quelle an der A66 bei Kilometer 34,5 in Fahrtrichtung Westen. Von der Autobahn bis Eltville am Rhein sind es nach unserer Schätzung rund 14 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 14,
+    "abstecher_min": 11,
+    "abstecher_index": 3,
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Rheingau (Weinanbaugebiet)",
+        "url": "https://de.wikipedia.org/wiki/Rheingau_(Weinanbaugebiet)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1514",
+    "slug": "historischer-kurpark-wilhelmsbad",
+    "titel": "Historischer Kurpark Wilhelmsbad",
+    "schildtext": "Wilhelmsbad · Historischer Kurpark",
+    "autobahn": "A66",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 118.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "natur",
+    "ort": "Hanau-Wilhelmsbad",
+    "koordinaten_schild": {
+      "lat": 50.15515,
+      "lng": 8.87835,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.1481,
+      "lng": 8.8822
+    },
+    "beschreibung": "Der Staatspark Wilhelmsbad ist eine ehemalige Kuranlage im Nordwesten von Hanau. Erbprinz Wilhelm von Hessen-Kassel ließ sie ab 1777 an einer Heilquelle anlegen. Für kurze Zeit war Wilhelmsbad ein beliebter Badeort des Adels, doch die Quelle war nicht ergiebig genug, und der Kurbetrieb ging bald zurück.\n\nErhalten ist eine einzigartige Anlage aus dem späten 18. Jahrhundert: eine Reihe von Kurgebäuden, die an einer Allee aufgereiht sind, darunter der Arkadenbau mit dem früheren Comoedienhaus. Der Park ist einer der frühesten Landschaftsgärten im englischen Stil in Deutschland. Darin verteilt stehen Bauten wie die künstliche Burgruine auf einer Insel, in der der Erbprinz wohnte, eine Eremitage, eine Pyramide und ein Karussell aus dem 18. Jahrhundert, das zu den ältesten erhaltenen gehört.\n\nIm Park lässt es sich angenehm spazieren, und in einem der Kurgebäude ist das Hessische Puppenmuseum untergebracht. Für den Besuch sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Historischer Kurpark Wilhelmsbad“ steht laut unserer Quelle an der A66 bei Kilometer 118,4 in Fahrtrichtung Osten. Von der Autobahn bis Hanau-Wilhelmsbad sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Hanau_-_Schloss_Wilhelmsbad_-_Panorama_1127-52_b.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Hanau_-_Schloss_Wilhelmsbad_-_Panorama_1127-52_b.jpg",
+      "urheber": "Sven Teschke",
+      "lizenz": "CC BY-SA 3.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "alt": "Foto: Wilhelmsbad (Hanau   Schloss Wilhelmsbad   Panorama 1127 52 b)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Wilhelmsbad",
+        "url": "https://de.wikipedia.org/wiki/Wilhelmsbad"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1515",
+    "slug": "kinzigtal-vogelsberg-spessart",
+    "titel": "Kinzigtal, Vogelsberg und Spessart",
+    "schildtext": "Kinzigtal · Vogelsberg Spessart",
+    "autobahn": "A66",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 139.7
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 181.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "natur",
+    "ort": "Gelnhausen",
+    "koordinaten_schild": {
+      "lat": 50.24182,
+      "lng": 9.30416,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.25,
+      "lng": 9.3
+    },
+    "beschreibung": "Die Kinzig ist ein etwa 86 Kilometer langer Fluss im Osten Hessens. Sie entspringt bei Sterbfritz, fließt durch den Main-Kinzig-Kreis nach Südwesten und mündet in Hanau in den Main. Ihr Tal trennt zwei Mittelgebirge: im Norden den Vogelsberg, das größte zusammenhängende Vulkangebiet Mitteleuropas, im Süden den Spessart mit seinen ausgedehnten Laubwäldern.\n\nDurch das Kinzigtal führte schon im Mittelalter die Via Regia, eine wichtige Handelsstraße von Frankfurt nach Leipzig. Daher reihen sich hier alte Städte aneinander: Gelnhausen mit der Kaiserpfalz Barbarossas, Wächtersbach, die Kurorte Bad Orb und Bad Soden-Salmünster, Steinau mit den Erinnerungen an die Brüder Grimm und Schlüchtern mit seinem Kloster.\n\nDer Vogelsberg und der Spessart sind Naturparks mit vielen Wanderwegen, und an der Kinzig entlang verläuft ein Radweg. Für einen Abstecher sollte man einen ganzen Tag einplanen.\n\nAn der A66 gibt es laut unserer Quelle zwei Tafeln für „Kinzigtal, Vogelsberg und Spessart“: bei Kilometer 139,7 in Fahrtrichtung Osten und bei Kilometer 181,4 in Fahrtrichtung Westen. Von der Autobahn bis Gelnhausen sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 3,
+    "abstecher_index": 4,
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1516",
+    "slug": "kaiserpfalz-gelnhausen",
+    "titel": "Kaiserpfalz Gelnhausen",
+    "schildtext": "Kaiserpfalz Gelnhausen",
+    "autobahn": "A66",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 147
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 153.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "burg",
+    "ort": "Gelnhausen",
+    "koordinaten_schild": {
+      "lat": 50.2011,
+      "lng": 9.19919,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.2,
+      "lng": 9.1956
+    },
+    "beschreibung": "Die Kaiserpfalz Gelnhausen, auch Barbarossaburg genannt, liegt auf einer Insel in der Kinzig. Sie geht wie die benachbarte Stadt Gelnhausen, die 1170 gegründet wurde, auf Kaiser Friedrich I. Barbarossa zurück. Pfalzen waren Stützpunkte, in denen die reisenden Kaiser mit ihrem Hof Station machten und Reichstage abhielten. 1180 fand hier ein berühmter Hoftag statt, auf dem Heinrich der Löwe entmachtet wurde.\n\nVon der Pfalz sind eindrucksvolle Ruinen erhalten, vor allem die Mauern des Palas mit reich verzierten Arkaden und Säulen aus rotem Sandstein, die zu den schönsten Zeugnissen staufischer Baukunst zählen. Auch die Torhalle mit einer Kapelle darüber und Teile der Ringmauer stehen noch.\n\nGelnhausen selbst hat eine sehenswerte Altstadt am Hang mit der Marienkirche, deren Türme das Stadtbild prägen, dem Romanischen Haus und Fachwerkhäusern. Für Pfalz und Altstadt sollte man ein bis zwei Stunden einplanen.\n\nAn der A66 gibt es laut unserer Quelle zwei Tafeln für „Kaiserpfalz Gelnhausen“: bei Kilometer 147 in Fahrtrichtung Osten und bei Kilometer 153,9 in Fahrtrichtung Westen. Von der Autobahn bis Gelnhausen sind es nach unserer Schätzung rund 1 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 1,
+    "abstecher_min": 2,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Gelnhausen_Kaiserpfalz.jpg/1920px-Gelnhausen_Kaiserpfalz.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Gelnhausen_Kaiserpfalz.jpg",
+      "urheber": "Presse03",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Kaiserpfalz Gelnhausen (Gelnhausen Kaiserpfalz)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Kaiserpfalz Gelnhausen",
+        "url": "https://de.wikipedia.org/wiki/Kaiserpfalz_Gelnhausen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1517",
+    "slug": "heilbad-bad-orb",
+    "titel": "Heilbad Bad Orb",
+    "schildtext": "Heilbad Bad Orb",
+    "autobahn": "A66",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 155.7
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 161.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "stadt",
+    "ort": "Bad Orb",
+    "koordinaten_schild": {
+      "lat": 50.24465,
+      "lng": 9.32587,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.2278,
+      "lng": 9.3481
+    },
+    "beschreibung": "Bad Orb ist eine Kurstadt im Main-Kinzig-Kreis, die in einem Tal inmitten der Wälder des Spessarts liegt. Ihren Reichtum verdankte sie über Jahrhunderte den Solequellen: Seit dem Mittelalter wurde hier Salz gewonnen. Im 19. Jahrhundert begann man, die Sole für Heilbäder zu nutzen, und Orb wurde zum Kurort, der seit 1909 Bad Orb heißt.\n\nMitten im Kurpark steht ein großes Gradierwerk, eine hohe Wand aus Schwarzdorn, über die salzhaltiges Wasser rieselt. Die salzige Luft gilt als wohltuend für die Atemwege, und Besucher spazieren daran entlang. Die Toskana Therme bietet Solebecken, in denen man wie im Meer schwebt. Die kleine Altstadt hat Fachwerkhäuser und die Kirche St. Martin.\n\nRund um die Stadt laden die Wälder des Spessarts zu Wanderungen ein. Für einen Spaziergang am Gradierwerk und durch die Stadt sollte man etwa zwei Stunden einplanen.\n\nAn der A66 gibt es laut unserer Quelle zwei Tafeln für „Heilbad Bad Orb“: bei Kilometer 155,7 in Fahrtrichtung Osten und bei Kilometer 161,3 in Fahrtrichtung Westen. Von der Autobahn bis Bad Orb sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/68/Bad_Orb%2C_Rathaus.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bad_Orb,_Rathaus.JPG",
+      "urheber": "Ulrich Stelzner",
+      "lizenz": "Public domain",
+      "alt": "Foto: Bad Orb (Bad Orb, Rathaus)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Bad Orb",
+        "url": "https://de.wikipedia.org/wiki/Bad_Orb"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1518",
+    "slug": "solequellen-bad-soden-salmuenster",
+    "titel": "Solequellen Bad Soden-Salmünster",
+    "schildtext": "Solequellen · Bad Soden-Salmünster",
+    "autobahn": "A66",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 163
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 169.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "stadt",
+    "ort": "Bad Soden-Salmünster",
+    "koordinaten_schild": {
+      "lat": 50.2816,
+      "lng": 9.3789,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.2842,
+      "lng": 9.3658
+    },
+    "beschreibung": "Bad Soden-Salmünster liegt im Kinzigtal zwischen den Naturparks Spessart und Hoher Vogelsberg. Die Stadt entstand 1974 aus der Vereinigung des Kurorts Bad Soden mit dem Städtchen Salmünster und mehreren Dörfern.\n\nIn Bad Soden sprudeln Solequellen, die schon früh zur Salzgewinnung genutzt wurden und heute der Kur dienen. Im Kurpark liegen die Spessart-Therme mit warmem Solewasser und ein Gradierwerk. Die Kurgäste schätzen die ruhige Lage im Grünen. Salmünster hat eine kleine Altstadt mit Fachwerkhäusern und einer barocken Franziskanerkirche, die zu einem früheren Kloster gehört.\n\nÜber Bad Soden thront die Burgruine Stolzenberg, zu der man hinaufwandern kann. Von dort hat man einen schönen Blick über das Kinzigtal. Der Kinzigtalsperre-Stausee in der Nähe ist ein beliebtes Ausflugsziel. Für einen Besuch sollte man ein bis zwei Stunden einplanen.\n\nAn der A66 gibt es laut unserer Quelle zwei Tafeln für „Solequellen Bad Soden-Salmünster“: bei Kilometer 163 in Fahrtrichtung Osten und bei Kilometer 169,5 in Fahrtrichtung Westen. Von der Autobahn bis Bad Soden-Salmünster sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/96/Bad_Soden-Salm%C3%BCnster_-_St._Peter_und-Paul_-_Kloster_0490.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bad_Soden-Salm%C3%BCnster_-_St._Peter_und-Paul_-_Kloster_0490.jpg",
+      "urheber": "Sven Teschke",
+      "lizenz": "CC BY-SA 3.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "alt": "Foto: Bad Soden-Salmünster (Bad Soden Salmünster   St. Peter und Paul   Kloster 0490)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Bad Soden-Salmünster",
+        "url": "https://de.wikipedia.org/wiki/Bad_Soden-Salm%C3%BCnster"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1519",
+    "slug": "brueder-grimm-stadt-steinau",
+    "titel": "Brüder-Grimm-Stadt Steinau",
+    "schildtext": "Brüder-Grimm-Stadt · Steinau an der Straße",
+    "autobahn": "A66",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 169.5
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 178.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "stadt",
+    "ort": "Steinau an der Straße",
+    "koordinaten_schild": {
+      "lat": 50.32216,
+      "lng": 9.44449,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.3117,
+      "lng": 9.4556
+    },
+    "beschreibung": "Steinau an der Straße ist eine Kleinstadt im Main-Kinzig-Kreis. Der Zusatz an der Straße bezieht sich auf die Via Regia, die alte Handelsstraße von Frankfurt nach Leipzig, die durch den Ort führte. Bekannt ist Steinau vor allem als Stadt der Brüder Grimm: Jacob und Wilhelm Grimm verbrachten hier einen Teil ihrer Kindheit, denn ihr Vater war Amtmann in Steinau.\n\nIhr Wohnhaus, das Amtshaus, ist heute das Brüder-Grimm-Haus, ein Museum über das Leben der Brüder, ihre Märchensammlung und ihr Wörterbuch. Daneben erhebt sich das Renaissanceschloss Steinau mit Wassergraben und Türmen, in dem eine weitere Ausstellung über die Grimms zu sehen ist. Im Marstall spielt das Puppentheater Die Holzköppe Märchen für Kinder.\n\nDie Altstadt hat Fachwerkhäuser, ein Rathaus und die Reinhardskirche. In der Nähe liegen der Erlebnispark Steinau und eine Tropfsteinhöhle. Für die Stadt sollte man etwa zwei Stunden einplanen.\n\nAn der A66 gibt es laut unserer Quelle zwei Tafeln für „Brüder-Grimm-Stadt Steinau“: bei Kilometer 169,5 in Fahrtrichtung Osten und bei Kilometer 178,3 in Fahrtrichtung Westen. Von der Autobahn bis Steinau an der Straße sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 4,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Schloss_Steinau_Panorama_Fotos_RL_-_Stitch_GD.jpg/1920px-Schloss_Steinau_Panorama_Fotos_RL_-_Stitch_GD.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schloss_Steinau_Panorama_Fotos_RL_-_Stitch_GD.jpg",
+      "urheber": "Fotografien von Rainer Lippert , zusammengefügt von mir, Grand-Duc",
+      "lizenz": "Public domain",
+      "alt": "Foto: Steinau an der Straße (Schloss Steinau Panorama Fotos RL   Stitch GD)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Steinau an der Straße",
+        "url": "https://de.wikipedia.org/wiki/Steinau_an_der_Stra%C3%9Fe"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1520",
+    "slug": "kloster-schluechtern",
+    "titel": "Kloster Schlüchtern",
+    "schildtext": "Ehemaliges Benediktinerkloster · Schlüchtern",
+    "autobahn": "A66",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 174.4
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 186.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "kirche",
+    "ort": "Schlüchtern",
+    "koordinaten_schild": {
+      "lat": 50.34546,
+      "lng": 9.52493,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.3459,
+      "lng": 9.5251
+    },
+    "beschreibung": "Das Kloster Schlüchtern ist eine ehemalige Benediktinerabtei im oberen Kinzigtal, am Rand der Stadt Schlüchtern. Es liegt dort, wo die alte Via Regia den Übergang über das Bergland zwischen Spessart, Vogelsberg und Rhön begann. Gegründet wurde es vermutlich im 8. oder 9. Jahrhundert, und es war im Mittelalter ein bedeutendes Kloster der Region.\n\nNach der Reformation wurde das Kloster aufgehoben. In den Gebäuden entstand eine Lateinschule, aus der das heutige Ulrich-von-Hutten-Gymnasium hervorging; der Humanist Ulrich von Hutten war hier Schüler. Erhalten sind die Klosterkirche mit ihrem romanischen Kern, die Huttenkapelle und Teile der Klausur. Besonders sehenswert ist die Krypta, eine der ältesten erhaltenen Räume der Anlage.\n\nDie Gebäude werden heute von der Schule und der Kirchengemeinde genutzt; Besichtigungen sind teils nur bei Führungen möglich. Für einen Besuch sollte man etwa eine Stunde einplanen.\n\nAn der A66 gibt es laut unserer Quelle zwei Tafeln für „Kloster Schlüchtern“: bei Kilometer 174,4 in Fahrtrichtung Osten und bei Kilometer 186,1 in Fahrtrichtung Westen. Von der Autobahn bis Schlüchtern sind es nach unserer Schätzung rund 1 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 1,
+    "abstecher_min": 1,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Kloster_Schl%C3%BCchtern_Westfassade_1.jpg/1920px-Kloster_Schl%C3%BCchtern_Westfassade_1.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Kloster_Schl%C3%BCchtern_Westfassade_1.jpg",
+      "urheber": "Reinhard Dietrich",
+      "lizenz": "CC0",
+      "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt": "Foto: Kloster Schlüchtern (Kloster Schlüchtern Westfassade 1)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Kloster Schlüchtern",
+        "url": "https://de.wikipedia.org/wiki/Kloster_Schl%C3%BCchtern"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
   }
 ]
