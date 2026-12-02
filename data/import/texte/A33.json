@@ -1,0 +1,79 @@
+[
+  {
+    "kandidaten": [
+      "dom-kaiserpfalz-residenzschloss"
+    ],
+    "titel": "Paderborn: Dom, Kaiserpfalz und Residenzschloss",
+    "kategorie": "kirche",
+    "ort": "Paderborn",
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "beschreibung": "Die Tafel nennt drei Sehenswürdigkeiten in Paderborn und Umgebung. Der Hohe Dom St. Maria, St. Liborius und St. Kilian ist die Kathedrale des Erzbistums Paderborn und liegt mitten in der Stadt. Der heutige Bau stammt überwiegend aus dem 13. Jahrhundert und hat einen mächtigen Westturm. Berühmt ist das Dreihasenfenster im Kreuzgang: Drei Hasen sind so angeordnet, dass jeder zwei Ohren zu haben scheint, obwohl es insgesamt nur drei sind.\n\nDirekt neben dem Dom wurden die Reste der Kaiserpfalz Karls des Großen ausgegraben. Hier traf Karl im Jahr 799 Papst Leo III., ein Treffen, das zu Karls Kaiserkrönung führte. Die Pfalz Heinrichs II. wurde rekonstruiert und beherbergt das Museum in der Kaiserpfalz. Unter dem Dom entspringen die Quellen der Pader, des kürzesten Flusses Deutschlands.\n\nDas barocke Residenzschloss in Schloß Neuhaus war Sitz der Fürstbischöfe und ist von einem schönen Schlosspark umgeben. Für alle drei sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "weltgroesstes-computermuseum"
+    ],
+    "titel": "Heinz Nixdorf MuseumsForum",
+    "kategorie": "museum",
+    "ort": "Paderborn",
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": true,
+    "beschreibung": "Das Heinz Nixdorf MuseumsForum in Paderborn gilt als größtes Computermuseum der Welt. Benannt ist es nach dem Paderborner Computerpionier und Unternehmer Heinz Nixdorf, dessen Firma in den 1970er- und 1980er-Jahren zu den bedeutendsten Computerherstellern Europas gehörte. Das Museum ist im früheren Verwaltungsgebäude seines Unternehmens untergebracht.\n\nDie Ausstellung führt durch 5000 Jahre Geschichte der Informationstechnik, von den ersten Schriftzeichen und Rechenhilfen wie dem Abakus über mechanische Rechenmaschinen, Schreibmaschinen und Lochkarten bis zu Großrechnern, Heimcomputern, dem Internet und künstlicher Intelligenz. Zu sehen sind auch ein Nachbau des ENIAC, eines der ersten elektronischen Rechner, und Roboter.\n\nAn vielen Stationen kann man selbst ausprobieren, wie Rechenmaschinen funktionieren, oder an alten Computern spielen. Das Museum spricht Familien und Technikbegeisterte gleichermaßen an. Für den Besuch sollte man zwei bis drei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "senne"
+    ],
+    "titel": "Senne",
+    "kategorie": "natur",
+    "ort": "Schloß Holte-Stukenbrock",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 51.86,
+      "lng": 8.7
+    },
+    "bundesland": "Nordrhein-Westfalen",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Die Senne ist eine Landschaft in Ostwestfalen-Lippe am Westhang des Teutoburger Waldes, zwischen Bielefeld und Paderborn. Sie ist eine weite Sandebene, die nach der Eiszeit aus Schmelzwasserablagerungen entstand. Die Böden sind nährstoffarm, deshalb prägten früher Heide, Wacholder und Kiefern das Bild.\n\nEin großer Teil der Senne ist seit über hundert Jahren Truppenübungsplatz. Gerade deshalb blieb die Landschaft weitgehend unbebaut und naturnah. Hier gibt es Heideflächen, Sanddünen, Bachtäler mit klaren Quellbächen und Moore, in denen seltene Pflanzen und Tiere leben. Auch die Senner Pferde, eine der ältesten Pferderassen Deutschlands, stammen von hier. Der Übungsplatz darf nur auf bestimmten Wegen betreten werden.\n\nAm Rand der Senne liegen Orte wie Schloß Holte-Stukenbrock, Hövelhof und Bad Lippspringe. Der Safaripark Stukenbrock und die Emsquellen bei Hövelhof sind beliebte Ziele. Für einen Abstecher sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "historischer-stadtkern-detmold-freilichtmuseum-detmold"
+    ],
+    "titel": "Detmold: Altstadt und Freilichtmuseum",
+    "kategorie": "museum",
+    "ort": "Detmold",
+    "besuchsdauer": "ein Tag",
+    "eintritt": true,
+    "beschreibung": "Detmold liegt im Zentrum von Ostwestfalen-Lippe am Fuß des Teutoburger Waldes. Bis 1918 war die Stadt Residenz der Fürsten zur Lippe, deren Schloss im Stil der Weserrenaissance mitten in der Altstadt steht. Die Altstadt hat zahlreiche Fachwerkhäuser, Gassen und einen Schlosspark.\n\nDie Tafel weist außerdem auf das LWL-Freilichtmuseum Detmold hin, das größte Freilichtmuseum Deutschlands. Auf einem weiten Gelände am Stadtrand stehen über hundert historische Gebäude aus ganz Westfalen: Bauernhöfe, Mühlen, Schmieden, eine Schule, eine Kapelle und ein kleines Dorf mit Läden und Wirtshaus. Gärten, Felder und alte Haustierrassen gehören dazu, und Handwerker zeigen ihre Arbeit. So erlebt man, wie die Menschen in Westfalen früher lebten.\n\nIn der Nähe liegen das Hermannsdenkmal und die Externsteine, zwei der bekanntesten Ziele im Teutoburger Wald. Für Freilichtmuseum und Altstadt sollte man einen ganzen Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "sparrenburg"
+    ],
+    "titel": "Sparrenburg Bielefeld",
+    "kategorie": "burg",
+    "ort": "Bielefeld",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Die Sparrenburg ist das Wahrzeichen von Bielefeld. Die Burg- und Festungsanlage liegt auf dem Sparrenberg, einem Höhenzug des Teutoburger Waldes direkt über der Altstadt. Sie wurde im 13. Jahrhundert von den Grafen von Ravensberg erbaut, um einen Pass durch den Teutoburger Wald zu sichern, und später zur Festung ausgebaut.\n\nVon der mittelalterlichen Burg sind Mauern und vor allem der rund 37 Meter hohe Turm erhalten. Wer hinaufsteigt, hat einen weiten Blick über Bielefeld und den Teutoburger Wald. Im 16. Jahrhundert entstanden mächtige Rondelle, also runde Bastionen, mit Kasematten. Unter der Burg verläuft ein System von Gängen, das man bei Führungen besichtigen kann.\n\nAuf dem Burggelände gibt es eine Gaststätte, und im Sommer findet hier ein großes Mittelalterfest statt, das Sparrenburgfest. Vom Burgberg führt ein Weg hinunter in die Altstadt. Für Burg und Turm sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "museum-boeckstiegel"
+    ],
+    "titel": "Museum Peter August Böckstiegel",
+    "kategorie": "museum",
+    "ort": "Werther (Westf.)",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "koordinaten_ziel": {
+      "lat": 52.0745,
+      "lng": 8.4335
+    },
+    "bundesland": "Nordrhein-Westfalen",
+    "beschreibung": "Das Museum Peter August Böckstiegel liegt in Arrode bei Werther, nordwestlich von Bielefeld. Es ist dem Maler, Grafiker und Bildhauer Peter August Böckstiegel gewidmet, der hier 1889 geboren wurde und 1951 starb. Er gilt als einer der bedeutenden Vertreter des westfälischen Expressionismus.\n\nBöckstiegel malte vor allem die Menschen und Landschaften seiner ländlichen Heimat: Bauern bei der Arbeit, Familienbilder, Felder und Gärten in kräftigen, leuchtenden Farben. Er war eng mit Künstlern in Dresden verbunden, wo er studierte und zeitweise lebte, kehrte aber immer wieder nach Arrode zurück. Im Nationalsozialismus galten seine Werke als entartet.\n\nDas Museum besteht aus seinem Geburtshaus, einem Fachwerkhaus, in dem Wohnräume und Atelier zu sehen sind, und einem modernen Museumsbau, der 2018 eröffnet wurde. Dort werden Gemälde, Grafiken und Skulpturen gezeigt. Für den Besuch sollte man ein bis zwei Stunden einplanen."
+  }
+]
