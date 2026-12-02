@@ -58475,5 +58475,1067 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1048",
+    "slug": "panorama-museum-bad-frankenhausen",
+    "titel": "Panorama Museum Bad Frankenhausen",
+    "schildtext": "Panorama Museum · Bad Frankenhausen",
+    "autobahn": "A71",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 6
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 10.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Thüringen",
+    "kategorie": "museum",
+    "ort": "Bad Frankenhausen",
+    "koordinaten_schild": {
+      "lat": 51.32121,
+      "lng": 11.24103,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.3661,
+      "lng": 11.1033
+    },
+    "beschreibung": "Auf dem Schlachtberg bei Bad Frankenhausen am Kyffhäuser steht ein runder Museumsbau, der ein einziges, gewaltiges Gemälde beherbergt. Der Leipziger Maler Werner Tübke schuf es zwischen 1976 und 1987 unter dem Titel Frühbürgerliche Revolution in Deutschland. Es ist rund 14 Meter hoch und über 120 Meter lang und zeigt Tausende Figuren.\n\nAnlass war der Bauernkrieg: 1525 wurde hier ein Heer aufständischer Bauern unter Thomas Müntzer von den Truppen der Fürsten vernichtend geschlagen. Tübke malte aber nicht nur die Schlacht, sondern ein Weltbild der Zeit um 1500, mit Szenen aus Religion, Wissenschaft, Kunst und Alltag, inspiriert von Malern wie Bruegel und Dürer. Man kann lange davor stehen und immer neue Details entdecken.\n\nDas Panorama gehört zu den größten Tafelbildern der Welt. Führungen helfen, die vielen Szenen zu verstehen. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nAn der A71 gibt es laut unserer Quelle zwei Tafeln für „Panorama Museum Bad Frankenhausen“: bei Kilometer 6 in Fahrtrichtung Süden und bei Kilometer 10,1 in Fahrtrichtung Norden. Von der Autobahn bis Bad Frankenhausen sind es nach unserer Schätzung rund 19 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 19,
+    "abstecher_min": 21,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/0b/S%C3%BCdharzreise_22_%E2%80%93_Panorama-Museum_in_Bad_Frankenhausen.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:S%C3%BCdharzreise_22_%E2%80%93_Panorama-Museum_in_Bad_Frankenhausen.jpg",
+      "urheber": "Andreas Vogel",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Bauernkriegspanorama (Südharzreise 22 – Panorama Museum in Bad Frankenhausen)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Bauernkriegspanorama",
+        "url": "https://de.wikipedia.org/wiki/Bauernkriegspanorama"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1049",
+    "slug": "goethe-chocolaterie-oldisleben",
+    "titel": "Goethe Chocolaterie Oldisleben",
+    "schildtext": "Goethe Chocolaterie & · Schaumanufaktur in Oldisleben",
+    "autobahn": "A71",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 11
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 11.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Thüringen",
+    "kategorie": "industrie",
+    "ort": "An der Schmücke-Oldisleben",
+    "koordinaten_schild": {
+      "lat": 51.3095,
+      "lng": 11.23716,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.3089,
+      "lng": 11.1722
+    },
+    "beschreibung": "Oldisleben ist eine Ortschaft der Landgemeinde An der Schmücke im Kyffhäuserkreis, im Norden Thüringens. Hier gibt es eine Schokoladenmanufaktur mit gläserner Produktion, die den Namen Goethes trägt und auf die die Tafel hinweist.\n\nIn der Schaumanufaktur kann man zusehen, wie Pralinen, Trüffel und Schokoladen von Hand hergestellt werden: wie die Masse temperiert, gegossen, gefüllt und verziert wird. In einem Laden werden die Erzeugnisse verkauft, und in einem Café kann man Schokolade und Kuchen probieren. Für Familien gibt es zeitweise Kurse, in denen man selbst Schokolade gestalten kann.\n\nOldisleben selbst ist ein kleiner Ort mit einer Kirche und einem früheren Kloster. Ringsum liegen die Felder des Thüringer Beckens und die Höhenzüge von Hainleite und Schmücke. Für Reisende auf der A71 ist die Manufaktur eine süße Pause abseits der Autobahn.\n\nAn der A71 gibt es laut unserer Quelle zwei Tafeln für „Goethe Chocolaterie Oldisleben“: bei Kilometer 11 in Fahrtrichtung Süden und bei Kilometer 11,2 in Fahrtrichtung Norden. Von der Autobahn bis An der Schmücke-Oldisleben sind es nach unserer Schätzung rund 25 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 25,
+    "abstecher_min": 18,
+    "abstecher_index": 2,
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Oldisleben.JPG/1920px-Oldisleben.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Oldisleben.JPG",
+      "urheber": "Michael Sander",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Oldisleben (Oldisleben)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Oldisleben",
+        "url": "https://de.wikipedia.org/wiki/Oldisleben"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1050",
+    "slug": "modellbahn-wiehe",
+    "titel": "Modellbahn Wiehe",
+    "schildtext": "Kultur mit Pfiff · Modellbahn Wiehe",
+    "autobahn": "A71",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 12
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 19.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Thüringen",
+    "kategorie": "museum",
+    "ort": "Roßleben-Wiehe",
+    "koordinaten_schild": {
+      "lat": 51.29473,
+      "lng": 11.23585,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.2612,
+      "lng": 11.4203
+    },
+    "beschreibung": "In der nordthüringischen Kleinstadt Wiehe, heute Teil von Roßleben-Wiehe, liegt eine der größten Modellbahnanlagen der Welt. Die Halle ist rund 12.000 Quadratmeter groß, und die Anlagen selbst nehmen etwa 3000 Quadratmeter ein.\n\nAuf den Anlagen fahren Hunderte Züge durch detailreich gestaltete Landschaften: durch Deutschland, die Alpen, Amerika und andere Länder, vorbei an Städten, Bahnhöfen, Bergen und Flüssen. Tausende kleine Figuren, Häuser und Fahrzeuge erzählen Geschichten. Eine Gartenbahn im Freien und Ausstellungen zu anderen Themen ergänzen das Angebot; unter dem Motto Kultur mit Pfiff gibt es auch Veranstaltungen.\n\nFür Familien und Eisenbahnfreunde ist die Modellbahn Wiehe ein Ziel für einen halben Tag oder mehr. In Wiehe gibt es außerdem ein Schloss und die Landschaft des Unstruttals. Die A71 führt nicht weit entfernt vorbei.\n\nAn der A71 gibt es laut unserer Quelle zwei Tafeln für „Modellbahn Wiehe“: bei Kilometer 12 in Fahrtrichtung Süden und bei Kilometer 19,2 in Fahrtrichtung Norden. Von der Autobahn bis Roßleben-Wiehe sind es nach unserer Schätzung rund 21 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 21,
+    "abstecher_min": 22,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Wiehe%2C_Modellbahnanlage%2C_Eisenbahnen_in_der_USA-4.jpg/1920px-Wiehe%2C_Modellbahnanlage%2C_Eisenbahnen_in_der_USA-4.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Wiehe,_Modellbahnanlage,_Eisenbahnen_in_der_USA-4.jpg",
+      "urheber": "Dguendel",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Modellbahn Wiehe (Wiehe, Modellbahnanlage, Eisenbahnen in der USA 4)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Modellbahn Wiehe",
+        "url": "https://de.wikipedia.org/wiki/Modellbahn_Wiehe"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1051",
+    "slug": "schloss-beichlingen",
+    "titel": "Schloss Beichlingen",
+    "schildtext": "Schloss Beichlingen",
+    "autobahn": "A71",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 24.9
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 34.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Thüringen",
+    "kategorie": "burg",
+    "ort": "Kölleda-Beichlingen",
+    "koordinaten_schild": {
+      "lat": 51.25851,
+      "lng": 11.20406,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.235,
+      "lng": 11.2603
+    },
+    "beschreibung": "Schloss Beichlingen liegt in der Ortschaft Beichlingen, etwa neun Kilometer nördlich von Kölleda im Landkreis Sömmerda. Es steht auf einem Höhenzug am Rand der Schmücke und blickt über das Thüringer Becken.\n\nDie Anlage geht auf eine mittelalterliche Burg der Grafen von Beichlingen zurück, eines bedeutenden Adelsgeschlechts in Thüringen. Später wurde sie zu einem Schloss mit Renaissancebauten umgebaut und gehörte lange der Familie von Werthern. Erhalten sind ein Bergfried, Wohnbauten und ein Innenhof. Nach Jahren des Verfalls wird das Schloss heute von einem privaten Besitzer saniert und für Veranstaltungen, Übernachtungen und Feste genutzt.\n\nVon den Mauern hat man einen weiten Blick über die Felder des Thüringer Beckens. Für Reisende auf der A71 ist Beichlingen ein ruhiger Abstecher, der sich mit der nahen Kaiserpfalz Memleben verbinden lässt.\n\nAn der A71 gibt es laut unserer Quelle zwei Tafeln für „Schloss Beichlingen“: bei Kilometer 24,9 in Fahrtrichtung Süden und bei Kilometer 34,4 in Fahrtrichtung Norden. Von der Autobahn bis Kölleda-Beichlingen sind es nach unserer Schätzung rund 18 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 18,
+    "abstecher_min": 16,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Schloss_Beichlingen_2006.jpg/1920px-Schloss_Beichlingen_2006.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schloss_Beichlingen_2006.jpg",
+      "urheber": "Varus111",
+      "lizenz": "Public domain",
+      "alt": "Foto: Schloss Beichlingen (Schloss Beichlingen 2006)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Schloss Beichlingen",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Beichlingen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1052",
+    "slug": "kloster-und-kaiserpfalz-memleben",
+    "titel": "Kloster und Kaiserpfalz Memleben",
+    "schildtext": "Kloster und Kaiserpfalz Memleben",
+    "autobahn": "A71",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 25.9
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 32.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen-Anhalt",
+    "kategorie": "kirche",
+    "ort": "Kaiserpfalz-Memleben",
+    "koordinaten_schild": {
+      "lat": 51.29711,
+      "lng": 11.23675,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.2664,
+      "lng": 11.4975
+    },
+    "beschreibung": "Memleben an der Unstrut war im 10. Jahrhundert ein bedeutender Ort des ostfränkischen Reiches. Hier lag eine Pfalz, in der die Könige auf ihren Reisen Station machten. König Heinrich I. starb hier 936, und sein Sohn Kaiser Otto der Große starb 973 ebenfalls in Memleben. Ottos Sohn Otto II. gründete daraufhin ein Kloster.\n\nVon der großen Klosterkirche aus ottonischer Zeit sind nur Grundmauern erhalten. Aus dem 13. Jahrhundert stammen die Ruinen einer späteren Kirche mit hohen Bögen und eine gut erhaltene Krypta. Ein Museum erzählt die Geschichte der Pfalz und des Klosters und zeigt Funde aus den Ausgrabungen. Memleben gehört zur Straße der Romanik.\n\nIm Klostergarten werden alte Heilpflanzen gezogen. Das Unstruttal mit Weinbergen und Burgen liegt vor der Tür. Für den Besuch sollte man ein bis zwei Stunden einplanen.\n\nAn der A71 gibt es laut unserer Quelle zwei Tafeln für „Kloster und Kaiserpfalz Memleben“: bei Kilometer 25,9 in Fahrtrichtung Süden und bei Kilometer 32,2 in Fahrtrichtung Norden. Von der Autobahn bis Kaiserpfalz-Memleben sind es nach unserer Schätzung rund 28 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 28,
+    "abstecher_min": 29,
+    "abstecher_index": 2,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Memleben_2017-07-17.jpg/1920px-Memleben_2017-07-17.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Memleben_2017-07-17.jpg",
+      "urheber": "Michael Köhler",
+      "lizenz": "CC BY 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt": "Foto: Pfalz und Kloster Memleben (Memleben 2017 07 17)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Pfalz und Kloster Memleben",
+        "url": "https://de.wikipedia.org/wiki/Pfalz_und_Kloster_Memleben"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1053",
+    "slug": "steinrinne-bilzingsleben",
+    "titel": "Steinrinne Bilzingsleben",
+    "schildtext": "Steinrinne Bilzingsleben · im Geopark Kyffhäuser",
+    "autobahn": "A71",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 39.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Thüringen",
+    "kategorie": "museum",
+    "ort": "Kindelbrück-Bilzingsleben",
+    "koordinaten_schild": {
+      "lat": 51.24224,
+      "lng": 11.18568,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.2726,
+      "lng": 11.0593
+    },
+    "beschreibung": "Bei Bilzingsleben im Norden Thüringens liegt eine der bedeutendsten archäologischen Fundstellen Europas. In einem früheren Kalksteinbruch, der Steinrinne, fanden Forscher seit den 1970er-Jahren Spuren eines Lagerplatzes von Frühmenschen, die vor etwa 350.000 bis 400.000 Jahren hier lebten.\n\nGefunden wurden Schädel- und Zahnreste von Menschen, die dem Homo erectus zugeordnet werden, dazu Steinwerkzeuge, bearbeitete Knochen und Reste von Feuerstellen. Auch Knochen von Waldelefanten, Nashörnern und anderen Tieren kamen zutage. Die Funde zeigen, wie die Menschen damals an einem warmen Quellsee lebten, jagten und Werkzeuge herstellten.\n\nDie Fundstelle gehört zum Geopark Kyffhäuser. Ein Schutzbau und Infotafeln erklären vor Ort die Ausgrabungen und ihre Bedeutung; einige Funde sind in Museen in Halle und Weimar zu sehen. Für Reisende auf der A71 ist Bilzingsleben ein kurzer Halt mit tiefem Blick in die Vergangenheit.\n\nDie braune Tafel für „Steinrinne Bilzingsleben“ steht laut unserer Quelle an der A71 bei Kilometer 39,8 in Fahrtrichtung Norden. Von der Autobahn bis Kindelbrück-Bilzingsleben sind es nach unserer Schätzung rund 25 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 25,
+    "abstecher_min": 28,
+    "abstecher_index": 2,
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/KYF_FP_Bilzingsleben_03.jpg/1920px-KYF_FP_Bilzingsleben_03.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:KYF_FP_Bilzingsleben_03.jpg",
+      "urheber": "Metilsteiner",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Fundplatz Bilzingsleben (KYF FP Bilzingsleben 03)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Fundplatz Bilzingsleben",
+        "url": "https://de.wikipedia.org/wiki/Fundplatz_Bilzingsleben"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1054",
+    "slug": "chinesischer-garten-weissensee",
+    "titel": "Chinesischer Garten Weißensee",
+    "schildtext": "Chinesischer Garten Weißensee",
+    "autobahn": "A71",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 39.9
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 44.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Thüringen",
+    "kategorie": "natur",
+    "ort": "Weißensee (Thüringen)",
+    "koordinaten_schild": {
+      "lat": 51.20462,
+      "lng": 11.18302,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.2006,
+      "lng": 11.0653
+    },
+    "beschreibung": "Weißensee ist eine Kleinstadt im Landkreis Sömmerda. Sie ist für zwei Dinge bekannt: die Runneburg, eine mittelalterliche Burg der Thüringer Landgrafen, und den Chinesischen Garten, auf den die Tafel hinweist.\n\nDer Garten wurde nach traditionellen chinesischen Vorbildern angelegt und zählt zu den größten seiner Art in Europa. Ein See mit Inseln, geschwungene Brücken, Pavillons, ein Teehaus, Felsen und sorgfältig ausgewählte Pflanzen schaffen eine Landschaft, die zum Verweilen einlädt. Jedes Element hat eine symbolische Bedeutung. Im Sommer finden Feste und Teezeremonien statt.\n\nDie Runneburg über der Stadt ist eine der bedeutendsten romanischen Burgen in Thüringen und kann besichtigt werden. Weißensee beansprucht außerdem, mit einem Statut von 1434 eine der ältesten Reinheitsvorschriften für Bier erlassen zu haben. Für Garten und Burg sollte man ein bis zwei Stunden einplanen.\n\nAn der A71 gibt es laut unserer Quelle zwei Tafeln für „Chinesischer Garten Weißensee“: bei Kilometer 39,9 in Fahrtrichtung Süden und bei Kilometer 44,3 in Fahrtrichtung Norden. Von der Autobahn bis Weißensee (Thüringen) sind es nach unserer Schätzung rund 19 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 19,
+    "abstecher_min": 19,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Wei%C3%9Fensee_Markt.jpg/1920px-Wei%C3%9Fensee_Markt.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Wei%C3%9Fensee_Markt.jpg",
+      "urheber": "Catatine",
+      "lizenz": "CC0",
+      "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt": "Foto: Weißensee (Thüringen) (Weißensee Markt)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Weißensee (Thüringen)",
+        "url": "https://de.wikipedia.org/wiki/Wei%C3%9Fensee_(Th%C3%BCringen)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1055",
+    "slug": "thueringer-klosswelt-heichelheim",
+    "titel": "Thüringer Kloßwelt Heichelheim",
+    "schildtext": "Thüringer Kloßwelt Heichelheim",
+    "autobahn": "A71",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 40.4
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 45.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Thüringen",
+    "kategorie": "museum",
+    "ort": "Am Ettersberg-Heichelheim",
+    "koordinaten_schild": {
+      "lat": 51.07585,
+      "lng": 11.12383,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.0422,
+      "lng": 11.3125
+    },
+    "beschreibung": "Heichelheim ist eine Ortschaft der Landgemeinde Am Ettersberg im Weimarer Land, nördlich von Weimar. Der Ort ist mit einem Gericht verbunden, das in Thüringen eine besondere Rolle spielt: dem Thüringer Kloß, auch Hütes genannt.\n\nIn Heichelheim werden seit Jahrzehnten Kloßteig und Kartoffelprodukte hergestellt. In der Thüringer Kloßwelt erfährt man, wie die Klöße traditionell aus rohen und gekochten Kartoffeln zubereitet werden, warum in der Mitte geröstete Brotwürfel stecken und welche Bräuche sich um den Sonntagsbraten mit Klößen ranken. Eine Ausstellung zeigt alte Geräte und erzählt Geschichten rund um den Kloß.\n\nNatürlich kann man Klöße auch probieren, im Restaurant oder zum Mitnehmen aus dem Laden. Für Reisende auf der A71 ist die Kloßwelt ein lohnender Halt, besonders zur Mittagszeit. Weimar und die Gedenkstätte Buchenwald auf dem Ettersberg liegen in der Nähe.\n\nAn der A71 gibt es laut unserer Quelle zwei Tafeln für „Thüringer Kloßwelt Heichelheim“: bei Kilometer 40,4 in Fahrtrichtung Süden und bei Kilometer 45,2 in Fahrtrichtung Norden. Von der Autobahn bis Am Ettersberg-Heichelheim sind es nach unserer Schätzung rund 25 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 25,
+    "abstecher_min": 26,
+    "abstecher_index": 2,
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Heichelheim_Kirche.JPG/1920px-Heichelheim_Kirche.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Heichelheim_Kirche.JPG",
+      "urheber": "Wikswat",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Heichelheim (Heichelheim Kirche)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Heichelheim",
+        "url": "https://de.wikipedia.org/wiki/Heichelheim"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1056",
+    "slug": "historische-industriestadt-soemmerda",
+    "titel": "Historische Industriestadt Sömmerda",
+    "schildtext": "Historische Industriestadt Sömmerda",
+    "autobahn": "A71",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 46.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Thüringen",
+    "kategorie": "industrie",
+    "ort": "Sömmerda",
+    "koordinaten_schild": {
+      "lat": 51.11464,
+      "lng": 11.13033,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.1619,
+      "lng": 11.1172
+    },
+    "beschreibung": "Sömmerda ist die Kreisstadt des gleichnamigen Landkreises, etwa 20 Kilometer nördlich von Erfurt an der Unstrut. Die Tafel nennt sie Historische Industriestadt, denn die Industrie prägte Sömmerda seit dem 19. Jahrhundert.\n\nHier entwickelte Johann Nikolaus von Dreyse das Zündnadelgewehr, ein Hinterladergewehr, das die Militärtechnik seiner Zeit veränderte, und gründete eine große Fabrik. Später wurden in Sömmerda Büromaschinen und Computer gebaut; zu DDR-Zeiten war das Werk ein wichtiger Standort des Kombinats Robotron. Das Dreyse-Haus erinnert an den Erfinder, und ein Museum zeigt die Industriegeschichte.\n\nSömmerda hat außerdem eine kleine Altstadt mit dem Erfurter Tor, einem Stadttor aus dem Mittelalter, Resten der Stadtmauer und der Bonifatiuskirche. Für Reisende auf der A71 ist ein kurzer Rundgang eine Gelegenheit, eine weniger bekannte Seite Thüringens kennenzulernen.\n\nDie braune Tafel für „Historische Industriestadt Sömmerda“ steht laut unserer Quelle an der A71 bei Kilometer 46,2 in Fahrtrichtung Norden. Von der Autobahn bis Sömmerda sind es nach unserer Schätzung rund 12 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 12,
+    "abstecher_min": 11,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Stadtmauer_S%C3%B6mmerda.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Stadtmauer_S%C3%B6mmerda.JPG",
+      "urheber": "Michael Sander",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Sömmerda (Stadtmauer Sömmerda)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Sömmerda",
+        "url": "https://de.wikipedia.org/wiki/S%C3%B6mmerda"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1057",
+    "slug": "thueringer-zoopark-erfurt",
+    "titel": "Thüringer Zoopark Erfurt",
+    "schildtext": "Thüringer Zoopark Erfurt",
+    "autobahn": "A71",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 49.1
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 56.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Thüringen",
+    "kategorie": "natur",
+    "ort": "Erfurt",
+    "koordinaten_schild": {
+      "lat": 51.03596,
+      "lng": 11.0131,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.0233,
+      "lng": 11.0278
+    },
+    "beschreibung": "Der Thüringer Zoopark Erfurt liegt auf dem Roten Berg im Norden der Landeshauptstadt und ist der größte Zoo Thüringens. Das weitläufige Gelände an einem Hang bietet viel Platz für Tiere und Besucher.\n\nIm Zoo leben Hunderte Tiere aus aller Welt. Besonders bekannt sind die Elefanten in einer großen Anlage, die Afrika-Savanne mit Giraffen, Zebras und Nashörnern, die Löwen und die Menschenaffen. Daneben gibt es heimische Tiere, Vögel und einen Streichelzoo. Viele Gehege sind großzügig und naturnah gestaltet, und vom Hang hat man an einigen Stellen einen Blick über die Stadt.\n\nFür Familien ist der Zoopark ein lohnendes Ziel für einen halben Tag. Er liegt nicht weit von der A71 entfernt. Wer mehr Zeit hat, kann den Besuch mit einem Bummel durch die Erfurter Altstadt mit Dom und Krämerbrücke verbinden.\n\nAn der A71 gibt es laut unserer Quelle zwei Tafeln für „Thüringer Zoopark Erfurt“: bei Kilometer 49,1 in Fahrtrichtung Süden und bei Kilometer 56,8 in Fahrtrichtung Norden. Von der Autobahn bis Erfurt sind es nach unserer Schätzung rund 4 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 4,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Nashornhaus_-_Zoopark_Erfurt.JPG/1920px-Nashornhaus_-_Zoopark_Erfurt.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Nashornhaus_-_Zoopark_Erfurt.JPG",
+      "urheber": "D689K",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Thüringer Zoopark Erfurt (Nashornhaus   Zoopark Erfurt)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Thüringer Zoopark Erfurt",
+        "url": "https://de.wikipedia.org/wiki/Th%C3%BCringer_Zoopark_Erfurt"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1058",
+    "slug": "egapark-erfurt",
+    "titel": "egapark Erfurt",
+    "schildtext": "egapark • Gartenbaumuseum",
+    "autobahn": "A71",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 65
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 75.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Thüringen",
+    "kategorie": "natur",
+    "ort": "Erfurt",
+    "koordinaten_schild": {
+      "lat": 50.94863,
+      "lng": 10.94908,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.9665,
+      "lng": 11.0041
+    },
+    "beschreibung": "Der egapark in Erfurt gehört mit 36 Hektar zu den großen Garten- und Freizeitparks Deutschlands. Der Name steht für Erfurter Gartenbauausstellung, denn der Park wurde 1961 für eine internationale Gartenschau angelegt. Er liegt im Südwesten der Stadt auf dem Cyriaksberg.\n\nErfurt ist seit Langem eine Blumen- und Gartenstadt, bekannt für seine Gärtnereien und Samenzucht. Im egapark wird das sichtbar: Das große Blumenbeet gehört zu den größten ornamentalen Blumenbeeten Europas, dazu kommen Rosengarten, Japanischer Garten, Rhododendronhain, Wasserspielplatz und ein Tropenhaus. In der Cyriaksburg, einer früheren Festung, ist das Deutsche Gartenbaumuseum untergebracht. Vom Aussichtsturm hat man einen Blick über die Stadt.\n\nDer Park eignet sich für einen ausgedehnten Spaziergang und ist besonders im Frühjahr und Sommer bunt. Für den Besuch sollte man einen halben Tag einplanen.\n\nAn der A71 gibt es laut unserer Quelle zwei Tafeln für „egapark Erfurt“: bei Kilometer 65 in Fahrtrichtung Süden und bei Kilometer 75,5 in Fahrtrichtung Norden. Von der Autobahn bis Erfurt sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 11,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Egapark_Erfurt_2026-10-06_090_Wasserachse.jpg/1920px-Egapark_Erfurt_2026-10-06_090_Wasserachse.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Egapark_Erfurt_2026-10-06_090_Wasserachse.jpg",
+      "urheber": "Ousw",
+      "lizenz": "CC0",
+      "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt": "Foto: Egapark (Egapark Erfurt 2026 10 06 090 Wasserachse)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Egapark",
+        "url": "https://de.wikipedia.org/wiki/Egapark"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1059",
+    "slug": "zitadelle-petersberg-erfurt",
+    "titel": "Zitadelle Petersberg Erfurt",
+    "schildtext": "Erfurt • Citadelle Petersberg",
+    "autobahn": "A71",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 66
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Thüringen",
+    "kategorie": "burg",
+    "ort": "Erfurt",
+    "koordinaten_schild": {
+      "lat": 51.01524,
+      "lng": 10.96495,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.9785,
+      "lng": 11.0237
+    },
+    "beschreibung": "Die Zitadelle Petersberg liegt auf einem Hügel mitten in Erfurt, direkt neben dem Domplatz. Sie wurde ab dem 17. Jahrhundert als barocke Festung angelegt und gehört zu den größten und am besten erhaltenen Stadtfestungen in Mitteleuropa.\n\nMächtige Bastionen, Mauern und Tore umgeben das Plateau. Unter der Festung verlaufen lange Horchgänge, unterirdische Gänge, in denen Soldaten feindliche Minierarbeiten abhören sollten; sie können bei Führungen besichtigt werden. Auf dem Petersberg steht außerdem die Peterskirche, eine große romanische Klosterkirche, die heute für Ausstellungen genutzt wird.\n\nVon den Bastionen hat man einen herrlichen Blick über die Altstadt mit ihren vielen Kirchtürmen, auf den Dom und die Severikirche. Der Petersberg ist frei zugänglich und lädt zu einem Spaziergang ein. Für Rundgang und Führung sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Zitadelle Petersberg Erfurt“ steht laut unserer Quelle an der A71 bei Kilometer 66 in Fahrtrichtung Norden. Von der Autobahn bis Erfurt sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 11,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Zitadelle Petersberg",
+        "url": "https://de.wikipedia.org/wiki/Zitadelle_Petersberg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1060",
+    "slug": "augustinerkloster-erfurt",
+    "titel": "Augustinerkloster Erfurt",
+    "schildtext": "Erfurt • Augustinerkloster",
+    "autobahn": "A71",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 66
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 75
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Thüringen",
+    "kategorie": "kirche",
+    "ort": "Erfurt",
+    "koordinaten_schild": {
+      "lat": 51.01629,
+      "lng": 10.96656,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.9799,
+      "lng": 11.0312
+    },
+    "beschreibung": "Das Augustinerkloster in der Erfurter Altstadt ist eng mit Martin Luther verbunden. 1505 trat der junge Jurastudent hier in den Orden der Augustiner-Eremiten ein, nachdem er in einem Gewitter gelobt hatte, Mönch zu werden. Er lebte bis 1511 im Kloster und wurde im Erfurter Dom zum Priester geweiht.\n\nDie Klosteranlage aus dem Mittelalter ist gut erhalten. Die gotische Klosterkirche hat schöne mittelalterliche Glasfenster. Im Kreuzgang und in den Räumen erzählt eine Ausstellung über Luthers Zeit in Erfurt, das Leben im Kloster und die Bibel. Gezeigt wird auch eine Zelle, wie Luther sie bewohnt haben könnte.\n\nHeute ist das Augustinerkloster ein evangelisches Tagungs- und Begegnungszentrum, in dem man auch übernachten kann. Es liegt nicht weit von der Krämerbrücke entfernt. Für einen Besuch mit Führung sollte man etwa eine Stunde einplanen.\n\nAn der A71 gibt es laut unserer Quelle zwei Tafeln für „Augustinerkloster Erfurt“: bei Kilometer 66 in Fahrtrichtung Süden und bei Kilometer 75 in Fahrtrichtung Norden. Von der Autobahn bis Erfurt sind es nach unserer Schätzung rund 10 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 10,
+    "abstecher_min": 13,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Augustinerkloster Erfurt",
+        "url": "https://de.wikipedia.org/wiki/Augustinerkloster_Erfurt"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1061",
+    "slug": "japanischer-garten-und-rosengarten-bad-langensalza",
+    "titel": "Japanischer Garten und Rosengarten Bad Langensalza",
+    "schildtext": "Japanischer Garten & Rosengarten · Bad Langensalza",
+    "autobahn": "A71",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 66.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Thüringen",
+    "kategorie": "natur",
+    "ort": "Bad Langensalza",
+    "koordinaten_schild": {
+      "lat": 50.99576,
+      "lng": 10.91597,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.1126,
+      "lng": 10.6499
+    },
+    "beschreibung": "Bad Langensalza im Unstrut-Hainich-Kreis ist eine Kurstadt, die sich auch Stadt der Gärten nennt. Rund um die mittelalterliche Altstadt wurden mehrere Themengärten angelegt, von denen die Tafel zwei hervorhebt.\n\nDer Japanische Garten heißt Garten der Glückseligkeit und ist ein moderner japanischer Wandelgarten mit Teich, Wasserfall, Teehaus und sorgfältig geschnittenen Gehölzen. Der Rosengarten zeigt Hunderte Rosensorten und ist im Frühsommer besonders prächtig; Bad Langensalza ist eine Rosenstadt, und jedes Jahr findet ein Rosenfest statt. Dazu kommen ein arabischer Garten, ein Kräutergarten und weitere Anlagen.\n\nDie Altstadt hat eine Stadtmauer mit Türmen, Fachwerkhäuser und große Kirchen. Ganz in der Nähe liegt der Nationalpark Hainich mit seinem Baumkronenpfad. Für die Gärten sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Japanischer Garten und Rosengarten Bad Langensalza“ steht laut unserer Quelle an der A71 bei Kilometer 66,4 in Fahrtrichtung Norden. Von der Autobahn bis Bad Langensalza sind es nach unserer Schätzung rund 35 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 35,
+    "abstecher_min": 32,
+    "abstecher_index": 2,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Bad_LS_4.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bad_LS_4.jpg",
+      "urheber": "Fraxinus2",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Japanischer Garten (Bad Langensalza) (Bad LS 4)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Japanischer Garten (Bad Langensalza)",
+        "url": "https://de.wikipedia.org/wiki/Japanischer_Garten_(Bad_Langensalza)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1062",
+    "slug": "bachkirche-arnstadt",
+    "titel": "Bachkirche Arnstadt",
+    "schildtext": "Bachkirche Arnstadt",
+    "autobahn": "A71",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 85.6
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 89.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Thüringen",
+    "kategorie": "kirche",
+    "ort": "Arnstadt",
+    "koordinaten_schild": {
+      "lat": 50.82527,
+      "lng": 11.0054,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.8342,
+      "lng": 10.9461
+    },
+    "beschreibung": "Die Johann-Sebastian-Bach-Kirche in Arnstadt war die erste Organistenstelle des jungen Bach. Von 1703 bis 1707 spielte er hier die Orgel und begann, eigene Werke zu komponieren. Damals hieß die Kirche Neue Kirche; erst 1935 erhielt sie den Namen ihres berühmtesten Organisten.\n\nDie Kirche ist ein schlichter Barockbau mit Emporen. Die Orgel, die Bach spielte, wurde von Johann Friedrich Wender gebaut und später verändert; ihr Spieltisch ist im Schlossmuseum zu sehen. Heute steht in der Kirche eine rekonstruierte Wender-Orgel, auf der regelmäßig Konzerte stattfinden. Vor der Kirche erinnert ein Denkmal an den jungen Bach.\n\nArnstadt ist die älteste urkundlich erwähnte Stadt Thüringens und hat eine schöne Altstadt mit Marktplatz und Rathaus. Für einen Besuch der Kirche sollte man etwa eine Stunde einplanen; Konzerte sind ein besonderes Erlebnis.\n\nAn der A71 gibt es laut unserer Quelle zwei Tafeln für „Bachkirche Arnstadt“: bei Kilometer 85,6 in Fahrtrichtung Süden und bei Kilometer 89,5 in Fahrtrichtung Norden. Von der Autobahn bis Arnstadt sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 10,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Arnstadt_Bachkirche_au%C3%9Fen_Chor_03.jpg/1920px-Arnstadt_Bachkirche_au%C3%9Fen_Chor_03.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Arnstadt_Bachkirche_au%C3%9Fen_Chor_03.jpg",
+      "urheber": "Photo: Andreas Praefcke",
+      "lizenz": "Public domain",
+      "alt": "Foto: Johann-Sebastian-Bach-Kirche (Arnstadt) (Arnstadt Bachkirche außen Chor 03)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Johann-Sebastian-Bach-Kirche (Arnstadt)",
+        "url": "https://de.wikipedia.org/wiki/Johann-Sebastian-Bach-Kirche_(Arnstadt)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1063",
+    "slug": "schloss-heidecksburg-rudolstadt",
+    "titel": "Schloss Heidecksburg Rudolstadt",
+    "schildtext": "Residenzschloss Heidecksburg · Rudolstadt",
+    "autobahn": "A71",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 90.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Thüringen",
+    "kategorie": "burg",
+    "ort": "Rudolstadt",
+    "koordinaten_schild": {
+      "lat": 50.82527,
+      "lng": 11.0054,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.7233,
+      "lng": 11.3389
+    },
+    "beschreibung": "Schloss Heidecksburg ist das frühere Residenzschloss der Fürsten von Schwarzburg-Rudolstadt. Es thront rund 60 Meter über der Altstadt von Rudolstadt und beherrscht das Stadtbild. Die heutige Anlage entstand im 18. Jahrhundert nach einem Brand und gilt als eines der schönsten Barockschlösser Thüringens.\n\nDie Festräume im Stil des Rokoko sind prächtig ausgestattet, allen voran der große Festsaal. Im Schloss befindet sich das Thüringer Landesmuseum mit Sammlungen zu Kunst, Waffen, Porzellan und Naturkunde. Eine besondere Attraktion ist Rococo en miniature, eine Ausstellung mit Tausenden kleiner Figuren, die das Leben an einem fiktiven Fürstenhof des Rokoko darstellen.\n\nVom Schlosshof hat man einen weiten Blick über das Saaletal. Rudolstadt ist außerdem für das Rudolstadt-Festival bekannt, eines der größten Folk- und Weltmusikfestivals Europas. Für das Schloss sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Schloss Heidecksburg Rudolstadt“ steht laut unserer Quelle an der A71 bei Kilometer 90,5 in Fahrtrichtung Norden. Von der Autobahn bis Rudolstadt sind es nach unserer Schätzung rund 38 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 38,
+    "abstecher_min": 32,
+    "abstecher_index": 1,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Residenzschloss_Heidecksburg_Rudolstadt.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Residenzschloss_Heidecksburg_Rudolstadt.jpg",
+      "urheber": "Friedrich Schiller Archiv / Foto: Andreas Fiedler",
+      "lizenz": "CC BY-SA 3.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "alt": "Foto: Heidecksburg (Residenzschloss Heidecksburg Rudolstadt)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Heidecksburg",
+        "url": "https://de.wikipedia.org/wiki/Heidecksburg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1064",
+    "slug": "oberweissbacher-bergbahn",
+    "titel": "Oberweißbacher Bergbahn",
+    "schildtext": "Bergbahn im Schwarzatal",
+    "autobahn": "A71",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 98
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 103.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Thüringen",
+    "kategorie": "industrie",
+    "ort": "Oberweißbach",
+    "koordinaten_schild": {
+      "lat": 50.71115,
+      "lng": 10.89297,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.5986,
+      "lng": 11.1306
+    },
+    "beschreibung": "Die Oberweißbacher Bergbahn, seit 2020 Thüringer Bergbahn genannt, verbindet seit 1922 das Schwarzatal mit der Hochfläche um Oberweißbach und Cursdorf im Thüringer Schiefergebirge. Sie besteht aus einer Standseilbahn und einer anschließenden Flachstrecke.\n\nDie Standseilbahn überwindet auf rund 1,4 Kilometern einen großen Höhenunterschied mit einer Steigung von bis zu 25 Prozent. Ihre Besonderheit ist eine Güterbühne: Auf ihr wurden früher ganze Eisenbahnwaggons den Berg hinauf- und hinuntertransportiert. Damit ist sie die einzige Standseilbahn ihrer Art in der Welt, die normalspurige Güterwagen befördern kann. Bei der Fahrt hat man einen weiten Blick über die Wälder.\n\nDie Bahn ist ein technisches Denkmal und wird regelmäßig betrieben. In der Bergstation in Lichtenhain gibt es eine Ausstellung. Für eine Fahrt hin und zurück mit Spaziergang sollte man etwa zwei Stunden einplanen.\n\nAn der A71 gibt es laut unserer Quelle zwei Tafeln für „Oberweißbacher Bergbahn“: bei Kilometer 98 in Fahrtrichtung Süden und bei Kilometer 103,5 in Fahrtrichtung Norden. Von der Autobahn bis Oberweißbach sind es nach unserer Schätzung rund 31 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 31,
+    "abstecher_min": 32,
+    "abstecher_index": 2,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Bergbahn-Lichtenhain6.jpg/1920px-Bergbahn-Lichtenhain6.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bergbahn-Lichtenhain6.jpg",
+      "urheber": "SchiDD",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Oberweißbacher Bergbahn (Bergbahn Lichtenhain6)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Oberweißbacher Bergbahn",
+        "url": "https://de.wikipedia.org/wiki/Oberwei%C3%9Fbacher_Bergbahn"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1065",
+    "slug": "unesco-biosphaerenreservat-thueringer-wald",
+    "titel": "UNESCO-Biosphärenreservat Thüringer Wald",
+    "schildtext": "UNESCO-Biosphärenreservat · Thüringer Wald",
+    "autobahn": "A71",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 103.5
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 134.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Thüringen",
+    "kategorie": "natur",
+    "ort": "Schmiedefeld am Rennsteig",
+    "koordinaten_schild": {
+      "lat": 50.64027,
+      "lng": 10.68665,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.5714,
+      "lng": 10.7936
+    },
+    "beschreibung": "Das Biosphärenreservat Thüringer Wald liegt mitten im Thüringer Wald zwischen Suhl, Ilmenau und Schleusingen. Es umfasst rund 340 Quadratkilometer mit Wäldern, Bergwiesen, Mooren und Bächen. Sein Kern, das Vessertal, gehörte 1979 zu den ersten UNESCO-Biosphärenreservaten in Deutschland; später wurde das Gebiet deutlich erweitert. Zwei Tafeln an der A71 weisen darauf hin.\n\nDie Landschaft ist von Fichten- und Buchenwäldern geprägt, dazwischen liegen artenreiche Bergwiesen, auf denen im Frühsommer Arnika und Trollblumen blühen. Durch das Reservat verläuft der Rennsteig, der bekannteste Höhenwanderweg Deutschlands. Kleine Orte wie Schmiedefeld und Vesser liegen in den Tälern.\n\nIm Informationszentrum in Schmiedefeld erfährt man mehr über Natur und Landschaft. Für einen Abstecher eignen sich eine Wanderung auf dem Rennsteig oder durch das Vessertal.\n\nAn der A71 gibt es laut unserer Quelle zwei Tafeln für „UNESCO-Biosphärenreservat Thüringer Wald“: bei Kilometer 103,5 in Fahrtrichtung Süden und bei Kilometer 134,6 in Fahrtrichtung Norden. Von der Autobahn bis Schmiedefeld am Rennsteig sind es nach unserer Schätzung rund 29 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 29,
+    "abstecher_min": 41,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": true,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/95/Vessertal_wiesenknoeterich.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Vessertal_wiesenknoeterich.jpg",
+      "urheber": "SehLax",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Biosphärenreservat Thüringer Wald (Vessertal wiesenknoeterich)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Biosphärenreservat Thüringer Wald",
+        "url": "https://de.wikipedia.org/wiki/Biosph%C3%A4renreservat_Th%C3%BCringer_Wald"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1066",
+    "slug": "kickelhahn-und-goethehaeuschen",
+    "titel": "Kickelhahn und Goethehäuschen",
+    "schildtext": "Kickelhahn Goethehäuschen",
+    "autobahn": "A71",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 108.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Thüringen",
+    "kategorie": "natur",
+    "ort": "Ilmenau",
+    "koordinaten_schild": {
+      "lat": 50.71125,
+      "lng": 10.89086,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.6656,
+      "lng": 10.8814
+    },
+    "beschreibung": "Der Kickelhahn ist der Hausberg der Stadt Ilmenau am Nordrand des Thüringer Waldes, gut 860 Meter hoch. Berühmt wurde er durch Johann Wolfgang von Goethe, der als Minister im Herzogtum Sachsen-Weimar oft in Ilmenau weilte, um sich um den Bergbau zu kümmern.\n\nAm 6. September 1780 schrieb Goethe an die Holzwand einer kleinen Jagdhütte auf dem Kickelhahn ein kurzes Gedicht, das als Wandrers Nachtlied berühmt wurde: Über allen Gipfeln ist Ruh. Die Hütte brannte später ab, wurde aber als Goethehäuschen nachgebaut. Eine Abschrift des Gedichts ist darin zu sehen. Auf dem Gipfel steht außerdem ein Aussichtsturm, von dem man weit über den Thüringer Wald blickt.\n\nDer Goethewanderweg führt von Ilmenau über den Kickelhahn zu Orten, an denen der Dichter war. Für den Aufstieg zum Goethehäuschen sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Kickelhahn und Goethehäuschen“ steht laut unserer Quelle an der A71 bei Kilometer 108,2 in Fahrtrichtung Norden. Von der Autobahn bis Ilmenau sind es nach unserer Schätzung rund 12 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 12,
+    "abstecher_min": 79,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/84/Kickelhahn_von_P%C3%B6H%C3%B6_aus.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Kickelhahn_von_P%C3%B6H%C3%B6_aus.JPG",
+      "urheber": "Michael Sander",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Kickelhahn (Kickelhahn von PöHö aus)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Kickelhahn",
+        "url": "https://de.wikipedia.org/wiki/Kickelhahn"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
   }
 ]
