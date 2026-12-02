@@ -1,0 +1,137 @@
+[
+  {
+    "kandidaten": [
+      "inselstadt-lindau"
+    ],
+    "titel": "Inselstadt Lindau",
+    "kategorie": "stadt",
+    "ort": "Lindau (Bodensee)",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "beschreibung": "Lindau liegt im Südwesten Bayerns am Bodensee, nahe der Grenze zu Österreich. Der historische Stadtkern der früheren Reichsstadt befindet sich auf einer Insel im See, die über eine Brücke und einen Bahndamm mit dem Festland verbunden ist.\n\nBerühmt ist die Hafeneinfahrt: Auf der einen Seite thront der Bayerische Löwe auf einem Sockel, auf der anderen steht der Neue Leuchtturm, der einzige Leuchtturm Bayerns. Dahinter erheben sich bei klarer Sicht die Alpen. In der Altstadt stehen das Alte Rathaus mit seiner bunt bemalten Fassade, Bürgerhäuser, Kirchen und der Mangturm, ein alter Leuchtturm. Die Maximilianstraße mit Laubengängen ist die Hauptgasse.\n\nVom Hafen fahren Schiffe zu anderen Orten am See, etwa nach Bregenz oder zur Insel Mainau. Für einen Bummel über die Insel sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "schloss-achberg"
+    ],
+    "titel": "Schloss Achberg",
+    "kategorie": "museum",
+    "ort": "Achberg",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Schloss Achberg steht auf einer Anhöhe im äußersten Süden des Landkreises Ravensburg, in der Gemeinde Achberg an der Grenze zu Bayern. Das barocke Schloss wurde im 17. und 18. Jahrhundert für den Deutschen Orden ausgebaut, der hier eine Kommende besaß.\n\nBesonders sehenswert sind die prächtigen Stuckdecken im Rittersaal und in anderen Räumen, die zu den schönsten Barockstuckaturen in Oberschwaben gehören. Nach einer gründlichen Restaurierung wird das Schloss heute vom Landkreis Ravensburg als Ausstellungsort genutzt. Jedes Jahr finden hier Kunstausstellungen statt, oft mit Werken bekannter Künstler, dazu Konzerte und Veranstaltungen.\n\nDas Schloss liegt über dem Tal der Argen und ist von Wiesen und Wäldern umgeben. Die Öffnungszeiten richten sich nach den Ausstellungen und sollten vorher geprüft werden. Für einen Besuch sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "maria-vom-sieg-wigratzbad"
+    ],
+    "titel": "Gebetsstätte Wigratzbad",
+    "kategorie": "kirche",
+    "ort": "Opfenbach-Wigratzbad",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Wigratzbad ist ein kleiner Ortsteil der Gemeinde Opfenbach im Landkreis Lindau im Westallgäu. Hier entstand im 20. Jahrhundert eine Gebetsstätte, die der Muttergottes unter dem Titel Maria vom Sieg geweiht ist und zu einem bekannten Wallfahrtsort wurde.\n\nDie Gebetsstätte geht auf eine kleine Kapelle zurück, die in den 1930er-Jahren gebaut wurde. Seitdem kamen immer mehr Pilger, und in den 1970er-Jahren wurde eine große, moderne Kirche errichtet, die mehreren Tausend Menschen Platz bietet. Daneben gibt es Kapellen, eine Lourdesgrotte und Gästehäuser. Zu bestimmten Festen kommen viele Gläubige aus dem In- und Ausland.\n\nDie Umgebung ist eine ruhige Hügellandschaft mit Wiesen und Wäldern, typisch für das Westallgäu. Für Reisende auf der A96 ist Wigratzbad ein Ort für eine stille Pause. Man sollte etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "vierlaenderregion-bodensee"
+    ],
+    "titel": "Vierländerregion Bodensee",
+    "kategorie": "natur",
+    "ort": "Bodensee",
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 47.58,
+      "lng": 9.62
+    },
+    "bundesland": "Bayern",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Der Bodensee liegt im Herzen Mitteleuropas zwischen Deutschland, Österreich und der Schweiz, und das nahe Liechtenstein gehört zur Region dazu. Deshalb spricht man von der Vierländerregion Bodensee. Der See ist der drittgrößte in Mitteleuropa und besteht aus dem großen Obersee und dem kleineren Untersee.\n\nRund um den See liegen Städte und Orte voller Geschichte: Lindau, Konstanz, Meersburg, Friedrichshafen, Bregenz und viele mehr. Die Blumeninsel Mainau mit ihren Gärten, die Pfahlbauten in Unteruhldingen, die zum UNESCO-Welterbe gehören, und die Klosterinsel Reichenau sind berühmte Ziele. An den Ufern wachsen Obst und Wein, und bei klarem Wetter sieht man die Alpen.\n\nFür einen Abstecher eignen sich eine Schifffahrt über den See, eine Radtour auf dem Bodensee-Radweg oder ein Besuch eines der Orte am Ufer. Man sollte mindestens einen Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "wuerttembergisches-allgaeu"
+    ],
+    "titel": "Württembergisches Allgäu",
+    "kategorie": "natur",
+    "ort": "Westallgäu",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 47.72,
+      "lng": 9.95
+    },
+    "bundesland": "Baden-Württemberg",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Das Württembergische Allgäu ist der Teil des Allgäus, der zu Baden-Württemberg gehört. Es liegt im Südosten des Landkreises Ravensburg rund um Wangen, Isny, Leutkirch und Kißlegg und bildet mit dem bayerischen Landkreis Lindau das Westallgäu.\n\nDie Landschaft ist hügelig und grün, mit saftigen Wiesen, auf denen Kühe weiden, Wäldern, Mooren und kleinen Seen. Die Milchwirtschaft prägt die Region, und in Sennereien wird Allgäuer Käse hergestellt. Die Städte sind frühere Reichsstädte mit hübschen Altstädten, Stadttoren und Türmen. Im Süden erheben sich die Adelegg und die ersten Berge der Alpen.\n\nFür einen Abstecher eignen sich Wanderungen und Radtouren über die Hügel, ein Besuch in einer der Altstädte oder eine Käseprobe in einer Sennerei. Man sollte einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "die-waldburg"
+    ],
+    "titel": "Waldburg",
+    "kategorie": "burg",
+    "ort": "Waldburg",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Die Waldburg steht auf einem Hügel in der Gemeinde Waldburg im Landkreis Ravensburg und ist schon von Weitem zu sehen. Sie ist das Stammhaus der Truchsessen von Waldburg, eines oberschwäbischen Adelsgeschlechts, das später in den Reichsfürstenstand aufstieg. Die Burg wurde im 11. Jahrhundert errichtet.\n\nIm 13. Jahrhundert sollen hier zeitweise die Reichsinsignien aufbewahrt worden sein, die Herrschaftszeichen der Kaiser, als die Truchsessen den Staufern dienten. Die heutige Anlage stammt überwiegend aus dem 16. Jahrhundert. Ein Museum zeigt Räume mit Möbeln, Waffen und Gegenständen aus der Geschichte der Burg und der Familie.\n\nVon der Burg hat man einen der schönsten Rundblicke in Oberschwaben: über das Hügelland bis zum Bodensee und bei klarer Sicht zu den Alpen. Für den Besuch sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "wangen-im-allgaeu"
+    ],
+    "titel": "Wangen im Allgäu",
+    "kategorie": "stadt",
+    "ort": "Wangen im Allgäu",
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "beschreibung": "Wangen im Allgäu ist eine frühere Reichsstadt im Südosten Baden-Württembergs und nach Ravensburg die zweitgrößte Stadt des Landkreises Ravensburg. Die Altstadt gehört zu den schönsten im Allgäu.\n\nBreite Straßen mit bunt bemalten Bürgerhäusern, Erkern und Laubengängen führen zum Marktplatz mit dem Rathaus. Die Altstadt wird von mittelalterlichen Toren begrenzt, deren Türme mit Malereien geschmückt sind, etwa das Ravensburger Tor und das Martinstor. Brunnen wie der Eselbrunnen erzählen mit Humor von der Stadtgeschichte. Im Eselmühle-Viertel an der Argen gibt es Museen zur Stadtgeschichte und zur Käseherstellung.\n\nWangen ist ein guter Ausgangspunkt für Ausflüge in das Westallgäu und an den Bodensee. Die Stadt liegt direkt an der A96. Für einen Bummel durch die Altstadt sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "argenbuehl"
+    ],
+    "titel": "Argenbühl",
+    "kategorie": "stadt",
+    "ort": "Argenbühl",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Argenbühl ist eine Gemeinde im Landkreis Ravensburg im württembergischen Allgäu. Sie entstand in den 1970er-Jahren aus mehreren Dörfern, darunter Eisenharz, Christazhofen und Eglofs, und liegt in einer hügeligen Landschaft zwischen Wangen und Isny.\n\nBesonders sehenswert ist das Dorf Eglofs mit seinem historischen Dorfplatz, der von alten Häusern und der Kirche umgeben ist. Eglofs war früher Mittelpunkt einer kleinen Grafschaft, deren Bauern besondere Freiheiten genossen. Das geschlossene Ortsbild gilt als eines der schönsten im Allgäu. In den Dörfern stehen Kirchen und Kapellen mit barocker Ausstattung.\n\nRund um Argenbühl laden Wiesen, Wälder und das Tal der Argen zu Wanderungen und Radtouren ein. Für Reisende auf der A96 ist ein Halt in Eglofs ein ruhiger, kurzer Abstecher in das ländliche Allgäu."
+  },
+  {
+    "kandidaten": [
+      "isny-im-allgaeu",
+      "isny-im-allgaeu-historische-altstadt"
+    ],
+    "slug": "isny-im-allgaeu",
+    "titel": "Isny im Allgäu",
+    "kategorie": "stadt",
+    "ort": "Isny im Allgäu",
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "beschreibung": "Isny im Allgäu liegt im Landkreis Ravensburg an der Landesgrenze zu Bayern und ist ein heilklimatischer Kurort. Die frühere Reichsstadt hat eine gut erhaltene Altstadt, die noch weitgehend von ihrer Stadtmauer mit Türmen und Toren umgeben ist. Zwei Tafeln weisen auf Isny hin.\n\nRund um den Marktplatz stehen das Rathaus, Bürgerhäuser und Brunnen. Die evangelische Nikolaikirche besitzt eine besondere Bibliothek aus dem 15. und 16. Jahrhundert. Das frühere Benediktinerkloster St. Georg mit seiner prächtigen Barockkirche bildet einen zweiten Mittelpunkt. Ein Rundweg führt entlang der Stadtmauer, und von einem der Türme hat man einen Blick über die Dächer bis zu den Alpen.\n\nIsny ist ein guter Ausgangspunkt für Wanderungen in die Adelegg, ein bewaldetes Bergland südlich der Stadt. Für einen Rundgang sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "kisslegg-schloesser-seen"
+    ],
+    "titel": "Kißlegg – Schlösser und Seen",
+    "kategorie": "stadt",
+    "ort": "Kißlegg",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "Kißlegg ist ein Luftkurort im Landkreis Ravensburg im Westallgäu. Die Tafel nennt das, was den Ort auszeichnet: Schlösser und Seen. Für einen kleinen Ort hat Kißlegg gleich zwei Schlösser und mehrere Seen in unmittelbarer Nähe.\n\nDas Alte Schloss geht auf das 16. Jahrhundert zurück, das Neue Schloss wurde im 18. Jahrhundert im Barockstil gebaut und beherbergt heute Ausstellungen und Veranstaltungsräume. Die Pfarrkirche St. Gallus und Ulrich ist reich ausgestattet und besitzt einen bedeutenden Kirchenschatz mit Silberarbeiten.\n\nDirekt am Ort liegen der Zeller See und der Obersee, an denen man baden, spazieren und angeln kann. Rund um Kißlegg laden Moore, Wälder und Wiesen zu Wanderungen und Radtouren ein. Für Reisende auf der A96 ist Kißlegg ein angenehmer Halt; man sollte ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "leutkirch-im-allgaeu"
+    ],
+    "titel": "Leutkirch im Allgäu",
+    "kategorie": "stadt",
+    "ort": "Leutkirch im Allgäu",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Leutkirch im Allgäu ist eine Stadt mit rund 24.000 Einwohnern im Landkreis Ravensburg, im Westallgäu zwischen Memmingen und Wangen an der A96. Die frühere Reichsstadt hat eine hübsche Altstadt mit Bürgerhäusern, Brunnen und Plätzen.\n\nMittelpunkt ist der Marktplatz mit dem barocken Rathaus. Der Gänsbühl, ein kleiner Platz mit Fachwerkhäusern, gilt als einer der schönsten Winkel der Stadt. Die katholische Kirche St. Martin und die evangelische Dreifaltigkeitskirche prägen das Stadtbild. Das Kornhaus, ein großer Speicherbau, beherbergt ein Museum zur Stadtgeschichte.\n\nAm Stadtrand liegt die Leutkircher Heide, eine weite Ebene, und im Süden das Waldgebiet der Adelegg. In der Nähe befindet sich auch ein großer Ferienpark. Für einen Bummel durch die Altstadt sollte man ein bis zwei Stunden einplanen."
+  }
+]
