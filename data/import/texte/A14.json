@@ -1,0 +1,319 @@
+[
+  {
+    "kandidaten": [
+      "lommatzscher-pflege"
+    ],
+    "titel": "Lommatzscher Pflege",
+    "kategorie": "natur",
+    "ort": "Lommatzsch",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Die Lommatzscher Pflege ist eine sanfte Hügellandschaft in Mittelsachsen, zwischen Meißen, Riesa und Döbeln, rund um die kleine Stadt Lommatzsch. Ihre Böden aus Löss gehören zu den fruchtbarsten in Deutschland, und deshalb wird die Gegend seit Langem die Kornkammer Sachsens genannt.\n\nDie Landschaft ist weit und offen, mit großen Feldern, auf denen Weizen, Gerste und Zuckerrüben wachsen, kleinen Dörfern mit Vierseithöfen und alten Kirchen. Bäche haben flache Täler in die Hügel gegraben, an deren Hängen Obstwiesen und Wäldchen liegen. Schon in der Jungsteinzeit siedelten hier Bauern, und zahlreiche archäologische Funde stammen aus der Gegend.\n\nFür einen Abstecher eignen sich eine Radtour über die ruhigen Straßen und Wege zwischen den Dörfern oder ein Besuch in Lommatzsch mit seiner Kirche. Die Landschaft ist besonders im Frühsommer und zur Erntezeit reizvoll.",
+    "koordinaten_ziel": {
+      "lat": 51.195,
+      "lng": 13.31
+    },
+    "bundesland": "Sachsen"
+  },
+  {
+    "kandidaten": [
+      "klosterpark-altzella"
+    ],
+    "titel": "Klosterpark Altzella",
+    "kategorie": "kirche",
+    "ort": "Nossen",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Das Kloster Altzella liegt westlich der Stadt Nossen an der Freiberger Mulde. Die Zisterzienserabtei wurde im 12. Jahrhundert gegründet und war im Mittelalter eines der reichsten und bedeutendsten Klöster in Sachsen. Hier wurden die Markgrafen von Meißen aus dem Haus Wettin begraben.\n\nNach der Reformation wurde das Kloster aufgelöst, und viele Gebäude verfielen oder wurden als Steinbruch genutzt. Erhalten sind Reste der Klosterkirche, das Konversenhaus, Teile der Klausur und ein Mausoleum für die Wettiner aus dem 18. Jahrhundert. Im 19. Jahrhundert wurde das Gelände in einen romantischen Landschaftspark verwandelt, in dem die Ruinen malerisch zwischen alten Bäumen stehen.\n\nHeute ist der Klosterpark ein beliebtes Ausflugsziel mit Ausstellungen, Konzerten und einem Klostermarkt. Das Schloss Nossen liegt ganz in der Nähe. Für den Besuch sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "doellnitzbahn"
+    ],
+    "titel": "Döllnitzbahn",
+    "kategorie": "industrie",
+    "ort": "Oschatz",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "beschreibung": "Die Döllnitzbahn ist eine Schmalspurbahn in Sachsen, die von Oschatz über Mügeln nach Glossen fährt. Sie ist eine der letzten Schmalspurbahnen in Sachsen, auf der noch regulärer Verkehr stattfindet, unter anderem für Schulkinder. An bestimmten Tagen fahren historische Dampfzüge, die unter dem Namen Wilder Robert bekannt sind.\n\nDie Bahn wurde im späten 19. Jahrhundert gebaut, um die landwirtschaftlichen Produkte der Region und Kaolin aus der Gegend um Mügeln abzutransportieren. Früher gehörte sie zu einem großen Schmalspurnetz, von dem nur noch wenige Abschnitte erhalten sind. Die Fahrt führt gemächlich durch die hügelige Landschaft des Döllnitztals, vorbei an Feldern und Dörfern.\n\nIn Mügeln gibt es einen großen Schmalspurbahnhof mit Fahrzeugen und einer kleinen Ausstellung. Für eine Fahrt mit dem Dampfzug sollte man einen halben Tag einplanen und den Fahrplan vorher prüfen.",
+    "koordinaten_ziel": {
+      "lat": 51.236,
+      "lng": 13.05
+    },
+    "bundesland": "Sachsen"
+  },
+  {
+    "kandidaten": [
+      "riesa-an-der-elbe"
+    ],
+    "titel": "Riesa an der Elbe",
+    "kategorie": "stadt",
+    "ort": "Riesa",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "Riesa liegt an der Elbe im Landkreis Meißen. Die Stadt wurde vor allem durch ihre Stahlindustrie bekannt, die ab dem 19. Jahrhundert das Leben prägte, und durch den Sport: Riesa nennt sich Sportstadt und hat eine große Arena, in der Wettkämpfe und Veranstaltungen stattfinden.\n\nBekannt ist Riesa auch für seine Nudeln. Die Teigwarenfabrik in der Stadt ist eine der ältesten in Deutschland, und in einem Nudelmuseum mit gläserner Produktion kann man zuschauen, wie Nudeln entstehen. In der Innenstadt stehen das Rathaus und die Klosterkirche, die auf ein Benediktinerkloster aus dem 12. Jahrhundert zurückgeht.\n\nAn der Elbe liegt ein Hafen, und der Elberadweg führt durch die Stadt. Von den Elbwiesen hat man einen schönen Blick auf den Fluss. Für einen Halt in Riesa sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "saechsisches-obstland"
+    ],
+    "titel": "Sächsisches Obstland",
+    "kategorie": "natur",
+    "ort": "Grimma",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 51.2,
+      "lng": 12.85
+    },
+    "bundesland": "Sachsen",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Das Sächsische Obstland liegt zwischen Leipzig, Döbeln und Oschatz, rund um die Muldentäler. Es ist das größte zusammenhängende Obstanbaugebiet in Sachsen. Auf den fruchtbaren Lössböden der Hügel wachsen vor allem Äpfel, daneben Kirschen, Birnen, Pflaumen und Erdbeeren.\n\nIm Frühjahr, wenn Tausende Obstbäume blühen, verwandelt sich die Landschaft in ein weiß-rosa Blütenmeer. Im Spätsommer und Herbst werden die Früchte geerntet, und in Hofläden, an Ständen am Straßenrand und bei Erntefesten kann man frisches Obst, Säfte und Obstwein kaufen. Mehrere Obstbaubetriebe öffnen ihre Plantagen zum Selbstpflücken.\n\nDie Landschaft ist hügelig und ruhig, mit kleinen Dörfern, Wäldern und den Tälern der Mulde. Für einen Abstecher eignen sich eine Radtour durch die Plantagen zur Blütezeit oder ein Einkauf in einem Hofladen."
+  },
+  {
+    "kandidaten": [
+      "doebelner-pferdebahn"
+    ],
+    "titel": "Döbelner Pferdebahn",
+    "kategorie": "industrie",
+    "ort": "Döbeln",
+    "besuchsdauer": "1 Std.",
+    "eintritt": true,
+    "beschreibung": "Die Straßenbahn in Döbeln verband von 1892 bis 1926 den außerhalb gelegenen Hauptbahnhof mit der Innenstadt. Das Besondere: Sie wurde während ihrer ganzen Betriebszeit von Pferden gezogen und war damit eine der letzten Pferdestraßenbahnen in Deutschland.\n\nSeit 2007 fährt die Döbelner Pferdebahn wieder auf einem wiederaufgebauten Teilstück durch die Innenstadt. Ein Verein betreibt sie mit nachgebauten Wagen und Pferden an ausgewählten Tagen im Jahr. Die gemächliche Fahrt durch die Straßen ist besonders bei Kindern beliebt und vermittelt einen Eindruck, wie man sich vor gut hundert Jahren in der Stadt fortbewegte. Im Depot sind Wagen und eine kleine Ausstellung zu sehen.\n\nDöbeln liegt an der Freiberger Mulde und hat eine hübsche Altstadt mit Rathaus und Nicolaikirche. Für eine Fahrt sollte man die Betriebstage vorher prüfen.",
+    "koordinaten_ziel": {
+      "lat": 51.121,
+      "lng": 13.116
+    },
+    "bundesland": "Sachsen"
+  },
+  {
+    "kandidaten": [
+      "stadt-waldheim"
+    ],
+    "titel": "Waldheim",
+    "kategorie": "stadt",
+    "ort": "Waldheim",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Waldheim ist eine Kleinstadt im Landkreis Mittelsachsen, malerisch gelegen in einer Schleife der Zschopau. Die Stadt zieht sich an den Hängen des Tals hinauf und ist von Wäldern umgeben.\n\nPrägend ist das Rathaus mit seinem hohen Turm, das Anfang des 20. Jahrhunderts errichtet wurde und weit über die Stadt hinausragt. Über der Zschopau erhebt sich das frühere Schloss, das schon im 18. Jahrhundert zu einem Zucht- und Armenhaus umgebaut wurde und bis heute als Justizvollzugsanstalt dient; es gilt als eines der ältesten noch genutzten Gefängnisse in Deutschland. In der Stadt gibt es außerdem ein Museum zur Stadtgeschichte.\n\nRund um Waldheim bietet das Zschopautal Wanderwege, etwa zur nahen Talsperre Kriebstein und zur gleichnamigen Burg. Für Reisende auf der A14 ist Waldheim ein ruhiger Halt mit schöner Lage am Fluss."
+  },
+  {
+    "kandidaten": [
+      "burg-mildenstein"
+    ],
+    "titel": "Burg Mildenstein",
+    "kategorie": "burg",
+    "ort": "Leisnig",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Die Burg Mildenstein liegt in Leisnig im Landkreis Mittelsachsen, auf einem Felsen hoch über der Freiberger Mulde. Sie gehört zu den großen Landesburgen, die seit dem 10. und 11. Jahrhundert Mittelpunkte der Herrschaft in Sachsen waren. Kaiser und Markgrafen hielten sich hier auf.\n\nDie Burg ist gut erhalten. Ein mächtiger Bergfried, die Burgkapelle mit ihrer romanischen Bausubstanz, der Palas und die Wirtschaftsgebäude umgeben den Burghof. Im Museum werden die Geschichte der Burg und das Leben im Mittelalter gezeigt, unter anderem in einer historischen Burgküche. Vom Turm hat man einen weiten Blick über das Muldental.\n\nLeisnig selbst hat eine kleine Altstadt mit Marktplatz. Von hier aus lassen sich weitere Burgen und Schlösser im Muldental erreichen, etwa Colditz und Kriebstein. Für die Burg sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "ringelnatzstadt-wurzen"
+    ],
+    "titel": "Ringelnatzstadt Wurzen",
+    "kategorie": "stadt",
+    "ort": "Wurzen",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "Wurzen ist eine Große Kreisstadt im Landkreis Leipzig an der Mulde. Sie wurde 961 erstmals erwähnt. Ende des 15. Jahrhunderts verlegten die Bischöfe von Meißen ihre Residenz hierher, und aus dieser Zeit stammen der Dom St. Marien und das Schloss.\n\nDen Beinamen Ringelnatzstadt verdankt Wurzen dem Dichter und Kabarettisten Joachim Ringelnatz, der hier 1883 als Hans Bötticher geboren wurde. Er wurde mit humorvollen, oft hintersinnigen Gedichten berühmt, etwa über den Seemann Kuttel Daddeldu. In seinem Geburtshaus erinnert eine Ausstellung an ihn, und ein Ringelnatz-Brunnen steht in der Stadt.\n\nDer Dom ist bemerkenswert wegen seiner modernen Ausstattung mit Bronzefiguren des Bildhauers Georg Wrba aus dem 20. Jahrhundert. Das Kulturhistorische Museum zeigt die Stadtgeschichte. Für einen Rundgang sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "wermsdorf-schloss-hubertusburg"
+    ],
+    "titel": "Schloss Hubertusburg",
+    "kategorie": "burg",
+    "ort": "Wermsdorf",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "koordinaten_ziel": {
+      "lat": 51.2849,
+      "lng": 12.9536
+    },
+    "bundesland": "Sachsen",
+    "beschreibung": "Schloss Hubertusburg in Wermsdorf ist das größte Jagdschloss Europas. Kurfürst Friedrich August II. von Sachsen, zugleich König von Polen, ließ es im 18. Jahrhundert prächtig ausbauen. Benannt ist es nach dem heiligen Hubertus, dem Schutzpatron der Jäger. Die Umgebung, der Wermsdorfer Forst, war ein beliebtes Jagdrevier der sächsischen Herrscher.\n\nBerühmt wurde das Schloss 1763 durch den Frieden von Hubertusburg, der hier geschlossen wurde und den Siebenjährigen Krieg zwischen Preußen, Österreich und Sachsen beendete. Danach wurde die Innenausstattung größtenteils verkauft oder abgebaut, und das Schloss diente lange als Lager, Hospital und Heilanstalt.\n\nHeute werden Teile des Schlosses restauriert und für Ausstellungen und Veranstaltungen genutzt. Die katholische Schlosskapelle hat ihre barocke Ausstattung bewahrt. Für einen Besuch mit Rundgang sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "torgau-schloss-hartenfels",
+      "torgau-stadt-der-renaissance"
+    ],
+    "slug": "torgau",
+    "titel": "Torgau und Schloss Hartenfels",
+    "kategorie": "stadt",
+    "ort": "Torgau",
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "beschreibung": "Torgau an der Elbe war im 16. Jahrhundert Residenz der sächsischen Kurfürsten und ein politisches Zentrum der Reformation. Zwei Tafeln weisen auf die Stadt hin, die als Stadt der Renaissance gilt, denn ihre Altstadt hat sich aus dieser Zeit weitgehend erhalten.\n\nWahrzeichen ist Schloss Hartenfels, eines der bedeutendsten Schlösser der Frührenaissance in Deutschland. Berühmt ist sein Großer Wendelstein, eine frei stehende Wendeltreppe im Schlosshof. Die Schlosskapelle wurde 1544 von Martin Luther geweiht und gilt als erster protestantischer Kirchenneubau. Im Schlossgraben leben Bären, eine alte Tradition. Luthers Frau Katharina von Bora starb 1552 in Torgau; ihr Grab ist in der Marienkirche.\n\nAm 25. April 1945 trafen sich bei Torgau amerikanische und sowjetische Soldaten an der Elbe, ein Ereignis, an das ein Denkmal erinnert. Für Torgau sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "altstadt-grimma"
+    ],
+    "titel": "Altstadt Grimma",
+    "kategorie": "stadt",
+    "ort": "Grimma",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Grimma liegt im Tal der Mulde im Landkreis Leipzig und wurde um 1200 erstmals erwähnt. Die Altstadt am Fluss hat einen schönen Marktplatz mit dem Renaissancerathaus und Bürgerhäusern, die Frauenkirche und das Schloss. Die Hängebrücke über die Mulde ist ein beliebtes Fotomotiv.\n\nGrimma war über Jahrhunderte ein Ort der Bildung. Die Fürstenschule St. Augustin, gegründet im 16. Jahrhundert, gehörte zu den berühmtesten Schulen Sachsens. Am Stadtrand liegt die Ruine des Klosters Nimbschen, aus dem Katharina von Bora, die spätere Frau Martin Luthers, 1523 mit anderen Nonnen floh.\n\nDie Stadt wurde 2002 und 2013 von schweren Hochwassern der Mulde getroffen. Inzwischen schützt eine Hochwassermauer die Altstadt, in die Fenster eingebaut sind, damit der Blick auf den Fluss erhalten bleibt. Für einen Rundgang sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "bad-lausick"
+    ],
+    "titel": "Bad Lausick",
+    "kategorie": "stadt",
+    "ort": "Bad Lausick",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "Bad Lausick ist eine Stadt im Landkreis Leipzig, südöstlich von Leipzig. Seit 1913 trägt sie den Status einer Kurstadt mit dem Namenszusatz Bad. Grundlage sind eisenhaltige Quellen und Moor, die bei Kuren angewandt werden.\n\nIm Ort gibt es einen Kurpark und ein großes Freizeitbad mit Sauna, das auch Tagesgästen offensteht. Sehenswert ist die romanische Kilianskirche aus dem 12. Jahrhundert, eine der ältesten Kirchen in der Region. In ihr steht eine Orgel von Gottfried Silbermann, einem der berühmtesten Orgelbauer des Barock.\n\nRund um Bad Lausick liegen Wälder und das Sächsische Obstland. Die Burgen und Schlösser im Muldental, etwa Colditz, sind nicht weit entfernt. Für Reisende auf der A14 ist Bad Lausick ein ruhiger Halt für einen Spaziergang oder ein Bad."
+  },
+  {
+    "kandidaten": [
+      "schloss-trebsen"
+    ],
+    "titel": "Schloss Trebsen",
+    "kategorie": "burg",
+    "ort": "Trebsen/Mulde",
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "beschreibung": "Schloss Trebsen steht in der kleinen Stadt Trebsen im Landkreis Leipzig am Westufer der Mulde. Es wurde ab 1494 anstelle einer älteren Wasserburg errichtet und ist ein spätgotisches Wohnschloss, eines der wenigen erhaltenen dieser Art in Sachsen.\n\nDas Schloss besteht aus mehreren Flügeln um einen Hof, mit Treppentürmen, Giebeln und Fenstern aus der Zeit um 1500. Über die Jahrhunderte gehörte es verschiedenen Adelsfamilien. Nach Jahren des Verfalls wird es seit einiger Zeit von einem Verein saniert und für Kulturveranstaltungen, Märkte und Ausstellungen genutzt.\n\nTrebsen liegt im Muldental, und von hier aus lassen sich Radtouren am Fluss entlang unternehmen. Grimma ist nur wenige Kilometer entfernt. Für einen Blick auf das Schloss und einen Spaziergang durch den Ort sollte man etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "schloss-colditz"
+    ],
+    "titel": "Schloss Colditz",
+    "kategorie": "burg",
+    "ort": "Colditz",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Schloss Colditz ist ein Renaissanceschloss auf einem Porphyrfelsen hoch über der Stadt Colditz und der Zwickauer Mulde, zwischen Hartha und Grimma. Es geht auf eine mittelalterliche Burg zurück und wurde im 16. Jahrhundert von den sächsischen Kurfürsten prächtig ausgebaut.\n\nWeltweit bekannt wurde das Schloss durch seine Rolle im Zweiten Weltkrieg. Es diente als Kriegsgefangenenlager für alliierte Offiziere, die als besonders fluchtgefährdet galten. Trotzdem gelangen zahlreiche spektakuläre Ausbrüche, und die Gefangenen bauten sogar ein Segelflugzeug auf dem Dachboden, das allerdings nie startete. Viele Bücher und Filme erzählen diese Geschichten.\n\nHeute gibt es im Schloss ein Museum mit Führungen zur Fluchtgeschichte und zur älteren Geschichte, dazu eine Jugendherberge und eine Musikakademie. Für den Besuch sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "saechsisches-burgenland"
+    ],
+    "titel": "Sächsisches Burgenland",
+    "kategorie": "burg",
+    "ort": "Muldental",
+    "besuchsdauer": "ein Tag",
+    "eintritt": null,
+    "koordinaten_ziel": {
+      "lat": 51.08,
+      "lng": 12.85
+    },
+    "bundesland": "Sachsen",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Das Sächsische Burgenland ist der touristische Name für die Region an der Zwickauer und Freiberger Mulde in Mittelsachsen. Hier stehen auf engem Raum besonders viele Burgen und Schlösser, die sich auf Felsen über den Flusstälern erheben.\n\nZu den bekanntesten gehören die Burg Kriebstein, eine malerische Burg auf einem Felsen über der Zschopau, Schloss Rochlitz mit seinen beiden mächtigen Türmen, die Burg Mildenstein in Leisnig, Schloss Colditz mit seiner Fluchtgeschichte aus dem Zweiten Weltkrieg und die Rochsburg. Viele von ihnen gehören zu den Staatlichen Schlössern, Burgen und Gärten Sachsens und können besichtigt werden.\n\nDie Muldentäler verbinden die Burgen und laden zu Radtouren und Wanderungen ein. Für einen Abstecher sollte man einen ganzen Tag einplanen, um mindestens zwei oder drei der Anlagen zu besuchen."
+  },
+  {
+    "kandidaten": [
+      "brandis"
+    ],
+    "titel": "Brandis",
+    "kategorie": "stadt",
+    "ort": "Brandis",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Brandis ist eine Kleinstadt im Landkreis Leipzig, etwa 20 Kilometer östlich von Leipzig. Der Ort ist ruhig und überschaubar, mit einem kleinen Zentrum rund um Markt, Kirche und Schloss.\n\nDas Schloss Brandis geht auf einen Rittersitz zurück und wurde später umgebaut; zu ihm gehört ein Park. Am Stadtrand lag ein früherer Militärflugplatz, auf dessen Gelände einer der größten Solarparks in Deutschland entstand. Rund um Brandis gibt es Wälder, Felder und die Kohlenberge, eine kleine Erhebung mit Wanderwegen und Steinbrüchen.\n\nBrandis ist ein Ausgangspunkt für Ausflüge in die Umgebung, etwa zum Schloss und Park Machern oder in die Wälder östlich von Leipzig. Für Reisende auf der A14 ist die Stadt ein kurzer, ruhiger Halt."
+  },
+  {
+    "kandidaten": [
+      "schloss-und-park-machern"
+    ],
+    "titel": "Schloss und Park Machern",
+    "kategorie": "natur",
+    "ort": "Machern",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Machern liegt östlich von Leipzig im Landkreis Leipzig. Das Schloss war ursprünglich ein Wasserschloss, dessen älteste Teile wohl aus dem 16. Jahrhundert stammen. Berühmter als das Schloss ist der Landschaftspark, der im späten 18. Jahrhundert im englischen Stil angelegt wurde und zu den frühesten seiner Art in Sachsen gehört.\n\nIm Park verteilen sich kleine Bauwerke, die Besucher überraschen sollten: eine künstliche Burgruine, die Ritterburg, eine Pyramide, die als Mausoleum diente, ein Tempel und Brücken über Wasserläufe. Alte Bäume, Teiche und Sichtachsen machen den Park zu einem romantischen Ort für einen Spaziergang.\n\nDer Park ist frei zugänglich und lädt zu jeder Jahreszeit zu einem Rundgang ein. Machern liegt direkt an der A14 und eignet sich gut für eine erholsame Pause im Grünen. Für den Rundgang sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "gewandhaus-zu-leipzig"
+    ],
+    "titel": "Gewandhaus zu Leipzig",
+    "kategorie": "museum",
+    "ort": "Leipzig",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "koordinaten_ziel": {
+      "lat": 51.3379,
+      "lng": 12.3806
+    },
+    "bundesland": "Sachsen",
+    "artikel": {
+      "titel": "Wikipedia: Gewandhaus (Leipzig)",
+      "url": "https://de.wikipedia.org/wiki/Gewandhaus_(Leipzig)"
+    },
+    "beschreibung": "Das Gewandhaus in Leipzig ist eines der bekanntesten Konzerthäuser der Welt. Den Namen erbte es vom Messehaus der Tuchhändler, in dem das Orchester im 18. Jahrhundert spielte. Das Gewandhausorchester, gegründet 1743, ist eines der ältesten bürgerlichen Orchester und gehört zu den besten Orchestern der Welt.\n\nFelix Mendelssohn Bartholdy war im 19. Jahrhundert Gewandhauskapellmeister und machte Leipzig zu einem Zentrum des Musiklebens. Das heutige Gewandhaus am Augustusplatz wurde 1981 eröffnet; es war der einzige Konzerthausneubau der DDR. Der große Saal ist für seine Akustik bekannt, und im Foyer hängt ein riesiges Deckengemälde.\n\nDas Gewandhausorchester spielt auch in der Oper Leipzig und mit dem Thomanerchor in der Thomaskirche. Wer ein Konzert erleben möchte, sollte Karten vorher buchen. Der Augustusplatz liegt mitten in der Innenstadt, nicht weit von der Thomaskirche und dem Bach-Museum."
+  },
+  {
+    "kandidaten": [
+      "voelkerschlachtdenkmal"
+    ],
+    "titel": "Völkerschlachtdenkmal",
+    "kategorie": "museum",
+    "ort": "Leipzig",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Das Völkerschlachtdenkmal in Leipzig erinnert an die Völkerschlacht von 1813, eine der größten Schlachten der Geschichte bis dahin. Vom 16. bis 19. Oktober kämpften hier die Armeen Preußens, Österreichs, Russlands und Schwedens gegen Napoleon, der seine entscheidende Niederlage in Deutschland erlitt. Über 90.000 Soldaten wurden getötet oder verwundet.\n\nDas Denkmal wurde von 1898 bis 1913 nach Plänen des Architekten Bruno Schmitz gebaut, zum hundertsten Jahrestag der Schlacht. Mit 91 Metern Höhe ist es eines der größten Denkmäler Europas. Im Inneren gibt es eine Krypta mit riesigen Steinfiguren, die Totenwächter darstellen, und eine Ruhmeshalle unter der Kuppel. Über Treppen und einen Aufzug gelangt man auf die Aussichtsplattform mit Blick über Leipzig.\n\nVor dem Denkmal liegt ein großes Wasserbecken, der See der Tränen. Ein Museum zeigt die Geschichte der Schlacht. Für den Besuch sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "moorheilbad-bad-dueben"
+    ],
+    "titel": "Moorheilbad Bad Düben",
+    "kategorie": "stadt",
+    "ort": "Bad Düben",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "Bad Düben liegt am Südrand der Dübener Heide und am rechten Ufer der Mulde im Landkreis Nordsachsen. Als Moorheilbad ist die Stadt ein staatlich anerkannter Kurort. Das Moor aus der Umgebung wird für Bäder und Packungen genutzt, vor allem bei Erkrankungen der Gelenke.\n\nÜber der Stadt steht die Burg Düben, deren Ursprünge ins 10. Jahrhundert zurückgehen. Darin ist das Landschaftsmuseum der Dübener Heide untergebracht, das die Natur und Geschichte der Heide zeigt. Zur Burg gehört eine historische Schiffmühle auf der Mulde, eine Mühle auf einem Boot, wie sie früher an vielen Flüssen arbeitete.\n\nRund um Bad Düben laden die Wälder der Dübener Heide zu Wanderungen und Radtouren ein. Im Kurpark und in einem Heilbad kann man sich erholen. Für Reisende auf der A14 ist Bad Düben ein ruhiger Halt."
+  },
+  {
+    "kandidaten": [
+      "delitzsch-stadt-der-tuerme"
+    ],
+    "titel": "Delitzsch – Stadt der Türme",
+    "kategorie": "stadt",
+    "ort": "Delitzsch",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "Delitzsch im Landkreis Nordsachsen ist die größte Stadt des Landkreises. Den Beinamen Stadt der Türme verdankt sie den zahlreichen Türmen, die ihr Stadtbild prägen: Kirchtürme, Tortürme und Türme der mittelalterlichen Stadtbefestigung.\n\nBesonders auffällig sind der Breite Turm und der Hallische Turm, beide Teile der alten Stadtmauer, die an einigen Stellen erhalten ist. Die Stadtkirche St. Peter und Paul ragt über die Dächer der Altstadt, und das Barockschloss mit seinem Garten erinnert daran, dass Delitzsch im 17. und 18. Jahrhundert Residenz der Herzöge von Sachsen-Merseburg war. Ein Turmrundgang verbindet die wichtigsten Bauwerke.\n\nDelitzsch ist außerdem die Geburtsstadt von Hermann Schulze-Delitzsch, einem Begründer des Genossenschaftswesens; ein Museum erinnert an ihn. Für einen Rundgang durch die Altstadt sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "genossenschaftsidee-delitzsch"
+    ],
+    "titel": "Deutsches Genossenschaftsmuseum Delitzsch",
+    "kategorie": "museum",
+    "ort": "Delitzsch",
+    "besuchsdauer": "1 Std.",
+    "eintritt": true,
+    "beschreibung": "In Delitzsch wurde 1808 Hermann Schulze-Delitzsch geboren, einer der Begründer des Genossenschaftswesens in Deutschland. Im Schulze-Delitzsch-Haus, seinem früheren Wohnhaus, befindet sich heute das Deutsche Genossenschaftsmuseum.\n\nSchulze-Delitzsch war Jurist und Politiker. Er wollte Handwerkern und kleinen Gewerbetreibenden helfen, die gegen große Unternehmen kaum bestehen konnten. Seine Idee: Sie sollten sich zusammenschließen, gemeinsam einkaufen, Geld leihen und sich gegenseitig unterstützen. So entstanden Kredit- und Einkaufsgenossenschaften, aus denen unter anderem die heutigen Volksbanken hervorgingen. Die Genossenschaftsidee wurde 2016 in die Liste des immateriellen Kulturerbes der UNESCO aufgenommen.\n\nDas Museum erklärt die Geschichte der Genossenschaften und ihre Bedeutung bis heute, mit Dokumenten und anschaulichen Beispielen. Für den Besuch sollte man etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "bach-in-leipzig"
+    ],
+    "titel": "Bach in Leipzig",
+    "kategorie": "museum",
+    "ort": "Leipzig",
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "koordinaten_ziel": {
+      "lat": 51.3393,
+      "lng": 12.3727
+    },
+    "bundesland": "Sachsen",
+    "artikel": {
+      "titel": "Wikipedia: Thomaskirche (Leipzig)",
+      "url": "https://de.wikipedia.org/wiki/Thomaskirche_(Leipzig)"
+    },
+    "beschreibung": "Johann Sebastian Bach lebte und arbeitete von 1723 bis zu seinem Tod 1750 in Leipzig. Als Thomaskantor war er für die Musik in den Hauptkirchen der Stadt verantwortlich und leitete den Thomanerchor. In Leipzig entstanden viele seiner bedeutendsten Werke, darunter die Matthäus-Passion, das Weihnachtsoratorium und zahlreiche Kantaten.\n\nMittelpunkt der Erinnerung an Bach ist die Thomaskirche. Hier liegt er begraben, und vor der Kirche steht sein Denkmal. Der Thomanerchor, einer der ältesten Knabenchöre der Welt, singt bis heute regelmäßig in den Motetten in der Kirche. Gegenüber liegt das Bach-Museum, das sein Leben und Werk mit Originalhandschriften, Instrumenten und Hörstationen vorstellt.\n\nJedes Jahr im Juni findet das Bachfest Leipzig statt, mit Konzerten in Kirchen und Sälen der Stadt. Für Thomaskirche und Bach-Museum sollte man etwa zwei Stunden einplanen."
+  }
+]

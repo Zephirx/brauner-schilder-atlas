@@ -56129,5 +56129,1305 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1005",
+    "slug": "klosterpark-altzella",
+    "titel": "Klosterpark Altzella",
+    "schildtext": "Klosterpark Altzella",
+    "autobahn": "A14",
+    "richtung": "Richtung Südosten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Südosten",
+        "km": 9.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "kirche",
+    "ort": "Nossen",
+    "koordinaten_schild": {
+      "lat": 51.08207,
+      "lng": 13.2853,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.0603,
+      "lng": 13.2765
+    },
+    "beschreibung": "Das Kloster Altzella liegt westlich der Stadt Nossen an der Freiberger Mulde. Die Zisterzienserabtei wurde im 12. Jahrhundert gegründet und war im Mittelalter eines der reichsten und bedeutendsten Klöster in Sachsen. Hier wurden die Markgrafen von Meißen aus dem Haus Wettin begraben.\n\nNach der Reformation wurde das Kloster aufgelöst, und viele Gebäude verfielen oder wurden als Steinbruch genutzt. Erhalten sind Reste der Klosterkirche, das Konversenhaus, Teile der Klausur und ein Mausoleum für die Wettiner aus dem 18. Jahrhundert. Im 19. Jahrhundert wurde das Gelände in einen romantischen Landschaftspark verwandelt, in dem die Ruinen malerisch zwischen alten Bäumen stehen.\n\nHeute ist der Klosterpark ein beliebtes Ausflugsziel mit Ausstellungen, Konzerten und einem Klostermarkt. Das Schloss Nossen liegt ganz in der Nähe. Für den Besuch sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Klosterpark Altzella“ steht laut unserer Quelle an der A14 bei Kilometer 9,2 in Fahrtrichtung Südosten. Von der Autobahn bis Nossen sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Kloster Altzella",
+        "url": "https://de.wikipedia.org/wiki/Kloster_Altzella"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1006",
+    "slug": "riesa-an-der-elbe",
+    "titel": "Riesa an der Elbe",
+    "schildtext": "Riesa an der Elbe",
+    "autobahn": "A14",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 18.9
+      },
+      {
+        "richtung": "Richtung Südosten",
+        "km": 24.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "stadt",
+    "ort": "Riesa",
+    "koordinaten_schild": {
+      "lat": 51.15238,
+      "lng": 13.13496,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.3081,
+      "lng": 13.2939
+    },
+    "beschreibung": "Riesa liegt an der Elbe im Landkreis Meißen. Die Stadt wurde vor allem durch ihre Stahlindustrie bekannt, die ab dem 19. Jahrhundert das Leben prägte, und durch den Sport: Riesa nennt sich Sportstadt und hat eine große Arena, in der Wettkämpfe und Veranstaltungen stattfinden.\n\nBekannt ist Riesa auch für seine Nudeln. Die Teigwarenfabrik in der Stadt ist eine der ältesten in Deutschland, und in einem Nudelmuseum mit gläserner Produktion kann man zuschauen, wie Nudeln entstehen. In der Innenstadt stehen das Rathaus und die Klosterkirche, die auf ein Benediktinerkloster aus dem 12. Jahrhundert zurückgeht.\n\nAn der Elbe liegt ein Hafen, und der Elberadweg führt durch die Stadt. Von den Elbwiesen hat man einen schönen Blick auf den Fluss. Für einen Halt in Riesa sollte man ein bis zwei Stunden einplanen.\n\nAn der A14 gibt es laut unserer Quelle zwei Tafeln für „Riesa an der Elbe“: bei Kilometer 18,9 in Fahrtrichtung Nordwesten und bei Kilometer 24,5 in Fahrtrichtung Südosten. Von der Autobahn bis Riesa sind es nach unserer Schätzung rund 28 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 28,
+    "abstecher_min": 27,
+    "abstecher_index": 2,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Riesa-Elbansicht.jpg/1920px-Riesa-Elbansicht.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Riesa-Elbansicht.jpg",
+      "urheber": "User:Kolossos",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Riesa (Riesa Elbansicht)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Riesa",
+        "url": "https://de.wikipedia.org/wiki/Riesa"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1007",
+    "slug": "saechsisches-obstland",
+    "titel": "Sächsisches Obstland",
+    "schildtext": "Sächsisches Obstland",
+    "autobahn": "A14",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 24.7
+      },
+      {
+        "richtung": "Richtung Südosten",
+        "km": 47
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "natur",
+    "ort": "Grimma",
+    "koordinaten_schild": {
+      "lat": 51.23666,
+      "lng": 12.87817,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.2,
+      "lng": 12.85
+    },
+    "beschreibung": "Das Sächsische Obstland liegt zwischen Leipzig, Döbeln und Oschatz, rund um die Muldentäler. Es ist das größte zusammenhängende Obstanbaugebiet in Sachsen. Auf den fruchtbaren Lössböden der Hügel wachsen vor allem Äpfel, daneben Kirschen, Birnen, Pflaumen und Erdbeeren.\n\nIm Frühjahr, wenn Tausende Obstbäume blühen, verwandelt sich die Landschaft in ein weiß-rosa Blütenmeer. Im Spätsommer und Herbst werden die Früchte geerntet, und in Hofläden, an Ständen am Straßenrand und bei Erntefesten kann man frisches Obst, Säfte und Obstwein kaufen. Mehrere Obstbaubetriebe öffnen ihre Plantagen zum Selbstpflücken.\n\nDie Landschaft ist hügelig und ruhig, mit kleinen Dörfern, Wäldern und den Tälern der Mulde. Für einen Abstecher eignen sich eine Radtour durch die Plantagen zur Blütezeit oder ein Einkauf in einem Hofladen.\n\nAn der A14 gibt es laut unserer Quelle zwei Tafeln für „Sächsisches Obstland“: bei Kilometer 24,7 in Fahrtrichtung Nordwesten und bei Kilometer 47 in Fahrtrichtung Südosten. Von der Autobahn bis Grimma sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 16,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1008",
+    "slug": "waldheim",
+    "titel": "Waldheim",
+    "schildtext": "Stadt Waldheim",
+    "autobahn": "A14",
+    "richtung": "Richtung Südosten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Südosten",
+        "km": 32.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "stadt",
+    "ort": "Waldheim",
+    "koordinaten_schild": {
+      "lat": 51.16795,
+      "lng": 13.05439,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.0667,
+      "lng": 13.0167
+    },
+    "beschreibung": "Waldheim ist eine Kleinstadt im Landkreis Mittelsachsen, malerisch gelegen in einer Schleife der Zschopau. Die Stadt zieht sich an den Hängen des Tals hinauf und ist von Wäldern umgeben.\n\nPrägend ist das Rathaus mit seinem hohen Turm, das Anfang des 20. Jahrhunderts errichtet wurde und weit über die Stadt hinausragt. Über der Zschopau erhebt sich das frühere Schloss, das schon im 18. Jahrhundert zu einem Zucht- und Armenhaus umgebaut wurde und bis heute als Justizvollzugsanstalt dient; es gilt als eines der ältesten noch genutzten Gefängnisse in Deutschland. In der Stadt gibt es außerdem ein Museum zur Stadtgeschichte.\n\nRund um Waldheim bietet das Zschopautal Wanderwege, etwa zur nahen Talsperre Kriebstein und zur gleichnamigen Burg. Für Reisende auf der A14 ist Waldheim ein ruhiger Halt mit schöner Lage am Fluss.\n\nDie braune Tafel für „Waldheim“ steht laut unserer Quelle an der A14 bei Kilometer 32,7 in Fahrtrichtung Südosten. Von der Autobahn bis Waldheim sind es nach unserer Schätzung rund 19 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 19,
+    "abstecher_min": 19,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Waldheim",
+        "url": "https://de.wikipedia.org/wiki/Waldheim"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1009",
+    "slug": "burg-mildenstein",
+    "titel": "Burg Mildenstein",
+    "schildtext": "Burg Mildenstein",
+    "autobahn": "A14",
+    "richtung": "Richtung Südosten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Südosten",
+        "km": 37.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "burg",
+    "ort": "Leisnig",
+    "koordinaten_schild": {
+      "lat": 51.19889,
+      "lng": 12.97002,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.1623,
+      "lng": 12.9255
+    },
+    "beschreibung": "Die Burg Mildenstein liegt in Leisnig im Landkreis Mittelsachsen, auf einem Felsen hoch über der Freiberger Mulde. Sie gehört zu den großen Landesburgen, die seit dem 10. und 11. Jahrhundert Mittelpunkte der Herrschaft in Sachsen waren. Kaiser und Markgrafen hielten sich hier auf.\n\nDie Burg ist gut erhalten. Ein mächtiger Bergfried, die Burgkapelle mit ihrer romanischen Bausubstanz, der Palas und die Wirtschaftsgebäude umgeben den Burghof. Im Museum werden die Geschichte der Burg und das Leben im Mittelalter gezeigt, unter anderem in einer historischen Burgküche. Vom Turm hat man einen weiten Blick über das Muldental.\n\nLeisnig selbst hat eine kleine Altstadt mit Marktplatz. Von hier aus lassen sich weitere Burgen und Schlösser im Muldental erreichen, etwa Colditz und Kriebstein. Für die Burg sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Burg Mildenstein“ steht laut unserer Quelle an der A14 bei Kilometer 37,2 in Fahrtrichtung Südosten. Von der Autobahn bis Leisnig sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 11,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Burg_Mildenstein_an_der_Mulde.jpg/1920px-Burg_Mildenstein_an_der_Mulde.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Burg_Mildenstein_an_der_Mulde.jpg",
+      "urheber": "Jungpionier",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Burg Mildenstein (Burg Mildenstein an der Mulde)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Burg Mildenstein",
+        "url": "https://de.wikipedia.org/wiki/Burg_Mildenstein"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1010",
+    "slug": "ringelnatzstadt-wurzen",
+    "titel": "Ringelnatzstadt Wurzen",
+    "schildtext": "Ringelnatzstadt Wurzen",
+    "autobahn": "A14",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 39
+      },
+      {
+        "richtung": "Richtung Südosten",
+        "km": 75.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "stadt",
+    "ort": "Wurzen",
+    "koordinaten_schild": {
+      "lat": 51.28664,
+      "lng": 12.63845,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.3667,
+      "lng": 12.7333
+    },
+    "beschreibung": "Wurzen ist eine Große Kreisstadt im Landkreis Leipzig an der Mulde. Sie wurde 961 erstmals erwähnt. Ende des 15. Jahrhunderts verlegten die Bischöfe von Meißen ihre Residenz hierher, und aus dieser Zeit stammen der Dom St. Marien und das Schloss.\n\nDen Beinamen Ringelnatzstadt verdankt Wurzen dem Dichter und Kabarettisten Joachim Ringelnatz, der hier 1883 als Hans Bötticher geboren wurde. Er wurde mit humorvollen, oft hintersinnigen Gedichten berühmt, etwa über den Seemann Kuttel Daddeldu. In seinem Geburtshaus erinnert eine Ausstellung an ihn, und ein Ringelnatz-Brunnen steht in der Stadt.\n\nDer Dom ist bemerkenswert wegen seiner modernen Ausstattung mit Bronzefiguren des Bildhauers Georg Wrba aus dem 20. Jahrhundert. Das Kulturhistorische Museum zeigt die Stadtgeschichte. Für einen Rundgang sollte man ein bis zwei Stunden einplanen.\n\nAn der A14 gibt es laut unserer Quelle zwei Tafeln für „Ringelnatzstadt Wurzen“: bei Kilometer 39 in Fahrtrichtung Nordwesten und bei Kilometer 75,1 in Fahrtrichtung Südosten. Von der Autobahn bis Wurzen sind es nach unserer Schätzung rund 21 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 21,
+    "abstecher_min": 22,
+    "abstecher_index": 2,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/20090501390DR_Wurzen_Domgasse_Markt_Rathaus.jpg/1920px-20090501390DR_Wurzen_Domgasse_Markt_Rathaus.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:20090501390DR_Wurzen_Domgasse_Markt_Rathaus.jpg",
+      "urheber": "Jörg Blobelt",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Wurzen (20090501390DR Wurzen Domgasse Markt Rathaus)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Wurzen",
+        "url": "https://de.wikipedia.org/wiki/Wurzen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1011",
+    "slug": "schloss-hubertusburg",
+    "titel": "Schloss Hubertusburg",
+    "schildtext": "Wermsdorf · Schloss Hubertusburg",
+    "autobahn": "A14",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 40.2
+      },
+      {
+        "richtung": "Richtung Südosten",
+        "km": 45
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "burg",
+    "ort": "Wermsdorf",
+    "koordinaten_schild": {
+      "lat": 51.23207,
+      "lng": 12.89124,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.2849,
+      "lng": 12.9536
+    },
+    "beschreibung": "Schloss Hubertusburg in Wermsdorf ist das größte Jagdschloss Europas. Kurfürst Friedrich August II. von Sachsen, zugleich König von Polen, ließ es im 18. Jahrhundert prächtig ausbauen. Benannt ist es nach dem heiligen Hubertus, dem Schutzpatron der Jäger. Die Umgebung, der Wermsdorfer Forst, war ein beliebtes Jagdrevier der sächsischen Herrscher.\n\nBerühmt wurde das Schloss 1763 durch den Frieden von Hubertusburg, der hier geschlossen wurde und den Siebenjährigen Krieg zwischen Preußen, Österreich und Sachsen beendete. Danach wurde die Innenausstattung größtenteils verkauft oder abgebaut, und das Schloss diente lange als Lager, Hospital und Heilanstalt.\n\nHeute werden Teile des Schlosses restauriert und für Ausstellungen und Veranstaltungen genutzt. Die katholische Schlosskapelle hat ihre barocke Ausstattung bewahrt. Für einen Besuch mit Rundgang sollte man ein bis zwei Stunden einplanen.\n\nAn der A14 gibt es laut unserer Quelle zwei Tafeln für „Schloss Hubertusburg“: bei Kilometer 40,2 in Fahrtrichtung Nordwesten und bei Kilometer 45 in Fahrtrichtung Südosten. Von der Autobahn bis Wermsdorf sind es nach unserer Schätzung rund 13 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 13,
+    "abstecher_min": 15,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/HubertusburgWermsdorf010807FotoAndreKaiser.JPG/1920px-HubertusburgWermsdorf010807FotoAndreKaiser.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:HubertusburgWermsdorf010807FotoAndreKaiser.JPG",
+      "urheber": "Andre Kaiser",
+      "lizenz": "Public domain",
+      "alt": "Foto: Wermsdorf (HubertusburgWermsdorf010807FotoAndreKaiser)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Wermsdorf",
+        "url": "https://de.wikipedia.org/wiki/Wermsdorf"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1012",
+    "slug": "torgau",
+    "titel": "Torgau und Schloss Hartenfels",
+    "schildtext": "Torgau · Schloss Hartenfels",
+    "autobahn": "A14",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 40.6
+      },
+      {
+        "richtung": "Richtung Südosten",
+        "km": 58.5
+      },
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 74
+      },
+      {
+        "richtung": "Richtung Südosten",
+        "km": 77.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "stadt",
+    "ort": "Torgau",
+    "koordinaten_schild": {
+      "lat": 51.25268,
+      "lng": 12.83319,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.5583,
+      "lng": 13.0042
+    },
+    "beschreibung": "Torgau an der Elbe war im 16. Jahrhundert Residenz der sächsischen Kurfürsten und ein politisches Zentrum der Reformation. Zwei Tafeln weisen auf die Stadt hin, die als Stadt der Renaissance gilt, denn ihre Altstadt hat sich aus dieser Zeit weitgehend erhalten.\n\nWahrzeichen ist Schloss Hartenfels, eines der bedeutendsten Schlösser der Frührenaissance in Deutschland. Berühmt ist sein Großer Wendelstein, eine frei stehende Wendeltreppe im Schlosshof. Die Schlosskapelle wurde 1544 von Martin Luther geweiht und gilt als erster protestantischer Kirchenneubau. Im Schlossgraben leben Bären, eine alte Tradition. Luthers Frau Katharina von Bora starb 1552 in Torgau; ihr Grab ist in der Marienkirche.\n\nAm 25. April 1945 trafen sich bei Torgau amerikanische und sowjetische Soldaten an der Elbe, ein Ereignis, an das ein Denkmal erinnert. Für Torgau sollte man einen halben Tag einplanen.\n\nAn der A14 gibt es laut unserer Quelle vier Tafeln für „Torgau und Schloss Hartenfels“: bei Kilometer 40,6 in Fahrtrichtung Nordwesten, bei Kilometer 58,5 in Fahrtrichtung Südosten, bei Kilometer 74 in Fahrtrichtung Nordwesten und bei Kilometer 77,5 in Fahrtrichtung Südosten. Von der Autobahn bis Torgau sind es nach unserer Schätzung rund 45 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 45,
+    "abstecher_min": 47,
+    "abstecher_index": 1,
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Torgau-.JPG/1920px-Torgau-.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Torgau-.JPG",
+      "urheber": "Wolkenkratzer",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Torgau (Torgau)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Torgau",
+        "url": "https://de.wikipedia.org/wiki/Torgau"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1013",
+    "slug": "altstadt-grimma",
+    "titel": "Altstadt Grimma",
+    "schildtext": "Altstadt Grimma",
+    "autobahn": "A14",
+    "richtung": "Richtung Nordwesten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 47.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "stadt",
+    "ort": "Grimma",
+    "koordinaten_schild": {
+      "lat": 51.2572,
+      "lng": 12.72992,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.2383,
+      "lng": 12.725
+    },
+    "beschreibung": "Grimma liegt im Tal der Mulde im Landkreis Leipzig und wurde um 1200 erstmals erwähnt. Die Altstadt am Fluss hat einen schönen Marktplatz mit dem Renaissancerathaus und Bürgerhäusern, die Frauenkirche und das Schloss. Die Hängebrücke über die Mulde ist ein beliebtes Fotomotiv.\n\nGrimma war über Jahrhunderte ein Ort der Bildung. Die Fürstenschule St. Augustin, gegründet im 16. Jahrhundert, gehörte zu den berühmtesten Schulen Sachsens. Am Stadtrand liegt die Ruine des Klosters Nimbschen, aus dem Katharina von Bora, die spätere Frau Martin Luthers, 1523 mit anderen Nonnen floh.\n\nDie Stadt wurde 2002 und 2013 von schweren Hochwassern der Mulde getroffen. Inzwischen schützt eine Hochwassermauer die Altstadt, in die Fenster eingebaut sind, damit der Blick auf den Fluss erhalten bleibt. Für einen Rundgang sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Altstadt Grimma“ steht laut unserer Quelle an der A14 bei Kilometer 47,9 in Fahrtrichtung Nordwesten. Von der Autobahn bis Grimma sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 4,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Grimma%2C_Markt%2C_Rathaus-005.jpg/1920px-Grimma%2C_Markt%2C_Rathaus-005.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Grimma,_Markt,_Rathaus-005.jpg",
+      "urheber": "Tilman2007",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Grimma (Grimma, Markt, Rathaus 005)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Grimma",
+        "url": "https://de.wikipedia.org/wiki/Grimma"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1014",
+    "slug": "bad-lausick",
+    "titel": "Bad Lausick",
+    "schildtext": "Bad Lausick",
+    "autobahn": "A14",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 48.2
+      },
+      {
+        "richtung": "Richtung Südosten",
+        "km": 57
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "stadt",
+    "ort": "Bad Lausick",
+    "koordinaten_schild": {
+      "lat": 51.2572,
+      "lng": 12.72992,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.1447,
+      "lng": 12.6453
+    },
+    "beschreibung": "Bad Lausick ist eine Stadt im Landkreis Leipzig, südöstlich von Leipzig. Seit 1913 trägt sie den Status einer Kurstadt mit dem Namenszusatz Bad. Grundlage sind eisenhaltige Quellen und Moor, die bei Kuren angewandt werden.\n\nIm Ort gibt es einen Kurpark und ein großes Freizeitbad mit Sauna, das auch Tagesgästen offensteht. Sehenswert ist die romanische Kilianskirche aus dem 12. Jahrhundert, eine der ältesten Kirchen in der Region. In ihr steht eine Orgel von Gottfried Silbermann, einem der berühmtesten Orgelbauer des Barock.\n\nRund um Bad Lausick liegen Wälder und das Sächsische Obstland. Die Burgen und Schlösser im Muldental, etwa Colditz, sind nicht weit entfernt. Für Reisende auf der A14 ist Bad Lausick ein ruhiger Halt für einen Spaziergang oder ein Bad.\n\nAn der A14 gibt es laut unserer Quelle zwei Tafeln für „Bad Lausick“: bei Kilometer 48,2 in Fahrtrichtung Nordwesten und bei Kilometer 57 in Fahrtrichtung Südosten. Von der Autobahn bis Bad Lausick sind es nach unserer Schätzung rund 18 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 18,
+    "abstecher_min": 19,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bad-Lausick_Rathaus-2.jpg/1920px-Bad-Lausick_Rathaus-2.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bad-Lausick_Rathaus-2.jpg",
+      "urheber": "Mars 2002",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Bad Lausick (Bad Lausick Rathaus 2)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Bad Lausick",
+        "url": "https://de.wikipedia.org/wiki/Bad_Lausick"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1015",
+    "slug": "schloss-trebsen",
+    "titel": "Schloss Trebsen",
+    "schildtext": "Schloss Trebsen",
+    "autobahn": "A14",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 49.5
+      },
+      {
+        "richtung": "Richtung Südosten",
+        "km": 61.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "burg",
+    "ort": "Trebsen/Mulde",
+    "koordinaten_schild": {
+      "lat": 51.25865,
+      "lng": 12.75893,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.2912,
+      "lng": 12.7571
+    },
+    "beschreibung": "Schloss Trebsen steht in der kleinen Stadt Trebsen im Landkreis Leipzig am Westufer der Mulde. Es wurde ab 1494 anstelle einer älteren Wasserburg errichtet und ist ein spätgotisches Wohnschloss, eines der wenigen erhaltenen dieser Art in Sachsen.\n\nDas Schloss besteht aus mehreren Flügeln um einen Hof, mit Treppentürmen, Giebeln und Fenstern aus der Zeit um 1500. Über die Jahrhunderte gehörte es verschiedenen Adelsfamilien. Nach Jahren des Verfalls wird es seit einiger Zeit von einem Verein saniert und für Kulturveranstaltungen, Märkte und Ausstellungen genutzt.\n\nTrebsen liegt im Muldental, und von hier aus lassen sich Radtouren am Fluss entlang unternehmen. Grimma ist nur wenige Kilometer entfernt. Für einen Blick auf das Schloss und einen Spaziergang durch den Ort sollte man etwa eine Stunde einplanen.\n\nAn der A14 gibt es laut unserer Quelle zwei Tafeln für „Schloss Trebsen“: bei Kilometer 49,5 in Fahrtrichtung Nordwesten und bei Kilometer 61,2 in Fahrtrichtung Südosten. Von der Autobahn bis Trebsen/Mulde sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Trebsen_Schloss_14.jpg/1920px-Trebsen_Schloss_14.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Trebsen_Schloss_14.jpg",
+      "urheber": "Geisler Martin",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Schloss Trebsen (Trebsen Schloss 14)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Schloss Trebsen",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Trebsen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1016",
+    "slug": "schloss-colditz",
+    "titel": "Schloss Colditz",
+    "schildtext": "Schloss Colditz",
+    "autobahn": "A14",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 49.8
+      },
+      {
+        "richtung": "Richtung Südosten",
+        "km": 54.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "burg",
+    "ort": "Colditz",
+    "koordinaten_schild": {
+      "lat": 51.22528,
+      "lng": 12.90514,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.1308,
+      "lng": 12.8075
+    },
+    "beschreibung": "Schloss Colditz ist ein Renaissanceschloss auf einem Porphyrfelsen hoch über der Stadt Colditz und der Zwickauer Mulde, zwischen Hartha und Grimma. Es geht auf eine mittelalterliche Burg zurück und wurde im 16. Jahrhundert von den sächsischen Kurfürsten prächtig ausgebaut.\n\nWeltweit bekannt wurde das Schloss durch seine Rolle im Zweiten Weltkrieg. Es diente als Kriegsgefangenenlager für alliierte Offiziere, die als besonders fluchtgefährdet galten. Trotzdem gelangen zahlreiche spektakuläre Ausbrüche, und die Gefangenen bauten sogar ein Segelflugzeug auf dem Dachboden, das allerdings nie startete. Viele Bücher und Filme erzählen diese Geschichten.\n\nHeute gibt es im Schloss ein Museum mit Führungen zur Fluchtgeschichte und zur älteren Geschichte, dazu eine Jugendherberge und eine Musikakademie. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nAn der A14 gibt es laut unserer Quelle zwei Tafeln für „Schloss Colditz“: bei Kilometer 49,8 in Fahrtrichtung Nordwesten und bei Kilometer 54,3 in Fahrtrichtung Südosten. Von der Autobahn bis Colditz sind es nach unserer Schätzung rund 24 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 24,
+    "abstecher_min": 26,
+    "abstecher_index": 2,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/SCHLOSS_COLDITZ1.jpg/1920px-SCHLOSS_COLDITZ1.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:SCHLOSS_COLDITZ1.jpg",
+      "urheber": "SKOMP46866",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Schloss Colditz (SCHLOSS COLDITZ1)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Schloss Colditz",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Colditz"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1017",
+    "slug": "saechsisches-burgenland",
+    "titel": "Sächsisches Burgenland",
+    "schildtext": "Sächsisches Burgenland",
+    "autobahn": "A14",
+    "richtung": "Richtung Südosten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Südosten",
+        "km": 50
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "burg",
+    "ort": "Muldental",
+    "koordinaten_schild": {
+      "lat": 51.1977,
+      "lng": 12.97269,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.08,
+      "lng": 12.85
+    },
+    "beschreibung": "Das Sächsische Burgenland ist der touristische Name für die Region an der Zwickauer und Freiberger Mulde in Mittelsachsen. Hier stehen auf engem Raum besonders viele Burgen und Schlösser, die sich auf Felsen über den Flusstälern erheben.\n\nZu den bekanntesten gehören die Burg Kriebstein, eine malerische Burg auf einem Felsen über der Zschopau, Schloss Rochlitz mit seinen beiden mächtigen Türmen, die Burg Mildenstein in Leisnig, Schloss Colditz mit seiner Fluchtgeschichte aus dem Zweiten Weltkrieg und die Rochsburg. Viele von ihnen gehören zu den Staatlichen Schlössern, Burgen und Gärten Sachsens und können besichtigt werden.\n\nDie Muldentäler verbinden die Burgen und laden zu Radtouren und Wanderungen ein. Für einen Abstecher sollte man einen ganzen Tag einplanen, um mindestens zwei oder drei der Anlagen zu besuchen.\n\nDie braune Tafel für „Sächsisches Burgenland“ steht laut unserer Quelle an der A14 bei Kilometer 50 in Fahrtrichtung Südosten. Von der Autobahn bis Muldental sind es nach unserer Schätzung rund 26 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 26,
+    "abstecher_min": 28,
+    "abstecher_index": 2,
+    "besuchsdauer": "ein Tag",
+    "eintritt": null,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1018",
+    "slug": "brandis",
+    "titel": "Brandis",
+    "schildtext": "Brandis",
+    "autobahn": "A14",
+    "richtung": "Richtung Nordwesten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 61
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "stadt",
+    "ort": "Brandis",
+    "koordinaten_schild": {
+      "lat": 51.30593,
+      "lng": 12.59433,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.3347,
+      "lng": 12.6089
+    },
+    "beschreibung": "Brandis ist eine Kleinstadt im Landkreis Leipzig, etwa 20 Kilometer östlich von Leipzig. Der Ort ist ruhig und überschaubar, mit einem kleinen Zentrum rund um Markt, Kirche und Schloss.\n\nDas Schloss Brandis geht auf einen Rittersitz zurück und wurde später umgebaut; zu ihm gehört ein Park. Am Stadtrand lag ein früherer Militärflugplatz, auf dessen Gelände einer der größten Solarparks in Deutschland entstand. Rund um Brandis gibt es Wälder, Felder und die Kohlenberge, eine kleine Erhebung mit Wanderwegen und Steinbrüchen.\n\nBrandis ist ein Ausgangspunkt für Ausflüge in die Umgebung, etwa zum Schloss und Park Machern oder in die Wälder östlich von Leipzig. Für Reisende auf der A14 ist die Stadt ein kurzer, ruhiger Halt.\n\nDie braune Tafel für „Brandis“ steht laut unserer Quelle an der A14 bei Kilometer 61 in Fahrtrichtung Nordwesten. Von der Autobahn bis Brandis sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/BrandisRathaus.JPG/1920px-BrandisRathaus.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:BrandisRathaus.JPG",
+      "urheber": "Jwaller",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Brandis (BrandisRathaus)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Brandis",
+        "url": "https://de.wikipedia.org/wiki/Brandis"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1019",
+    "slug": "schloss-und-park-machern",
+    "titel": "Schloss und Park Machern",
+    "schildtext": "Schloss und Park Machern",
+    "autobahn": "A14",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 61.5
+      },
+      {
+        "richtung": "Richtung Südosten",
+        "km": 65.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "natur",
+    "ort": "Machern",
+    "koordinaten_schild": {
+      "lat": 51.30523,
+      "lng": 12.59749,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.3611,
+      "lng": 12.6312
+    },
+    "beschreibung": "Machern liegt östlich von Leipzig im Landkreis Leipzig. Das Schloss war ursprünglich ein Wasserschloss, dessen älteste Teile wohl aus dem 16. Jahrhundert stammen. Berühmter als das Schloss ist der Landschaftspark, der im späten 18. Jahrhundert im englischen Stil angelegt wurde und zu den frühesten seiner Art in Sachsen gehört.\n\nIm Park verteilen sich kleine Bauwerke, die Besucher überraschen sollten: eine künstliche Burgruine, die Ritterburg, eine Pyramide, die als Mausoleum diente, ein Tempel und Brücken über Wasserläufe. Alte Bäume, Teiche und Sichtachsen machen den Park zu einem romantischen Ort für einen Spaziergang.\n\nDer Park ist frei zugänglich und lädt zu jeder Jahreszeit zu einem Rundgang ein. Machern liegt direkt an der A14 und eignet sich gut für eine erholsame Pause im Grünen. Für den Rundgang sollte man ein bis zwei Stunden einplanen.\n\nAn der A14 gibt es laut unserer Quelle zwei Tafeln für „Schloss und Park Machern“: bei Kilometer 61,5 in Fahrtrichtung Nordwesten und bei Kilometer 65,4 in Fahrtrichtung Südosten. Von der Autobahn bis Machern sind es nach unserer Schätzung rund 13 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 13,
+    "abstecher_min": 16,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Blick_auf_das_Schloss_-_panoramio.jpg/1920px-Blick_auf_das_Schloss_-_panoramio.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Blick_auf_das_Schloss_-_panoramio.jpg",
+      "urheber": "Christian v.R.",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Schloss Machern (Blick auf das Schloss   panoramio)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Schloss Machern",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Machern"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1020",
+    "slug": "gewandhaus-zu-leipzig",
+    "titel": "Gewandhaus zu Leipzig",
+    "schildtext": "Gewandhaus zu Leipzig",
+    "autobahn": "A14",
+    "richtung": "Richtung Nordwesten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 70.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "museum",
+    "ort": "Leipzig",
+    "koordinaten_schild": {
+      "lat": 51.37671,
+      "lng": 12.4569,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.3379,
+      "lng": 12.3806
+    },
+    "beschreibung": "Das Gewandhaus in Leipzig ist eines der bekanntesten Konzerthäuser der Welt. Den Namen erbte es vom Messehaus der Tuchhändler, in dem das Orchester im 18. Jahrhundert spielte. Das Gewandhausorchester, gegründet 1743, ist eines der ältesten bürgerlichen Orchester und gehört zu den besten Orchestern der Welt.\n\nFelix Mendelssohn Bartholdy war im 19. Jahrhundert Gewandhauskapellmeister und machte Leipzig zu einem Zentrum des Musiklebens. Das heutige Gewandhaus am Augustusplatz wurde 1981 eröffnet; es war der einzige Konzerthausneubau der DDR. Der große Saal ist für seine Akustik bekannt, und im Foyer hängt ein riesiges Deckengemälde.\n\nDas Gewandhausorchester spielt auch in der Oper Leipzig und mit dem Thomanerchor in der Thomaskirche. Wer ein Konzert erleben möchte, sollte Karten vorher buchen. Der Augustusplatz liegt mitten in der Innenstadt, nicht weit von der Thomaskirche und dem Bach-Museum.\n\nDie braune Tafel für „Gewandhaus zu Leipzig“ steht laut unserer Quelle an der A14 bei Kilometer 70,2 in Fahrtrichtung Nordwesten. Von der Autobahn bis Leipzig sind es nach unserer Schätzung rund 10 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 10,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Gewandhaus (Leipzig)",
+        "url": "https://de.wikipedia.org/wiki/Gewandhaus_(Leipzig)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1021",
+    "slug": "voelkerschlachtdenkmal",
+    "titel": "Völkerschlachtdenkmal",
+    "schildtext": "Völkerschlachtdenkmal",
+    "autobahn": "A14",
+    "richtung": "Richtung Südosten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Südosten",
+        "km": 70.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "museum",
+    "ort": "Leipzig",
+    "koordinaten_schild": {
+      "lat": 51.36123,
+      "lng": 12.48387,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.3122,
+      "lng": 12.4131
+    },
+    "beschreibung": "Das Völkerschlachtdenkmal in Leipzig erinnert an die Völkerschlacht von 1813, eine der größten Schlachten der Geschichte bis dahin. Vom 16. bis 19. Oktober kämpften hier die Armeen Preußens, Österreichs, Russlands und Schwedens gegen Napoleon, der seine entscheidende Niederlage in Deutschland erlitt. Über 90.000 Soldaten wurden getötet oder verwundet.\n\nDas Denkmal wurde von 1898 bis 1913 nach Plänen des Architekten Bruno Schmitz gebaut, zum hundertsten Jahrestag der Schlacht. Mit 91 Metern Höhe ist es eines der größten Denkmäler Europas. Im Inneren gibt es eine Krypta mit riesigen Steinfiguren, die Totenwächter darstellen, und eine Ruhmeshalle unter der Kuppel. Über Treppen und einen Aufzug gelangt man auf die Aussichtsplattform mit Blick über Leipzig.\n\nVor dem Denkmal liegt ein großes Wasserbecken, der See der Tränen. Ein Museum zeigt die Geschichte der Schlacht. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Völkerschlachtdenkmal“ steht laut unserer Quelle an der A14 bei Kilometer 70,7 in Fahrtrichtung Südosten. Von der Autobahn bis Leipzig sind es nach unserer Schätzung rund 10 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 10,
+    "abstecher_min": 15,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/V%C3%B6lkerschlachtdenkmal_au%C3%9Fen.JPG/1920px-V%C3%B6lkerschlachtdenkmal_au%C3%9Fen.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:V%C3%B6lkerschlachtdenkmal_au%C3%9Fen.JPG",
+      "urheber": "Paolchen",
+      "lizenz": "CC BY-SA 3.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "alt": "Foto: Völkerschlachtdenkmal (Völkerschlachtdenkmal außen)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Völkerschlachtdenkmal",
+        "url": "https://de.wikipedia.org/wiki/V%C3%B6lkerschlachtdenkmal"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1022",
+    "slug": "moorheilbad-bad-dueben",
+    "titel": "Moorheilbad Bad Düben",
+    "schildtext": "Moorheilbad Bad Düben",
+    "autobahn": "A14",
+    "richtung": "Richtung Nordwesten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 78.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "stadt",
+    "ort": "Bad Düben",
+    "koordinaten_schild": {
+      "lat": 51.39454,
+      "lng": 12.43218,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.5919,
+      "lng": 12.5853
+    },
+    "beschreibung": "Bad Düben liegt am Südrand der Dübener Heide und am rechten Ufer der Mulde im Landkreis Nordsachsen. Als Moorheilbad ist die Stadt ein staatlich anerkannter Kurort. Das Moor aus der Umgebung wird für Bäder und Packungen genutzt, vor allem bei Erkrankungen der Gelenke.\n\nÜber der Stadt steht die Burg Düben, deren Ursprünge ins 10. Jahrhundert zurückgehen. Darin ist das Landschaftsmuseum der Dübener Heide untergebracht, das die Natur und Geschichte der Heide zeigt. Zur Burg gehört eine historische Schiffmühle auf der Mulde, eine Mühle auf einem Boot, wie sie früher an vielen Flüssen arbeitete.\n\nRund um Bad Düben laden die Wälder der Dübener Heide zu Wanderungen und Radtouren ein. Im Kurpark und in einem Heilbad kann man sich erholen. Für Reisende auf der A14 ist Bad Düben ein ruhiger Halt.\n\nDie braune Tafel für „Moorheilbad Bad Düben“ steht laut unserer Quelle an der A14 bei Kilometer 78,2 in Fahrtrichtung Nordwesten. Von der Autobahn bis Bad Düben sind es nach unserer Schätzung rund 29 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 29,
+    "abstecher_min": 28,
+    "abstecher_index": 2,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Badd%C3%BCben_rathaus.JPG/1920px-Badd%C3%BCben_rathaus.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Badd%C3%BCben_rathaus.JPG",
+      "urheber": "Z thomas",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Bad Düben (Baddüben rathaus)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Bad Düben",
+        "url": "https://de.wikipedia.org/wiki/Bad_D%C3%BCben"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1023",
+    "slug": "delitzsch-stadt-der-tuerme",
+    "titel": "Delitzsch – Stadt der Türme",
+    "schildtext": "Delitzsch · Stadt der Türme",
+    "autobahn": "A14",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 90
+      },
+      {
+        "richtung": "Richtung Südosten",
+        "km": 94
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "stadt",
+    "ort": "Delitzsch",
+    "koordinaten_schild": {
+      "lat": 51.41448,
+      "lng": 12.3333,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.5264,
+      "lng": 12.3425
+    },
+    "beschreibung": "Delitzsch im Landkreis Nordsachsen ist die größte Stadt des Landkreises. Den Beinamen Stadt der Türme verdankt sie den zahlreichen Türmen, die ihr Stadtbild prägen: Kirchtürme, Tortürme und Türme der mittelalterlichen Stadtbefestigung.\n\nBesonders auffällig sind der Breite Turm und der Hallische Turm, beide Teile der alten Stadtmauer, die an einigen Stellen erhalten ist. Die Stadtkirche St. Peter und Paul ragt über die Dächer der Altstadt, und das Barockschloss mit seinem Garten erinnert daran, dass Delitzsch im 17. und 18. Jahrhundert Residenz der Herzöge von Sachsen-Merseburg war. Ein Turmrundgang verbindet die wichtigsten Bauwerke.\n\nDelitzsch ist außerdem die Geburtsstadt von Hermann Schulze-Delitzsch, einem Begründer des Genossenschaftswesens; ein Museum erinnert an ihn. Für einen Rundgang durch die Altstadt sollte man ein bis zwei Stunden einplanen.\n\nAn der A14 gibt es laut unserer Quelle zwei Tafeln für „Delitzsch – Stadt der Türme“: bei Kilometer 90 in Fahrtrichtung Nordwesten und bei Kilometer 94 in Fahrtrichtung Südosten. Von der Autobahn bis Delitzsch sind es nach unserer Schätzung rund 18 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 18,
+    "abstecher_min": 21,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Panorama_der_Stadt_Delitzsch.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Panorama_der_Stadt_Delitzsch.jpg",
+      "urheber": "Dieter Herzog (baerchen57)",
+      "lizenz": "CC BY-SA 3.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "alt": "Foto: Delitzsch (Panorama der Stadt Delitzsch)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Delitzsch",
+        "url": "https://de.wikipedia.org/wiki/Delitzsch"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1024",
+    "slug": "deutsches-genossenschaftsmuseum-delitzsch",
+    "titel": "Deutsches Genossenschaftsmuseum Delitzsch",
+    "schildtext": "Genossenschaftsidee Delitzsch",
+    "autobahn": "A14",
+    "richtung": "Richtung Nordwesten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 90.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "museum",
+    "ort": "Delitzsch",
+    "koordinaten_schild": {
+      "lat": 51.4147,
+      "lng": 12.32618,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.5221,
+      "lng": 12.3345
+    },
+    "beschreibung": "In Delitzsch wurde 1808 Hermann Schulze-Delitzsch geboren, einer der Begründer des Genossenschaftswesens in Deutschland. Im Schulze-Delitzsch-Haus, seinem früheren Wohnhaus, befindet sich heute das Deutsche Genossenschaftsmuseum.\n\nSchulze-Delitzsch war Jurist und Politiker. Er wollte Handwerkern und kleinen Gewerbetreibenden helfen, die gegen große Unternehmen kaum bestehen konnten. Seine Idee: Sie sollten sich zusammenschließen, gemeinsam einkaufen, Geld leihen und sich gegenseitig unterstützen. So entstanden Kredit- und Einkaufsgenossenschaften, aus denen unter anderem die heutigen Volksbanken hervorgingen. Die Genossenschaftsidee wurde 2016 in die Liste des immateriellen Kulturerbes der UNESCO aufgenommen.\n\nDas Museum erklärt die Geschichte der Genossenschaften und ihre Bedeutung bis heute, mit Dokumenten und anschaulichen Beispielen. Für den Besuch sollte man etwa eine Stunde einplanen.\n\nDie braune Tafel für „Deutsches Genossenschaftsmuseum Delitzsch“ steht laut unserer Quelle an der A14 bei Kilometer 90,7 in Fahrtrichtung Nordwesten. Von der Autobahn bis Delitzsch sind es nach unserer Schätzung rund 16 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 16,
+    "abstecher_min": 19,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/75/Hermann_Schulze-Delitzsch_from_Die_Gartenlaube.png",
+      "seite": "https://commons.wikimedia.org/wiki/File:Hermann_Schulze-Delitzsch_from_Die_Gartenlaube.png",
+      "urheber": "engraving is initialed",
+      "lizenz": "Public domain",
+      "alt": "Foto: Schulze-Delitzsch-Haus – Deutsches Genossenschaftsmuseum (Hermann Schulze Delitzsch from Die Gartenlaube)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Schulze-Delitzsch-Haus – Deutsches Genossenschaftsmuseum",
+        "url": "https://de.wikipedia.org/wiki/Schulze-Delitzsch-Haus_%E2%80%93_Deutsches_Genossenschaftsmuseum"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1025",
+    "slug": "bach-in-leipzig",
+    "titel": "Bach in Leipzig",
+    "schildtext": "Bach in Leipzig",
+    "autobahn": "A14",
+    "richtung": "Richtung Südosten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Südosten",
+        "km": 91.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "museum",
+    "ort": "Leipzig",
+    "koordinaten_schild": {
+      "lat": 51.37751,
+      "lng": 12.45591,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.3393,
+      "lng": 12.3727
+    },
+    "beschreibung": "Johann Sebastian Bach lebte und arbeitete von 1723 bis zu seinem Tod 1750 in Leipzig. Als Thomaskantor war er für die Musik in den Hauptkirchen der Stadt verantwortlich und leitete den Thomanerchor. In Leipzig entstanden viele seiner bedeutendsten Werke, darunter die Matthäus-Passion, das Weihnachtsoratorium und zahlreiche Kantaten.\n\nMittelpunkt der Erinnerung an Bach ist die Thomaskirche. Hier liegt er begraben, und vor der Kirche steht sein Denkmal. Der Thomanerchor, einer der ältesten Knabenchöre der Welt, singt bis heute regelmäßig in den Motetten in der Kirche. Gegenüber liegt das Bach-Museum, das sein Leben und Werk mit Originalhandschriften, Instrumenten und Hörstationen vorstellt.\n\nJedes Jahr im Juni findet das Bachfest Leipzig statt, mit Konzerten in Kirchen und Sälen der Stadt. Für Thomaskirche und Bach-Museum sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Bach in Leipzig“ steht laut unserer Quelle an der A14 bei Kilometer 91,1 in Fahrtrichtung Südosten. Von der Autobahn bis Leipzig sind es nach unserer Schätzung rund 11 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 11,
+    "abstecher_min": 16,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Thomaskirche (Leipzig)",
+        "url": "https://de.wikipedia.org/wiki/Thomaskirche_(Leipzig)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1026",
+    "slug": "lommatzscher-pflege",
+    "titel": "Lommatzscher Pflege",
+    "schildtext": "Lommatzscher Pflege",
+    "autobahn": "A14",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 4.1
+      },
+      {
+        "richtung": "Richtung Südosten",
+        "km": 17.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "natur",
+    "ort": "Lommatzsch",
+    "koordinaten_schild": {
+      "lat": 51.13015,
+      "lng": 13.16502,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.195,
+      "lng": 13.31
+    },
+    "beschreibung": "Die Lommatzscher Pflege ist eine sanfte Hügellandschaft in Mittelsachsen, zwischen Meißen, Riesa und Döbeln, rund um die kleine Stadt Lommatzsch. Ihre Böden aus Löss gehören zu den fruchtbarsten in Deutschland, und deshalb wird die Gegend seit Langem die Kornkammer Sachsens genannt.\n\nDie Landschaft ist weit und offen, mit großen Feldern, auf denen Weizen, Gerste und Zuckerrüben wachsen, kleinen Dörfern mit Vierseithöfen und alten Kirchen. Bäche haben flache Täler in die Hügel gegraben, an deren Hängen Obstwiesen und Wäldchen liegen. Schon in der Jungsteinzeit siedelten hier Bauern, und zahlreiche archäologische Funde stammen aus der Gegend.\n\nFür einen Abstecher eignen sich eine Radtour über die ruhigen Straßen und Wege zwischen den Dörfern oder ein Besuch in Lommatzsch mit seiner Kirche. Die Landschaft ist besonders im Frühsommer und zur Erntezeit reizvoll.\n\nAn der A14 gibt es laut unserer Quelle zwei Tafeln für „Lommatzscher Pflege“: bei Kilometer 4,1 in Fahrtrichtung Nordwesten und bei Kilometer 17,4 in Fahrtrichtung Südosten. Von der Autobahn bis Lommatzsch sind es nach unserer Schätzung rund 20 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 20,
+    "abstecher_min": 20,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Alleeb%C3%A4ume_in_der_Lommatzscher_Pflege_05.jpg/1920px-Alleeb%C3%A4ume_in_der_Lommatzscher_Pflege_05.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Alleeb%C3%A4ume_in_der_Lommatzscher_Pflege_05.jpg",
+      "urheber": "Andreas Huth",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Lommatzscher Pflege (Alleebäume in der Lommatzscher Pflege 05)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Lommatzscher Pflege",
+        "url": "https://de.wikipedia.org/wiki/Lommatzscher_Pflege"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1027",
+    "slug": "doellnitzbahn",
+    "titel": "Döllnitzbahn",
+    "schildtext": "Döllnitzbahn",
+    "autobahn": "A14",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Nordwesten",
+        "km": 18.3
+      },
+      {
+        "richtung": "Richtung Südosten",
+        "km": 45.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "industrie",
+    "ort": "Oschatz",
+    "koordinaten_schild": {
+      "lat": 51.18764,
+      "lng": 13.01281,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.236,
+      "lng": 13.05
+    },
+    "beschreibung": "Die Döllnitzbahn ist eine Schmalspurbahn in Sachsen, die von Oschatz über Mügeln nach Glossen fährt. Sie ist eine der letzten Schmalspurbahnen in Sachsen, auf der noch regulärer Verkehr stattfindet, unter anderem für Schulkinder. An bestimmten Tagen fahren historische Dampfzüge, die unter dem Namen Wilder Robert bekannt sind.\n\nDie Bahn wurde im späten 19. Jahrhundert gebaut, um die landwirtschaftlichen Produkte der Region und Kaolin aus der Gegend um Mügeln abzutransportieren. Früher gehörte sie zu einem großen Schmalspurnetz, von dem nur noch wenige Abschnitte erhalten sind. Die Fahrt führt gemächlich durch die hügelige Landschaft des Döllnitztals, vorbei an Feldern und Dörfern.\n\nIn Mügeln gibt es einen großen Schmalspurbahnhof mit Fahrzeugen und einer kleinen Ausstellung. Für eine Fahrt mit dem Dampfzug sollte man einen halben Tag einplanen und den Fahrplan vorher prüfen.\n\nAn der A14 gibt es laut unserer Quelle zwei Tafeln für „Döllnitzbahn“: bei Kilometer 18,3 in Fahrtrichtung Nordwesten und bei Kilometer 45,3 in Fahrtrichtung Südosten. Von der Autobahn bis Oschatz sind es nach unserer Schätzung rund 13 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 13,
+    "abstecher_min": 13,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/D%C3%B6llnitzbahn%2C_Oschatz-S%C3%BCd-002.JPG/1920px-D%C3%B6llnitzbahn%2C_Oschatz-S%C3%BCd-002.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:D%C3%B6llnitzbahn,_Oschatz-S%C3%BCd-002.JPG",
+      "urheber": "Bybbisch94-Christian Gebhardt",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Döllnitzbahn (Döllnitzbahn, Oschatz Süd 002)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Döllnitzbahn",
+        "url": "https://de.wikipedia.org/wiki/D%C3%B6llnitzbahn"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1028",
+    "slug": "doebelner-pferdebahn",
+    "titel": "Döbelner Pferdebahn",
+    "schildtext": "Döbelner Pferdebahn",
+    "autobahn": "A14",
+    "richtung": "Richtung Südosten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Südosten",
+        "km": 26.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "industrie",
+    "ort": "Döbeln",
+    "koordinaten_schild": {
+      "lat": 51.13799,
+      "lng": 13.15365,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.121,
+      "lng": 13.116
+    },
+    "beschreibung": "Die Straßenbahn in Döbeln verband von 1892 bis 1926 den außerhalb gelegenen Hauptbahnhof mit der Innenstadt. Das Besondere: Sie wurde während ihrer ganzen Betriebszeit von Pferden gezogen und war damit eine der letzten Pferdestraßenbahnen in Deutschland.\n\nSeit 2007 fährt die Döbelner Pferdebahn wieder auf einem wiederaufgebauten Teilstück durch die Innenstadt. Ein Verein betreibt sie mit nachgebauten Wagen und Pferden an ausgewählten Tagen im Jahr. Die gemächliche Fahrt durch die Straßen ist besonders bei Kindern beliebt und vermittelt einen Eindruck, wie man sich vor gut hundert Jahren in der Stadt fortbewegte. Im Depot sind Wagen und eine kleine Ausstellung zu sehen.\n\nDöbeln liegt an der Freiberger Mulde und hat eine hübsche Altstadt mit Rathaus und Nicolaikirche. Für eine Fahrt sollte man die Betriebstage vorher prüfen.\n\nDie braune Tafel für „Döbelner Pferdebahn“ steht laut unserer Quelle an der A14 bei Kilometer 26,8 in Fahrtrichtung Südosten. Von der Autobahn bis Döbeln sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 9,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Doebeln-straba.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Doebeln-straba.jpg",
+      "urheber": "Oxensepp",
+      "lizenz": "CC BY-SA 2.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "alt": "Foto: Straßenbahn Döbeln (Doebeln straba)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Straßenbahn Döbeln",
+        "url": "https://de.wikipedia.org/wiki/Stra%C3%9Fenbahn_D%C3%B6beln"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
   }
 ]
