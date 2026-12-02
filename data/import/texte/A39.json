@@ -1,0 +1,77 @@
+[
+  {
+    "kandidaten": [
+      "schloss-winsen-luhe"
+    ],
+    "titel": "Schloss Winsen (Luhe)",
+    "kategorie": "burg",
+    "ort": "Winsen (Luhe)",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Das Schloss in Winsen an der Luhe ist das bedeutendste weltliche Bauwerk der Kreisstadt südöstlich von Hamburg. Teile der Anlage sind über 700 Jahre alt. Es entstand aus einer mittelalterlichen Wasserburg und wurde im 16. Jahrhundert unter den Herzögen von Braunschweig-Lüneburg zum Schloss umgebaut.\n\nBerühmt ist das Schloss vor allem als Witwensitz der Herzogin Dorothea, der Witwe Herzog Wilhelms des Jüngeren, die hier im frühen 17. Jahrhundert lebte. Das Gebäude ist ein schlichter, mehrflügeliger Backsteinbau mit Treppenturm und Gräben. Heute dient es als Amtsgericht und für Veranstaltungen; einige Räume, wie die Schlosskapelle, sind bei Führungen und zu besonderen Anlässen zugänglich.\n\nNeben dem Schloss steht der Marstall, und der Schlossplatz ist von alten Bäumen gesäumt. Die Altstadt mit ihrer Kirche St. Marien und Fachwerkhäusern liegt gleich nebenan. Für einen Besuch sollte man etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "dom-zu-bardowick"
+    ],
+    "titel": "Dom zu Bardowick",
+    "kategorie": "kirche",
+    "ort": "Bardowick",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Der Dom zu Bardowick St. Peter und Paul ist eine gotische Hallenkirche mit zwei gedrungenen, achteckigen Türmen im Ort Bardowick nördlich von Lüneburg. Im frühen Mittelalter war Bardowick ein bedeutender Handelsplatz an der Grenze zum slawischen Gebiet, größer als Lüneburg und Hamburg. 1189 wurde der Ort von Heinrich dem Löwen zerstört, weil die Bürger ihm den Zutritt verweigert hatten.\n\nDer Dom war nie Bischofssitz, sondern Stiftskirche, wird aber wegen seiner Größe Dom genannt. Der heutige Bau stammt aus dem 14. und 15. Jahrhundert, die Westfassade mit den Türmen hat einen romanischen Kern. An der Fassade erinnert ein steinerner Löwe mit der Inschrift Vestigium Leonis, die Spur des Löwen, an die Zerstörung.\n\nIm Inneren sind ein spätgotischer Schnitzaltar und ein prächtiges Chorgestühl aus dem 15. Jahrhundert erhalten. Bardowick ist bis heute ein Gemüseanbaugebiet. Für einen Besuch sollte man etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "koenigslutter-domstadt-am-elm"
+    ],
+    "titel": "Domstadt Königslutter am Elm",
+    "kategorie": "kirche",
+    "ort": "Königslutter am Elm",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Königslutter am Elm ist eine Stadt im Landkreis Helmstedt am Rand des Höhenzugs Elm. Bekannt ist sie für ihren Kaiserdom, eine der bedeutendsten romanischen Kirchen in Deutschland. Kaiser Lothar III. ließ ihn ab 1135 als Grabkirche für sich und seine Familie erbauen.\n\nDer Dom ist eine große Basilika aus hellem Kalkstein. Besonders berühmt ist der Jagdfries an der Außenseite des Chores, ein Steinrelief, auf dem Jäger und Hasen dargestellt sind und dessen Bedeutung bis heute rätselhaft ist. Lombardische Steinmetze aus Norditalien schufen ihn. Im Inneren liegen Kaiser Lothar, seine Frau Richenza und sein Schwiegersohn Heinrich der Stolze begraben. Der Kreuzgang mit seinen reich verzierten Säulen ist ein Meisterwerk romanischer Bildhauerei.\n\nRund um Königslutter laden der Naturpark Elm-Lappwald und der Elm mit seinen Buchenwäldern zu Wanderungen ein. Für den Dom sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "zoo-braunschweig"
+    ],
+    "titel": "Zoo Braunschweig",
+    "kategorie": "natur",
+    "ort": "Braunschweig",
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": true,
+    "beschreibung": "Der Zoo Braunschweig, auch Arche Noah Zoo genannt, liegt am Stadtrand von Braunschweig in der Nähe des Riddagshäuser Teichgebiets. Er ist im Vergleich zu anderen Zoos klein und überschaubar, was ihn besonders für Familien mit kleinen Kindern attraktiv macht.\n\nDer Zoo wurde von einem Verein gegründet und wird bis heute vor allem ehrenamtlich getragen. Hier leben Hunderte Tiere aus vielen Arten, darunter Affen, Kängurus, Erdmännchen, Pinguine, Lamas, Greifvögel und viele Haustiere. Ein Schwerpunkt liegt auf Tieren, die man aus der Nähe beobachten kann. Im Streichelgehege können Kinder Ziegen und Schafe füttern.\n\nGleich in der Nähe liegt das Naturschutzgebiet Riddagshausen mit seinen Teichen und dem Kloster Riddagshausen, einer gotischen Zisterzienserkirche. Ein Spaziergang dorthin lohnt sich. Öffnungszeiten sollte man vorher prüfen. Für den Zoo sollte man zwei bis drei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "salzgitter-renaissanceschloss-salder"
+    ],
+    "titel": "Schloss Salder",
+    "kategorie": "museum",
+    "ort": "Salzgitter-Salder",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "koordinaten_ziel": {
+      "lat": 52.1325,
+      "lng": 10.33
+    },
+    "bundesland": "Niedersachsen",
+    "artikel": {
+      "titel": "Schloss Salder",
+      "url": "https://de.wikipedia.org/wiki/Schloss_Salder"
+    },
+    "beschreibung": "Schloss Salder liegt im gleichnamigen Ortsteil der Stadt Salzgitter, einer Großstadt nördlich des Harzes. Das Schloss wurde zu Beginn des 17. Jahrhunderts im Stil der Weserrenaissance erbaut und gehört zu den schönsten Renaissancebauten im Braunschweiger Land. Es ist von einem Park umgeben.\n\nHeute beherbergt das Schloss das Städtische Museum Salzgitter. Es zeigt die Geschichte der Region von der Erdgeschichte über die Steinzeit bis in die Gegenwart. Ein Schwerpunkt ist die junge Geschichte der Stadt: Salzgitter entstand erst 1942 durch den Zusammenschluss zahlreicher Dörfer, als hier die Reichswerke Hermann Göring Eisenerz abbauten und Stahl erzeugten. Tausende Zwangsarbeiter mussten dafür arbeiten.\n\nDaneben gibt es Ausstellungen zu Fossilien, darunter Funde aus der Kreidezeit, und zu Spielzeug. Im Sommer finden im Schlosspark Veranstaltungen statt. Für den Besuch sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "erholungslandschaft-salzgittersee"
+    ],
+    "titel": "Salzgittersee",
+    "kategorie": "natur",
+    "ort": "Salzgitter-Lebenstedt",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "beschreibung": "Der Salzgittersee liegt im Westen des Salzgitteraner Stadtteils Lebenstedt. Er ist rund 2,1 Kilometer lang und 0,8 Kilometer breit und entstand aus einer ehemaligen Kiesgrube. Heute ist er das Naherholungsgebiet der Stadt.\n\nEin Rundweg führt um den See und eignet sich zum Spazieren, Joggen, Inlineskaten und Radfahren. Am Ufer gibt es ein Freibad mit Sandstrand, Liegewiesen, Spielplätze, Grillplätze und Gaststätten. Auf dem Wasser kann man segeln, surfen und Tretboot fahren. Ein Wasserskilift und Veranstaltungen im Sommer ziehen viele Besucher an.\n\nDer See liegt nahe am Stadtzentrum von Lebenstedt und ist gut erreichbar. Er bietet eine grüne Abwechslung in der von Industrie geprägten Stadt, in der bis heute ein großes Stahlwerk arbeitet. Für eine Runde um den See oder einen Badetag sollte man einen halben Tag einplanen."
+  }
+]
