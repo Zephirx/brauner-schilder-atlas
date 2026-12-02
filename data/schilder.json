@@ -88938,5 +88938,554 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1598",
+    "slug": "schneifel",
+    "titel": "Schneifel",
+    "schildtext": "Schneifel",
+    "autobahn": "A60",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 4.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "natur",
+    "ort": "Bleialf",
+    "koordinaten_schild": {
+      "lat": 50.20256,
+      "lng": 6.39283,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.27,
+      "lng": 6.38
+    },
+    "beschreibung": "Die Schneifel ist ein bis gut 700 Meter hoher Gebirgszug in der westlichen Eifel nahe der belgischen Grenze, im Eifelkreis Bitburg-Prüm. Ihr Name wird oft als Schnee-Eifel gedeutet, denn hier bleibt der Schnee im Winter länger liegen als in der Umgebung.\n\nDer Höhenrücken ist dicht bewaldet, vor allem mit Fichten und Buchen. Auf dem Kamm verläuft ein Wanderweg mit Blicken bis nach Belgien und Luxemburg. Am Schwarzen Mann, der höchsten Erhebung, gibt es im Winter Skilifte und Loipen. Entlang der Schneifel verlief im Zweiten Weltkrieg der Westwall; Reste von Bunkern liegen noch im Wald.\n\nAm Fuß der Schneifel liegen kleine Dörfer mit Bauernhäusern aus Bruchstein sowie Prüm mit seiner Basilika. Für eine Wanderung auf dem Kamm sollte man einen halben Tag einplanen.\n\nDie braune Tafel für „Schneifel“ steht laut unserer Quelle an der A60 bei Kilometer 4,7 in Fahrtrichtung Osten. Von der Autobahn bis Bleialf sind es nach unserer Schätzung rund 19 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 19,
+    "abstecher_min": 24,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Schneifel.jpg/1920px-Schneifel.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schneifel.jpg",
+      "urheber": "Mabol!",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Schneifel (Schneifel)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Schneifel",
+        "url": "https://de.wikipedia.org/wiki/Schneifel"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1599",
+    "slug": "ehemalige-abtei-pruem",
+    "titel": "Ehemalige Abtei Prüm",
+    "schildtext": "Ehemalige Abtei Prüm",
+    "autobahn": "A60",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 16
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 21.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "kirche",
+    "ort": "Prüm",
+    "koordinaten_schild": {
+      "lat": 50.19454,
+      "lng": 6.40796,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.2064,
+      "lng": 6.4257
+    },
+    "beschreibung": "Die Abtei Prüm in der Westeifel wurde im Jahr 721 gegründet. Die Karolinger förderten sie stark, und sie wurde eine der reichsten und mächtigsten Abteien des Frankenreichs. Kaiser Lothar I., ein Enkel Karls des Großen, zog sich hierher zurück und ist hier begraben. Später wurde die Abtei zur Fürstabtei.\n\nDie heutige Basilika St. Salvator wurde im 18. Jahrhundert im Barockstil neu gebaut. In der Kirche wird eine bedeutende Reliquie verehrt: Sandalen, die der Überlieferung nach Jesus gehört haben sollen und die Pippin der Jüngere der Abtei geschenkt haben soll. Die Basilika hat eine prächtige barocke Ausstattung mit Hochaltar und Kanzel.\n\nDie Klostergebäude neben der Kirche beherbergen heute ein Gymnasium. Prüm ist eine kleine Stadt mit Fachwerkhäusern und guter Ausgangspunkt für Wanderungen in die Schneifel. Für die Basilika sollte man etwa eine Stunde einplanen.\n\nAn der A60 gibt es laut unserer Quelle zwei Tafeln für „Ehemalige Abtei Prüm“: bei Kilometer 16 in Fahrtrichtung Osten und bei Kilometer 21,3 in Fahrtrichtung Westen. Von der Autobahn bis Prüm sind es nach unserer Schätzung rund 2 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 2,
+    "abstecher_min": 4,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Abtei%2BBasilika_von_Norden_o._Mauer.jpg/1920px-Abtei%2BBasilika_von_Norden_o._Mauer.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Abtei%2BBasilika_von_Norden_o._Mauer.jpg",
+      "urheber": "Primmer",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Abtei Prüm (Abtei+Basilika von Norden o. Mauer)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Abtei Prüm",
+        "url": "https://de.wikipedia.org/wiki/Abtei_Pr%C3%BCm"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1600",
+    "slug": "naturpark-hohes-venn-eifel",
+    "titel": "Naturpark Hohes Venn – Eifel",
+    "schildtext": "Naturpark Hohes Venn-Eifel",
+    "autobahn": "A60",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 31.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "natur",
+    "ort": "Nordeifel",
+    "koordinaten_schild": {
+      "lat": 50.23685,
+      "lng": 6.18129,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.4,
+      "lng": 6.3
+    },
+    "beschreibung": "Der deutsch-belgische Naturpark Hohes Venn – Eifel ist ein grenzüberschreitender Naturpark, dessen deutscher Teil als Naturpark Nordeifel gegründet wurde. Er reicht von der Eifel in Nordrhein-Westfalen und Rheinland-Pfalz bis in die belgischen Ostkantone und gehört zu den großen Schutzgebieten in Mitteleuropa.\n\nNamensgebend ist das Hohe Venn, eine Hochmoorlandschaft auf belgischer Seite mit Heide, Wollgras und Bohlenstegen, auf denen man durch das Moor wandern kann. Auf deutscher Seite liegen dichte Wälder, Bachtäler mit wilden Narzissen im Frühjahr, Talsperren wie der Rursee und Städtchen wie Monschau. Auch der Nationalpark Eifel liegt im Gebiet des Naturparks.\n\nWanderwege wie der Eifelsteig führen durch die Landschaft. Für einen Abstecher sollte man einen ganzen Tag einplanen.\n\nDie braune Tafel für „Naturpark Hohes Venn – Eifel“ steht laut unserer Quelle an der A60 bei Kilometer 31,3 in Fahrtrichtung Westen. Von der Autobahn bis Nordeifel sind es nach unserer Schätzung rund 32 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 32,
+    "abstecher_min": 29,
+    "abstecher_index": 2,
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Hautes-Fagnes.jpg/1920px-Hautes-Fagnes.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Hautes-Fagnes.jpg",
+      "urheber": "Aline",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Naturpark Hohes Venn-Eifel (Hautes Fagnes)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Naturpark Hohes Venn-Eifel",
+        "url": "https://de.wikipedia.org/wiki/Naturpark_Hohes_Venn-Eifel"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1601",
+    "slug": "naturpark-suedeifel",
+    "titel": "Naturpark Südeifel",
+    "schildtext": "Naturpark Südeifel",
+    "autobahn": "A60",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 32.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "natur",
+    "ort": "Irrel",
+    "koordinaten_schild": {
+      "lat": 50.00296,
+      "lng": 6.56549,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.86,
+      "lng": 6.4
+    },
+    "beschreibung": "Der Naturpark Südeifel ist Teil des Deutsch-Luxemburgischen Naturparks, der 1964 durch einen Staatsvertrag zwischen Rheinland-Pfalz und Luxemburg gegründet wurde. Es war der erste grenzüberschreitende Naturpark in Europa. Er liegt nordwestlich von Trier an der Grenze zu Luxemburg entlang von Sauer und Our.\n\nDie Landschaft ist von Buntsandstein geprägt. Bekannt sind die Felsen und Schluchten bei Irrel, die Teufelsschlucht mit ihren engen Spalten, und die Irreler Wasserfälle an der Prüm. Auf der luxemburgischen Seite liegt das Müllerthal mit ähnlichen Felsenlandschaften. Dazu kommen Burgen, Römerstraßen und kleine Weinorte an der Sauer.\n\nDer Naturpark ist ein Wanderparadies, etwa auf dem Felsenweg, und an der Sauer kann man Kanu fahren oder Rad fahren. Für einen Abstecher sollte man einen ganzen Tag einplanen.\n\nDie braune Tafel für „Naturpark Südeifel“ steht laut unserer Quelle an der A60 bei Kilometer 32,5 in Fahrtrichtung Osten. Von der Autobahn bis Irrel sind es nach unserer Schätzung rund 31 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 31,
+    "abstecher_min": 28,
+    "abstecher_index": 2,
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/In_der_Teufelsschlucht_1.jpg/1920px-In_der_Teufelsschlucht_1.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:In_der_Teufelsschlucht_1.jpg",
+      "urheber": "Diarnst",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Deutsch-Luxemburgischer Naturpark (In der Teufelsschlucht 1)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Deutsch-Luxemburgischer Naturpark",
+        "url": "https://de.wikipedia.org/wiki/Deutsch-Luxemburgischer_Naturpark"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1602",
+    "slug": "stausee-bitburg",
+    "titel": "Stausee Bitburg",
+    "schildtext": "Stausee Bitburg",
+    "autobahn": "A60",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 41.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "natur",
+    "ort": "Biersdorf am See",
+    "koordinaten_schild": {
+      "lat": 50.0477,
+      "lng": 6.49398,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.0164,
+      "lng": 6.4406
+    },
+    "beschreibung": "Der Stausee Bitburg liegt an der Prüm bei Biersdorf am See und Wiersdorf, etwa zwölf Kilometer nordwestlich von Bitburg. Er wurde als Hochwasserrückhaltebecken angelegt und ist heute zugleich ein beliebtes Ausflugsziel in der Eifel.\n\nDer See ist von Wäldern und Wiesen umgeben. Ein Rundweg führt um den See und eignet sich für Spaziergänge, Jogging und Radtouren. Im Sommer kann man an Badestellen schwimmen, Tretboot fahren oder angeln. Am Ufer gibt es Campingplätze, ein Hotel und Gaststätten. Wasservögel lassen sich gut beobachten.\n\nIn der Umgebung liegen kleine Eifeldörfer und Wanderwege durch das Tal der Prüm. Bitburg mit seiner bekannten Brauerei ist nicht weit. Für einen Spaziergang um den See sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Stausee Bitburg“ steht laut unserer Quelle an der A60 bei Kilometer 41,6 in Fahrtrichtung Westen. Von der Autobahn bis Biersdorf am See sind es nach unserer Schätzung rund 13 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 13,
+    "abstecher_min": 15,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/StauseeBitburg01.JPG/1920px-StauseeBitburg01.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:StauseeBitburg01.JPG",
+      "urheber": "Helfmann",
+      "lizenz": "CC BY-SA 3.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "alt": "Foto: Stausee Bitburg (StauseeBitburg01)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Stausee Bitburg",
+        "url": "https://de.wikipedia.org/wiki/Stausee_Bitburg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1603",
+    "slug": "stiftskirche-kyllburg",
+    "titel": "Stiftskirche Kyllburg",
+    "schildtext": "Stiftskirche Kyllburg",
+    "autobahn": "A60",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 42.5
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 48
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "kirche",
+    "ort": "Kyllburg",
+    "koordinaten_schild": {
+      "lat": 50.02259,
+      "lng": 6.57289,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.036,
+      "lng": 6.5884
+    },
+    "beschreibung": "Kyllburg ist eine kleine Stadt im Eifelkreis Bitburg-Prüm, die malerisch auf einem Bergsporn über einer Schleife der Kyll liegt. Hoch über dem Fluss steht die ehemalige Stiftskirche, heute die katholische Pfarrkirche Unserer Lieben Frau.\n\nDie Kirche wurde im 13. und 14. Jahrhundert im gotischen Stil errichtet und gehörte zu einem Kollegiatstift, das der Trierer Erzbischof gegründet hatte. Besonders sehenswert sind die Glasfenster aus dem 16. Jahrhundert im Chor, die zu den schönsten Renaissancefenstern in Deutschland zählen. Daneben ist ein gotischer Kreuzgang erhalten, der einen ruhigen Innenhof umschließt.\n\nVom Stiftsberg hat man einen schönen Blick in das Kylltal. Kyllburg ist ein Luftkurort und Ausgangspunkt für Wanderungen, etwa auf dem Eifelsteig. Für Kirche und Kreuzgang sollte man etwa eine Stunde einplanen.\n\nAn der A60 gibt es laut unserer Quelle zwei Tafeln für „Stiftskirche Kyllburg“: bei Kilometer 42,5 in Fahrtrichtung Osten und bei Kilometer 48 in Fahrtrichtung Westen. Von der Autobahn bis Kyllburg sind es nach unserer Schätzung rund 10 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 10,
+    "abstecher_min": 29,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Stiftskirche_Kyllburg_-_panoramio.jpg/1920px-Stiftskirche_Kyllburg_-_panoramio.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Stiftskirche_Kyllburg_-_panoramio.jpg",
+      "urheber": "Tourist-Information …",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Stiftskirche Kyllburg (Stiftskirche Kyllburg   panoramio)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Stiftskirche Kyllburg",
+        "url": "https://de.wikipedia.org/wiki/Stiftskirche_Kyllburg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1604",
+    "slug": "eifelpark-gondorf",
+    "titel": "Eifelpark Gondorf",
+    "schildtext": "Eifelpark Gondorf",
+    "autobahn": "A60",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 47.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "natur",
+    "ort": "Gondorf",
+    "koordinaten_schild": {
+      "lat": 50.00296,
+      "lng": 6.56549,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.9805,
+      "lng": 6.556
+    },
+    "beschreibung": "Der Eifelpark liegt bei Gondorf im Eifelkreis Bitburg-Prüm, nicht weit von Bitburg. Er verbindet einen Freizeitpark mit einem Wildpark und ist ein beliebtes Ausflugsziel für Familien in der Südeifel.\n\nIm Wildgehege leben heimische Tiere wie Rotwild, Wildschweine, Braunbären, Luchse und Wölfe in großen Gehegen im Wald. Dazu kommen Fahrgeschäfte für Kinder und Jugendliche, etwa Achterbahnen, Wildwasserbahn und Karussells, außerdem große Spielplätze und Shows. Der Park ist eher übersichtlich und naturnah, mit viel Wald und Schatten.\n\nÖffnungszeiten und Saison sollte man vor dem Besuch prüfen. In der Umgebung laden das Kylltal und kleine Eifeldörfer zu Ausflügen ein, und die Burg Dudeldorf liegt in der Nähe. Für den Besuch sollte man einen ganzen Tag einplanen.\n\nDie braune Tafel für „Eifelpark Gondorf“ steht laut unserer Quelle an der A60 bei Kilometer 47,6 in Fahrtrichtung Osten. Von der Autobahn bis Gondorf sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 17,
+    "abstecher_index": 4,
+    "besuchsdauer": "ein Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1605",
+    "slug": "burg-dudeldorf",
+    "titel": "Burg Dudeldorf",
+    "schildtext": "Burg Dudeldorf",
+    "autobahn": "A60",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 48.6
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 53.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "burg",
+    "ort": "Dudeldorf",
+    "koordinaten_schild": {
+      "lat": 50.01657,
+      "lng": 6.61169,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.975,
+      "lng": 6.6365
+    },
+    "beschreibung": "Die Burg Dudeldorf, auch Schloss Dudeldorf oder Nassauisches Haus genannt, ist das bedeutendste Baudenkmal des Ortes Dudeldorf im Eifelkreis Bitburg-Prüm. Dudeldorf war im Mittelalter ein befestigter Ort mit Stadtrechten, und Teile der Ortsmauer mit zwei Toren sind bis heute erhalten.\n\nDie Burg entstand im 14. Jahrhundert und wurde später zu einem Wohnschloss umgebaut. Sie besteht aus einem schlichten Hauptbau mit Treppenturm und Nebengebäuden um einen Hof. Die Burg ist in Privatbesitz und kann in der Regel nur von außen betrachtet werden.\n\nDudeldorf hat seinen mittelalterlichen Charakter bewahrt und gilt als eines der schönsten Dörfer der Südeifel, mit Bruchsteinhäusern, einer Kirche und einem kleinen Platz. Ein Spaziergang durch den Ort, durch die beiden Tore und entlang der Mauer, lohnt sich. Für den Besuch sollte man etwa eine Stunde einplanen.\n\nAn der A60 gibt es laut unserer Quelle zwei Tafeln für „Burg Dudeldorf“: bei Kilometer 48,6 in Fahrtrichtung Osten und bei Kilometer 53,1 in Fahrtrichtung Westen. Von der Autobahn bis Dudeldorf sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Burg_Dudeldorf_01.jpg/1920px-Burg_Dudeldorf_01.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Burg_Dudeldorf_01.jpg",
+      "urheber": "Thomas Hummel",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Burg Dudeldorf (Burg Dudeldorf 01)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Burg Dudeldorf",
+        "url": "https://de.wikipedia.org/wiki/Burg_Dudeldorf"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1606",
+    "slug": "abtei-himmerod",
+    "titel": "Abtei Himmerod",
+    "schildtext": "Abtei Himmerod",
+    "autobahn": "A60",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 55.2
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 61
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "kirche",
+    "ort": "Großlittgen",
+    "koordinaten_schild": {
+      "lat": 49.99795,
+      "lng": 6.7569,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.0279,
+      "lng": 6.7567
+    },
+    "beschreibung": "Kloster Himmerod liegt im abgeschiedenen Tal der Salm in der Südeifel. Es wurde 1134/1135 von Bernhard von Clairvaux gegründet, dem berühmten Abt der Zisterzienser, und gehörte zu den frühen Zisterzienserklöstern im Rheinland. 1802 wurde es aufgehoben und verfiel; im 20. Jahrhundert siedelten sich wieder Mönche an und bauten es auf. 2017 wurde die Abtei aufgelöst, das Kloster wird seitdem anders genutzt.\n\nDie Klosterkirche wurde nach dem Vorbild der barocken Kirche des 18. Jahrhunderts wieder aufgebaut. Der helle, schlichte Innenraum mit einer großen Orgel ist eindrucksvoll. Kirche und Klosteranlage sind weiterhin für Besucher zugänglich; welche Angebote wie Gaststätte oder Klosterladen gerade geöffnet sind, sollte man vorher prüfen.\n\nBekannt wurde Himmerod auch durch die Himmeroder Denkschrift von 1950, in der hier ehemalige Offiziere Pläne für die spätere Bundeswehr ausarbeiteten. Das Tal lädt zu Wanderungen ein. Für den Besuch sollte man ein bis zwei Stunden einplanen.\n\nAn der A60 gibt es laut unserer Quelle zwei Tafeln für „Abtei Himmerod“: bei Kilometer 55,2 in Fahrtrichtung Osten und bei Kilometer 61 in Fahrtrichtung Westen. Von der Autobahn bis Großlittgen sind es nach unserer Schätzung rund 11 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 11,
+    "abstecher_min": 13,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Himmerod-tor.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Himmerod-tor.jpg",
+      "urheber": "Self-made photograph ( by Christoph Lange )",
+      "lizenz": "CC BY 2.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt": "Foto: Kloster Himmerod (Himmerod tor)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Kloster Himmerod",
+        "url": "https://de.wikipedia.org/wiki/Kloster_Himmerod"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1607",
+    "slug": "ehemalige-synagoge-wittlich",
+    "titel": "Ehemalige Synagoge Wittlich",
+    "schildtext": "ehem. Synagoge Wittlich",
+    "autobahn": "A60",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 60
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 65.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "museum",
+    "ort": "Wittlich",
+    "koordinaten_schild": {
+      "lat": 49.99124,
+      "lng": 6.78107,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.9881,
+      "lng": 6.8857
+    },
+    "beschreibung": "Die ehemalige Synagoge in Wittlich wurde 1909/10 gebaut und liegt in der Himmeroder Straße. Sie zeugt von einer großen jüdischen Gemeinde, die über Jahrhunderte in Wittlich lebte. Viele Juden der Stadt waren als Viehhändler, Metzger und Kaufleute tätig.\n\nDas Gebäude mit seiner Kuppel und orientalisch anmutenden Formen ist ein Beispiel für den Synagogenbau zu Beginn des 20. Jahrhunderts. In der Pogromnacht 1938 wurde die Synagoge verwüstet, aber nicht zerstört. Die jüdischen Bürger Wittlichs wurden in der NS-Zeit vertrieben oder ermordet. Nach dem Krieg diente das Gebäude verschiedenen Zwecken, bis es restauriert wurde.\n\nHeute ist die ehemalige Synagoge eine Kultur- und Begegnungsstätte. Eine Ausstellung erinnert an die Geschichte der jüdischen Gemeinde, und es finden Konzerte, Lesungen und Ausstellungen statt. Öffnungszeiten sollte man vorher prüfen. Für den Besuch sollte man etwa eine Stunde einplanen.\n\nAn der A60 gibt es laut unserer Quelle zwei Tafeln für „Ehemalige Synagoge Wittlich“: bei Kilometer 60 in Fahrtrichtung Osten und bei Kilometer 65,7 in Fahrtrichtung Westen. Von der Autobahn bis Wittlich sind es nach unserer Schätzung rund 11 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 11,
+    "abstecher_min": 11,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Wittlich%2C_heutiger_Stra%C3%9Fenzug_mit_ehemaliger_Synagoge.jpg/1920px-Wittlich%2C_heutiger_Stra%C3%9Fenzug_mit_ehemaliger_Synagoge.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Wittlich,_heutiger_Stra%C3%9Fenzug_mit_ehemaliger_Synagoge.jpg",
+      "urheber": "HOWI - Horsch, Willy",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Synagoge Wittlich (Wittlich, heutiger Straßenzug mit ehemaliger Synagoge)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Synagoge Wittlich",
+        "url": "https://de.wikipedia.org/wiki/Synagoge_Wittlich"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
   }
 ]
