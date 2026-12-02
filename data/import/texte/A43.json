@@ -1,0 +1,105 @@
+[
+  {
+    "kandidaten": [
+      "historischer-stadtkern-hattingen"
+    ],
+    "titel": "Historischer Stadtkern Hattingen",
+    "kategorie": "stadt",
+    "ort": "Hattingen",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Hattingen ist nach Witten die zweitgrößte Stadt des Ennepe-Ruhr-Kreises und liegt im Süden des Ruhrgebiets an der Ruhr. Anders als viele Städte der Region hat Hattingen eine gut erhaltene Altstadt, die den Zweiten Weltkrieg weitgehend unbeschadet überstand.\n\nIn den engen, gewundenen Gassen stehen rund 150 Fachwerkhäuser aus mehreren Jahrhunderten, viele davon mit schiefergedeckten Giebeln und bunten Fensterläden. Rund um die St.-Georgs-Kirche mit ihrem schiefen Turm drängen sich die Häuser besonders dicht. Das Alte Rathaus am Untermarkt, das Bügeleisenhaus, ein schmales Haus in Form eines Bügeleisens, und Reste der Stadtmauer mit dem Steinhagener Tor gehören zu den Sehenswürdigkeiten.\n\nIn der Altstadt gibt es Cafés, Kneipen und kleine Geschäfte. Oberhalb der Ruhr liegt die Burgruine Isenburg, und die Henrichshütte erzählt von der Industrievergangenheit. Für einen Bummel sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "ruhrtalradweg"
+    ],
+    "titel": "RuhrtalRadweg",
+    "kategorie": "natur",
+    "ort": "Hattingen",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 51.405,
+      "lng": 7.19
+    },
+    "bundesland": "Nordrhein-Westfalen",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Der RuhrtalRadweg ist ein rund 240 Kilometer langer Radweg entlang der Ruhr, von der Quelle am Ruhrkopf bei Winterberg im Sauerland bis zur Mündung in den Rhein bei Duisburg-Ruhrort. Er wurde 2006 eröffnet und gehört zu den beliebtesten Radfernwegen in Deutschland.\n\nDer Weg verbindet zwei sehr unterschiedliche Landschaften. Im Oberlauf führt er durch das bergige, waldreiche Sauerland, wo es auch Steigungen gibt. Im Unterlauf folgt er dem Fluss durch das Ruhrgebiet, das hier überraschend grün ist: Die Ruhr fließt durch ein breites Tal mit Wiesen, Wäldern und Stauseen wie dem Kemnader See, dem Baldeneysee und dem Harkortsee. Unterwegs liegen Zeugnisse der Industriegeschichte wie Zechen, Hütten und Eisenbahnviadukte.\n\nWer nur ein Stück fahren möchte, kann von Hattingen aus einen Abschnitt flussabwärts oder flussaufwärts wählen und mit der Bahn zurückfahren. Für eine Tour sollte man mindestens einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "industriekultur-henrichshuette"
+    ],
+    "titel": "Henrichshütte Hattingen",
+    "kategorie": "industrie",
+    "ort": "Hattingen",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Die Henrichshütte in Hattingen war ein Hüttenwerk, das 1854 gegründet wurde und nach dem Grafen Henrich zu Stolberg-Wernigerode benannt ist. Über fast 150 Jahre wurde hier Eisen und Stahl erzeugt. Die Schließung des Hochofenwerks 1987 führte zu heftigen Protesten der Beschäftigten, die bundesweit Aufsehen erregten.\n\nHeute ist die Henrichshütte ein Museum des Landschaftsverbands Westfalen-Lippe und Teil der Route der Industriekultur. Herzstück ist der Hochofen 3, der älteste erhaltene Hochofen im Ruhrgebiet. Besucher können auf ihm herumsteigen und von der Gichtbühne in rund 55 Metern Höhe über das Gelände und das Ruhrtal blicken. Ein Rundweg folgt dem Weg des Eisens vom Erz bis zur Schlacke.\n\nAusstellungen erzählen vom harten Arbeitsalltag der Hüttenleute, von der Geschichte des Werks und vom Strukturwandel. Für Kinder gibt es eigene Angebote. Für den Besuch sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "industriekultur-zeche-nachtigall-muttental"
+    ],
+    "titel": "Zeche Nachtigall und Muttental",
+    "kategorie": "industrie",
+    "ort": "Witten",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "koordinaten_ziel": {
+      "lat": 51.4295,
+      "lng": 7.3135
+    },
+    "bundesland": "Nordrhein-Westfalen",
+    "artikel": {
+      "titel": "Zeche Nachtigall (Witten)",
+      "url": "https://de.wikipedia.org/wiki/Zeche_Nachtigall_(Witten)"
+    },
+    "beschreibung": "Die Zeche Nachtigall liegt in Witten an der Ruhr, am Eingang zum Muttental. Hier begann die Geschichte des Ruhrbergbaus: Im Ruhrtal tritt die Steinkohle bis an die Oberfläche, und schon im Mittelalter gruben die Menschen hier nach Kohle. Die Zeche Nachtigall war im 19. Jahrhundert eines der größten Bergwerke der Region.\n\nHeute ist sie ein Museum des Landschaftsverbands Westfalen-Lippe. Besucher können in einen Stollen einfahren und erleben, wie eng und dunkel die Arbeit unter Tage war. Außerdem zeigt das Museum eine Ziegelei, die auf dem Gelände betrieben wurde, und die Schifffahrt auf der Ruhr, auf der die Kohle abtransportiert wurde. Ein nachgebauter Ruhrnachen liegt am Ufer.\n\nIm Muttental führt ein Bergbauwanderweg zu Kleinzechen, Stollenmundlöchern und dem Bethaus der Bergleute. Mit der Muttentalbahn, einer kleinen Museumsbahn, kann man ein Stück fahren. Für Museum und Wanderweg sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "archaeologiemuseum-herne"
+    ],
+    "titel": "LWL-Museum für Archäologie Herne",
+    "kategorie": "museum",
+    "ort": "Herne",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Das LWL-Museum für Archäologie und Kultur in Herne ist das westfälische Landesmuseum für Archäologie. Es stellt rund 250.000 Jahre Menschheitsgeschichte in Westfalen dar, von den frühesten Spuren der Neandertaler bis in die Neuzeit.\n\nDie Ausstellung ist ungewöhnlich gestaltet: Sie liegt unter der Erde und ist wie eine Grabungsstätte aufgebaut. Besucher gehen über Stege durch die Epochen und sehen die Funde so, wie Archäologen sie freilegen. Zu sehen sind Steinwerkzeuge, Knochen eiszeitlicher Tiere, Keramik, Schmuck, Waffen und Gegenstände aus römischer Zeit und dem Mittelalter. Modelle und Medienstationen erklären, wie Archäologen arbeiten und was die Funde über das Leben der Menschen verraten.\n\nGroße Sonderausstellungen zu Themen wie den Römern, den Pharaonen oder den Pfahlbauern ziehen viele Besucher an. Für Kinder gibt es einen Grabungsbereich. Für den Besuch sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "industriekultur-deutsches-bergbau-museum"
+    ],
+    "titel": "Deutsches Bergbau-Museum Bochum",
+    "kategorie": "museum",
+    "ort": "Bochum",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "beschreibung": "Das Deutsche Bergbau-Museum in Bochum ist eines der meistbesuchten Museen Deutschlands und das größte Bergbaumuseum der Welt. Zugleich ist es ein Forschungsinstitut für Bergbaugeschichte und Georessourcen. Sein Wahrzeichen ist das grüne Fördergerüst der früheren Zeche Germania, das weithin sichtbar über dem Museum steht.\n\nDie Ausstellung erzählt von der Steinkohle, die das Ruhrgebiet über Jahrhunderte prägte, aber auch vom Bergbau auf Erze, Salz und andere Bodenschätze weltweit und seit der Steinzeit. Ein Höhepunkt ist das Anschauungsbergwerk, ein rund 2,5 Kilometer langes Netz von Strecken unter dem Museum, in dem Maschinen und Arbeitsplätze unter Tage gezeigt werden. So bekommt man einen lebendigen Eindruck vom Leben der Bergleute.\n\nMit einem Aufzug kann man auf das Fördergerüst fahren und von oben über Bochum blicken. Für den Besuch sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "roemerlager-haltern-fundstaette-und-museum"
+    ],
+    "titel": "Römerlager Haltern",
+    "kategorie": "museum",
+    "ort": "Haltern am See",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "In Haltern am See wurden seit dem 19. Jahrhundert mehrere römische Militäranlagen entdeckt. Sie stammen aus der Zeit um Christi Geburt, als die Römer versuchten, das Gebiet zwischen Rhein und Elbe zu erobern. An der Lippe errichteten sie Lager, Häfen und Versorgungsstationen. Nach der Niederlage in der Varusschlacht im Jahr 9 nach Christus wurden die Lager aufgegeben.\n\nDas Hauptlager in Haltern war eines der größten römischen Lager in Germanien. Ausgrabungen haben viele Funde zutage gebracht, darunter Waffen, Münzen, Keramik und Gräber. Auf dem Gelände des Lagers zeigt das LWL-Römermuseum diese Funde und erzählt vom Leben der Soldaten. Nachbauten eines Lagertors und eines Teils der Holz-Erde-Mauer vermitteln einen Eindruck der Anlage.\n\nHaltern ist außerdem für seine Stauseen bekannt, die als Trinkwasserspeicher dienen und zum Baden und Segeln einladen. Für das Museum sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "mittmachhof-erlebnispark-ketteler-hof"
+    ],
+    "titel": "Erlebnispark Ketteler Hof",
+    "kategorie": "natur",
+    "ort": "Haltern-Lavesum",
+    "besuchsdauer": "ein Tag",
+    "eintritt": true,
+    "beschreibung": "Der Ketteler Hof ist ein familiengeführter Spiel- und Erlebnispark im Ortsteil Lavesum von Haltern am See. Er liegt in der Hohen Mark, einem Waldgebiet am Rand des Münsterlandes, und richtet sich vor allem an Familien mit Kindern bis etwa zwölf Jahren.\n\nDer Park setzt weniger auf große Fahrgeschäfte, sondern auf Mitmachen: Es gibt riesige Spielplätze, Rutschen, Kletteranlagen, Wasserspielplätze, Trampoline, Seilbahnen und Baumhäuser, auf denen Kinder sich austoben können. Dazu kommen Tiergehege mit Ziegen, Eseln und Ponys. Viele Angebote sind im Eintrittspreis enthalten, und Eltern können auf Bänken im Schatten zuschauen.\n\nDer Park ist weitläufig und naturnah gestaltet, mit viel Wald. Picknicken ist erlaubt. An Wochenenden und in den Ferien ist es oft voll. Öffnungszeiten und Saison sollte man vorher prüfen. Für den Besuch sollte man einen ganzen Tag einplanen."
+  }
+]

@@ -88178,5 +88178,436 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1584",
+    "slug": "historischer-stadtkern-hattingen",
+    "titel": "Historischer Stadtkern Hattingen",
+    "schildtext": "Historischer Stadtkern Hattingen",
+    "autobahn": "A43",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 4.1
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 8.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "stadt",
+    "ort": "Hattingen",
+    "koordinaten_schild": {
+      "lat": 51.40763,
+      "lng": 7.26138,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.4011,
+      "lng": 7.1848
+    },
+    "beschreibung": "Hattingen ist nach Witten die zweitgrößte Stadt des Ennepe-Ruhr-Kreises und liegt im Süden des Ruhrgebiets an der Ruhr. Anders als viele Städte der Region hat Hattingen eine gut erhaltene Altstadt, die den Zweiten Weltkrieg weitgehend unbeschadet überstand.\n\nIn den engen, gewundenen Gassen stehen rund 150 Fachwerkhäuser aus mehreren Jahrhunderten, viele davon mit schiefergedeckten Giebeln und bunten Fensterläden. Rund um die St.-Georgs-Kirche mit ihrem schiefen Turm drängen sich die Häuser besonders dicht. Das Alte Rathaus am Untermarkt, das Bügeleisenhaus, ein schmales Haus in Form eines Bügeleisens, und Reste der Stadtmauer mit dem Steinhagener Tor gehören zu den Sehenswürdigkeiten.\n\nIn der Altstadt gibt es Cafés, Kneipen und kleine Geschäfte. Oberhalb der Ruhr liegt die Burgruine Isenburg, und die Henrichshütte erzählt von der Industrievergangenheit. Für einen Bummel sollte man ein bis zwei Stunden einplanen.\n\nAn der A43 gibt es laut unserer Quelle zwei Tafeln für „Historischer Stadtkern Hattingen“: bei Kilometer 4,1 in Fahrtrichtung Norden und bei Kilometer 8,8 in Fahrtrichtung Süden. Von der Autobahn bis Hattingen sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 12,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Hattingen%2C_straatzicht1_met_Glockenturm_foto4_2012-03-27.jpg/1920px-Hattingen%2C_straatzicht1_met_Glockenturm_foto4_2012-03-27.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Hattingen,_straatzicht1_met_Glockenturm_foto4_2012-03-27.jpg",
+      "urheber": "Michielverbeek",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Hattingen (Hattingen, straatzicht1 met Glockenturm foto4 2012 03 27)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Hattingen",
+        "url": "https://de.wikipedia.org/wiki/Hattingen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1585",
+    "slug": "ruhrtalradweg",
+    "titel": "RuhrtalRadweg",
+    "schildtext": "RuhrtalRadweg",
+    "autobahn": "A43",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 7.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "natur",
+    "ort": "Hattingen",
+    "koordinaten_schild": {
+      "lat": 51.40905,
+      "lng": 7.26111,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.405,
+      "lng": 7.19
+    },
+    "beschreibung": "Der RuhrtalRadweg ist ein rund 240 Kilometer langer Radweg entlang der Ruhr, von der Quelle am Ruhrkopf bei Winterberg im Sauerland bis zur Mündung in den Rhein bei Duisburg-Ruhrort. Er wurde 2006 eröffnet und gehört zu den beliebtesten Radfernwegen in Deutschland.\n\nDer Weg verbindet zwei sehr unterschiedliche Landschaften. Im Oberlauf führt er durch das bergige, waldreiche Sauerland, wo es auch Steigungen gibt. Im Unterlauf folgt er dem Fluss durch das Ruhrgebiet, das hier überraschend grün ist: Die Ruhr fließt durch ein breites Tal mit Wiesen, Wäldern und Stauseen wie dem Kemnader See, dem Baldeneysee und dem Harkortsee. Unterwegs liegen Zeugnisse der Industriegeschichte wie Zechen, Hütten und Eisenbahnviadukte.\n\nWer nur ein Stück fahren möchte, kann von Hattingen aus einen Abschnitt flussabwärts oder flussaufwärts wählen und mit der Bahn zurückfahren. Für eine Tour sollte man mindestens einen halben Tag einplanen.\n\nDie braune Tafel für „RuhrtalRadweg“ steht laut unserer Quelle an der A43 bei Kilometer 7,7 in Fahrtrichtung Norden. Von der Autobahn bis Hattingen sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 10,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Ruhrtalradweg",
+        "url": "https://de.wikipedia.org/wiki/Ruhrtalradweg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1586",
+    "slug": "henrichshuette-hattingen",
+    "titel": "Henrichshütte Hattingen",
+    "schildtext": "Industriekultur · Henrichshütte",
+    "autobahn": "A43",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 10.5
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 14.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "industrie",
+    "ort": "Hattingen",
+    "koordinaten_schild": {
+      "lat": 51.40997,
+      "lng": 7.26103,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.4075,
+      "lng": 7.1883
+    },
+    "beschreibung": "Die Henrichshütte in Hattingen war ein Hüttenwerk, das 1854 gegründet wurde und nach dem Grafen Henrich zu Stolberg-Wernigerode benannt ist. Über fast 150 Jahre wurde hier Eisen und Stahl erzeugt. Die Schließung des Hochofenwerks 1987 führte zu heftigen Protesten der Beschäftigten, die bundesweit Aufsehen erregten.\n\nHeute ist die Henrichshütte ein Museum des Landschaftsverbands Westfalen-Lippe und Teil der Route der Industriekultur. Herzstück ist der Hochofen 3, der älteste erhaltene Hochofen im Ruhrgebiet. Besucher können auf ihm herumsteigen und von der Gichtbühne in rund 55 Metern Höhe über das Gelände und das Ruhrtal blicken. Ein Rundweg folgt dem Weg des Eisens vom Erz bis zur Schlacke.\n\nAusstellungen erzählen vom harten Arbeitsalltag der Hüttenleute, von der Geschichte des Werks und vom Strukturwandel. Für Kinder gibt es eigene Angebote. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nAn der A43 gibt es laut unserer Quelle zwei Tafeln für „Henrichshütte Hattingen“: bei Kilometer 10,5 in Fahrtrichtung Norden und bei Kilometer 14,9 in Fahrtrichtung Süden. Von der Autobahn bis Hattingen sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 10,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Hattingen_-_Henrichsh%C3%BCtte_%28Hochofen_3%29_11_ies.jpg/1920px-Hattingen_-_Henrichsh%C3%BCtte_%28Hochofen_3%29_11_ies.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Hattingen_-_Henrichsh%C3%BCtte_(Hochofen_3)_11_ies.jpg",
+      "urheber": "Frank Vincentz",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Henrichshütte (Hattingen   Henrichshütte (Hochofen 3) 11 ies)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Henrichshütte",
+        "url": "https://de.wikipedia.org/wiki/Henrichsh%C3%BCtte"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1587",
+    "slug": "zeche-nachtigall-und-muttental",
+    "titel": "Zeche Nachtigall und Muttental",
+    "schildtext": "Industriekultur · Zeche Nachtigall · Muttental",
+    "autobahn": "A43",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 13.8
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 17.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "industrie",
+    "ort": "Witten",
+    "koordinaten_schild": {
+      "lat": 51.4375,
+      "lng": 7.29109,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.4295,
+      "lng": 7.3135
+    },
+    "beschreibung": "Die Zeche Nachtigall liegt in Witten an der Ruhr, am Eingang zum Muttental. Hier begann die Geschichte des Ruhrbergbaus: Im Ruhrtal tritt die Steinkohle bis an die Oberfläche, und schon im Mittelalter gruben die Menschen hier nach Kohle. Die Zeche Nachtigall war im 19. Jahrhundert eines der größten Bergwerke der Region.\n\nHeute ist sie ein Museum des Landschaftsverbands Westfalen-Lippe. Besucher können in einen Stollen einfahren und erleben, wie eng und dunkel die Arbeit unter Tage war. Außerdem zeigt das Museum eine Ziegelei, die auf dem Gelände betrieben wurde, und die Schifffahrt auf der Ruhr, auf der die Kohle abtransportiert wurde. Ein nachgebauter Ruhrnachen liegt am Ufer.\n\nIm Muttental führt ein Bergbauwanderweg zu Kleinzechen, Stollenmundlöchern und dem Bethaus der Bergleute. Mit der Muttentalbahn, einer kleinen Museumsbahn, kann man ein Stück fahren. Für Museum und Wanderweg sollte man einen halben Tag einplanen.\n\nAn der A43 gibt es laut unserer Quelle zwei Tafeln für „Zeche Nachtigall und Muttental“: bei Kilometer 13,8 in Fahrtrichtung Norden und bei Kilometer 17,6 in Fahrtrichtung Süden. Von der Autobahn bis Witten sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 12,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Zeche Nachtigall (Witten)",
+        "url": "https://de.wikipedia.org/wiki/Zeche_Nachtigall_(Witten)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1588",
+    "slug": "lwl-museum-fuer-archaeologie-herne",
+    "titel": "LWL-Museum für Archäologie Herne",
+    "schildtext": "Archäologiemuseum Herne",
+    "autobahn": "A43",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 25.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "museum",
+    "ort": "Herne",
+    "koordinaten_schild": {
+      "lat": 51.53481,
+      "lng": 7.20719,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.5361,
+      "lng": 7.2253
+    },
+    "beschreibung": "Das LWL-Museum für Archäologie und Kultur in Herne ist das westfälische Landesmuseum für Archäologie. Es stellt rund 250.000 Jahre Menschheitsgeschichte in Westfalen dar, von den frühesten Spuren der Neandertaler bis in die Neuzeit.\n\nDie Ausstellung ist ungewöhnlich gestaltet: Sie liegt unter der Erde und ist wie eine Grabungsstätte aufgebaut. Besucher gehen über Stege durch die Epochen und sehen die Funde so, wie Archäologen sie freilegen. Zu sehen sind Steinwerkzeuge, Knochen eiszeitlicher Tiere, Keramik, Schmuck, Waffen und Gegenstände aus römischer Zeit und dem Mittelalter. Modelle und Medienstationen erklären, wie Archäologen arbeiten und was die Funde über das Leben der Menschen verraten.\n\nGroße Sonderausstellungen zu Themen wie den Römern, den Pharaonen oder den Pfahlbauern ziehen viele Besucher an. Für Kinder gibt es einen Grabungsbereich. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „LWL-Museum für Archäologie Herne“ steht laut unserer Quelle an der A43 bei Kilometer 25,1 in Fahrtrichtung Norden. Von der Autobahn bis Herne sind es nach unserer Schätzung rund 2 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 2,
+    "abstecher_min": 3,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Herne_LWL_Museum_Schaedelkult_2012.jpg/1920px-Herne_LWL_Museum_Schaedelkult_2012.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Herne_LWL_Museum_Schaedelkult_2012.jpg",
+      "urheber": "Arnoldius",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: LWL-Museum für Archäologie und Kultur, Westfälisches Landesmuseum (Herne LWL Museum Schaedelkult 2012)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: LWL-Museum für Archäologie und Kultur, Westfälisches Landesmuseum",
+        "url": "https://de.wikipedia.org/wiki/LWL-Museum_f%C3%BCr_Arch%C3%A4ologie_und_Kultur%2C_Westf%C3%A4lisches_Landesmuseum"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1589",
+    "slug": "deutsches-bergbau-museum-bochum",
+    "titel": "Deutsches Bergbau-Museum Bochum",
+    "schildtext": "Industriekultur · Deutsches Bergbau-Museum",
+    "autobahn": "A43",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 29.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "museum",
+    "ort": "Bochum",
+    "koordinaten_schild": {
+      "lat": 51.51053,
+      "lng": 7.22917,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.4892,
+      "lng": 7.2172
+    },
+    "beschreibung": "Das Deutsche Bergbau-Museum in Bochum ist eines der meistbesuchten Museen Deutschlands und das größte Bergbaumuseum der Welt. Zugleich ist es ein Forschungsinstitut für Bergbaugeschichte und Georessourcen. Sein Wahrzeichen ist das grüne Fördergerüst der früheren Zeche Germania, das weithin sichtbar über dem Museum steht.\n\nDie Ausstellung erzählt von der Steinkohle, die das Ruhrgebiet über Jahrhunderte prägte, aber auch vom Bergbau auf Erze, Salz und andere Bodenschätze weltweit und seit der Steinzeit. Ein Höhepunkt ist das Anschauungsbergwerk, ein rund 2,5 Kilometer langes Netz von Strecken unter dem Museum, in dem Maschinen und Arbeitsplätze unter Tage gezeigt werden. So bekommt man einen lebendigen Eindruck vom Leben der Bergleute.\n\nMit einem Aufzug kann man auf das Fördergerüst fahren und von oben über Bochum blicken. Für den Besuch sollte man einen halben Tag einplanen.\n\nDie braune Tafel für „Deutsches Bergbau-Museum Bochum“ steht laut unserer Quelle an der A43 bei Kilometer 29,3 in Fahrtrichtung Süden. Von der Autobahn bis Bochum sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 10,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Deutsches_Bergbau-Museum_Bochum_%282008%29.jpg/1920px-Deutsches_Bergbau-Museum_Bochum_%282008%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Deutsches_Bergbau-Museum_Bochum_(2008).jpg",
+      "urheber": "Jochen Teufel",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Deutsches Bergbau-Museum Bochum (Deutsches Bergbau Museum Bochum (2008))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Deutsches Bergbau-Museum Bochum",
+        "url": "https://de.wikipedia.org/wiki/Deutsches_Bergbau-Museum_Bochum"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1590",
+    "slug": "roemerlager-haltern",
+    "titel": "Römerlager Haltern",
+    "schildtext": "Römerlager Haltern · Fundstätte und Museum",
+    "autobahn": "A43",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 47
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 56.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "museum",
+    "ort": "Haltern am See",
+    "koordinaten_schild": {
+      "lat": 51.74009,
+      "lng": 7.1942,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.7394,
+      "lng": 7.1706
+    },
+    "beschreibung": "In Haltern am See wurden seit dem 19. Jahrhundert mehrere römische Militäranlagen entdeckt. Sie stammen aus der Zeit um Christi Geburt, als die Römer versuchten, das Gebiet zwischen Rhein und Elbe zu erobern. An der Lippe errichteten sie Lager, Häfen und Versorgungsstationen. Nach der Niederlage in der Varusschlacht im Jahr 9 nach Christus wurden die Lager aufgegeben.\n\nDas Hauptlager in Haltern war eines der größten römischen Lager in Germanien. Ausgrabungen haben viele Funde zutage gebracht, darunter Waffen, Münzen, Keramik und Gräber. Auf dem Gelände des Lagers zeigt das LWL-Römermuseum diese Funde und erzählt vom Leben der Soldaten. Nachbauten eines Lagertors und eines Teils der Holz-Erde-Mauer vermitteln einen Eindruck der Anlage.\n\nHaltern ist außerdem für seine Stauseen bekannt, die als Trinkwasserspeicher dienen und zum Baden und Segeln einladen. Für das Museum sollte man etwa zwei Stunden einplanen.\n\nAn der A43 gibt es laut unserer Quelle zwei Tafeln für „Römerlager Haltern“: bei Kilometer 47 in Fahrtrichtung Norden und bei Kilometer 56,3 in Fahrtrichtung Süden. Von der Autobahn bis Haltern am See sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Legionslager_Haltern_Principia.png/1920px-Legionslager_Haltern_Principia.png",
+      "seite": "https://commons.wikimedia.org/wiki/File:Legionslager_Haltern_Principia.png",
+      "urheber": "Mediatus",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Römerlager Haltern (Legionslager Haltern Principia)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Römerlager Haltern",
+        "url": "https://de.wikipedia.org/wiki/R%C3%B6merlager_Haltern"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1591",
+    "slug": "erlebnispark-ketteler-hof",
+    "titel": "Erlebnispark Ketteler Hof",
+    "schildtext": "Mittmachhof Erlebnispark Ketteler Hof",
+    "autobahn": "A43",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 55
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 62
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "natur",
+    "ort": "Haltern-Lavesum",
+    "koordinaten_schild": {
+      "lat": 51.74009,
+      "lng": 7.1942,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.7803,
+      "lng": 7.1308
+    },
+    "beschreibung": "Der Ketteler Hof ist ein familiengeführter Spiel- und Erlebnispark im Ortsteil Lavesum von Haltern am See. Er liegt in der Hohen Mark, einem Waldgebiet am Rand des Münsterlandes, und richtet sich vor allem an Familien mit Kindern bis etwa zwölf Jahren.\n\nDer Park setzt weniger auf große Fahrgeschäfte, sondern auf Mitmachen: Es gibt riesige Spielplätze, Rutschen, Kletteranlagen, Wasserspielplätze, Trampoline, Seilbahnen und Baumhäuser, auf denen Kinder sich austoben können. Dazu kommen Tiergehege mit Ziegen, Eseln und Ponys. Viele Angebote sind im Eintrittspreis enthalten, und Eltern können auf Bänken im Schatten zuschauen.\n\nDer Park ist weitläufig und naturnah gestaltet, mit viel Wald. Picknicken ist erlaubt. An Wochenenden und in den Ferien ist es oft voll. Öffnungszeiten und Saison sollte man vorher prüfen. Für den Besuch sollte man einen ganzen Tag einplanen.\n\nAn der A43 gibt es laut unserer Quelle zwei Tafeln für „Erlebnispark Ketteler Hof“: bei Kilometer 55 in Fahrtrichtung Norden und bei Kilometer 62 in Fahrtrichtung Süden. Von der Autobahn bis Haltern-Lavesum sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 14,
+    "abstecher_index": 4,
+    "besuchsdauer": "ein Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Ketteler Hof",
+        "url": "https://de.wikipedia.org/wiki/Ketteler_Hof"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
   }
 ]
