@@ -1,0 +1,197 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T10:30:52Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 29537855,
+      "lat": 53.4864101,
+      "lon": 10.1165675,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10676",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10677",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10675",
+        "highway": "motorway_junction",
+        "name": "Hamburg-Allermöhe",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29537874,
+      "lat": 53.4736102,
+      "lon": 10.1770983,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10678",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10679",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10677",
+        "highway": "motorway_junction",
+        "name": "Hamburg-Nettelnburg",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 31821204,
+      "lat": 53.476116,
+      "lon": 10.2099495,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10679",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10680",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10678",
+        "highway": "motorway_junction",
+        "name": "Hamburg-Bergedorf",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 31821233,
+      "lat": 53.4800291,
+      "lon": 10.1527242,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10677",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10678",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10676",
+        "highway": "motorway_junction",
+        "name": "Hamburg-Neuallermöhe-West",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 31821279,
+      "lat": 53.5051008,
+      "lon": 10.0820042,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10675",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10676",
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Dreieck Hamburg-Südost",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 95915114,
+      "lat": 53.486975,
+      "lon": 10.1150523,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10676",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10677",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10675",
+        "highway": "motorway_junction",
+        "name": "Hamburg-Allermöhe",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 95915201,
+      "lat": 53.4807308,
+      "lon": 10.1501523,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10677",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10678",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10676",
+        "highway": "motorway_junction",
+        "name": "Hamburg-Neuallermöhe-West",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 95915420,
+      "lat": 53.4731698,
+      "lon": 10.1813379,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10678",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10679",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10677",
+        "highway": "motorway_junction",
+        "name": "Hamburg-Nettelnburg",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 95915521,
+      "lat": 53.4763254,
+      "lon": 10.2359117,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10680",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10681",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10679",
+        "highway": "motorway_junction",
+        "name": "Hamburg-Curslack",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1671606311,
+      "lat": 53.4749496,
+      "lon": 10.2441896,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10680",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10681",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10679",
+        "highway": "motorway_junction",
+        "name": "Hamburg-Curslack",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1671606312,
+      "lat": 53.4752332,
+      "lon": 10.2052656,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10679",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10680",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10678",
+        "highway": "motorway_junction",
+        "name": "Hamburg-Bergedorf",
+        "ref": "5"
+      }
+    }
+  ]
+}

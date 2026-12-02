@@ -1,0 +1,162 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T10:28:50Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 7785435,
+      "lat": 51.2961249,
+      "lon": 7.0675143,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "21849",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39295",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39839",
+        "highway": "motorway_junction",
+        "name": "Wülfrath",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 28213249,
+      "lat": 51.2563712,
+      "lon": 7.0874519,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "21848",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39839",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "47807",
+        "highway": "motorway_junction",
+        "name": "Wuppertal-Dornap",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 68753195,
+      "lat": 51.3390797,
+      "lon": 7.0595918,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39296",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "55840",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39295",
+        "highway": "motorway_junction",
+        "name": "Velbert",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 68753204,
+      "lat": 51.3502265,
+      "lon": 7.0424069,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Velbert-Nord",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 68891045,
+      "lat": 51.2551074,
+      "lon": 7.0884017,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "21848",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39839",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "47807",
+        "highway": "motorway_junction",
+        "name": "Wuppertal-Dornap",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 267048400,
+      "lat": 51.2468842,
+      "lon": 7.0917415,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Sonnborner Kreuz",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 277746771,
+      "lat": 51.3401639,
+      "lon": 7.0577428,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39296",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "55840",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39295",
+        "highway": "motorway_junction",
+        "name": "Velbert",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1055522578,
+      "lat": 51.3023739,
+      "lon": 7.0659376,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wülfrath",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1961595716,
+      "lat": 51.3160038,
+      "lon": 7.0722182,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39295",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39296",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "21849",
+        "highway": "motorway_junction",
+        "name": "Tönisheide",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1961595722,
+      "lat": 51.3215455,
+      "lon": 7.0690449,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39295",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39296",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "21849",
+        "highway": "motorway_junction",
+        "name": "Tönisheide",
+        "ref": "3"
+      }
+    }
+  ]
+}

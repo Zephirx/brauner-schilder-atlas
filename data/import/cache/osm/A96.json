@@ -1,0 +1,1322 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T10:38:07Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 147086,
+      "lat": 48.1246264,
+      "lon": 11.5124091,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12962",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12961",
+        "highway": "motorway_junction",
+        "name": "München-Sendling",
+        "ref": "39",
+        "tmc": "DE:12962"
+      }
+    },
+    {
+      "type": "node",
+      "id": 265441,
+      "lat": 48.0949731,
+      "lon": 11.3028838,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12956",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "60816",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12955",
+        "highway": "motorway_junction",
+        "name": "Gilching",
+        "ref": "33"
+      }
+    },
+    {
+      "type": "node",
+      "id": 267718,
+      "lat": 48.1235567,
+      "lon": 11.4738659,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12960",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12961",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12959",
+        "highway": "motorway_junction",
+        "name": "München-Blumenau",
+        "ref": "37"
+      }
+    },
+    {
+      "type": "node",
+      "id": 398976,
+      "lat": 48.084716,
+      "lon": 11.1514418,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12952",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "60814",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "32245",
+        "highway": "motorway_junction",
+        "name": "Inning am Ammersee",
+        "ref": "30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 398990,
+      "lat": 48.0846386,
+      "lon": 11.1516565,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12952",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "60814",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "32245",
+        "highway": "motorway_junction",
+        "name": "Inning am Ammersee",
+        "ref": "30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2109982,
+      "lat": 48.0572843,
+      "lon": 10.906543,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12948",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12949",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12947",
+        "highway": "motorway_junction",
+        "name": "Landsberg-Ost",
+        "ref": "26"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2110407,
+      "lat": 47.7080207,
+      "lon": 9.8060477,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12927",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "41432",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "57907",
+        "highway": "motorway_junction",
+        "name": "Wangen-West",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2110421,
+      "lat": 47.6834768,
+      "lon": 9.7853347,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "57907",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12927",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "57906",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Ettensweiler",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2110469,
+      "lat": 47.5815746,
+      "lon": 9.7355762,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Sigmarszell",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2110483,
+      "lat": 47.5518566,
+      "lon": 9.7335447,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12924",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12925",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12923",
+        "highway": "motorway_junction",
+        "name": "Lindau",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2836078,
+      "lat": 47.9932498,
+      "lon": 10.1434044,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "13.0",
+        "TMC:cid_58:tabcd_1:LocationCode": "12934",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12935",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "8134",
+        "highway": "motorway_junction",
+        "name": "Kreuz Memmingen",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 17475968,
+      "lat": 48.0873253,
+      "lon": 11.2269475,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12953",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12955",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "32246",
+        "highway": "motorway_junction",
+        "name": "Wörthsee",
+        "ref": "31"
+      }
+    },
+    {
+      "type": "node",
+      "id": 17476073,
+      "lat": 48.0872328,
+      "lon": 11.2260991,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12953",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12955",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "32246",
+        "highway": "motorway_junction",
+        "name": "Wörthsee",
+        "ref": "31"
+      }
+    },
+    {
+      "type": "node",
+      "id": 17477221,
+      "lat": 48.0660842,
+      "lon": 11.0077095,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12949",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12950",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12948",
+        "highway": "motorway_junction",
+        "name": "Schöffelding",
+        "ref": "27"
+      }
+    },
+    {
+      "type": "node",
+      "id": 17477227,
+      "lat": 48.0657966,
+      "lon": 11.001567,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12949",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12950",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12948",
+        "highway": "motorway_junction",
+        "name": "Schöffelding",
+        "ref": "27"
+      }
+    },
+    {
+      "type": "node",
+      "id": 17477269,
+      "lat": 48.0569198,
+      "lon": 10.9004108,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12948",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12949",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12947",
+        "highway": "motorway_junction",
+        "name": "Landsberg-Ost",
+        "ref": "26"
+      }
+    },
+    {
+      "type": "node",
+      "id": 17477289,
+      "lat": 48.0660847,
+      "lon": 10.8643754,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12947",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12948",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "31511",
+        "highway": "motorway_junction",
+        "name": "Landsberg-Nord",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 17558293,
+      "lat": 48.0656985,
+      "lon": 10.8612562,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12947",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12948",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "31511",
+        "highway": "motorway_junction",
+        "name": "Landsberg-Nord",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 17558308,
+      "lat": 48.0463777,
+      "lon": 10.8327329,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12946",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "31511",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12945",
+        "highway": "motorway_junction",
+        "name": "Landsberg-West",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 18021891,
+      "lat": 48.0261824,
+      "lon": 10.7247726,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12944",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12945",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12943",
+        "highway": "motorway_junction",
+        "name": "Jengen/Kaufbeuren",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 18021911,
+      "lat": 48.0410854,
+      "lon": 10.6206793,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12942",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "13451",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12941",
+        "highway": "motorway_junction",
+        "name": "Bad Wörishofen",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 18031404,
+      "lat": 47.9984598,
+      "lon": 10.1989896,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12936",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "60811",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12935",
+        "highway": "motorway_junction",
+        "name": "Memmingen-Ost",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 18031563,
+      "lat": 47.9958822,
+      "lon": 10.1497707,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Memmingen",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 18109134,
+      "lat": 47.9331111,
+      "lon": 10.0954716,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "13.0",
+        "TMC:cid_58:tabcd_1:LocationCode": "12933",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "8134",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12932",
+        "highway": "motorway_junction",
+        "name": "Aitrach",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 18109224,
+      "lat": 47.8814934,
+      "lon": 10.0383933,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12932",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12933",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12931",
+        "highway": "motorway_junction",
+        "name": "Aichstetten",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 18110342,
+      "lat": 47.7536527,
+      "lon": 9.9074233,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "56750",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "57908",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12928",
+        "highway": "motorway_junction",
+        "name": "Kißlegg",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 18118427,
+      "lat": 47.6802776,
+      "lon": 9.7847627,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "57906",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "57907",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12926",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Humbrechts",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 18118475,
+      "lat": 47.7255633,
+      "lon": 9.871431,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12928",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "56750",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "41432",
+        "highway": "motorway_junction",
+        "name": "Wangen-Nord",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 18157729,
+      "lat": 47.5763169,
+      "lon": 9.7348882,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Sigmarszell",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 18157935,
+      "lat": 47.5502077,
+      "lon": 9.7340667,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12924",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12925",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12923",
+        "highway": "motorway_junction",
+        "name": "Lindau",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21275743,
+      "lat": 48.0301247,
+      "lon": 10.5130219,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12941",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12942",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12940",
+        "highway": "motorway_junction",
+        "name": "Mindelheim",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27072233,
+      "lat": 48.0411902,
+      "lon": 10.6207769,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12942",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "13451",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12941",
+        "highway": "motorway_junction",
+        "name": "Bad Wörishofen",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 28959692,
+      "lat": 48.1252469,
+      "lon": 11.5089953,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12961",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12962",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12960",
+        "highway": "motorway_junction",
+        "name": "München-Laim",
+        "ref": "38"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29404614,
+      "lat": 48.0966067,
+      "lon": 11.320772,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12956",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "60816",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12955",
+        "highway": "motorway_junction",
+        "name": "Gilching",
+        "ref": "33"
+      }
+    },
+    {
+      "type": "node",
+      "id": 31282240,
+      "lat": 48.0752158,
+      "lon": 11.097679,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12951",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "32245",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12950",
+        "highway": "motorway_junction",
+        "name": "Greifenberg",
+        "ref": "29"
+      }
+    },
+    {
+      "type": "node",
+      "id": 31282252,
+      "lat": 48.0747738,
+      "lon": 11.0953343,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12951",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "32245",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12950",
+        "highway": "motorway_junction",
+        "name": "Greifenberg",
+        "ref": "29"
+      }
+    },
+    {
+      "type": "node",
+      "id": 83379676,
+      "lat": 48.0297112,
+      "lon": 10.5108483,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12941",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12942",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12940",
+        "highway": "motorway_junction",
+        "name": "Mindelheim",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 120317145,
+      "lat": 47.9971393,
+      "lon": 10.154641,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "13.0",
+        "TMC:cid_58:tabcd_1:LocationCode": "12934",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12935",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "8134",
+        "highway": "motorway_junction",
+        "name": "Kreuz Memmingen",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 177529624,
+      "lat": 47.5959217,
+      "lon": 9.7332632,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "31693",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12926",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12925",
+        "highway": "motorway_junction",
+        "name": "Weißensberg",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 183782882,
+      "lat": 47.7255605,
+      "lon": 9.8716106,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12928",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "56750",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "41432",
+        "highway": "motorway_junction",
+        "name": "Wangen-Nord",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 186801814,
+      "lat": 48.0930304,
+      "lon": 11.2870373,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12955",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12956",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12953",
+        "highway": "motorway_junction",
+        "name": "Oberpfaffenhofen",
+        "ref": "32"
+      }
+    },
+    {
+      "type": "node",
+      "id": 253115817,
+      "lat": 47.8154739,
+      "lon": 9.9908272,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12930",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12931",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "57908",
+        "highway": "motorway_junction",
+        "name": "Leutkirch-Süd",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 253905108,
+      "lat": 48.0290394,
+      "lon": 10.7340993,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12944",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12945",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12943",
+        "highway": "motorway_junction",
+        "name": "Jengen/Kaufbeuren",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 262722455,
+      "lat": 47.9986337,
+      "lon": 10.1630104,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12935",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12936",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12934",
+        "highway": "motorway_junction",
+        "name": "Memmingen-Nord",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 262722529,
+      "lat": 47.9975596,
+      "lon": 10.1570591,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12935",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12936",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12934",
+        "highway": "motorway_junction",
+        "name": "Memmingen-Nord",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 265597268,
+      "lat": 48.0738649,
+      "lon": 11.0390014,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12950",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12951",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12949",
+        "highway": "motorway_junction",
+        "name": "Windach",
+        "ref": "28"
+      }
+    },
+    {
+      "type": "node",
+      "id": 269724796,
+      "lat": 48.1272635,
+      "lon": 11.4462413,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "14.0",
+        "TMC:cid_58:tabcd_1:LocationCode": "12959",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12960",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "7523",
+        "highway": "motorway_junction",
+        "name": "Gräfelfing",
+        "ref": "36b"
+      }
+    },
+    {
+      "type": "node",
+      "id": 270427668,
+      "lat": 48.0326118,
+      "lon": 10.4414017,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12940",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12941",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "60813",
+        "highway": "motorway_junction",
+        "name": "Stetten",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 274557599,
+      "lat": 47.9323606,
+      "lon": 10.0949097,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "13.0",
+        "TMC:cid_58:tabcd_1:LocationCode": "12933",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "8134",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12932",
+        "highway": "motorway_junction",
+        "name": "Aitrach",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 276278605,
+      "lat": 47.5917664,
+      "lon": 9.7353145,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "31693",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12926",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12925",
+        "highway": "motorway_junction",
+        "name": "Weißensberg",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 283130302,
+      "lat": 47.8149734,
+      "lon": 9.9909255,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12930",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12931",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "57908",
+        "highway": "motorway_junction",
+        "name": "Leutkirch-Süd",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 283142504,
+      "lat": 47.8325848,
+      "lon": 9.9915181,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12931",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12932",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12930",
+        "highway": "motorway_junction",
+        "name": "Leutkirch-West",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 287648333,
+      "lat": 48.0363011,
+      "lon": 10.7488325,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12945",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12946",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12944",
+        "highway": "motorway_junction",
+        "name": "Buchloe-Ost",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 289745323,
+      "lat": 47.7055963,
+      "lon": 9.8018137,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12927",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "41432",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "57907",
+        "highway": "motorway_junction",
+        "name": "Wangen-West",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 291331888,
+      "lat": 48.0235829,
+      "lon": 10.7042866,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12943",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12944",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "13451",
+        "highway": "motorway_junction",
+        "name": "Buchloe-West",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 291421466,
+      "lat": 47.6281081,
+      "lon": 9.7403518,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12926",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "57906",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "31693",
+        "description": "Behelfsausfahrt",
+        "fixme": "ref",
+        "highway": "motorway_junction",
+        "name": "Neuravensburg",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 292348751,
+      "lat": 48.1251893,
+      "lon": 11.4973378,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12961",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12962",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12960",
+        "highway": "motorway_junction",
+        "name": "München-Laim",
+        "ref": "38"
+      }
+    },
+    {
+      "type": "node",
+      "id": 293682866,
+      "lat": 48.1181197,
+      "lon": 11.3906585,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12957",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "36236",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "60817",
+        "highway": "motorway_junction",
+        "name": "Germering-Süd",
+        "ref": "34"
+      }
+    },
+    {
+      "type": "node",
+      "id": 297507302,
+      "lat": 47.9985442,
+      "lon": 10.2020154,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12936",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "60811",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12935",
+        "highway": "motorway_junction",
+        "name": "Memmingen-Ost",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 298717821,
+      "lat": 48.027958,
+      "lon": 10.3250669,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "11.0",
+        "TMC:cid_58:tabcd_1:LocationCode": "8055",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "42390",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "42495",
+        "highway": "motorway_junction",
+        "name": "Erkheim",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 298717833,
+      "lat": 48.0279873,
+      "lon": 10.3261028,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "11.0",
+        "TMC:cid_58:tabcd_1:LocationCode": "8055",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "42390",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "42495",
+        "highway": "motorway_junction",
+        "name": "Erkheim",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 303603889,
+      "lat": 48.0203693,
+      "lon": 10.2736326,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "11.0",
+        "TMC:cid_58:tabcd_1:LocationCode": "42495",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "8055",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "60811",
+        "highway": "motorway_junction",
+        "name": "Holzgünz",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 303605198,
+      "lat": 48.0204273,
+      "lon": 10.2745877,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "11.0",
+        "TMC:cid_58:tabcd_1:LocationCode": "42495",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "8055",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "60811",
+        "highway": "motorway_junction",
+        "name": "Holzgünz",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 315846954,
+      "lat": 48.0349532,
+      "lon": 10.7444041,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12945",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12946",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12944",
+        "highway": "motorway_junction",
+        "name": "Buchloe-Ost",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 316067390,
+      "lat": 48.0325725,
+      "lon": 10.4439456,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12940",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12941",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "60813",
+        "highway": "motorway_junction",
+        "name": "Stetten",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 666750023,
+      "lat": 47.7518399,
+      "lon": 9.9058983,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "56750",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "57908",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12928",
+        "highway": "motorway_junction",
+        "name": "Kißlegg",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1099465477,
+      "lat": 48.1240647,
+      "lon": 11.4642111,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "14.0",
+        "TMC:cid_58:tabcd_1:LocationCode": "12959",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12960",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "7523",
+        "highway": "motorway_junction",
+        "name": "Gräfelfing",
+        "ref": "36b"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1099538478,
+      "lat": 48.1231028,
+      "lon": 11.4013538,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "36236",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "36237",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12957",
+        "alt_name": "Dreieck München-Südwest",
+        "highway": "motorway_junction",
+        "name": "Dreieck München-Süd-West",
+        "ref": "35"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1099538529,
+      "lat": 48.1286219,
+      "lon": 11.4084756,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "36236",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "36237",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12957",
+        "alt_name": "Dreieck München-Südwest",
+        "highway": "motorway_junction",
+        "name": "Dreieck München-Süd-West",
+        "ref": "35"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1099538607,
+      "lat": 48.1304668,
+      "lon": 11.4211772,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "14.0",
+        "TMC:cid_58:tabcd_1:LocationCode": "36237",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "7523",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "36236",
+        "highway": "motorway_junction",
+        "name": "München-Freiham-Süd",
+        "ref": "36a"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1099560796,
+      "lat": 48.1170055,
+      "lon": 11.3785577,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12957",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "36236",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "60817",
+        "highway": "motorway_junction",
+        "name": "Germering-Süd",
+        "ref": "34"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1582642584,
+      "lat": 47.9700299,
+      "lon": 10.1169368,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "13.0",
+        "TMC:cid_58:tabcd_1:LocationCode": "8134",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12934",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12933",
+        "highway": "motorway_junction",
+        "name": "Parkplatz Buxheimer Wald",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1595216861,
+      "lat": 48.0931024,
+      "lon": 11.2835445,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12955",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12956",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12953",
+        "highway": "motorway_junction",
+        "name": "Oberpfaffenhofen",
+        "ref": "32"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1641566353,
+      "lat": 48.0507231,
+      "lon": 10.841349,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12946",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "31511",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12945",
+        "highway": "motorway_junction",
+        "name": "Landsberg-West",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1646703211,
+      "lat": 47.8353381,
+      "lon": 9.9911594,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12931",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12932",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12930",
+        "highway": "motorway_junction",
+        "name": "Leutkirch-West",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1716515075,
+      "lat": 48.1237803,
+      "lon": 11.4846362,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12960",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12961",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12959",
+        "highway": "motorway_junction",
+        "name": "München-Blumenau",
+        "ref": "37"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1925267199,
+      "lat": 47.8861344,
+      "lon": 10.0414273,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12932",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12933",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12931",
+        "highway": "motorway_junction",
+        "name": "Aichstetten",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2112493591,
+      "lat": 48.0244573,
+      "lon": 10.7086232,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12943",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12944",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "13451",
+        "highway": "motorway_junction",
+        "name": "Buchloe-West",
+        "ref": "21"
+      }
+    }
+  ]
+}

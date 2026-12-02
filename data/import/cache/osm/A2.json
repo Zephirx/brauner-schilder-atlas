@@ -1,0 +1,3179 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T10:32:58Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 164686,
+      "lat": 51.5552887,
+      "lon": 6.9803321,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10453",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39889",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10452",
+        "highway": "motorway_junction",
+        "name": "Essen/Gladbeck",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 166001,
+      "lat": 51.5842921,
+      "lon": 7.1979391,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10458",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10459",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10457",
+        "highway": "motorway_junction",
+        "name": "Kreuz Recklinghausen",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 410162,
+      "lat": 51.5345222,
+      "lon": 6.827171,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10928",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10929",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10927",
+        "highway": "motorway_junction",
+        "name": "Kreuz Oberhausen",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 16806168,
+      "lat": 51.892215,
+      "lon": 8.4495009,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39903",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39904",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10478",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Sürenheide",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 16806271,
+      "lat": 51.9399106,
+      "lon": 8.5382816,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10481",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10482",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10480",
+        "highway": "motorway_junction",
+        "name": "Kreuz Bielefeld",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 18277714,
+      "lat": 51.5457071,
+      "lon": 6.9085452,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10450",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10451",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10449",
+        "highway": "motorway_junction",
+        "name": "Dreieck Bottrop",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 20924478,
+      "lat": 52.4209101,
+      "lon": 9.622623,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10503",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59317",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10502",
+        "highway": "motorway_junction",
+        "name": "Hannover-Herrenhausen",
+        "ref": "42"
+      }
+    },
+    {
+      "type": "node",
+      "id": 20924550,
+      "lat": 52.2111876,
+      "lon": 8.8746493,
+      "tags": {
+        "destination": "Porta Westfalica;Minden",
+        "highway": "motorway_junction",
+        "name": "Porta Westfalica",
+        "ref": "33"
+      }
+    },
+    {
+      "type": "node",
+      "id": 20924858,
+      "lat": 52.3981599,
+      "lon": 9.8888026,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Hannover-Ost",
+        "ref": "48"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21105496,
+      "lat": 52.4226083,
+      "lon": 9.6403592,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10503",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59317",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10502",
+        "highway": "motorway_junction",
+        "name": "Hannover-Herrenhausen",
+        "ref": "42"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21105500,
+      "lat": 52.4277745,
+      "lon": 9.7233981,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Hannover/Langenhagen",
+        "ref": "44"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21273813,
+      "lat": 51.5529312,
+      "lon": 6.9649148,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10452",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10453",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10451",
+        "highway": "motorway_junction",
+        "name": "Gladbeck-Ellinghorst",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21408839,
+      "lat": 52.396328,
+      "lon": 9.9078029,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Hannover-Ost",
+        "ref": "48"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21408908,
+      "lat": 52.3378998,
+      "lon": 10.2314373,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Peine;Peine-Ost",
+        "ref": "52"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21408971,
+      "lat": 52.3159316,
+      "lon": 10.5106594,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10518",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10519",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10517",
+        "highway": "motorway_junction",
+        "name": "Kreuz Braunschweig-Nord",
+        "ref": "55"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21586730,
+      "lat": 52.3130585,
+      "lon": 10.5558363,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10519",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10520",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10518",
+        "TMC:cid_58:tabcd_1:TypeName": "motorway junction",
+        "TMC:cid_58:tabcd_1:TypeName:loc": "Autobahnanschlussstelle",
+        "highway": "motorway_junction",
+        "name": "Braunschweig-Flughafen",
+        "ref": "56"
+      }
+    },
+    {
+      "type": "node",
+      "id": 24941871,
+      "lat": 52.0138779,
+      "lon": 8.631429,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Raststätte Lipperland",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25262138,
+      "lat": 51.583607,
+      "lon": 7.427133,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39891",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10464",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10463",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Kleine Herrenthey",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25756957,
+      "lat": 52.4275139,
+      "lon": 9.7418762,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Hannover/Langenhagen",
+        "ref": "44"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25810679,
+      "lat": 51.59805,
+      "lon": 7.3365833,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39845",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10462",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10461",
+        "highway": "motorway_junction",
+        "name": "Ickern",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25811181,
+      "lat": 51.5878712,
+      "lon": 7.3584475,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10462",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10463",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39845",
+        "highway": "motorway_junction",
+        "name": "Kreuz Dortmund-Nordwest;Dortmund-Mengede",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26305467,
+      "lat": 52.2895221,
+      "lon": 12.4584358,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wollin",
+        "ref": "77"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26305473,
+      "lat": 52.2487716,
+      "lon": 12.2614782,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Ziesar",
+        "ref": "76"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26305502,
+      "lat": 52.2185164,
+      "lon": 11.060658,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10526",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10528",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10527",
+        "highway": "motorway_junction",
+        "name": "Rasthof Lappwald",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26305562,
+      "lat": 52.341188,
+      "lon": 12.7570511,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Lehnin",
+        "ref": "80"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26892021,
+      "lat": 51.5540864,
+      "lon": 6.9747734,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10453",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39889",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10452",
+        "highway": "motorway_junction",
+        "name": "Essen;Gladbeck",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27223904,
+      "lat": 52.2322501,
+      "lon": 9.2438094,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rehren",
+        "ref": "36"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27223946,
+      "lat": 52.2206169,
+      "lon": 9.1255416,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bad Eilsen (Ausfahrt Ost)",
+        "note": "Der Zusatz \"Ausfahrt Ost\" steht auch auf der Vorankündigungstafel",
+        "ref": "35"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27782971,
+      "lat": 52.3097841,
+      "lon": 10.6238703,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Braunschweig-Ost",
+        "ref": "57"
+      }
+    },
+    {
+      "type": "node",
+      "id": 28898879,
+      "lat": 52.3878685,
+      "lon": 9.4754786,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wunstorf-Kolenfeld",
+        "ref": "39"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29537681,
+      "lat": 52.3885924,
+      "lon": 9.4767466,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wunstorf - Kolenfeld",
+        "ref": "39"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29789012,
+      "lat": 51.6095153,
+      "lon": 7.746855,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10468",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10469",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39893",
+        "highway": "motorway_junction",
+        "name": "Bönen",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30025874,
+      "lat": 52.2160878,
+      "lon": 8.9585328,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Veltheim",
+        "ref": "34"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30025921,
+      "lat": 52.2112282,
+      "lon": 8.8768106,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "55953",
+        "destination": "Porta Westfalica;Minden",
+        "highway": "motorway_junction",
+        "name": "Porta Westfalica",
+        "ref": "33"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30025938,
+      "lat": 52.2068826,
+      "lon": 8.8464968,
+      "tags": {
+        "destination": "Vlotho;Amsterdam;Osnabrück;Bad Oeynhausen",
+        "highway": "motorway_junction",
+        "name": "Kreuz Bad Oeynhausen",
+        "ref": "32"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30027393,
+      "lat": 52.3350169,
+      "lon": 10.4217998,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Braunschweig-Watenbüttel",
+        "ref": "53"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30027453,
+      "lat": 52.3080951,
+      "lon": 10.7195894,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Wolfsburg/Königslutter",
+        "ref": "58"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30027483,
+      "lat": 52.3113332,
+      "lon": 10.8122702,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Königslutter",
+        "ref": "59"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30027604,
+      "lat": 52.2358083,
+      "lon": 11.0207671,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Raststätte Helmstedt",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30027619,
+      "lat": 52.2219202,
+      "lon": 11.0505938,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "11.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "13317",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10528",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10526",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Waldkater",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30027637,
+      "lat": 52.2166501,
+      "lon": 11.0789689,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Marienborn / Helmstedt",
+        "ref": "63"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30042501,
+      "lat": 52.1699856,
+      "lon": 11.5551787,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Magdeburg",
+        "ref": "68"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30042514,
+      "lat": 52.1790613,
+      "lon": 11.5900321,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Magdeburg-Kannenstieg",
+        "ref": "69"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30042518,
+      "lat": 52.2139173,
+      "lon": 11.6694166,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10537",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10538",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10536",
+        "TMC:cid_58:tabcd_1:TypeName": "motorway junction",
+        "TMC:cid_58:tabcd_1:TypeName:loc": "Autobahnanschlussstelle",
+        "highway": "motorway_junction",
+        "name": "Magdeburg-Rothensee",
+        "ref": "71"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30042558,
+      "lat": 52.2355671,
+      "lon": 11.9891501,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Ihlegrund",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30042625,
+      "lat": 52.1854843,
+      "lon": 11.447781,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rasthof Börde",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30042632,
+      "lat": 52.174902,
+      "lon": 11.4837472,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Irxleben",
+        "ref": "67"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30042666,
+      "lat": 52.1837921,
+      "lon": 11.608526,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Magdeburg-Zentrum",
+        "ref": "70"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30042670,
+      "lat": 52.2094167,
+      "lon": 11.6619052,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10537",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10538",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10536",
+        "TMC:cid_58:tabcd_1:TypeName": "motorway junction",
+        "TMC:cid_58:tabcd_1:TypeName:loc": "Autobahnanschlussstelle",
+        "highway": "motorway_junction",
+        "name": "Magdeburg-Rothensee",
+        "ref": "71"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30042713,
+      "lat": 52.2256918,
+      "lon": 11.8230253,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Burg-Zentrum",
+        "ref": "73"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30042719,
+      "lat": 52.2320956,
+      "lon": 11.8884027,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Burg-Ost",
+        "ref": "74"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30042748,
+      "lat": 52.2332721,
+      "lon": 12.062122,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Theeßen",
+        "ref": "75"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30042847,
+      "lat": 52.2917824,
+      "lon": 12.4611119,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wollin",
+        "ref": "77"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30043637,
+      "lat": 52.350678,
+      "lon": 12.5940728,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Brandenburg",
+        "ref": "78"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30154499,
+      "lat": 51.8843012,
+      "lon": 8.4355423,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10478",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39903",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10477",
+        "highway": "motorway_junction",
+        "name": "Gütersloh",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30155768,
+      "lat": 51.8067045,
+      "lon": 8.1307621,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10474",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39901",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39900",
+        "highway": "motorway_junction",
+        "name": "Oelde",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30155809,
+      "lat": 51.8255389,
+      "lon": 8.1963534,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39901",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39902",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10474",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Am Berge",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30157052,
+      "lat": 51.6009292,
+      "lon": 7.6787911,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10467",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39893",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10466",
+        "highway": "motorway_junction",
+        "name": "Kamener Kreuz",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30204563,
+      "lat": 52.2826589,
+      "lon": 9.3485832,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Lauenau",
+        "ref": "37"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30430383,
+      "lat": 52.326107,
+      "lon": 10.4691175,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Braunschweig-Hafen",
+        "ref": "54"
+      }
+    },
+    {
+      "type": "node",
+      "id": 31154532,
+      "lat": 52.3609021,
+      "lon": 10.1525596,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Röhrse",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 32849732,
+      "lat": 52.4234459,
+      "lon": 9.5795345,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Garbsen",
+        "ref": "41"
+      }
+    },
+    {
+      "type": "node",
+      "id": 33831322,
+      "lat": 52.0849299,
+      "lon": 8.6918931,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10485",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10486",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10484",
+        "highway": "motorway_junction",
+        "name": "Herford / Bad Salzuflen",
+        "ref": "29",
+        "wikidata": "Q4560485"
+      }
+    },
+    {
+      "type": "node",
+      "id": 33838600,
+      "lat": 52.0218998,
+      "lon": 8.6346995,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39905",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10484",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10483",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Brönninghausen",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 33978751,
+      "lat": 52.1285542,
+      "lon": 8.7363505,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10487",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10488",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10486",
+        "highway": "motorway_junction",
+        "name": "Herford-Ost",
+        "ref": "30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 33982597,
+      "lat": 52.2022884,
+      "lon": 8.834481,
+      "tags": {
+        "destination": "Osnabrück;Bad Oeynhausen;Vlotho",
+        "highway": "motorway_junction",
+        "name": "Kreuz Bad Oeynhausen",
+        "ref": "32"
+      }
+    },
+    {
+      "type": "node",
+      "id": 34000834,
+      "lat": 52.0934098,
+      "lon": 8.7019818,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10485",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10486",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10484",
+        "highway": "motorway_junction",
+        "name": "Herford / Bad Salzuflen",
+        "ref": "29"
+      }
+    },
+    {
+      "type": "node",
+      "id": 36101446,
+      "lat": 52.1430094,
+      "lon": 8.7821055,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10488",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10489",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10487",
+        "highway": "motorway_junction",
+        "name": "Vlotho-West",
+        "old_name": "Exter",
+        "ref": "31"
+      }
+    },
+    {
+      "type": "node",
+      "id": 36589876,
+      "lat": 52.1896107,
+      "lon": 11.626997,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Magdeburg-Zentrum",
+        "ref": "70"
+      }
+    },
+    {
+      "type": "node",
+      "id": 60610928,
+      "lat": 52.2630739,
+      "lon": 10.9853583,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Helmstedt-West",
+        "ref": "61"
+      }
+    },
+    {
+      "type": "node",
+      "id": 67227544,
+      "lat": 52.3096608,
+      "lon": 10.6569191,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Essehof",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 69198680,
+      "lat": 52.2797926,
+      "lon": 9.3444198,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Lauenau",
+        "ref": "37"
+      }
+    },
+    {
+      "type": "node",
+      "id": 75659167,
+      "lat": 52.3093279,
+      "lon": 10.7352571,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Wolfsburg/Königslutter",
+        "ref": "58"
+      }
+    },
+    {
+      "type": "node",
+      "id": 79477394,
+      "lat": 52.3821764,
+      "lon": 10.0219387,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Lehrte-Ost",
+        "ref": "50"
+      }
+    },
+    {
+      "type": "node",
+      "id": 81386754,
+      "lat": 52.1871352,
+      "lon": 11.3597275,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bornstedt",
+        "ref": "66"
+      }
+    },
+    {
+      "type": "node",
+      "id": 81390514,
+      "lat": 52.1870043,
+      "lon": 11.3646492,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bornstedt",
+        "ref": "66"
+      }
+    },
+    {
+      "type": "node",
+      "id": 88061064,
+      "lat": 52.2259582,
+      "lon": 11.8210579,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Burg-Zentrum",
+        "ref": "73"
+      }
+    },
+    {
+      "type": "node",
+      "id": 93091291,
+      "lat": 52.2241028,
+      "lon": 11.0449116,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10526",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10528",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10527",
+        "highway": "motorway_junction",
+        "name": "Helmstedt-Ost",
+        "ref": "63"
+      }
+    },
+    {
+      "type": "node",
+      "id": 93515742,
+      "lat": 51.6966255,
+      "lon": 7.9712668,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10471",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39898",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39897",
+        "highway": "motorway_junction",
+        "name": "Hamm-Uentrop",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 93519880,
+      "lat": 51.6951943,
+      "lon": 7.969904,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10471",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39898",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39897",
+        "highway": "motorway_junction",
+        "name": "Hamm-Uentrop",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 129965064,
+      "lat": 52.3255387,
+      "lon": 10.4707561,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Braunschweig-Hafen",
+        "ref": "54"
+      }
+    },
+    {
+      "type": "node",
+      "id": 148313006,
+      "lat": 52.3635443,
+      "lon": 10.1179472,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Hämelerwald",
+        "ref": "51"
+      }
+    },
+    {
+      "type": "node",
+      "id": 148313136,
+      "lat": 52.3636436,
+      "lon": 10.1205733,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Hämelerwald",
+        "ref": "51"
+      }
+    },
+    {
+      "type": "node",
+      "id": 148669406,
+      "lat": 52.3363725,
+      "lon": 10.2684329,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Peine-Ost;Peine",
+        "ref": "52"
+      }
+    },
+    {
+      "type": "node",
+      "id": 163021040,
+      "lat": 52.2334602,
+      "lon": 12.0624828,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Theeßen",
+        "ref": "75"
+      }
+    },
+    {
+      "type": "node",
+      "id": 173689410,
+      "lat": 52.4208111,
+      "lon": 9.8345617,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10507",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10508",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "38585",
+        "TMC:cid_58:tabcd_1:TypeName": "motorway junction",
+        "TMC:cid_58:tabcd_1:TypeName:loc": "Autobahnanschlussstelle",
+        "highway": "motorway_junction",
+        "name": "Hannover-Lahe",
+        "ref": "46"
+      }
+    },
+    {
+      "type": "node",
+      "id": 200953142,
+      "lat": 51.5389645,
+      "lon": 6.8714452,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10448",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39882",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10447",
+        "TMC:cid_58:tabcd_1:TypeName": "motorway junction",
+        "TMC:cid_58:tabcd_1:TypeName:loc": "Autobahnanschlussstelle",
+        "highway": "motorway_junction",
+        "name": "Oberhausen-Königshardt",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 235588116,
+      "lat": 51.5789097,
+      "lon": 7.5004361,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10464",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10465",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39891",
+        "TMC:cid_58:tabcd_1:TypeName": "motorway junction",
+        "TMC:cid_58:tabcd_1:TypeName:loc": "Autobahnanschlussstelle",
+        "highway": "motorway_junction",
+        "name": "Kreuz Dortmund-Nordost",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 246687190,
+      "lat": 51.6035937,
+      "lon": 7.3202919,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10461",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39845",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10460",
+        "highway": "motorway_junction",
+        "name": "Henrichenburg",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 246687191,
+      "lat": 51.6038042,
+      "lon": 7.3174728,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10461",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39845",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10460",
+        "highway": "motorway_junction",
+        "name": "Henrichenburg",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 248721539,
+      "lat": 51.8514645,
+      "lon": 8.3168814,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rheda-Wiedenbrück",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 248730355,
+      "lat": 51.8823515,
+      "lon": 8.4319628,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10478",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39903",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10477",
+        "highway": "motorway_junction",
+        "name": "Gütersloh",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 250954803,
+      "lat": 52.3352369,
+      "lon": 10.4191687,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Braunschweig-Watenbüttel",
+        "ref": "53"
+      }
+    },
+    {
+      "type": "node",
+      "id": 251153043,
+      "lat": 51.5702573,
+      "lon": 7.105328,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "55856",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10456",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "55855",
+        "highway": "motorway_junction",
+        "name": "Raststätte Resser Mark",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 251247951,
+      "lat": 51.5953822,
+      "lon": 7.2496268,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10460",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10461",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10459",
+        "highway": "motorway_junction",
+        "name": "Recklinghausen-Ost",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 251248011,
+      "lat": 51.5962631,
+      "lon": 7.2559022,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10460",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10461",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10459",
+        "highway": "motorway_junction",
+        "name": "Recklinghausen-Ost",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 251612023,
+      "lat": 51.585179,
+      "lon": 7.2145022,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10459",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10460",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10458",
+        "highway": "motorway_junction",
+        "name": "Recklinghausen-Süd",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 251612157,
+      "lat": 51.5869812,
+      "lon": 7.2200506,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10459",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10460",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10458",
+        "highway": "motorway_junction",
+        "name": "Recklinghausen-Süd",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 254898969,
+      "lat": 52.2589539,
+      "lon": 9.3099174,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Raststätte Schafstrift",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 255104963,
+      "lat": 52.427088,
+      "lon": 9.7715576,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Hannover-Bothfeld",
+        "ref": "45"
+      }
+    },
+    {
+      "type": "node",
+      "id": 255231172,
+      "lat": 51.5575574,
+      "lon": 7.0269133,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39889",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10454",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10453",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Allenstein",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 258767784,
+      "lat": 52.3594701,
+      "lon": 10.1681448,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Röhrse",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 258768068,
+      "lat": 52.42523,
+      "lon": 9.8257522,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Varrelheide",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 258903782,
+      "lat": 52.3062642,
+      "lon": 10.8408291,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Uhry",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 260028928,
+      "lat": 52.4282098,
+      "lon": 9.7805115,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Hannover-Bothfeld",
+        "ref": "45"
+      }
+    },
+    {
+      "type": "node",
+      "id": 260454489,
+      "lat": 52.413738,
+      "lon": 9.5174414,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wunstorf-Luthe",
+        "ref": "40"
+      }
+    },
+    {
+      "type": "node",
+      "id": 261024457,
+      "lat": 52.2217996,
+      "lon": 11.712919,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Lostau",
+        "ref": "72"
+      }
+    },
+    {
+      "type": "node",
+      "id": 261024843,
+      "lat": 52.2223145,
+      "lon": 11.7169433,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Lostau",
+        "ref": "72"
+      }
+    },
+    {
+      "type": "node",
+      "id": 262332333,
+      "lat": 52.2434908,
+      "lon": 11.0080647,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Helmstedt-Zentrum",
+        "ref": "62"
+      }
+    },
+    {
+      "type": "node",
+      "id": 262332530,
+      "lat": 52.2424888,
+      "lon": 11.0106744,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Helmstedt-Zentrum",
+        "ref": "62"
+      }
+    },
+    {
+      "type": "node",
+      "id": 262432936,
+      "lat": 52.2217144,
+      "lon": 9.1051887,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bad Eilsen",
+        "ref": "35",
+        "wikidata": "Q15734274"
+      }
+    },
+    {
+      "type": "node",
+      "id": 262433023,
+      "lat": 52.2214559,
+      "lon": 9.1099109,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bad Eilsen (Ausfahrt West)",
+        "note": "\"Ausfahrt West\" steht auch auf der Vorankündigungstafel",
+        "ref": "35"
+      }
+    },
+    {
+      "type": "node",
+      "id": 262802435,
+      "lat": 51.5391366,
+      "lon": 6.873877,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10448",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39882",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10447",
+        "TMC:cid_58:tabcd_1:TypeName": "motorway junction",
+        "TMC:cid_58:tabcd_1:TypeName:loc": "Autobahnanschlussstelle",
+        "highway": "motorway_junction",
+        "name": "Oberhausen-Königshardt",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 264367003,
+      "lat": 51.5408604,
+      "lon": 6.8868199,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39882",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10449",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10448",
+        "TMC:cid_58:tabcd_1:TypeName": "rest area",
+        "TMC:cid_58:tabcd_1:TypeName:loc": "Rastplatz",
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 264367009,
+      "lat": 51.5401598,
+      "lon": 6.8836834,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10449",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10450",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39882",
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 264839794,
+      "lat": 52.2152578,
+      "lon": 8.9557696,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10491",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "54401",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39908",
+        "highway": "motorway_junction",
+        "name": "Veltheim",
+        "ref": "34"
+      }
+    },
+    {
+      "type": "node",
+      "id": 266300776,
+      "lat": 52.3344695,
+      "lon": 10.4250833,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Braunschweig-Watenbüttel",
+        "ref": "53"
+      }
+    },
+    {
+      "type": "node",
+      "id": 267226379,
+      "lat": 52.3818444,
+      "lon": 10.0223487,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Lehrte-Ost",
+        "ref": "50"
+      }
+    },
+    {
+      "type": "node",
+      "id": 267633762,
+      "lat": 52.3283805,
+      "lon": 12.8268993,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Werder",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 268864394,
+      "lat": 51.6119232,
+      "lon": 7.7565939,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10468",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10469",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39893",
+        "highway": "motorway_junction",
+        "name": "Bönen",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 271220885,
+      "lat": 52.2816538,
+      "lon": 10.9220758,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rennau",
+        "ref": "60"
+      }
+    },
+    {
+      "type": "node",
+      "id": 271221340,
+      "lat": 52.2813306,
+      "lon": 10.9228753,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rennau",
+        "ref": "60"
+      }
+    },
+    {
+      "type": "node",
+      "id": 271229485,
+      "lat": 52.3049619,
+      "lon": 10.8457987,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Uhry",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 271232193,
+      "lat": 52.3112885,
+      "lon": 10.8158899,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Königslutter",
+        "ref": "59"
+      }
+    },
+    {
+      "type": "node",
+      "id": 271274091,
+      "lat": 51.5936485,
+      "lon": 7.6223997,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kamen/Bergkamen",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 274420290,
+      "lat": 52.2635962,
+      "lon": 10.9835092,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Helmstedt-West",
+        "ref": "61"
+      }
+    },
+    {
+      "type": "node",
+      "id": 275064874,
+      "lat": 52.3134799,
+      "lon": 10.5288179,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Braunschweig-Nord",
+        "ref": "55"
+      }
+    },
+    {
+      "type": "node",
+      "id": 276982750,
+      "lat": 51.6248841,
+      "lon": 7.8455781,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10469",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10470",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10468",
+        "highway": "motorway_junction",
+        "name": "Hamm",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 277725268,
+      "lat": 51.5793075,
+      "lon": 7.1730958,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10458",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10459",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10457",
+        "highway": "motorway_junction",
+        "name": "Kreuz Recklinghausen",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 278012664,
+      "lat": 51.5931211,
+      "lon": 7.6205234,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kamen/Bergkamen",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 278301671,
+      "lat": 52.4099568,
+      "lon": 9.5110878,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wunstorf-Luthe",
+        "ref": "40"
+      }
+    },
+    {
+      "type": "node",
+      "id": 280815020,
+      "lat": 52.3878847,
+      "lon": 9.9964846,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Raststätte Lehrter See",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 281680734,
+      "lat": 51.6246407,
+      "lon": 7.8436492,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10469",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10470",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10468",
+        "highway": "motorway_junction",
+        "name": "Hamm",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 281714624,
+      "lat": 52.2167504,
+      "lon": 11.0744803,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rasthof Marienborn",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 281715672,
+      "lat": 52.2073901,
+      "lon": 11.1318412,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Alleringersleben",
+        "ref": "64"
+      }
+    },
+    {
+      "type": "node",
+      "id": 281716698,
+      "lat": 52.1966267,
+      "lon": 11.2642429,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Eilsleben",
+        "ref": "65"
+      }
+    },
+    {
+      "type": "node",
+      "id": 281722117,
+      "lat": 52.2331642,
+      "lon": 11.8961444,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Burg-Ost",
+        "ref": "74"
+      }
+    },
+    {
+      "type": "node",
+      "id": 281725550,
+      "lat": 52.2490353,
+      "lon": 12.2568627,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Ziesar",
+        "ref": "76"
+      }
+    },
+    {
+      "type": "node",
+      "id": 281726387,
+      "lat": 52.3382281,
+      "lon": 12.6954553,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Netzen",
+        "ref": "79"
+      }
+    },
+    {
+      "type": "node",
+      "id": 290136744,
+      "lat": 52.4085325,
+      "lon": 9.8561474,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Hannover-Buchholz",
+        "ref": "47"
+      }
+    },
+    {
+      "type": "node",
+      "id": 293238475,
+      "lat": 52.1033943,
+      "lon": 8.7220222,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10486",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10487",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10485",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Herford",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 293245120,
+      "lat": 52.1014262,
+      "lon": 8.7183849,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10486",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10487",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10485",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Herford",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 294520411,
+      "lat": 51.6062708,
+      "lon": 7.7330893,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Kolberg",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 297005888,
+      "lat": 52.3900693,
+      "lon": 9.9672365,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Lehrte",
+        "ref": "49"
+      }
+    },
+    {
+      "type": "node",
+      "id": 297042866,
+      "lat": 51.8267143,
+      "lon": 8.2033165,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39902",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "55862",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39901",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Marburg",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 297171838,
+      "lat": 52.1829765,
+      "lon": 11.4571799,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rasthof Börde",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 299014339,
+      "lat": 51.7928224,
+      "lon": 8.0767173,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39900",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10474",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10473",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Vellern",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 299014365,
+      "lat": 51.7906251,
+      "lon": 8.07082,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10473",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39900",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10472",
+        "highway": "motorway_junction",
+        "name": "Rasthof Vellern",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 301665084,
+      "lat": 51.6287971,
+      "lon": 7.8674294,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Raststätte Rhynern",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 301668611,
+      "lat": 52.2324419,
+      "lon": 9.2463279,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rehren",
+        "ref": "36"
+      }
+    },
+    {
+      "type": "node",
+      "id": 301669334,
+      "lat": 52.2269552,
+      "lon": 11.7512574,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Krähenberge",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 301669969,
+      "lat": 52.2282195,
+      "lon": 11.7573759,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Krähenberge",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 301671131,
+      "lat": 52.2430919,
+      "lon": 12.1391248,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Wüstenforst",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 301671813,
+      "lat": 52.342645,
+      "lon": 12.5185663,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Wendgräben",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 301671825,
+      "lat": 52.3404821,
+      "lon": 12.5134391,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Temnitz",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 302091983,
+      "lat": 52.2071399,
+      "lon": 11.1356624,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Alleringersleben",
+        "ref": "64"
+      }
+    },
+    {
+      "type": "node",
+      "id": 302568707,
+      "lat": 52.3394299,
+      "lon": 12.6421572,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Grebser Heide",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 302568717,
+      "lat": 52.3386732,
+      "lon": 12.6454418,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Rietzer See",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 303525076,
+      "lat": 52.3408011,
+      "lon": 12.7534434,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Lehnin",
+        "ref": "80"
+      }
+    },
+    {
+      "type": "node",
+      "id": 303761188,
+      "lat": 51.9278016,
+      "lon": 8.5302777,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10480",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10481",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10479",
+        "highway": "motorway_junction",
+        "name": "Raststätte Obergassel",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 303766254,
+      "lat": 51.9291023,
+      "lon": 8.5309734,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10479",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10480",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39904",
+        "highway": "motorway_junction",
+        "name": "Raststätte Niedergassel",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 307637326,
+      "lat": 52.2115144,
+      "lon": 8.9342895,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Löwenburg",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 307637342,
+      "lat": 52.2106835,
+      "lon": 8.9315128,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39908",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10491",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39907",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Fuchsgrund",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 309453768,
+      "lat": 52.1986467,
+      "lon": 11.2502784,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Lorkberg",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 309453809,
+      "lat": 52.1995012,
+      "lon": 11.2426118,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Lorkberg",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 311833606,
+      "lat": 52.4271993,
+      "lon": 9.7522467,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Vahrenheide",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 311833785,
+      "lat": 52.4277601,
+      "lon": 9.8182004,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Varrelheide",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 319053287,
+      "lat": 52.2354116,
+      "lon": 11.9642012,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Ihlegrund",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 320157297,
+      "lat": 52.3322603,
+      "lon": 9.4055755,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bad Nenndorf",
+        "ref": "38"
+      }
+    },
+    {
+      "type": "node",
+      "id": 325028072,
+      "lat": 51.5388666,
+      "lon": 6.8461721,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10447",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10448",
+        "TMC:cid_58:tabcd_1:TypeName": "motorway intersection",
+        "TMC:cid_58:tabcd_1:TypeName:loc": "Autobahnkreuz",
+        "highway": "motorway_junction",
+        "name": "Kreuz Oberhausen",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 325656137,
+      "lat": 52.2491855,
+      "lon": 12.3034006,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rasthof Buckautal",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 326093460,
+      "lat": 52.2193542,
+      "lon": 9.0577267,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Papenbrink",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 331415598,
+      "lat": 52.4252713,
+      "lon": 9.6550369,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10504",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "54405",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59317",
+        "highway": "motorway_junction",
+        "name": "Dreieck Hannover-West",
+        "ref": "43"
+      }
+    },
+    {
+      "type": "node",
+      "id": 335285243,
+      "lat": 52.1952578,
+      "lon": 11.2756955,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Eilsleben",
+        "ref": "65"
+      }
+    },
+    {
+      "type": "node",
+      "id": 335736443,
+      "lat": 51.7782725,
+      "lon": 8.0284344,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10472",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10473",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39899",
+        "highway": "motorway_junction",
+        "name": "Beckum",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 335739091,
+      "lat": 51.7217723,
+      "lon": 7.9797227,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39898",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39899",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10471",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Stettin",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 336615883,
+      "lat": 52.2181396,
+      "lon": 9.0518887,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Papenbrink SÜD (Bruchwiese)",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 336622123,
+      "lat": 52.2165239,
+      "lon": 9.1655162,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Bernser Kirchweg",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 336626231,
+      "lat": 52.2241446,
+      "lon": 9.2262055,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rasthof Auetal Nord",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 353996850,
+      "lat": 52.4220192,
+      "lon": 9.8321168,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Hannover-Lahe;Kreuz Hannover-Buchholz",
+        "ref": "46;47"
+      }
+    },
+    {
+      "type": "node",
+      "id": 365671907,
+      "lat": 52.1413167,
+      "lon": 8.7763077,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10488",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10489",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10487",
+        "highway": "motorway_junction",
+        "name": "Vlotho-West",
+        "old_name": "Exter",
+        "ref": "31"
+      }
+    },
+    {
+      "type": "node",
+      "id": 365713113,
+      "lat": 52.132678,
+      "lon": 8.7385186,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10487",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10488",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10486",
+        "highway": "motorway_junction",
+        "name": "Herford-Ost",
+        "ref": "30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 365840696,
+      "lat": 51.6337902,
+      "lon": 7.8810705,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10470",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39896",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10469",
+        "highway": "motorway_junction",
+        "name": "Raststätte Rhynern",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 370002419,
+      "lat": 51.8648199,
+      "lon": 8.3666545,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10477",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10478",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10476",
+        "highway": "motorway_junction",
+        "name": "Raststätte Gütersloh",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 376041744,
+      "lat": 51.7251415,
+      "lon": 7.9806226,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39899",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10472",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39898",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Brunsberg",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 402549461,
+      "lat": 51.896519,
+      "lon": 8.4595652,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39904",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10479",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39903",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Heideplatz",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 480470638,
+      "lat": 51.6714909,
+      "lon": 7.9376244,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39896",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39897",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10470",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Im großen Klei",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 665352012,
+      "lat": 52.171219,
+      "lon": 11.4930858,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Irxleben",
+        "ref": "67"
+      }
+    },
+    {
+      "type": "node",
+      "id": 665398343,
+      "lat": 52.1765229,
+      "lon": 11.5810025,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Magdeburg-Kannenstieg",
+        "ref": "69"
+      }
+    },
+    {
+      "type": "node",
+      "id": 685239209,
+      "lat": 52.3390647,
+      "lon": 12.7020468,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Netzen",
+        "ref": "79"
+      }
+    },
+    {
+      "type": "node",
+      "id": 707382685,
+      "lat": 51.5767631,
+      "lon": 7.487098,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Dortmund-Nordost",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 727406026,
+      "lat": 51.5836359,
+      "lon": 7.3970537,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dortmund-Mengede;Kreuz Dortmund-Nordwest",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 750701456,
+      "lat": 51.5814017,
+      "lon": 7.539226,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10465",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39892",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10464",
+        "highway": "motorway_junction",
+        "name": "Lünen-Süd",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 926655287,
+      "lat": 52.3099084,
+      "lon": 10.6281636,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Braunschweig-Ost",
+        "ref": "57"
+      }
+    },
+    {
+      "type": "node",
+      "id": 926655326,
+      "lat": 52.3097431,
+      "lon": 10.6292206,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Lehre",
+        "ref": "57"
+      }
+    },
+    {
+      "type": "node",
+      "id": 945024093,
+      "lat": 51.8576576,
+      "lon": 8.3306634,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rheda-Wiedenbrück",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 949652567,
+      "lat": 51.8072847,
+      "lon": 8.1324081,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10474",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39901",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39900",
+        "highway": "motorway_junction",
+        "name": "Oelde",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 949658261,
+      "lat": 51.7790586,
+      "lon": 8.0311944,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10472",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10473",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39899",
+        "highway": "motorway_junction",
+        "name": "Beckum",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 949661608,
+      "lat": 52.06116,
+      "lon": 8.6600135,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10484",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10485",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39905",
+        "highway": "motorway_junction",
+        "name": "Ostwestfalen / Lippe",
+        "ref": "28"
+      }
+    },
+    {
+      "type": "node",
+      "id": 949661633,
+      "lat": 52.0584137,
+      "lon": 8.6594893,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10484",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10485",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39905",
+        "highway": "motorway_junction",
+        "name": "Ostwestfalen / Lippe",
+        "ref": "28"
+      }
+    },
+    {
+      "type": "node",
+      "id": 955965243,
+      "lat": 51.999995,
+      "lon": 8.6203705,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bielefeld-Ost",
+        "old_name": "Bielefeld-Zentrum",
+        "ref": "27"
+      }
+    },
+    {
+      "type": "node",
+      "id": 957184360,
+      "lat": 51.8672178,
+      "lon": 8.3747138,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10477",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10478",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10476",
+        "highway": "motorway_junction",
+        "name": "Raststätte Gütersloh",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1067616814,
+      "lat": 52.4216634,
+      "lon": 9.5605627,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Garbsen Süd",
+        "ref": "41"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1067616989,
+      "lat": 52.3442103,
+      "lon": 9.4203853,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Bad Nenndorf",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1151756666,
+      "lat": 51.9513436,
+      "lon": 8.5643017,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bielefeld Süd",
+        "old_name": "Bielefeld-Sennestadt",
+        "ref": "26"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1347303839,
+      "lat": 52.1663748,
+      "lon": 11.5321273,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Magdeburg",
+        "ref": "68"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1461577923,
+      "lat": 52.3081941,
+      "lon": 10.697665,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Essehof",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1552536356,
+      "lat": 52.2447658,
+      "lon": 12.1511791,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Wüstenforst",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1585521832,
+      "lat": 51.5611124,
+      "lon": 7.0607216,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10454",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "48162",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39889",
+        "highway": "motorway_junction",
+        "name": "Gelsenkirchen-Buer",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1585521838,
+      "lat": 51.562676,
+      "lon": 7.0687183,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10454",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "48162",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39889",
+        "highway": "motorway_junction",
+        "name": "Gelsenkirchen-Buer",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1585521853,
+      "lat": 51.5533817,
+      "lon": 6.9694937,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10452",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10453",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10451",
+        "highway": "motorway_junction",
+        "name": "Gladbeck-Ellinghorst",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1585962981,
+      "lat": 51.5722533,
+      "lon": 7.1285802,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10456",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39844",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "55856",
+        "highway": "motorway_junction",
+        "name": "Herten",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1585962989,
+      "lat": 51.5729927,
+      "lon": 7.131617,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10456",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39844",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "55856",
+        "highway": "motorway_junction",
+        "name": "Herten",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1585963068,
+      "lat": 51.5701226,
+      "lon": 7.0980465,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "55855",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "55856",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "48162",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Resser Mark",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1606933486,
+      "lat": 51.5567029,
+      "lon": 6.9338248,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10451",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10452",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10450",
+        "highway": "motorway_junction",
+        "name": "Dreieck Bottrop",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1633887567,
+      "lat": 51.8284457,
+      "lon": 8.2168745,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "55862",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10476",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39902",
+        "highway": "motorway_junction",
+        "name": "Herzebrock-Clarholz",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1633887587,
+      "lat": 51.8290897,
+      "lon": 8.2204044,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "55862",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10476",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39902",
+        "highway": "motorway_junction",
+        "name": "Herzebrock-Clarholz",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1673228070,
+      "lat": 52.3904571,
+      "lon": 9.9572704,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Lehrte",
+        "ref": "49"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1769398590,
+      "lat": 52.3398546,
+      "lon": 10.3508347,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Raststätte Zweidorfer Holz",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2082217695,
+      "lat": 52.074504,
+      "lon": 8.6691793,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Raststätte Lipperland",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2179579452,
+      "lat": 52.3357789,
+      "lon": 9.410648,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bad Nenndorf",
+        "ref": "38"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2242711043,
+      "lat": 51.9528601,
+      "lon": 8.5669963,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10482",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10483",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10481",
+        "highway": "motorway_junction",
+        "name": "Bielefeld-Süd",
+        "old_name": "Bielefeld-Sennestadt",
+        "ref": "26"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2301464427,
+      "lat": 52.2240839,
+      "lon": 9.226419,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rasthof Auetal",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2418313078,
+      "lat": 52.3131818,
+      "lon": 10.5592129,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10519",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10520",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10518",
+        "TMC:cid_58:tabcd_1:TypeName": "motorway junction",
+        "TMC:cid_58:tabcd_1:TypeName:loc": "Autobahnanschlussstelle",
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Braunschweig-Flughafen",
+        "ref": "56"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2462773626,
+      "lat": 52.3871318,
+      "lon": 10.0008441,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rasthof Lehrter See",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2528455945,
+      "lat": 52.338231,
+      "lon": 12.8002689,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10548",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10547",
+        "TMC:cid_58:tabcd_1:TypeName": "motorway triangle",
+        "TMC:cid_58:tabcd_1:TypeName:loc": "Autobahndreieck",
+        "highway": "motorway_junction",
+        "name": "Dreieck Werder",
+        "ref": "81"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2700259773,
+      "lat": 51.9462391,
+      "lon": 8.5498264,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10481",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10482",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10480",
+        "highway": "motorway_junction",
+        "name": "Kreuz Bielefeld",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2756044538,
+      "lat": 52.4219129,
+      "lon": 9.5616984,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rasthof Garbsen Nord",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2973159948,
+      "lat": 51.9909504,
+      "lon": 8.6166971,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10483",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39905",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10482",
+        "highway": "motorway_junction",
+        "name": "Bielefeld-Ost",
+        "old_name": "Bielefeld-Zentrum",
+        "ref": "27"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3242539043,
+      "lat": 52.4305478,
+      "lon": 9.7000262,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Godshorn",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3257855969,
+      "lat": 52.2538478,
+      "lon": 12.3141893,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rasthof Buckautal",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3257910161,
+      "lat": 52.3499941,
+      "lon": 12.6039272,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Brandenburg",
+        "ref": "78"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3311577702,
+      "lat": 51.6010126,
+      "lon": 7.6943751,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10467",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39893",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10466",
+        "highway": "motorway_junction",
+        "name": "Kamener Kreuz",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3707484437,
+      "lat": 52.3396251,
+      "lon": 10.3629558,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Raststätte Zweidorfer Holz",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4898511357,
+      "lat": 52.3502519,
+      "lon": 9.4243215,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Bückethaler Knick",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9019237155,
+      "lat": 51.5834109,
+      "lon": 7.5453961,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Lünen-Süd",
+        "ref": "14"
+      }
+    }
+  ]
+}
