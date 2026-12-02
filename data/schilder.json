@@ -48061,5 +48061,1530 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-860",
+    "slug": "naturpark-lauenburgische-seen",
+    "titel": "Naturpark Lauenburgische Seen",
+    "schildtext": "Naturpark Lauenburgische Seen",
+    "autobahn": "A20",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 20.3
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 24.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Schleswig-Holstein",
+    "kategorie": "natur",
+    "ort": "Ratzeburg",
+    "koordinaten_schild": {
+      "lat": 53.78465,
+      "lng": 10.70762,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.6333,
+      "lng": 10.7833
+    },
+    "beschreibung": "Der Naturpark Lauenburgische Seen wurde 1961 gegründet und gehört zu den ältesten Naturparks in Schleswig-Holstein. Er liegt im Kreis Herzogtum Lauenburg im Südosten des Landes, direkt an der Grenze zu Mecklenburg-Vorpommern.\n\nDie Landschaft wurde von der letzten Eiszeit geformt. Gletscher hinterließen Hügel, Rinnen und zahlreiche Seen, darunter den Ratzeburger See, den Schaalsee und viele kleinere Gewässer. Dazwischen liegen Buchenwälder, Moore, Wiesen und kleine Dörfer. Mitten im Ratzeburger See liegt die Inselstadt Ratzeburg mit ihrem romanischen Dom aus Backstein, den Heinrich der Löwe stiften ließ.\n\nFür einen Abstecher eignen sich eine Wanderung oder Radtour um einen der Seen, eine Kanufahrt oder ein Besuch in Ratzeburg mit Dom und Altstadt. Im Sommer kann man in vielen Seen baden.\n\nAn der A20 gibt es laut unserer Quelle zwei Tafeln für „Naturpark Lauenburgische Seen“: bei Kilometer 20,3 in Fahrtrichtung Osten und bei Kilometer 24,5 in Fahrtrichtung Westen. Von der Autobahn bis Ratzeburg sind es nach unserer Schätzung rund 25 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 25,
+    "abstecher_min": 29,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Herbststimmung_am_L%C3%BCtauer_See.jpg/1920px-Herbststimmung_am_L%C3%BCtauer_See.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Herbststimmung_am_L%C3%BCtauer_See.jpg",
+      "urheber": "Collin Key",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Naturpark Lauenburgische Seen (Herbststimmung am Lütauer See)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Naturpark Lauenburgische Seen",
+        "url": "https://de.wikipedia.org/wiki/Naturpark_Lauenburgische_Seen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-861",
+    "slug": "unesco-biosphaerenreservat-schaalsee",
+    "titel": "UNESCO-Biosphärenreservat Schaalsee",
+    "schildtext": "UNESCO · Biosphärenreservat Schaalsee",
+    "autobahn": "A20",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 25.2
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 40
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "natur",
+    "ort": "Zarrentin am Schaalsee",
+    "koordinaten_schild": {
+      "lat": 53.82028,
+      "lng": 10.94401,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.6333,
+      "lng": 10.9667
+    },
+    "beschreibung": "Das Biosphärenreservat Schaalsee liegt im Westen Mecklenburg-Vorpommerns an der Grenze zu Schleswig-Holstein. Seit 2000 ist es von der UNESCO als Biosphärenreservat anerkannt.\n\nVon 1952 bis 1990 lagen weite Teile der Landschaft im Sperrgebiet an der innerdeutschen Grenze. Weil hier kaum jemand hinkam, konnte sich die Natur ungestört entwickeln. Heute ist der Schaalsee mit seinen vielen Buchten, Inseln und Halbinseln einer der tiefsten Seen Norddeutschlands, umgeben von Wäldern, Mooren und Wiesen. Seeadler, Kraniche, Fischotter und viele seltene Pflanzen leben hier.\n\nIn Zarrentin informiert das Pahlhuus, das Informationszentrum des Biosphärenreservats, über Natur und Geschichte. Von dort führen Wanderwege und Radrouten am Ufer entlang. Für einen Abstecher eignen sich eine Wanderung, eine Radtour oder ein Bad im klaren Wasser des Sees.\n\nAn der A20 gibt es laut unserer Quelle zwei Tafeln für „UNESCO-Biosphärenreservat Schaalsee“: bei Kilometer 25,2 in Fahrtrichtung Osten und bei Kilometer 40 in Fahrtrichtung Westen. Von der Autobahn bis Zarrentin am Schaalsee sind es nach unserer Schätzung rund 32 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 32,
+    "abstecher_min": 37,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": true,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Zarrentin_Schaalsee.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Zarrentin_Schaalsee.jpg",
+      "urheber": "Doris Antony , Berlin",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Biosphärenreservat Schaalsee (Zarrentin Schaalsee)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Biosphärenreservat Schaalsee",
+        "url": "https://de.wikipedia.org/wiki/Biosph%C3%A4renreservat_Schaalsee"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-862",
+    "slug": "grenzhus-schlagsdorf",
+    "titel": "Grenzhus Schlagsdorf",
+    "schildtext": "GRENZHUS SCHLAGSDORF · Informationszentrum zur innerdeutschen Grenze",
+    "autobahn": "A20",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 23
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 23.7
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 26.3
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 30.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "museum",
+    "ort": "Schlagsdorf",
+    "koordinaten_schild": {
+      "lat": 53.79271,
+      "lng": 10.75675,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.7335,
+      "lng": 10.8227
+    },
+    "beschreibung": "Zwei Tafeln an der A20 erinnern an die innerdeutsche Grenze, die bis 1990 zwischen Lübeck und Mecklenburg verlief. In Schlagsdorf im Landkreis Nordwestmecklenburg, nur wenige Kilometer von der früheren Grenze entfernt, informiert das Grenzhus über die Geschichte der Teilung.\n\nDie Ausstellung zeigt, wie die DDR die Grenze ausbaute und überwachte, wie Menschen im Sperrgebiet lebten und welche Folgen Zwangsaussiedlungen für viele Familien hatten. Berichte von Zeitzeugen, Fotos und Dokumente machen die Geschichte greifbar. Auch die Fluchtversuche und das Schicksal von Menschen, die dabei ums Leben kamen, werden dargestellt.\n\nDraußen ist ein Freigelände mit rekonstruierten Grenzanlagen zu sehen: Zaun, Kolonnenweg, Wachturm und Signalanlagen. Von hier aus führen Wege zum früheren Grenzstreifen, der heute Teil des Grünen Bandes ist, eines Biotopverbunds entlang der einstigen Grenze. Für den Besuch sollte man ein bis zwei Stunden einplanen.\n\nAn der A20 gibt es laut unserer Quelle vier Tafeln für „Grenzhus Schlagsdorf“: bei Kilometer 23 in Fahrtrichtung Osten, bei Kilometer 23,7 in Fahrtrichtung Westen, bei Kilometer 26,3 in Fahrtrichtung Osten und bei Kilometer 30,9 in Fahrtrichtung Westen. Von der Autobahn bis Schlagsdorf sind es nach unserer Schätzung rund 19 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 19,
+    "abstecher_min": 18,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-863",
+    "slug": "kulturort-schoenberg",
+    "titel": "Kulturort Schönberg",
+    "schildtext": "Museen und Musik · Kulturort Schönberg in Mecklenburg",
+    "autobahn": "A20",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 26.3
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 42
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "stadt",
+    "ort": "Schönberg (Mecklenburg)",
+    "koordinaten_schild": {
+      "lat": 53.82112,
+      "lng": 10.92772,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.8456,
+      "lng": 10.9336
+    },
+    "beschreibung": "Schönberg ist eine kleine Stadt im Landkreis Nordwestmecklenburg, nicht weit von Lübeck. Historisch war sie Hauptort des Fürstentums Ratzeburg, eines kleinen Landesteils von Mecklenburg-Strelitz, der vom übrigen Land getrennt lag. Die Tafel stellt Schönberg als Kulturort mit Museen und Musik vor.\n\nIm Volkskundemuseum und im Bechelsdorfer Schulzenhaus, einem niederdeutschen Hallenhaus aus dem 18. Jahrhundert, wird das ländliche Leben im Ratzeburger Land gezeigt, mit Möbeln, Trachten und Arbeitsgeräten. Die Stadtkirche St. Laurentius ist ein gotischer Backsteinbau, in dem regelmäßig Konzerte stattfinden.\n\nSchönberg selbst ist ruhig und überschaubar, mit einem kleinen Markt und alten Häusern. Für Reisende auf der A20 bietet sich ein Halt mit Museumsbesuch an, der sich gut mit einem Abstecher ins nahe Lübeck oder an den Schaalsee verbinden lässt.\n\nAn der A20 gibt es laut unserer Quelle zwei Tafeln für „Kulturort Schönberg“: bei Kilometer 26,3 in Fahrtrichtung Osten und bei Kilometer 42 in Fahrtrichtung Westen. Von der Autobahn bis Schönberg (Mecklenburg) sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/OberteichSch%C3%B6nberg04.JPG/1920px-OberteichSch%C3%B6nberg04.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:OberteichSch%C3%B6nberg04.JPG",
+      "urheber": "Kresspahl",
+      "lizenz": "Public domain",
+      "alt": "Foto: Schönberg (Mecklenburg) (OberteichSchönberg04)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Schönberg (Mecklenburg)",
+        "url": "https://de.wikipedia.org/wiki/Sch%C3%B6nberg_(Mecklenburg)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-864",
+    "slug": "klosterstadt-rehna",
+    "titel": "Klosterstadt Rehna",
+    "schildtext": "Klosterstadt Rehna",
+    "autobahn": "A20",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 34.4
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 41
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "kirche",
+    "ort": "Rehna",
+    "koordinaten_schild": {
+      "lat": 53.82211,
+      "lng": 11.0823,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.7803,
+      "lng": 11.0503
+    },
+    "beschreibung": "Rehna ist eine kleine Landstadt im Landkreis Nordwestmecklenburg. Im Mittelalter entstand hier ein Nonnenkloster, das im Lauf seiner Geschichte von Benediktinerinnen, Prämonstratenserinnen und schließlich Zisterzienserinnen bewohnt wurde, bis es 1552 im Zuge der Reformation aufgehoben wurde.\n\nErhalten sind die Klosterkirche, ein Backsteinbau mit Teilen aus Romanik und Gotik, und Gebäude der Klausur mit einem Kreuzgang. Die Anlage gehört zu den am besten erhaltenen mittelalterlichen Klosteranlagen in Mecklenburg. In der Kirche sind ein mittelalterlicher Altar und Wandmalereien zu sehen. Der Kreuzgang und andere Räume werden heute für Ausstellungen und Veranstaltungen genutzt.\n\nRehna liegt an der Radegast, einem kleinen Fluss, in einer ruhigen, ländlichen Gegend. Für Reisende auf der A20 ist das Kloster ein lohnender Halt abseits der bekannten Ziele.\n\nAn der A20 gibt es laut unserer Quelle zwei Tafeln für „Klosterstadt Rehna“: bei Kilometer 34,4 in Fahrtrichtung Osten und bei Kilometer 41 in Fahrtrichtung Westen. Von der Autobahn bis Rehna sind es nach unserer Schätzung rund 16 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 16,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Rehnakloster01.JPG/1920px-Rehnakloster01.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Rehnakloster01.JPG",
+      "urheber": "Kresspahl",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Kloster Rehna (Rehnakloster01)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Kloster Rehna",
+        "url": "https://de.wikipedia.org/wiki/Kloster_Rehna"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-865",
+    "slug": "schloss-bothmer",
+    "titel": "Schloss Bothmer",
+    "schildtext": "Schloss Bothmer · Klütz",
+    "autobahn": "A20",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 51
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 56.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "burg",
+    "ort": "Klütz",
+    "koordinaten_schild": {
+      "lat": 53.83078,
+      "lng": 11.20511,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.9593,
+      "lng": 11.1591
+    },
+    "beschreibung": "Schloss Bothmer in Klütz ist das größte barocke Schloss in Mecklenburg-Vorpommern. Es wurde von 1726 bis 1732 für Hans Caspar von Bothmer erbaut, einen hannoverschen Diplomaten, der lange in London tätig war. Der Einfluss englischer Landsitze ist an dem Backsteinbau gut zu erkennen.\n\nDie Anlage besteht aus einem Haupthaus und Seitenflügeln, die einen Ehrenhof umschließen, und ist von einem Wassergraben umgeben. Sehenswert sind das Vestibül, der Gartensaal und der Festsaal. Eine Ausstellung erzählt die Geschichte der Familie Bothmer und des Schlosses. Zum Schloss führt die Festonallee, eine Allee aus Linden, deren Äste zu Girlanden verflochten sind.\n\nDer Schlosspark lädt zu Spaziergängen ein. Klütz liegt im Klützer Winkel, einer hügeligen Landschaft nahe der Ostsee; das Seebad Boltenhagen ist nur wenige Kilometer entfernt. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nAn der A20 gibt es laut unserer Quelle zwei Tafeln für „Schloss Bothmer“: bei Kilometer 51 in Fahrtrichtung Osten und bei Kilometer 56,5 in Fahrtrichtung Westen. Von der Autobahn bis Klütz sind es nach unserer Schätzung rund 17 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 17,
+    "abstecher_min": 20,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Aerial_image_of_Schloss_Bothmer_%28view_from_the_southeast%2C_2024%29.jpg/1920px-Aerial_image_of_Schloss_Bothmer_%28view_from_the_southeast%2C_2024%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Schloss_Bothmer_(view_from_the_southeast,_2024).jpg",
+      "urheber": "Carsten Steger",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Schloss Bothmer (Aerial image of Schloss Bothmer (view from the southeast, 2024))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Schloss Bothmer",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Bothmer"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-866",
+    "slug": "ostseebad-boltenhagen-und-weisse-wiek",
+    "titel": "Ostseebad Boltenhagen und Weiße Wiek",
+    "schildtext": "Weiße Wiek Boltenhagen",
+    "autobahn": "A20",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 52
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 56
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "natur",
+    "ort": "Boltenhagen",
+    "koordinaten_schild": {
+      "lat": 53.83131,
+      "lng": 11.21245,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.9886,
+      "lng": 11.2008
+    },
+    "beschreibung": "Boltenhagen ist ein Ostseebad im Norden des Landkreises Nordwestmecklenburg an der Mecklenburger Bucht. Es ist eines der ältesten Seebäder Mecklenburgs und trägt den Titel Seeheilbad.\n\nDer Ort hat einen langen, flachen Sandstrand, eine Seebrücke und eine Strandpromenade mit Villen in Bäderarchitektur. Am Rand des Ortes erhebt sich eine Steilküste, von der man einen weiten Blick über die Ostsee hat. Die Tafel nennt die Weiße Wiek, einen neuen Ortsteil mit Jachthafen, Hotel und Ferienwohnungen im Ortsteil Tarnewitz, der auf dem Gelände eines früheren Militärgeländes entstand.\n\nBoltenhagen eignet sich für einen Strandtag, einen Spaziergang über die Seebrücke oder an der Steilküste entlang. In der Nähe liegt Schloss Bothmer in Klütz. Für einen Abstecher von der A20 sollte man einen halben Tag einplanen.\n\nAn der A20 gibt es laut unserer Quelle zwei Tafeln für „Ostseebad Boltenhagen und Weiße Wiek“: bei Kilometer 52 in Fahrtrichtung Osten und bei Kilometer 56 in Fahrtrichtung Westen. Von der Autobahn bis Boltenhagen sind es nach unserer Schätzung rund 21 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 21,
+    "abstecher_min": 24,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/2014_Boltenhagen_01.jpg/1920px-2014_Boltenhagen_01.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:2014_Boltenhagen_01.jpg",
+      "urheber": "Derzno",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Boltenhagen (2014 Boltenhagen 01)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Boltenhagen",
+        "url": "https://de.wikipedia.org/wiki/Boltenhagen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-867",
+    "slug": "dorf-mecklenburg",
+    "titel": "Dorf Mecklenburg",
+    "schildtext": "Dorf Mecklenburg · Wiege des Landes",
+    "autobahn": "A20",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 65.5
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 76.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "stadt",
+    "ort": "Dorf Mecklenburg",
+    "koordinaten_schild": {
+      "lat": 53.85604,
+      "lng": 11.46915,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.8437,
+      "lng": 11.4666
+    },
+    "beschreibung": "Dorf Mecklenburg ist eine Gemeinde wenige Kilometer südlich von Wismar. Die Tafel nennt den Ort die Wiege des Landes, denn hier stand die Mecklenburg, die Hauptburg der slawischen Obotriten, von der das ganze Land seinen Namen hat. Der Name bedeutet große Burg.\n\nVon der Burg ist heute nur der Burgwall erhalten, ein großer, ringförmiger Erdwall am Rand des Dorfes, den man besteigen kann. Im 10. Jahrhundert wurde die Burg in einer Urkunde Kaiser Ottos III. erwähnt. Von hier aus beherrschten die Obotritenfürsten weite Teile des heutigen Mecklenburg, und von ihnen stammte das mecklenburgische Fürstenhaus ab, das bis 1918 regierte.\n\nIm Ort gibt es außerdem eine Kirche und eine Windmühle, in der ein Agrarmuseum eingerichtet ist. Für Reisende auf der A20 ist der Burgwall ein geschichtsträchtiger kurzer Halt, der sich gut mit einem Besuch in Wismar verbinden lässt.\n\nAn der A20 gibt es laut unserer Quelle zwei Tafeln für „Dorf Mecklenburg“: bei Kilometer 65,5 in Fahrtrichtung Osten und bei Kilometer 76,5 in Fahrtrichtung Westen. Von der Autobahn bis Dorf Mecklenburg sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 9,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Dorf_Mecklenburg_Kirche_2007-08-05_002.jpg/1920px-Dorf_Mecklenburg_Kirche_2007-08-05_002.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Dorf_Mecklenburg_Kirche_2007-08-05_002.jpg",
+      "urheber": "Niteshift",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Dorf Mecklenburg (Dorf Mecklenburg Kirche 2007 08 05 002)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Dorf Mecklenburg",
+        "url": "https://de.wikipedia.org/wiki/Dorf_Mecklenburg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-868",
+    "slug": "phantechnikum-wismar",
+    "titel": "phanTECHNIKUM Wismar",
+    "schildtext": "Phantechnikum · Technikwelt Wismar",
+    "autobahn": "A20",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 69.9
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 75.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "museum",
+    "ort": "Wismar",
+    "koordinaten_schild": {
+      "lat": 53.86442,
+      "lng": 11.42494,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.8932,
+      "lng": 11.4295
+    },
+    "beschreibung": "Das phanTECHNIKUM in Wismar ist das Ausstellungshaus des Technischen Landesmuseums Mecklenburg-Vorpommern. Auf über 3000 Quadratmetern wird die Technikgeschichte der Regionen Mecklenburg und Vorpommern lebendig und anschaulich präsentiert.\n\nDie Ausstellung ist in Themenwelten gegliedert, etwa zu Feuer, Wasser, Luft und Erde. Zu sehen sind Fahrzeuge, Flugzeuge, Maschinen, Motoren und Erfindungen aus der Region, darunter Zeugnisse des Flugzeugbaus und der Schiffbauindustrie an der Ostseeküste. Zahlreiche Experimentierstationen laden dazu ein, technische und physikalische Zusammenhänge selbst auszuprobieren, was das Museum besonders für Familien mit Kindern interessant macht.\n\nWismar selbst gehört mit Stralsund zum UNESCO-Welterbe der Hansestädte und hat eine sehenswerte Altstadt mit Marktplatz, Backsteinkirchen und Hafen. Für das Museum sollte man etwa zwei Stunden einplanen.\n\nAn der A20 gibt es laut unserer Quelle zwei Tafeln für „phanTECHNIKUM Wismar“: bei Kilometer 69,9 in Fahrtrichtung Osten und bei Kilometer 75,5 in Fahrtrichtung Westen. Von der Autobahn bis Wismar sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Verwaltunggeb%C3%A4ude_des_Museums.JPG/1920px-Verwaltunggeb%C3%A4ude_des_Museums.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Verwaltunggeb%C3%A4ude_des_Museums.JPG",
+      "urheber": "Wismarczyk",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: PhanTECHNIKUM (Verwaltunggebäude des Museums)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: PhanTECHNIKUM",
+        "url": "https://de.wikipedia.org/wiki/PhanTECHNIKUM"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-869",
+    "slug": "schweriner-seenland",
+    "titel": "Schweriner Seenland",
+    "schildtext": "Schweriner Seenland",
+    "autobahn": "A20",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 74.7
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 84.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "natur",
+    "ort": "Schwerin",
+    "koordinaten_schild": {
+      "lat": 53.82265,
+      "lng": 11.34783,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.6775,
+      "lng": 11.4617
+    },
+    "beschreibung": "Das Schweriner Seenland liegt rund um den Schweriner See in Westmecklenburg. Der See ist mit über 60 Quadratkilometern einer der größten Seen Deutschlands. Er entstand in der letzten Eiszeit als Gletscherzungensee und ist durch einen Damm in einen Außen- und einen Innensee geteilt.\n\nAm Südufer liegt die Landeshauptstadt Schwerin. Ihr Wahrzeichen ist das Schweriner Schloss auf einer Insel im See, ein märchenhaft wirkender Bau mit Türmen und Kuppeln aus dem 19. Jahrhundert, in dem heute der Landtag tagt. Seit 2024 gehört das Residenzensemble Schwerin zum UNESCO-Welterbe. Ringsum liegen weitere Seen, Wälder und Dörfer.\n\nFür einen Abstecher eignen sich ein Besuch des Schlosses mit dem Schlossgarten, eine Fahrt mit dem Ausflugsschiff über den See oder eine Radtour am Ufer entlang.\n\nAn der A20 gibt es laut unserer Quelle zwei Tafeln für „Schweriner Seenland“: bei Kilometer 74,7 in Fahrtrichtung Osten und bei Kilometer 84,2 in Fahrtrichtung Westen. Von der Autobahn bis Schwerin sind es nach unserer Schätzung rund 25 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 25,
+    "abstecher_min": 29,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Schwerin_Schloss_-_See_1.jpg/1920px-Schwerin_Schloss_-_See_1.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schwerin_Schloss_-_See_1.jpg",
+      "urheber": "Wolfgang Sauber",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Schweriner See (Schwerin Schloss   See 1)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Schweriner See",
+        "url": "https://de.wikipedia.org/wiki/Schweriner_See"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-870",
+    "slug": "insel-poel",
+    "titel": "Insel Poel",
+    "schildtext": "Insel Poel",
+    "autobahn": "A20",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 75.6
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 83.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "natur",
+    "ort": "Insel Poel",
+    "koordinaten_schild": {
+      "lat": 53.87836,
+      "lng": 11.53561,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.9961,
+      "lng": 11.4372
+    },
+    "beschreibung": "Die Insel Poel liegt rund zehn Kilometer nördlich von Wismar in der Wismarer Bucht. Sie ist etwa 37 Quadratkilometer groß und über einen Damm mit dem Festland verbunden, sodass man bequem mit dem Auto hinüberfahren kann. Auf der Insel leben rund 2500 Menschen.\n\nPoel ist ruhig und ländlich geprägt, mit Feldern, kleinen Dörfern und langen Stränden. Größter Ort ist Kirchdorf am Ende einer tiefen Bucht, mit einer Kirche aus dem 13. Jahrhundert und den Resten einer Festung aus der Schwedenzeit. An der Nordküste liegen feinsandige Strände, etwa bei Timmendorf und Schwarzer Busch, mit Blick auf die offene Ostsee.\n\nFür einen Abstecher eignen sich ein Strandtag, eine Radtour rund um die Insel oder ein Besuch im Hafen von Timmendorf mit seinem kleinen Leuchtturm. Die Insel ist auch bei Vogelbeobachtern beliebt.\n\nAn der A20 gibt es laut unserer Quelle zwei Tafeln für „Insel Poel“: bei Kilometer 75,6 in Fahrtrichtung Osten und bei Kilometer 83,1 in Fahrtrichtung Westen. Von der Autobahn bis Insel Poel sind es nach unserer Schätzung rund 32 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 32,
+    "abstecher_min": 30,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/2018_07_Poel_IMG_3725.jpg/1920px-2018_07_Poel_IMG_3725.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:2018_07_Poel_IMG_3725.jpg",
+      "urheber": "Daniela Kloth",
+      "lizenz": "GFDL 1.2",
+      "lizenz_url": "https://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "alt": "Foto: Poel (2018 07 Poel IMG 3725)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Poel",
+        "url": "https://de.wikipedia.org/wiki/Poel"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-871",
+    "slug": "naturpark-sternberger-seenland",
+    "titel": "Naturpark Sternberger Seenland",
+    "schildtext": "Sternberger Seenlandschaft",
+    "autobahn": "A20",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 83
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 95.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "natur",
+    "ort": "Sternberg",
+    "koordinaten_schild": {
+      "lat": 53.87634,
+      "lng": 11.65853,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.7692,
+      "lng": 11.7813
+    },
+    "beschreibung": "Der Naturpark Sternberger Seenland liegt östlich des Schweriner Sees in den Landkreisen Ludwigslust-Parchim und Nordwestmecklenburg. Er umfasst die Seengebiete um Warin und Neukloster, die Sternberger Seenlandschaft und das mittlere Warnowtal.\n\nDie Landschaft wurde von der Eiszeit geformt und ist abwechslungsreich: Seen, Hügel, Wälder, Moore und Flusstäler wechseln sich ab. Besonders reizvoll ist das Durchbruchstal der Warnow und der Mildenitz, wo sich die Flüsse tief in die Landschaft eingeschnitten haben. Im Naturpark leben Seeadler, Kraniche und Eisvögel. Die kleine Stadt Sternberg mit ihrer Backsteinkirche liegt am Ufer eines Sees.\n\nFür einen Abstecher eignen sich eine Kanutour auf der Warnow, eine Wanderung durch das Durchbruchstal oder ein Bad in einem der vielen Seen. In Groß Raden gibt es außerdem ein archäologisches Freilichtmuseum mit einem nachgebauten slawischen Tempelort.\n\nAn der A20 gibt es laut unserer Quelle zwei Tafeln für „Naturpark Sternberger Seenland“: bei Kilometer 83 in Fahrtrichtung Osten und bei Kilometer 95,5 in Fahrtrichtung Westen. Von der Autobahn bis Sternberg sind es nach unserer Schätzung rund 21 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 21,
+    "abstecher_min": 28,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Naturpark Sternberger Seenland",
+        "url": "https://de.wikipedia.org/wiki/Naturpark_Sternberger_Seenland"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-872",
+    "slug": "kloster-sonnenkamp-neukloster",
+    "titel": "Kloster Sonnenkamp Neukloster",
+    "schildtext": "Neukloster Sonnenkamp",
+    "autobahn": "A20",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 89
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 96.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "kirche",
+    "ort": "Neukloster",
+    "koordinaten_schild": {
+      "lat": 53.88001,
+      "lng": 11.66705,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.8667,
+      "lng": 11.6833
+    },
+    "beschreibung": "Neukloster ist eine kleine Landstadt im Osten des Landkreises Nordwestmecklenburg, zwischen Wismar und Bützow. Ihren Namen verdankt sie einem Kloster, das im 13. Jahrhundert unter dem Namen Sonnenkamp gegründet wurde. Es war ein Nonnenkloster der Zisterzienserinnen und wurde nach der Reformation aufgehoben.\n\nErhalten ist die Klosterkirche, ein frühgotischer Backsteinbau aus dem 13. Jahrhundert, der heute als evangelische Stadtkirche dient. Sie gehört zu den ältesten Backsteinkirchen in Mecklenburg. Bemerkenswert sind die mittelalterlichen Glasfenster im Chor, die zu den ältesten erhaltenen in der Region gezählt werden. Neben der Kirche stehen ein Glockenturm aus Holz und einige weitere Gebäude der früheren Klosteranlage.\n\nNeukloster liegt am Neuklostersee, an dem man spazieren gehen kann. Für Reisende auf der A20 ist die Klosterkirche ein lohnender kurzer Halt.\n\nAn der A20 gibt es laut unserer Quelle zwei Tafeln für „Kloster Sonnenkamp Neukloster“: bei Kilometer 89 in Fahrtrichtung Osten und bei Kilometer 96,1 in Fahrtrichtung Westen. Von der Autobahn bis Neukloster sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 10,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Neukloster",
+        "url": "https://de.wikipedia.org/wiki/Neukloster"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-873",
+    "slug": "kuehlung-und-salzhaff",
+    "titel": "Kühlung und Salzhaff",
+    "schildtext": "Kühlung/Salzhaff",
+    "autobahn": "A20",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 101.7
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 108.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "natur",
+    "ort": "Kühlung",
+    "koordinaten_schild": {
+      "lat": 53.99046,
+      "lng": 11.93576,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 54.0897,
+      "lng": 11.7939
+    },
+    "beschreibung": "Die Kühlung ist ein bewaldeter Höhenzug westlich und südlich von Bad Doberan, der bis knapp 130 Meter hoch ist. Für das flache Mecklenburg ist das beachtlich, und von seinen Höhen hat man weite Ausblicke über die Ostsee. Der Name kommt von den Kuhlen, den vielen kleinen Tälern und Senken am Nordhang.\n\nAuf dem Höhenzug liegen Buchenwälder, Wiesen und kleine Dörfer. Ein Aussichtsturm auf dem Diedrichshagener Berg und der Leuchtturm Bastorf ermöglichen einen Blick bis zur Küste. Westlich der Kühlung liegt das Salzhaff, eine flache Bucht der Ostsee, die durch die Halbinsel Wustrow vom offenen Meer getrennt ist. Hier liegt das kleine Ostseebad Rerik; am Haff rasten viele Wasservögel.\n\nFür einen Abstecher eignen sich eine Wanderung durch die Wälder der Kühlung, eine Radtour zum Salzhaff oder ein Besuch des Ostseebads Kühlungsborn am Fuß des Höhenzugs.\n\nAn der A20 gibt es laut unserer Quelle zwei Tafeln für „Kühlung und Salzhaff“: bei Kilometer 101,7 in Fahrtrichtung Osten und bei Kilometer 108,2 in Fahrtrichtung Westen. Von der Autobahn bis Kühlung sind es nach unserer Schätzung rund 23 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 23,
+    "abstecher_min": 22,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c0/K%C3%BChlung_LRO.png",
+      "seite": "https://commons.wikimedia.org/wiki/File:K%C3%BChlung_LRO.png",
+      "urheber": "Ulamm",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Kühlung (Höhenzug) (Kühlung LRO)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Kühlung (Höhenzug)",
+        "url": "https://de.wikipedia.org/wiki/K%C3%BChlung_(H%C3%B6henzug)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-874",
+    "slug": "stiftskirche-buetzow-und-kloster-ruehn",
+    "titel": "Stiftskirche Bützow und Kloster Rühn",
+    "schildtext": "Stiftskirche Bützow · & Kloster Rühn",
+    "autobahn": "A20",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 103.1
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 110.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "kirche",
+    "ort": "Bützow",
+    "koordinaten_schild": {
+      "lat": 53.94032,
+      "lng": 11.83145,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.8488,
+      "lng": 11.9816
+    },
+    "beschreibung": "Bützow im Landkreis Rostock war im Mittelalter Residenz der Bischöfe von Schwerin. Die Stiftskirche St. Maria, St. Johannes und St. Elisabeth ist ein typischer Bau der norddeutschen Backsteingotik und gehört zur Europäischen Route der Backsteingotik. Ihr Chor mit Umgang ist besonders eindrucksvoll.\n\nIm 18. Jahrhundert hatte Bützow für einige Jahrzehnte sogar eine Universität. Die kleine Stadt liegt an der Warnow, und der Bützower See lädt zu einem Spaziergang ein.\n\nWenige Kilometer entfernt liegt das Kloster Rühn, ein früheres Nonnenkloster der Zisterzienserinnen aus dem 13. Jahrhundert. Erhalten sind die Klosterkirche aus Backstein und Gebäude der Klausur, die heute für Ausstellungen und Veranstaltungen genutzt werden. Im Sommer finden hier Konzerte statt. Für beide Ziele zusammen sollte man ein bis zwei Stunden einplanen.\n\nAn der A20 gibt es laut unserer Quelle zwei Tafeln für „Stiftskirche Bützow und Kloster Rühn“: bei Kilometer 103,1 in Fahrtrichtung Osten und bei Kilometer 110,3 in Fahrtrichtung Westen. Von der Autobahn bis Bützow sind es nach unserer Schätzung rund 20 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 20,
+    "abstecher_min": 22,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/B%C3%BCtzow_Stiftskirche_02_stitchhugin_2012-04-29.jpg/1920px-B%C3%BCtzow_Stiftskirche_02_stitchhugin_2012-04-29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:B%C3%BCtzow_Stiftskirche_02_stitchhugin_2012-04-29.jpg",
+      "urheber": "Schiwago",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Stiftskirche Bützow (Bützow Stiftskirche 02 stitchhugin 2012 04 29)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Stiftskirche Bützow",
+        "url": "https://de.wikipedia.org/wiki/Stiftskirche_B%C3%BCtzow"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-875",
+    "slug": "ostseebad-kuehlungsborn",
+    "titel": "Ostseebad Kühlungsborn",
+    "schildtext": "Ostseebad Kühlungsborn",
+    "autobahn": "A20",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 103.8
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 109.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "stadt",
+    "ort": "Kühlungsborn",
+    "koordinaten_schild": {
+      "lat": 53.99225,
+      "lng": 11.93956,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 54.1478,
+      "lng": 11.7437
+    },
+    "beschreibung": "Kühlungsborn ist eines der ältesten und beliebtesten Ostseebäder in Mecklenburg-Vorpommern. Der Ort liegt an der Mecklenburger Bucht am Fuß der Kühlung, nach der er benannt ist. Mit über drei Kilometern hat er die zweitlängste Strandpromenade Deutschlands.\n\nEntlang der Promenade stehen Villen und Hotels in Bäderarchitektur mit weißen Fassaden, Balkonen und Türmchen. Davor erstreckt sich ein breiter Sandstrand. Die Seebrücke führt weit hinaus aufs Meer, und im Bootshafen liegen Segel- und Ausflugsboote. Ein Stadtwald trennt die beiden Ortsteile Ost und West.\n\nEine Attraktion ist die Molli, eine historische Schmalspurbahn mit Dampflokomotive, die von Bad Doberan über Heiligendamm nach Kühlungsborn fährt, teilweise mitten durch die Straßen. Für einen Abstecher sollte man einen halben Tag einplanen, etwa für einen Strandspaziergang und eine Fahrt mit der Molli.\n\nAn der A20 gibt es laut unserer Quelle zwei Tafeln für „Ostseebad Kühlungsborn“: bei Kilometer 103,8 in Fahrtrichtung Osten und bei Kilometer 109,2 in Fahrtrichtung Westen. Von der Autobahn bis Kühlungsborn sind es nach unserer Schätzung rund 31 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 31,
+    "abstecher_min": 37,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Strandpromenade_kuehlungsborn.JPG/1920px-Strandpromenade_kuehlungsborn.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Strandpromenade_kuehlungsborn.JPG",
+      "urheber": "Havelbaude",
+      "lizenz": "Public domain",
+      "alt": "Foto: Kühlungsborn (Strandpromenade kuehlungsborn)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Kühlungsborn",
+        "url": "https://de.wikipedia.org/wiki/K%C3%BChlungsborn"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-876",
+    "slug": "heiligendamm",
+    "titel": "Heiligendamm",
+    "schildtext": "Heiligendamm · Erstes deutsches Seebad",
+    "autobahn": "A20",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 113.4
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 119
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "stadt",
+    "ort": "Bad Doberan-Heiligendamm",
+    "koordinaten_schild": {
+      "lat": 53.99693,
+      "lng": 11.95302,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 54.1428,
+      "lng": 11.8439
+    },
+    "beschreibung": "Heiligendamm ist ein Ortsteil von Bad Doberan an der Ostseeküste und das älteste Seebad Deutschlands. 1793 gründete Herzog Friedrich Franz I. von Mecklenburg hier das erste Seebad auf dem europäischen Festland, nachdem Ärzte das Baden im Meer als gesund empfohlen hatten.\n\nWegen seiner weißen klassizistischen Gebäude wird Heiligendamm die Weiße Stadt am Meer genannt. Das Kurhaus und die Logierhäuser an der Promenade gehören heute zu einem Grandhotel. 2007 fand hier der G8-Gipfel der führenden Industrienationen statt. Ein Teil der Villen, die sogenannte Perlenkette, steht noch leer und wartet auf ihre Sanierung.\n\nHeiligendamm hat einen Strand mit Seebrücke und einen alten Buchenwald direkt hinter der Küste. Die Molli, eine historische Dampfeisenbahn, hält hier auf ihrem Weg zwischen Bad Doberan und Kühlungsborn. Für einen Spaziergang an der Promenade sollte man ein bis zwei Stunden einplanen.\n\nAn der A20 gibt es laut unserer Quelle zwei Tafeln für „Heiligendamm“: bei Kilometer 113,4 in Fahrtrichtung Osten und bei Kilometer 119 in Fahrtrichtung Westen. Von der Autobahn bis Bad Doberan-Heiligendamm sind es nach unserer Schätzung rund 26 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 26,
+    "abstecher_min": 27,
+    "abstecher_index": 2,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/94/Heiligendamm_%2811853140905%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Heiligendamm_(11853140905).jpg",
+      "urheber": "EHRENBERG Kommunikation",
+      "lizenz": "CC BY-SA 2.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt": "Foto: Heiligendamm (Heiligendamm (11853140905))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Heiligendamm",
+        "url": "https://de.wikipedia.org/wiki/Heiligendamm"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-877",
+    "slug": "doberaner-muenster",
+    "titel": "Doberaner Münster",
+    "schildtext": "Doberaner Münster",
+    "autobahn": "A20",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 114.5
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 118.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "kirche",
+    "ort": "Bad Doberan",
+    "koordinaten_schild": {
+      "lat": 53.99836,
+      "lng": 11.95978,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 54.1078,
+      "lng": 11.9098
+    },
+    "beschreibung": "Das Münster in Bad Doberan war bis zur Mitte des 16. Jahrhunderts die Kirche des Zisterzienserklosters Doberan, das 1171 gegründet wurde. Es war das erste Kloster in Mecklenburg und Grablege der mecklenburgischen Fürsten. Heute ist das Münster evangelische Pfarrkirche.\n\nDie Kirche ist ein Hauptwerk der norddeutschen Backsteingotik. Hohe Gewölbe und schlanke Pfeiler prägen den Innenraum. Außergewöhnlich ist die mittelalterliche Ausstattung, die fast vollständig erhalten ist: der Hochaltar, einer der ältesten Flügelaltäre der Kunstgeschichte, ein großer Kreuzaltar, ein Sakramentshaus, Chorgestühl und zahlreiche Grabmäler. Kaum eine andere Kirche in Deutschland bewahrt so viel aus dem Mittelalter.\n\nRund um das Münster liegt der Klosterbezirk mit Ruinen und Wirtschaftsgebäuden. Bad Doberan selbst hat klassizistische Bauten aus der Zeit, als die Herzöge hier ihren Sommersitz hatten. Für den Besuch sollte man ein bis zwei Stunden einplanen.\n\nAn der A20 gibt es laut unserer Quelle zwei Tafeln für „Doberaner Münster“: bei Kilometer 114,5 in Fahrtrichtung Osten und bei Kilometer 118,5 in Fahrtrichtung Westen. Von der Autobahn bis Bad Doberan sind es nach unserer Schätzung rund 20 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 20,
+    "abstecher_min": 20,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bad_Doberan%2C_Doberaner_M%C3%BCnster_--_2024_--_5096.jpg/1920px-Bad_Doberan%2C_Doberaner_M%C3%BCnster_--_2024_--_5096.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bad_Doberan,_Doberaner_M%C3%BCnster_--_2024_--_5096.jpg",
+      "urheber": "Dietmar Rabich",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Doberaner Münster (Bad Doberan, Doberaner Münster   2024   5096)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Doberaner Münster",
+        "url": "https://de.wikipedia.org/wiki/Doberaner_M%C3%BCnster"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-878",
+    "slug": "hansestadt-rostock",
+    "titel": "Hansestadt Rostock",
+    "schildtext": "Hansestadt Rostock",
+    "autobahn": "A20",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 117.5
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 134.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "stadt",
+    "ort": "Rostock",
+    "koordinaten_schild": {
+      "lat": 54.0214,
+      "lng": 12.12399,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 54.0882,
+      "lng": 12.1347
+    },
+    "beschreibung": "Rostock ist die größte Stadt Mecklenburg-Vorpommerns und liegt an der Warnow, kurz vor ihrer Mündung in die Ostsee. Im Mittelalter war sie eine bedeutende Hansestadt. 1419 wurde hier die erste Universität im Ostseeraum gegründet, eine der ältesten Universitäten Nordeuropas.\n\nIn der Innenstadt erinnern Backsteinbauten an die Zeit der Hanse. Die Marienkirche birgt eine astronomische Uhr aus dem Jahr 1472, deren Werk noch läuft. Am Neuen Markt stehen das Rathaus und Giebelhäuser, und vom Stadthafen aus kann man Schiffe beobachten. Die Kröpeliner Straße ist die Haupteinkaufsstraße.\n\nZu Rostock gehört auch Warnemünde, ein Seebad an der Ostsee mit breitem Strand, Leuchtturm und dem Alten Strom, an dem Fischkutter liegen. Hier legen auch große Kreuzfahrtschiffe an. Für Rostock und Warnemünde zusammen sollte man mindestens einen halben Tag einplanen.\n\nAn der A20 gibt es laut unserer Quelle zwei Tafeln für „Hansestadt Rostock“: bei Kilometer 117,5 in Fahrtrichtung Osten und bei Kilometer 134,3 in Fahrtrichtung Westen. Von der Autobahn bis Rostock sind es nach unserer Schätzung rund 11 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 11,
+    "abstecher_min": 13,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Rostock_asv2018-05_img38_NeuerMarkt.jpg/1920px-Rostock_asv2018-05_img38_NeuerMarkt.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Rostock_asv2018-05_img38_NeuerMarkt.jpg",
+      "urheber": "A.Savin",
+      "lizenz": "FAL",
+      "lizenz_url": "https://artlibre.org/licence/lal/en",
+      "alt": "Foto: Rostock (Rostock asv2018 05 img38 NeuerMarkt)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Rostock",
+        "url": "https://de.wikipedia.org/wiki/Rostock"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-879",
+    "slug": "miniland-mv",
+    "titel": "miniland MV",
+    "schildtext": "Miniland M-V · Modell- und Landschaftspark",
+    "autobahn": "A20",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 137.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "natur",
+    "ort": "Dummerstorf-Göldenitz",
+    "koordinaten_schild": {
+      "lat": 54.02635,
+      "lng": 12.28446,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 54.0091,
+      "lng": 12.2923
+    },
+    "beschreibung": "Das miniland Mecklenburg-Vorpommern ist ein Miniaturpark in Göldenitz, einem Ortsteil von Dummerstorf südöstlich von Rostock. Auf einer Fläche von rund viereinhalb Hektar sind mehr als 70 detailgetreue Nachbildungen von Bauwerken aus dem ganzen Land zu sehen.\n\nDie Modelle zeigen Schlösser, Kirchen, Leuchttürme, Stadttore, Windmühlen und bekannte Gebäude, etwa das Schweriner Schloss oder Bauwerke aus den Hansestädten. Sie sind in eine Landschaft mit Wegen, Teichen und Pflanzen eingebettet, sodass man bei einem Rundgang einen Überblick über die Sehenswürdigkeiten Mecklenburg-Vorpommerns bekommt. Viele Modelle sind im Maßstab 1:25 gebaut.\n\nFür Kinder gibt es Spielplätze und kleine Attraktionen. Der Park eignet sich gut für eine Pause mit Familie auf der Fahrt an die Ostsee. Für den Rundgang sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „miniland MV“ steht laut unserer Quelle an der A20 bei Kilometer 137,5 in Fahrtrichtung Westen. Von der Autobahn bis Dummerstorf-Göldenitz sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Miniland Mecklenburg-Vorpommern",
+        "url": "https://de.wikipedia.org/wiki/Miniland_Mecklenburg-Vorpommern"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-880",
+    "slug": "vogelpark-marlow",
+    "titel": "Vogelpark Marlow",
+    "schildtext": "Vogelpark Marlow",
+    "autobahn": "A20",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 138.1
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 170.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "natur",
+    "ort": "Marlow",
+    "koordinaten_schild": {
+      "lat": 54.05411,
+      "lng": 12.63251,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 54.1453,
+      "lng": 12.5681
+    },
+    "beschreibung": "Der Vogelpark Marlow liegt in der kleinen Stadt Marlow im Landkreis Vorpommern-Rügen, zwischen Rostock und Stralsund. Er ist einer der größten Vogelparks in Norddeutschland und hält Vögel aus aller Welt, ergänzt durch andere Tierarten.\n\nAuf einem weitläufigen Gelände gibt es begehbare Volieren, Teiche und Gehege, in denen Papageien, Pelikane, Flamingos, Eulen, Greifvögel und viele weitere Arten leben. In manchen Anlagen kann man den Vögeln sehr nahe kommen, etwa beim Füttern der Loris. Flugvorführungen mit Greifvögeln und Papageien gehören zu den Höhepunkten. Neben Vögeln gibt es auch Kängurus, Erdmännchen und andere Tiere.\n\nFür Kinder gibt es große Spielplätze, und Wege führen durch Wald und Wiesen. Der Park eignet sich gut für einen Familienausflug auf dem Weg an die Ostsee. Man sollte einen halben Tag einplanen.\n\nAn der A20 gibt es laut unserer Quelle zwei Tafeln für „Vogelpark Marlow“: bei Kilometer 138,1 in Fahrtrichtung Osten und bei Kilometer 170,8 in Fahrtrichtung Westen. Von der Autobahn bis Marlow sind es nach unserer Schätzung rund 19 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 19,
+    "abstecher_min": 19,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Boddenlandschaft.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Boddenlandschaft.jpg",
+      "urheber": "Vogelpark-user",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Vogelpark Marlow (Boddenlandschaft)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Vogelpark Marlow",
+        "url": "https://de.wikipedia.org/wiki/Vogelpark_Marlow"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-881",
+    "slug": "deutsches-bernsteinmuseum-ribnitz-damgarten",
+    "titel": "Deutsches Bernsteinmuseum Ribnitz-Damgarten",
+    "schildtext": "Bernsteinstadt · Ribnitz-Damgarten",
+    "autobahn": "A20",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 141.6
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 167
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "museum",
+    "ort": "Ribnitz-Damgarten",
+    "koordinaten_schild": {
+      "lat": 54.03965,
+      "lng": 12.36197,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 54.2411,
+      "lng": 12.4322
+    },
+    "beschreibung": "Ribnitz-Damgarten liegt am Saaler Bodden, an der Grenze zwischen Mecklenburg und Vorpommern. Die Stadt nennt sich Bernsteinstadt, denn hier ist das Deutsche Bernsteinmuseum zu Hause, und in Werkstätten wird bis heute Bernstein zu Schmuck verarbeitet.\n\nDas Museum ist im früheren Klarissenkloster untergebracht, einem Backsteinbau aus dem Mittelalter. Es erklärt, wie Bernstein vor Millionen Jahren aus dem Harz von Bäumen entstand und warum er an der Ostseeküste angespült wird. Zu sehen sind Bernsteinstücke mit eingeschlossenen Insekten und Pflanzen, kunstvolle Schmuckstücke und Gegenstände aus verschiedenen Epochen. In einer Schauwerkstatt kann man bei der Verarbeitung zusehen.\n\nRibnitz-Damgarten ist außerdem ein Tor zur Halbinsel Fischland-Darß-Zingst mit ihren Stränden und Boddenlandschaften. Für das Museum sollte man ein bis zwei Stunden einplanen.\n\nAn der A20 gibt es laut unserer Quelle zwei Tafeln für „Deutsches Bernsteinmuseum Ribnitz-Damgarten“: bei Kilometer 141,6 in Fahrtrichtung Osten und bei Kilometer 167 in Fahrtrichtung Westen. Von der Autobahn bis Ribnitz-Damgarten sind es nach unserer Schätzung rund 31 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 31,
+    "abstecher_min": 34,
+    "abstecher_index": 2,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/39/Ribnitz-Klarissenkloster-07-05-2008-16.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Ribnitz-Klarissenkloster-07-05-2008-16.jpg",
+      "urheber": "Botaurus",
+      "lizenz": "Public domain",
+      "alt": "Foto: Deutsches Bernsteinmuseum (Ribnitz Klarissenkloster 07 05 2008 16)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Deutsches Bernsteinmuseum",
+        "url": "https://de.wikipedia.org/wiki/Deutsches_Bernsteinmuseum"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-882",
+    "slug": "recknitztal",
+    "titel": "Recknitztal",
+    "schildtext": "Recknitztal",
+    "autobahn": "A20",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 145.2
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 152
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "natur",
+    "ort": "Recknitztal",
+    "koordinaten_schild": {
+      "lat": 54.02049,
+      "lng": 12.56351,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 54.03,
+      "lng": 12.55
+    },
+    "beschreibung": "Die Recknitz ist ein Fluss in Mecklenburg-Vorpommern, der bei Ribnitz-Damgarten in den Saaler Bodden mündet. Auf einem großen Teil ihres Laufs bildete sie die historische Grenze zwischen Mecklenburg und Vorpommern. Sie gibt dem Amt Recknitz-Trebeltal seinen Namen.\n\nDas Recknitztal ist eine ruhige, naturnahe Flusslandschaft mit Wiesen, Mooren, Erlenwäldern und kleinen Dörfern. Der Fluss windet sich in Schleifen durch ein breites Tal, das in der Eiszeit entstand. Hier leben Biber, Fischotter, Eisvögel und viele Wiesenvögel. Am Ufer liegen kleine Städte wie Tessin, Bad Sülze mit seinem Salzmuseum und Marlow.\n\nFür einen Abstecher eignen sich eine Kanutour auf der Recknitz, eine Radtour auf dem Recknitz-Radweg oder ein Spaziergang durch die Flussauen. Die Landschaft ist ideal für alle, die nach der Fahrt Ruhe suchen.\n\nAn der A20 gibt es laut unserer Quelle zwei Tafeln für „Recknitztal“: bei Kilometer 145,2 in Fahrtrichtung Osten und bei Kilometer 152 in Fahrtrichtung Westen. Von der Autobahn bis Recknitztal sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Recknitz_Damgarten_01.JPG/1920px-Recknitz_Damgarten_01.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Recknitz_Damgarten_01.JPG",
+      "urheber": "Erell",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Recknitz (Recknitz Damgarten 01)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Recknitz",
+        "url": "https://de.wikipedia.org/wiki/Recknitz"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-883",
+    "slug": "kloster-und-schlossanlage-dargun",
+    "titel": "Kloster- und Schlossanlage Dargun",
+    "schildtext": "Kloster- und Schlossanlage DARGUN",
+    "autobahn": "A20",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 150.4
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 155.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "burg",
+    "ort": "Dargun",
+    "koordinaten_schild": {
+      "lat": 54.07063,
+      "lng": 12.72111,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.8922,
+      "lng": 12.8617
+    },
+    "beschreibung": "Dargun ist eine kleine Stadt im Landkreis Mecklenburgische Seenplatte. Hier gründeten Zisterziensermönche im 12. Jahrhundert eines der ersten Klöster in der Region. Nach der Reformation wurde das Kloster aufgelöst, und die Herzöge von Mecklenburg ließen es zu einem Schloss umbauen.\n\nSo entstand eine ungewöhnliche Anlage, in der Teile des mittelalterlichen Klosters mit Bauten der Renaissance und des Barock verbunden sind. Die Klosterkirche aus Backstein und das Schloss mit seinem Innenhof bilden ein großes Ensemble. Kurz vor Ende des Zweiten Weltkriegs brannte die Anlage aus und stand danach lange als Ruine.\n\nSeit einigen Jahrzehnten werden Kloster und Schloss schrittweise gesichert und teilweise wieder aufgebaut. Heute finden hier Konzerte, Ausstellungen und Veranstaltungen statt, und die eindrucksvollen Ruinen sind zu besichtigen. Der Klostersee und ein Park laden zu einem Spaziergang ein.\n\nAn der A20 gibt es laut unserer Quelle zwei Tafeln für „Kloster- und Schlossanlage Dargun“: bei Kilometer 150,4 in Fahrtrichtung Osten und bei Kilometer 155,1 in Fahrtrichtung Westen. Von der Autobahn bis Dargun sind es nach unserer Schätzung rund 28 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 28,
+    "abstecher_min": 29,
+    "abstecher_index": 2,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Dargun-Kloster-und-Schloss-Aussenansicht-22-08-2008-006.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Dargun-Kloster-und-Schloss-Aussenansicht-22-08-2008-006.jpg",
+      "urheber": "Botaurus stellaris",
+      "lizenz": "Public domain",
+      "alt": "Foto: Schloss Dargun (Dargun Kloster und Schloss Aussenansicht 22 08 2008 006)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Schloss Dargun",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Dargun"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-884",
+    "slug": "bibelzentrum-barth",
+    "titel": "Bibelzentrum Barth",
+    "schildtext": "Bibelzentrum Barth",
+    "autobahn": "A20",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 158.5
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 166.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "museum",
+    "ort": "Barth",
+    "koordinaten_schild": {
+      "lat": 54.08029,
+      "lng": 12.75404,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 54.3621,
+      "lng": 12.7305
+    },
+    "beschreibung": "Das Bibelzentrum Barth ist in der früheren Hospitalkirche St. Jürgen in Barth eingerichtet, einer kleinen Stadt am Barther Bodden. Es zeigt unter anderem die Barther Bibel, die 1588 in der Stadt in mittelniederdeutscher Sprache gedruckt wurde und als eine der letzten großen Bibelausgaben auf Niederdeutsch gilt.\n\nDie Ausstellung erklärt, wie die Bibel entstanden ist, wie sie übersetzt und verbreitet wurde und welche Bedeutung sie für Sprache und Kultur hat. Man erfährt etwas über die Arbeit der Schreiber und Drucker, und an Mitmachstationen kann man alte Schriften ausprobieren. Ein Bibelgarten mit Pflanzen, die in der Bibel erwähnt werden, ergänzt das Angebot.\n\nBarth selbst ist eine Kleinstadt mit einer großen Backsteinkirche, der Marienkirche, und einem Hafen. Sie liegt am Tor zur Halbinsel Fischland-Darß-Zingst. Für das Bibelzentrum sollte man etwa eine Stunde einplanen.\n\nAn der A20 gibt es laut unserer Quelle zwei Tafeln für „Bibelzentrum Barth“: bei Kilometer 158,5 in Fahrtrichtung Osten und bei Kilometer 166,2 in Fahrtrichtung Westen. Von der Autobahn bis Barth sind es nach unserer Schätzung rund 41 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 41,
+    "abstecher_min": 43,
+    "abstecher_index": 1,
+    "besuchsdauer": "1 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Barth_Bibelzentrum1_2011-05-29.jpg/1920px-Barth_Bibelzentrum1_2011-05-29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Barth_Bibelzentrum1_2011-05-29.jpg",
+      "urheber": "Schiwago",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Bibelzentrum Barth (Barth Bibelzentrum1 2011 05 29)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Bibelzentrum Barth",
+        "url": "https://de.wikipedia.org/wiki/Bibelzentrum_Barth"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-885",
+    "slug": "mecklenburgische-schweiz",
+    "titel": "Mecklenburgische Schweiz",
+    "schildtext": "Mecklenburgische Schweiz",
+    "autobahn": "A20",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 160.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "natur",
+    "ort": "Teterow",
+    "koordinaten_schild": {
+      "lat": 54.0083,
+      "lng": 12.53196,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.76,
+      "lng": 12.62
+    },
+    "beschreibung": "Die Mecklenburgische Schweiz ist eine Landschaft im Zentrum Mecklenburg-Vorpommerns, nordwestlich des Malchiner und des Kummerower Sees. Ihren Namen bekam sie wegen ihrer für Mecklenburg ungewöhnlich hügeligen Oberfläche, die in der letzten Eiszeit entstand. Mit den Alpen hat sie wenig gemein, aber die Hügel, Täler und Seen geben ihr einen besonderen Reiz.\n\nZwischen den Hügeln liegen Wälder, Felder, kleine Seen und zahlreiche Gutshäuser und Schlösser, etwa in Basedow, Burg Schlitz und Ulrichshusen, wo im Sommer Konzerte der Festspiele Mecklenburg-Vorpommern stattfinden. Kleine Städte wie Teterow mit seinem Bergring, einer Motorradrennstrecke, und Malchin gehören dazu.\n\nFür einen Abstecher eignen sich eine Radtour durch die Hügel, ein Besuch eines der Gutshäuser oder ein Ausflug an den Kummerower See. Die Gegend ist ruhig und wenig besucht.\n\nDie braune Tafel für „Mecklenburgische Schweiz“ steht laut unserer Quelle an der A20 bei Kilometer 160,9 in Fahrtrichtung Osten. Von der Autobahn bis Teterow sind es nach unserer Schätzung rund 40 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 40,
+    "abstecher_min": 40,
+    "abstecher_index": 1,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/43/Ostberg_von_Basedow.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Ostberg_von_Basedow.JPG",
+      "urheber": "Ch.Pagenkopf",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Mecklenburgische Schweiz (Ostberg von Basedow)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Mecklenburgische Schweiz",
+        "url": "https://de.wikipedia.org/wiki/Mecklenburgische_Schweiz"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-886",
+    "slug": "kuenstlerkolonie-schwaan",
+    "titel": "Künstlerkolonie Schwaan",
+    "schildtext": "Künstlerkolonie Schwaan",
+    "autobahn": "A20",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 112.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "museum",
+    "ort": "Schwaan",
+    "koordinaten_schild": {
+      "lat": 54.02044,
+      "lng": 12.09492,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.937,
+      "lng": 12.106
+    },
+    "beschreibung": "Schwaan ist eine Kleinstadt an der Warnow zwischen Rostock und Güstrow. Ende des 19. Jahrhunderts bildete sich hier eine Künstlerkolonie, ähnlich wie in Worpswede oder Ahrenshoop. Die Maler suchten Ruhe, Natur und Licht abseits der Großstädte.\n\nWichtige Vertreter waren Franz Bunke und Rudolf Bartels, die beide aus der Gegend stammten, sowie weitere Maler, die sich ihnen anschlossen. Sie malten die Landschaft rund um Schwaan: die Warnowwiesen, Felder, Bauernhöfe, Gärten und Alleen, oft in hellen, stimmungsvollen Farben. Die Kolonie bestand bis in die erste Hälfte des 20. Jahrhunderts.\n\nIm Kunstmuseum Schwaan, in einer früheren Wassermühle an der Beke, werden Werke der Künstlerkolonie gezeigt, ergänzt durch wechselnde Ausstellungen. Ein Kunstpfad führt zu Orten, die die Maler festhielten. Für Reisende auf der A20 ist Schwaan ein ruhiges, kulturelles Ziel.\n\nDie braune Tafel für „Künstlerkolonie Schwaan“ steht laut unserer Quelle an der A20 bei Kilometer 112,5 in Fahrtrichtung Osten. Von der Autobahn bis Schwaan sind es nach unserer Schätzung rund 15 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 15,
+    "abstecher_min": 13,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Die_K%C3%BCnstler_der_Schwaaner_Kolonie_im_Hotel_Drewes_im_Jahr_1990_%28Fotograf_unbekannt%29.jpg/1920px-Die_K%C3%BCnstler_der_Schwaaner_Kolonie_im_Hotel_Drewes_im_Jahr_1990_%28Fotograf_unbekannt%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Die_K%C3%BCnstler_der_Schwaaner_Kolonie_im_Hotel_Drewes_im_Jahr_1990_(Fotograf_unbekannt).jpg",
+      "urheber": "Fotografie von 1900 (Fotograf unbekannt und nicht zu ermitteln)",
+      "lizenz": "Public domain",
+      "alt": "Foto: Künstlerkolonie Schwaan (Die Künstler der Schwaaner Kolonie im Hotel Drewes im Jahr 1990 (Fotograf unbekannt))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Künstlerkolonie Schwaan",
+        "url": "https://de.wikipedia.org/wiki/K%C3%BCnstlerkolonie_Schwaan"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
   }
 ]
