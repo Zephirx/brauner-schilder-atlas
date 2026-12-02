@@ -1,0 +1,671 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T11:01:38Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 34592441,
+      "lat": 49.3373189,
+      "lon": 6.7191649,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12485",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12486",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12484",
+        "TMC:cid_58:tabcd_1:TypeName": "motorway triangle",
+        "TMC:cid_58:tabcd_1:TypeName:loc": "Autobahndreieck",
+        "highway": "motorway_junction",
+        "name": "Dreieck Saarlouis",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 96947961,
+      "lat": 49.2906471,
+      "lon": 6.756516,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12051",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "41532",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12050",
+        "highway": "motorway_junction",
+        "name": "Saarlouis-Lisdorf",
+        "ref": "4a"
+      }
+    },
+    {
+      "type": "node",
+      "id": 104580589,
+      "lat": 49.2289463,
+      "lon": 6.9968271,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12068",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12069",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12067",
+        "highway": "motorway_junction",
+        "name": "Saarbrücken-Bismarckbrücke",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 104580839,
+      "lat": 49.2228953,
+      "lon": 7.0112758,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Saarbrücken-St. Arnual",
+        "name:fr": "Sarrebruck - St-Arnual",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 108006215,
+      "lat": 49.2051665,
+      "lon": 7.040546,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11850",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11851",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11849",
+        "highway": "motorway_junction",
+        "name": "Dreieck Saarbrücken",
+        "ref": "3",
+        "wikidata": "Q785602"
+      }
+    },
+    {
+      "type": "node",
+      "id": 108006884,
+      "lat": 49.21734,
+      "lon": 7.0198294,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12069",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12070",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12068",
+        "highway": "motorway_junction",
+        "name": "Saarbrücken-St. Arnual",
+        "name:fr": "Sarrebruck - St-Arnual",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 108008406,
+      "lat": 49.2128673,
+      "lon": 7.0212412,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12070",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12071",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12069",
+        "highway": "motorway_junction",
+        "name": "Saarbrücken-Schönbach",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 108170729,
+      "lat": 49.2074786,
+      "lon": 7.0273086,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12071",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12072",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12070",
+        "highway": "motorway_junction",
+        "name": "Saarbrücken-Güdingen",
+        "name:fr": "Sarrebruck - Güdingen",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 119721227,
+      "lat": 49.2361595,
+      "lon": 6.975504,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12064",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12065",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12062",
+        "highway": "motorway_junction",
+        "name": "Saarbrücken-Malstatter Brücke",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 130245473,
+      "lat": 49.2084917,
+      "lon": 7.0246112,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12071",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12072",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12070",
+        "highway": "motorway_junction",
+        "name": "Saarbrücken-Güdingen",
+        "name:fr": "Sarrebruck - Güdingen",
+        "ref": "21",
+        "wikidata": "Q785602"
+      }
+    },
+    {
+      "type": "node",
+      "id": 132198957,
+      "lat": 49.2426864,
+      "lon": 6.8601036,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12056",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12057",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12055",
+        "highway": "motorway_junction",
+        "name": "Völklingen",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 132201100,
+      "lat": 49.2340635,
+      "lon": 6.9676946,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12064",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12065",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12062",
+        "highway": "motorway_junction",
+        "name": "Saarbrücken-Malstatter Brücke",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 132201549,
+      "lat": 49.236216,
+      "lon": 6.9856372,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12066",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12067",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12065",
+        "highway": "motorway_junction",
+        "name": "Saarbrücken-Luisenbrücke",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 132201646,
+      "lat": 49.235623,
+      "lon": 6.9907731,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12067",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12068",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12066",
+        "highway": "motorway_junction",
+        "name": "Saarbrücken - Wilhelm-Heinrich-Brücke",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 132529762,
+      "lat": 49.2253177,
+      "lon": 7.0053421,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12068",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12069",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12067",
+        "highway": "motorway_junction",
+        "name": "Saarbrücken-Bismarckbrücke",
+        "name:fr": "Sarrebruck - Pont Bismarck",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 132530069,
+      "lat": 49.2309195,
+      "lon": 6.993071,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12067",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12068",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12066",
+        "highway": "motorway_junction",
+        "name": "Saarbrücken - Wilhelm-Heinrich-Brücke",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 251784791,
+      "lat": 49.2429038,
+      "lon": 6.9178685,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12059",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12061",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12057",
+        "highway": "motorway_junction",
+        "name": "Saarbrücken-Klarenthal",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 253976183,
+      "lat": 49.2455685,
+      "lon": 6.9070401,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12059",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12061",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12057",
+        "highway": "motorway_junction",
+        "name": "Saarbrücken-Klarenthal",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 253977216,
+      "lat": 49.2470888,
+      "lon": 6.8640289,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12056",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12057",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12055",
+        "highway": "motorway_junction",
+        "name": "Völklingen",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 256914799,
+      "lat": 49.2360671,
+      "lon": 6.9796146,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12065",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12066",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12064",
+        "highway": "motorway_junction",
+        "name": "Saarbrücken-Westspangenbrücke",
+        "ref": "15",
+        "wikidata": "Q13485823"
+      }
+    },
+    {
+      "type": "node",
+      "id": 260047415,
+      "lat": 49.2418086,
+      "lon": 6.8471296,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12055",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12056",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12054",
+        "highway": "motorway_junction",
+        "name": "Völklingen-Geislautern",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 266883269,
+      "lat": 49.3035648,
+      "lon": 6.7432641,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12049",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12050",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12048",
+        "highway": "motorway_junction",
+        "name": "Saarlouis-Mitte",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 268099554,
+      "lat": 49.2499074,
+      "lon": 6.8712478,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12057",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12059",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12056",
+        "highway": "motorway_junction",
+        "name": "Völklingen-Ost",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 268623845,
+      "lat": 49.2385587,
+      "lon": 6.9388372,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12061",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12062",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12059",
+        "highway": "motorway_junction",
+        "name": "Saarbrücken-Gersweiler",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 268640236,
+      "lat": 49.2335652,
+      "lon": 6.9612152,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12062",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12064",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12061",
+        "highway": "motorway_junction",
+        "name": "Saarbrücken-Messegelände",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 268641371,
+      "lat": 49.2364425,
+      "lon": 6.9870648,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12065",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12066",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12064",
+        "highway": "motorway_junction",
+        "name": "Saarbrücken-Westspangenbrücke",
+        "ref": "15",
+        "wikidata": "Q13485823"
+      }
+    },
+    {
+      "type": "node",
+      "id": 278238145,
+      "lat": 49.2530617,
+      "lon": 6.8332404,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12054",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12055",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12052",
+        "highway": "motorway_junction",
+        "name": "Völklingen-Wehrden",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 278238379,
+      "lat": 49.2549684,
+      "lon": 6.8331439,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Völklingen-Wehrden",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 278238397,
+      "lat": 49.3305696,
+      "lon": 6.7294442,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12047",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12048",
+        "highway": "motorway_junction",
+        "name": "Dreieck Saarlouis",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 278238879,
+      "lat": 49.2532552,
+      "lon": 6.833338,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12054",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12055",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12052",
+        "highway": "motorway_junction",
+        "name": "Völklingen-Wehrden",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 296336919,
+      "lat": 49.2485067,
+      "lon": 6.8667917,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12057",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12059",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12056",
+        "highway": "motorway_junction",
+        "name": "Völklingen-Ost",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 318306434,
+      "lat": 49.2839616,
+      "lon": 6.7648973,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "41532",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12052",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12051",
+        "highway": "motorway_junction",
+        "name": "Ensdorf",
+        "ref": "4b"
+      }
+    },
+    {
+      "type": "node",
+      "id": 348027860,
+      "lat": 49.2806312,
+      "lon": 6.7695612,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "41532",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12052",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12051",
+        "highway": "motorway_junction",
+        "name": "Ensdorf;Saarlouis-Lisdorf",
+        "ref": "4b;4a"
+      }
+    },
+    {
+      "type": "node",
+      "id": 379021085,
+      "lat": 49.3174835,
+      "lon": 6.7307248,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12048",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12049",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12047",
+        "highway": "motorway_junction",
+        "name": "Wallerfangen",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 446095911,
+      "lat": 49.3228103,
+      "lon": 6.7331951,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12048",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12049",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12047",
+        "highway": "motorway_junction",
+        "name": "Wallerfangen",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 446095912,
+      "lat": 49.3060974,
+      "lon": 6.7356766,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12049",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12050",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12048",
+        "highway": "motorway_junction",
+        "name": "Saarlouis-Mitte",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 566573310,
+      "lat": 49.2727504,
+      "lon": 6.7787441,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12052",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12054",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "41532",
+        "highway": "motorway_junction",
+        "name": "Wadgassen",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1555522926,
+      "lat": 49.2716093,
+      "lon": 6.7815793,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12052",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12054",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "41532",
+        "highway": "motorway_junction",
+        "name": "Wadgassen",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1555553275,
+      "lat": 49.2363721,
+      "lon": 6.9465111,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12061",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12062",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12059",
+        "highway": "motorway_junction",
+        "name": "Saarbrücken-Gersweiler",
+        "ref": "12"
+      }
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T10:55:36Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 32837893,
+      "lat": 51.8272479,
+      "lon": 13.9994388,
+      "tags": {
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 158585033,
+      "lat": 51.8461578,
+      "lon": 13.919212,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Spreewald",
+        "name:hsb": "Błośański tśirožk",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 824796370,
+      "lat": 51.7539876,
+      "lon": 14.1288626,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Dubje",
+        "name:dsb": "Wótpócywanišćo Dubje",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1451009984,
+      "lat": 51.7245961,
+      "lon": 14.2989294,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Cottbus-West",
+        "name:de": "Cottbus-West",
+        "name:dsb": "Chóśebuz-pódwjacor",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1490661789,
+      "lat": 51.8287836,
+      "lon": 13.9930606,
+      "tags": {
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1557744322,
+      "lat": 51.7115462,
+      "lon": 14.4598451,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Roggosen",
+        "name:hsb": "Rogozno",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1558796377,
+      "lat": 51.7064405,
+      "lon": 14.4165943,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Cottbus-Ost",
+        "ref": "5b"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1561042774,
+      "lat": 51.8328236,
+      "lon": 13.9774432,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Boblitz",
+        "name:de": "Boblitz",
+        "name:dsb": "Bobolce",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1561067538,
+      "lat": 51.7874595,
+      "lon": 14.0625314,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Vetschau",
+        "name:de": "Vetschau",
+        "name:dsb": "Wětošow",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1561083344,
+      "lat": 51.7248056,
+      "lon": 14.2958987,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Cottbus-West",
+        "name:de": "Cottbus-West",
+        "name:dsb": "Chóśebuz-pódwjacor",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1561949657,
+      "lat": 51.7168632,
+      "lon": 14.3440906,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Cottbus-Süd",
+        "name:de": "Cottbus-Süd",
+        "name:dsb": "Chóśebuz-pódpołdnjo",
+        "ref": "5a"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1562072549,
+      "lat": 51.7124486,
+      "lon": 14.6068904,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Forst",
+        "name:de": "Forst",
+        "name:dsb": "Baršć",
+        "name:hsb": "Baršć",
+        "note": "In den name= Tag gehört nur der offizielle Name - der sorbische Name somit nicht",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1564391498,
+      "lat": 51.7121711,
+      "lon": 14.4628917,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Roggosen",
+        "name:hsb": "Rogozno",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1564475706,
+      "lat": 51.7169657,
+      "lon": 14.3462455,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Cottbus-Süd",
+        "name:de": "Cottbus-Süd",
+        "name:dsb": "Chóśebuz-pódpołdnjo",
+        "ref": "5a"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1583560838,
+      "lat": 51.755964,
+      "lon": 14.123543,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Eichower Fließ",
+        "name:dsb": "Wótpócywanišćo Dubjańska tšuga",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1629935995,
+      "lat": 51.8449946,
+      "lon": 13.9227627,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Spreewald",
+        "name:hsb": "Błośański tśirožk",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1630985202,
+      "lat": 51.831972,
+      "lon": 13.9812145,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Boblitz",
+        "name:de": "Boblitz",
+        "name:dsb": "Bobolce",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1630985306,
+      "lat": 51.7859897,
+      "lon": 14.0642509,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Vetschau",
+        "name:de": "Vetschau",
+        "name:dsb": "Wětošow",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2702467889,
+      "lat": 51.7120408,
+      "lon": 14.6095941,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Forst",
+        "name:de": "Forst",
+        "name:dsb": "Baršć",
+        "name:hsb": "Baršć",
+        "note": "In den name= Tag gehört nur der offizielle Name - der sorbische Name somit nicht",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8656963912,
+      "lat": 51.7064833,
+      "lon": 14.4178446,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Cottbus-Ost",
+        "name:dsb": "Chóśebuz-pódzajtšo",
+        "ref": "5b"
+      }
+    }
+  ]
+}

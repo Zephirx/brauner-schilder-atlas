@@ -1,0 +1,523 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T10:45:20Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 159983,
+      "lat": 50.3555867,
+      "lon": 7.4793613,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Koblenz",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 163976,
+      "lat": 50.3168759,
+      "lon": 7.3104894,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Polch",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 164050,
+      "lat": 50.2410704,
+      "lon": 7.0452468,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Höchstberg",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 167489,
+      "lat": 50.1881344,
+      "lon": 6.9075916,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11508",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11509",
+        "highway": "motorway_junction",
+        "name": "Dreieck Vulkaneifel",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 167502,
+      "lat": 50.2376296,
+      "lon": 7.0816262,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Laubach",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 20910850,
+      "lat": 50.4555976,
+      "lon": 7.7495272,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Dernbach",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30438893,
+      "lat": 50.2420493,
+      "lon": 7.2160875,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kaifenheim",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30438924,
+      "lat": 50.2168199,
+      "lon": 7.1181204,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Martental",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30438989,
+      "lat": 50.2087172,
+      "lon": 6.9740778,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Ulmen",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 31305284,
+      "lat": 50.3623985,
+      "lon": 7.4892112,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Koblenz",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 75362042,
+      "lat": 50.3409417,
+      "lon": 7.4474102,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Goloring",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 75362076,
+      "lat": 50.3341238,
+      "lon": 7.4141652,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Ochtendung",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 263916046,
+      "lat": 50.2337999,
+      "lon": 7.0205668,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Uersfeld",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 263923146,
+      "lat": 50.2632939,
+      "lon": 7.2233093,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LocationCode": "55145",
+        "highway": "motorway_junction",
+        "name": "Elztal Süd",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 274088514,
+      "lat": 50.4450609,
+      "lon": 7.6684256,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Höhr-Grenzhausen",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 277152357,
+      "lat": 50.2920419,
+      "lon": 7.2533191,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11514",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11515",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40500",
+        "highway": "motorway_junction",
+        "name": "Mayen",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 281924694,
+      "lat": 50.2380893,
+      "lon": 7.0788957,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Laubach",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 281925332,
+      "lat": 50.2239919,
+      "lon": 7.1439426,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kaisersesch",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 316038909,
+      "lat": 50.3719403,
+      "lon": 7.5096174,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Erdkaul",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 330813902,
+      "lat": 50.4375702,
+      "lon": 7.6436014,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "11",
+        "TMC:cid_58:tabcd_1:LocationCode": "11520",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Grenzau",
+        "noref": "yes",
+        "type": "TMC"
+      }
+    },
+    {
+      "type": "node",
+      "id": 335674044,
+      "lat": 50.3163114,
+      "lon": 7.3060369,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Polch",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 355001950,
+      "lat": 50.2464799,
+      "lon": 7.2165901,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kaifenheim",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 392013294,
+      "lat": 50.2683899,
+      "lon": 7.2292718,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LocationCode": "40500",
+        "highway": "motorway_junction",
+        "name": "Elztal Nord",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 442034796,
+      "lat": 50.3960916,
+      "lon": 7.5524858,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Koblenz-Nord",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 653287902,
+      "lat": 50.3119427,
+      "lon": 7.2944251,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Rotendall",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 868420788,
+      "lat": 50.2181863,
+      "lon": 7.1131419,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Schöne Aussicht",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1028093067,
+      "lat": 50.4281174,
+      "lon": 7.6272652,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Albrechtshof",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1076114588,
+      "lat": 50.3804724,
+      "lon": 7.5351489,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Schießer Weg",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1184076942,
+      "lat": 50.3279733,
+      "lon": 7.3807986,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Schnackenborn",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1198339895,
+      "lat": 50.3278371,
+      "lon": 7.3964959,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Münsterer Höhe",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1302786300,
+      "lat": 50.192737,
+      "lon": 6.9268236,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Bierscheid",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1309209211,
+      "lat": 50.4143192,
+      "lon": 7.5841106,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bendorf / Neuwied",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1416531468,
+      "lat": 50.4438848,
+      "lon": 7.6646021,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Höhr-Grenzhausen",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1646749257,
+      "lat": 50.1933283,
+      "lon": 6.929978,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Steininger Höhe",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1646749280,
+      "lat": 50.2305951,
+      "lon": 7.1882867,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Herberkaul",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1646749386,
+      "lat": 50.3154162,
+      "lon": 7.3383656,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Mammutgrube",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1673969582,
+      "lat": 50.2878856,
+      "lon": 7.2490639,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11514",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11515",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40500",
+        "highway": "motorway_junction",
+        "name": "Mayen",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1677677306,
+      "lat": 50.2252844,
+      "lon": 7.1479658,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kaisersesch",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1939211802,
+      "lat": 50.2311813,
+      "lon": 7.191201,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Belzweide",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1989662110,
+      "lat": 50.3887697,
+      "lon": 7.5402983,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Koblenz-Nord",
+        "ref": "10",
+        "wikidata": "Q4303099"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3199049525,
+      "lat": 50.176796,
+      "lon": 6.8963353,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Vulkaneifel",
+        "ref": "120"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3407755037,
+      "lat": 50.2111271,
+      "lon": 6.9765811,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Ulmen",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3757622188,
+      "lat": 50.328394,
+      "lon": 7.4064863,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Ochtendung",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4159253170,
+      "lat": 50.4139064,
+      "lon": 7.5810087,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bendorf / Neuwied",
+        "ref": "11"
+      }
+    }
+  ]
+}

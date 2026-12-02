@@ -1,0 +1,495 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T10:52:34Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 28306858,
+      "lat": 53.2068233,
+      "lon": 8.2270711,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10770",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10771",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10769",
+        "highway": "motorway_junction",
+        "name": "Kreuz Oldenburg-Nord",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 28306958,
+      "lat": 53.2779682,
+      "lon": 8.1566953,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10772",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "54421",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10771",
+        "highway": "motorway_junction",
+        "name": "Hahn-Lehmden",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 28307295,
+      "lat": 53.5441594,
+      "lon": 8.0441275,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10779",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10780",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10778",
+        "highway": "motorway_junction",
+        "name": "Fedderwarden",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29350115,
+      "lat": 53.5294323,
+      "lon": 8.0107918,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10778",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10779",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10777",
+        "highway": "motorway_junction",
+        "name": "Wilhelmshavener Kreuz",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 72660283,
+      "lat": 53.2144633,
+      "lon": 8.2183117,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10770",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10771",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10769",
+        "highway": "motorway_junction",
+        "name": "Kreuz Oldenburg-Nord",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 72670411,
+      "lat": 53.1411613,
+      "lon": 8.2760671,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10768",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "38875",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10767",
+        "highway": "motorway_junction",
+        "name": "Oldenburg-Hafen",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 74809897,
+      "lat": 53.1648015,
+      "lon": 8.2713434,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10769",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10770",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "38875",
+        "highway": "motorway_junction",
+        "name": "Oldenburg-Ohmstede",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 74812239,
+      "lat": 53.1674866,
+      "lon": 8.2701291,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10769",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10770",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "38875",
+        "highway": "motorway_junction",
+        "name": "Oldenburg-Ohmstede",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 95862976,
+      "lat": 53.3254046,
+      "lon": 8.137766,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10773",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10774",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "54421",
+        "highway": "motorway_junction",
+        "name": "Jaderberg",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 95871001,
+      "lat": 53.3751402,
+      "lon": 8.1236209,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10774",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59314",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10773",
+        "highway": "motorway_junction",
+        "name": "Varel / Obenstrohe",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 258064495,
+      "lat": 53.3964904,
+      "lon": 8.1039577,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10775",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10776",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59314",
+        "highway": "motorway_junction",
+        "name": "Varel/Bockhorn",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 267083882,
+      "lat": 53.2396121,
+      "lon": 8.1775769,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10771",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10772",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10770",
+        "highway": "motorway_junction",
+        "name": "Rastede",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 267083894,
+      "lat": 53.246457,
+      "lon": 8.1753619,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10771",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10772",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10770",
+        "highway": "motorway_junction",
+        "name": "Rastede",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 269296247,
+      "lat": 53.5593516,
+      "lon": 8.0788767,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10780",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10781",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10779",
+        "highway": "motorway_junction",
+        "name": "Wilhelmshaven",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 270597944,
+      "lat": 53.4494375,
+      "lon": 8.0236316,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10776",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10777",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10775",
+        "highway": "motorway_junction",
+        "name": "Zetel",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 270762796,
+      "lat": 53.5213623,
+      "lon": 8.0019951,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10778",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10779",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10777",
+        "highway": "motorway_junction",
+        "name": "Wilhelmshavener Kreuz",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 272268572,
+      "lat": 53.5594636,
+      "lon": 8.0798099,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10780",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10781",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10779",
+        "highway": "motorway_junction",
+        "name": "Wilhelmshaven",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 275658092,
+      "lat": 53.3305204,
+      "lon": 8.1357046,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10773",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10774",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "54421",
+        "highway": "motorway_junction",
+        "name": "Jaderberg",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 283385530,
+      "lat": 53.570684,
+      "lon": 8.1075738,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10781",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10782",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10780",
+        "highway": "motorway_junction",
+        "name": "Fedderwardergroden",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 286748574,
+      "lat": 53.4446587,
+      "lon": 8.0282421,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10776",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10777",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10775",
+        "highway": "motorway_junction",
+        "name": "Zetel",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 389083737,
+      "lat": 53.3813159,
+      "lon": 8.120432,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10774",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59314",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10773",
+        "highway": "motorway_junction",
+        "name": "Varel / Obenstrohe",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1116648435,
+      "lat": 53.547944,
+      "lon": 8.0521127,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Fedderwarden",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1373446378,
+      "lat": 53.280713,
+      "lon": 8.1545658,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10772",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "54421",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10771",
+        "highway": "motorway_junction",
+        "name": "Hahn-Lehmden",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1393865106,
+      "lat": 53.5462633,
+      "lon": 8.0488211,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Fedderwarden",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1493121314,
+      "lat": 53.5733652,
+      "lon": 8.1105958,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Voslapp",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1557651162,
+      "lat": 53.5645038,
+      "lon": 8.0975836,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10781",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10782",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10780",
+        "highway": "motorway_junction",
+        "name": "Fedderwardergroden",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1588475187,
+      "lat": 53.3969457,
+      "lon": 8.1033526,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10775",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10776",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59314",
+        "highway": "motorway_junction",
+        "name": "Varel/Bockhorn",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1862000593,
+      "lat": 53.2161217,
+      "lon": 8.2164341,
+      "tags": {
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2092522927,
+      "lat": 53.4847425,
+      "lon": 8.0066013,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10777",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10778",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10776",
+        "highway": "motorway_junction",
+        "name": "Sande",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2092522982,
+      "lat": 53.489514,
+      "lon": 8.0018373,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10777",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10778",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10776",
+        "highway": "motorway_junction",
+        "name": "Sande",
+        "ref": "6"
+      }
+    }
+  ]
+}

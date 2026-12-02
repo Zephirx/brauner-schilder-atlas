@@ -1,0 +1,1521 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T10:46:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 162756,
+      "lat": 50.0522978,
+      "lon": 8.2468895,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12159",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12160",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12158",
+        "highway": "motorway_junction",
+        "name": "Wiesbaden-Biebrich",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 470993,
+      "lat": 50.1277335,
+      "lon": 8.5759238,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Eschborner Dreieck",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 471349,
+      "lat": 50.1289804,
+      "lon": 8.5673956,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Eschborn",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 506997,
+      "lat": 50.1178384,
+      "lon": 8.5403538,
+      "tags": {
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 507070,
+      "lat": 50.0556072,
+      "lon": 8.3805727,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12165",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12166",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12164",
+        "highway": "motorway_junction",
+        "name": "Wiesbadener Kreuz",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 507083,
+      "lat": 50.1322791,
+      "lon": 8.6515955,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12180",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12179",
+        "alt_name": "Miquelknoten",
+        "highway": "motorway_junction",
+        "loc_name": "Miquel-Knoten",
+        "name": "Frankfurt-Miquelallee",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 507110,
+      "lat": 50.1261473,
+      "lon": 8.5614392,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12177",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12178",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12176",
+        "highway": "motorway_junction",
+        "name": "Eschborner Dreieck",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 507123,
+      "lat": 50.133311,
+      "lon": 8.5838819,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "both",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12178",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12179",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12177",
+        "highway": "motorway_junction",
+        "name": "Nordwestkreuz Frankfurt",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 507138,
+      "lat": 50.1323257,
+      "lon": 8.6126264,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12179",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12180",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12178",
+        "highway": "motorway_junction",
+        "name": "Frankfurt-Ludwig-Landmann-Straße",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 507140,
+      "lat": 50.0938788,
+      "lon": 8.4834584,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12172",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12173",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12171",
+        "highway": "motorway_junction",
+        "name": "Frankfurt-Zeilsheim",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 507196,
+      "lat": 50.0498807,
+      "lon": 8.2974679,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12161",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12162",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12160",
+        "highway": "motorway_junction",
+        "name": "Wiesbaden-Erbenheim",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 507246,
+      "lat": 50.0556087,
+      "lon": 8.4079564,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12166",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12167",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12165",
+        "highway": "motorway_junction",
+        "name": "Diedenbergen",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 507256,
+      "lat": 50.0557076,
+      "lon": 8.3926649,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12165",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12166",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12164",
+        "highway": "motorway_junction",
+        "name": "Wiesbadener Kreuz",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 507361,
+      "lat": 50.1348299,
+      "lon": 8.6199274,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12179",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12180",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12178",
+        "highway": "motorway_junction",
+        "name": "Frankfurt-Ludwig-Landmann-Straße",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 507380,
+      "lat": 50.1306875,
+      "lon": 8.577856,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12177",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12178",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12176",
+        "highway": "motorway_junction",
+        "name": "Eschborner Dreieck;Eschborn",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 507397,
+      "lat": 50.1121913,
+      "lon": 8.5243538,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12173",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12174",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12172",
+        "highway": "motorway_junction",
+        "name": "Kelkheim",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 507401,
+      "lat": 50.1319155,
+      "lon": 8.6583606,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12180",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12179",
+        "alt_name": "Miquelknoten",
+        "highway": "motorway_junction",
+        "loc_name": "Miquel-Knoten",
+        "name": "Frankfurt-Miquelallee",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 516051,
+      "lat": 50.1338338,
+      "lon": 8.5970391,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "both",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12178",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12179",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12177",
+        "highway": "motorway_junction",
+        "name": "Nordwestkreuz Frankfurt",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 544291,
+      "lat": 50.1322553,
+      "lon": 8.6118379,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Frankfurt-Ludwig-Landmann-Straße",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12455895,
+      "lat": 50.2392667,
+      "lon": 9.2946779,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12195",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12196",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12194",
+        "highway": "motorway_junction",
+        "name": "Bad Orb/Wächtersbach",
+        "ref": "45"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12456168,
+      "lat": 50.3285529,
+      "lon": 9.474359,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "20108",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "20109",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12197",
+        "highway": "motorway_junction",
+        "name": "Schlüchtern-Süd",
+        "ref": "48"
+      }
+    },
+    {
+      "type": "node",
+      "id": 20865737,
+      "lat": 50.163473,
+      "lon": 9.0184812,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12189",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12190",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12188",
+        "highway": "motorway_junction",
+        "name": "Langenselbolder Dreieck",
+        "ref": "42;39"
+      }
+    },
+    {
+      "type": "node",
+      "id": 24498176,
+      "lat": 50.1926299,
+      "lon": 9.1097232,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12191",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12192",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12190",
+        "highway": "motorway_junction",
+        "name": "Gründau-Rothenbergen",
+        "ref": "41"
+      }
+    },
+    {
+      "type": "node",
+      "id": 24498252,
+      "lat": 50.1923539,
+      "lon": 9.1820353,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12193",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59661",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12192",
+        "highway": "motorway_junction",
+        "name": "Gelnhausen-West",
+        "ref": "43"
+      }
+    },
+    {
+      "type": "node",
+      "id": 24498272,
+      "lat": 50.2000185,
+      "lon": 9.2223202,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12194",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12195",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59661",
+        "highway": "motorway_junction",
+        "name": "Gelnhausen-Ost",
+        "ref": "44"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25265113,
+      "lat": 50.1423938,
+      "lon": 8.9914521,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12188",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12189",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12187",
+        "highway": "motorway_junction",
+        "name": "Hanauer Kreuz",
+        "ref": "43;38"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25609988,
+      "lat": 50.0555237,
+      "lon": 8.4324678,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12167",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12168",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12166",
+        "highway": "motorway_junction",
+        "name": "Hofheim am Taunus",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25886271,
+      "lat": 50.3159968,
+      "lon": 9.4307903,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12197",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "20108",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12196",
+        "highway": "motorway_junction",
+        "name": "Steinau a.d. Straße",
+        "official_name": "Steinau an der Straße",
+        "ref": "47"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25886289,
+      "lat": 50.3280096,
+      "lon": 9.472915,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "20108",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "20109",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12197",
+        "highway": "motorway_junction",
+        "name": "Schlüchtern-Süd",
+        "ref": "48"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27089727,
+      "lat": 50.0525798,
+      "lon": 8.2596349,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12160",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12161",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12159",
+        "highway": "motorway_junction",
+        "name": "Wiesbaden-Mainzer Straße",
+        "ref": "5",
+        "was:highway": "motorway_junction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27089812,
+      "lat": 50.0501592,
+      "lon": 8.2873182,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12161",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12162",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12160",
+        "highway": "motorway_junction",
+        "name": "Wiesbaden-Erbenheim",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27422150,
+      "lat": 50.075497,
+      "lon": 8.4782477,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12170",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12171",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12168",
+        "destination": "Hattersheim-Stadtmitte",
+        "highway": "motorway_junction",
+        "name": "Hattersheim-Ost",
+        "ref": "12b"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27435468,
+      "lat": 50.2342961,
+      "lon": 9.287345,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12195",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12196",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12194",
+        "highway": "motorway_junction",
+        "name": "Bad Orb/Wächtersbach",
+        "ref": "45"
+      }
+    },
+    {
+      "type": "node",
+      "id": 28463036,
+      "lat": 50.052651,
+      "lon": 8.2137483,
+      "tags": {
+        "highway": "motorway_junction",
+        "layer": "3",
+        "name": "Schiersteiner Kreuz",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 28602934,
+      "lat": 50.052431,
+      "lon": 8.2182663,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12158",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12159",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12157",
+        "highway": "motorway_junction",
+        "name": "Schiersteiner Kreuz",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 28602943,
+      "lat": 50.052887,
+      "lon": 8.2098171,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Schiersteiner Kreuz",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 28602988,
+      "lat": 50.0524069,
+      "lon": 8.2432831,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12159",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12160",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12158",
+        "highway": "motorway_junction",
+        "name": "Wiesbaden-Biebrich",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29909007,
+      "lat": 50.4900882,
+      "lon": 9.7035971,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43411",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43412",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "43410",
+        "highway": "motorway_junction",
+        "name": "Eichenzell",
+        "ref": "54"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30416312,
+      "lat": 50.1465014,
+      "lon": 8.8563255,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12185",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12186",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12184",
+        "highway": "motorway_junction",
+        "name": "Hanau-West",
+        "ref": "35"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30910474,
+      "lat": 50.1380913,
+      "lon": 8.9746568,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12188",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12189",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12187",
+        "highway": "motorway_junction",
+        "name": "Hanauer Kreuz",
+        "ref": "38"
+      }
+    },
+    {
+      "type": "node",
+      "id": 31192032,
+      "lat": 50.0527489,
+      "lon": 8.2066211,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12158",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12159",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12157",
+        "highway": "motorway_junction",
+        "name": "Schiersteiner Kreuz",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 31192322,
+      "lat": 50.0499079,
+      "lon": 8.1723202,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wiesbaden-Frauenstein",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 34959655,
+      "lat": 50.1476822,
+      "lon": 8.8246966,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12184",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12185",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12183",
+        "highway": "motorway_junction",
+        "name": "Maintal-Dörnigheim",
+        "ref": "34"
+      }
+    },
+    {
+      "type": "node",
+      "id": 39751651,
+      "lat": 50.0977558,
+      "lon": 8.485633,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12172",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12173",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12171",
+        "highway": "motorway_junction",
+        "name": "Frankfurt-Zeilsheim",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 59665315,
+      "lat": 50.1434826,
+      "lon": 8.961807,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12187",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12188",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12186",
+        "highway": "motorway_junction",
+        "name": "Erlensee",
+        "ref": "37"
+      }
+    },
+    {
+      "type": "node",
+      "id": 61147614,
+      "lat": 50.1141992,
+      "lon": 8.5303818,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12174",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12175",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12173",
+        "highway": "motorway_junction",
+        "name": "Frankfurt-Höchst",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 61148377,
+      "lat": 50.1163944,
+      "lon": 8.5358378,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12174",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12175",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12173",
+        "highway": "motorway_junction",
+        "name": "Frankfurt-Höchst",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 70707814,
+      "lat": 50.3906554,
+      "lon": 9.5346909,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rasthof Distelrasen",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 73729952,
+      "lat": 50.1442257,
+      "lon": 8.8053305,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12183",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12184",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12182",
+        "highway": "motorway_junction",
+        "name": "Maintal-Bischofsheim",
+        "ref": "33"
+      }
+    },
+    {
+      "type": "node",
+      "id": 73732836,
+      "lat": 50.1444555,
+      "lon": 8.8074071,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12183",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12184",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12182",
+        "highway": "motorway_junction",
+        "name": "Maintal-Bischofsheim",
+        "ref": "33"
+      }
+    },
+    {
+      "type": "node",
+      "id": 248759428,
+      "lat": 50.1480948,
+      "lon": 8.8261798,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12184",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12185",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12183",
+        "highway": "motorway_junction",
+        "name": "Maintal-Dörnigheim",
+        "ref": "34"
+      }
+    },
+    {
+      "type": "node",
+      "id": 249826263,
+      "lat": 50.2747086,
+      "lon": 9.3732051,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12196",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12197",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12195",
+        "highway": "motorway_junction",
+        "name": "Bad Soden-Salmünster",
+        "ref": "46"
+      }
+    },
+    {
+      "type": "node",
+      "id": 256328255,
+      "lat": 50.1200145,
+      "lon": 8.545862,
+      "tags": {
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 257397542,
+      "lat": 50.1550807,
+      "lon": 8.9005917,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12186",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12187",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12185",
+        "highway": "motorway_junction",
+        "name": "Hanau-Nord",
+        "ref": "36"
+      }
+    },
+    {
+      "type": "node",
+      "id": 257509852,
+      "lat": 50.0801946,
+      "lon": 8.4847858,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12171",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12172",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12170",
+        "highway": "motorway_junction",
+        "name": "Krifteler Dreieck",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 260784713,
+      "lat": 50.192723,
+      "lon": 9.1073122,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12191",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12192",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12190",
+        "highway": "motorway_junction",
+        "name": "Gründau-Rothenbergen",
+        "ref": "41"
+      }
+    },
+    {
+      "type": "node",
+      "id": 266493717,
+      "lat": 50.066015,
+      "lon": 8.4638309,
+      "tags": {
+        "destination": "Hattersheim-West;Hattersheim-Okriftel",
+        "highway": "motorway_junction",
+        "name": "Hattersheim-West",
+        "ref": "12a"
+      }
+    },
+    {
+      "type": "node",
+      "id": 266507233,
+      "lat": 50.148481,
+      "lon": 8.9508116,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12187",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12188",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12186",
+        "highway": "motorway_junction",
+        "name": "Erlensee",
+        "ref": "37"
+      }
+    },
+    {
+      "type": "node",
+      "id": 266510058,
+      "lat": 50.3198906,
+      "lon": 9.4375094,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12197",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "20108",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12196",
+        "highway": "motorway_junction",
+        "name": "Steinau a.d. Straße",
+        "official_name": "Steinau an der Straße",
+        "ref": "47"
+      }
+    },
+    {
+      "type": "node",
+      "id": 286895875,
+      "lat": 50.1260264,
+      "lon": 8.5612123,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "both",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12176",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12177",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12175",
+        "highway": "motorway_junction",
+        "name": "Eschborn",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 292066959,
+      "lat": 50.1699065,
+      "lon": 9.0224504,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12189",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12190",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12188",
+        "highway": "motorway_junction",
+        "name": "Langenselbolder Dreieck",
+        "ref": "39"
+      }
+    },
+    {
+      "type": "node",
+      "id": 760717736,
+      "lat": 50.4448956,
+      "lon": 9.6117306,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Neuhof-Süd",
+        "ref": "51"
+      }
+    },
+    {
+      "type": "node",
+      "id": 760717783,
+      "lat": 50.4656512,
+      "lon": 9.6409937,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "14.0",
+        "TMC:cid_58:tabcd_1:LocationCode": "6902",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43410",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "45087",
+        "highway": "motorway_junction",
+        "name": "Neuhof-Nord",
+        "ref": "52"
+      }
+    },
+    {
+      "type": "node",
+      "id": 760717791,
+      "lat": 50.4684182,
+      "lon": 9.6471466,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "14.0",
+        "TMC:cid_58:tabcd_1:LocationCode": "6902",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43410",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "45087",
+        "highway": "motorway_junction",
+        "name": "Neuhof-Nord",
+        "ref": "52"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1562395966,
+      "lat": 50.0498914,
+      "lon": 8.1757044,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wiesbaden-Frauenstein",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1580313947,
+      "lat": 50.1717085,
+      "lon": 9.0444357,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12190",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12191",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12189",
+        "highway": "motorway_junction",
+        "name": "Langenselbold",
+        "ref": "40"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1589835462,
+      "lat": 50.191736,
+      "lon": 9.1785439,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12193",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59661",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12192",
+        "highway": "motorway_junction",
+        "name": "Gelnhausen-West",
+        "ref": "43"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1591412060,
+      "lat": 50.2750243,
+      "lon": 9.3736381,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12196",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12197",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12195",
+        "highway": "motorway_junction",
+        "name": "Bad Soden-Salmünster",
+        "ref": "46"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1595428350,
+      "lat": 50.3820485,
+      "lon": 9.5240711,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "20109",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "45086",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "20108",
+        "highway": "motorway_junction",
+        "name": "Schlüchtern-Nord",
+        "ref": "49"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1595428366,
+      "lat": 50.3834478,
+      "lon": 9.5265757,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "20109",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "45086",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "20108",
+        "highway": "motorway_junction",
+        "name": "Schlüchtern-Nord",
+        "ref": "49"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1596690078,
+      "lat": 50.416578,
+      "lon": 9.5724367,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "45086",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "45087",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "20109",
+        "highway": "motorway_junction",
+        "name": "Flieden",
+        "ref": "50"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1596690079,
+      "lat": 50.4200559,
+      "lon": 9.5760676,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "45086",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "45087",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "20109",
+        "highway": "motorway_junction",
+        "name": "Flieden",
+        "ref": "50"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1598125848,
+      "lat": 50.4899186,
+      "lon": 9.7027786,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43411",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43412",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "43410",
+        "highway": "motorway_junction",
+        "name": "Eichenzell",
+        "ref": "54"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1598125850,
+      "lat": 50.4858288,
+      "lon": 9.6827928,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43410",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43411",
+        "highway": "motorway_junction",
+        "name": "Fulda-Süd",
+        "ref": "53"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1598125851,
+      "lat": 50.4864988,
+      "lon": 9.6853884,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Fulda-Süd",
+        "ref": "53"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1598125852,
+      "lat": 50.4870547,
+      "lon": 9.6889249,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Fulda-Süd",
+        "ref": "53"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1598125853,
+      "lat": 50.4877857,
+      "lon": 9.6915208,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43410",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43411",
+        "highway": "motorway_junction",
+        "name": "Fulda-Süd",
+        "ref": "53"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1600340866,
+      "lat": 50.4883622,
+      "lon": 9.7116768,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43412",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "43411",
+        "highway": "motorway_junction",
+        "name": "Dreieck Fulda",
+        "ref": "55"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1601552594,
+      "lat": 50.1989572,
+      "lon": 9.2201249,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12194",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12195",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59661",
+        "highway": "motorway_junction",
+        "name": "Gelnhausen-Ost",
+        "ref": "44"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1601552599,
+      "lat": 50.1999752,
+      "lon": 9.1386987,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12192",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12193",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12191",
+        "highway": "motorway_junction",
+        "name": "Gründau-Lieblos",
+        "ref": "42"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1601552610,
+      "lat": 50.2000732,
+      "lon": 9.1400401,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12192",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12193",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12191",
+        "highway": "motorway_junction",
+        "name": "Gründau-Lieblos",
+        "ref": "42"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1601552618,
+      "lat": 50.4423734,
+      "lon": 9.6066597,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "45087",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "45086",
+        "highway": "motorway_junction",
+        "name": "Neuhof-Süd",
+        "ref": "51"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1644847305,
+      "lat": 50.0693742,
+      "lon": 8.4693115,
+      "tags": {
+        "destination": "Hattersheim-West;Hattersheim-Okriftel",
+        "highway": "motorway_junction",
+        "name": "Hattersheim-West",
+        "ref": "12a"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1677677302,
+      "lat": 50.0555182,
+      "lon": 8.399705,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12166",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12167",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12165",
+        "highway": "motorway_junction",
+        "name": "Diedenbergen",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1677677308,
+      "lat": 50.0874869,
+      "lon": 8.48527,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "11.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12171",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12172",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12170",
+        "highway": "motorway_junction",
+        "name": "Krifteler Dreieck",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1677677311,
+      "lat": 50.0557728,
+      "lon": 8.3729253,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12164",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12165",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12163",
+        "highway": "motorway_junction",
+        "name": "Wallau",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1677677319,
+      "lat": 50.0557128,
+      "lon": 8.3369872,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12163",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12164",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12162",
+        "highway": "motorway_junction",
+        "name": "Wiesbaden-Nordenstadt",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1677677320,
+      "lat": 50.0558416,
+      "lon": 8.3437418,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12163",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12164",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12162",
+        "highway": "motorway_junction",
+        "name": "Wiesbaden-Nordenstadt",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1677677717,
+      "lat": 50.0556289,
+      "lon": 8.3708627,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12164",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12165",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12163",
+        "highway": "motorway_junction",
+        "name": "Wallau",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1899225266,
+      "lat": 50.1722967,
+      "lon": 9.046805,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12190",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12191",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12189",
+        "highway": "motorway_junction",
+        "name": "Langenselbold",
+        "ref": "40"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2398265843,
+      "lat": 50.0553839,
+      "lon": 8.4325064,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12167",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12168",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12166",
+        "highway": "motorway_junction",
+        "name": "Hofheim am Taunus",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2864505880,
+      "lat": 50.1280602,
+      "lon": 8.5650712,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "both",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12176",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12177",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12175",
+        "highway": "motorway_junction",
+        "name": "Eschborn",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2887093386,
+      "lat": 50.1547488,
+      "lon": 8.9174708,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12186",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12187",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12185",
+        "highway": "motorway_junction",
+        "name": "Hanau-Nord",
+        "ref": "36"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3297180330,
+      "lat": 50.0527936,
+      "lon": 8.2642938,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12160",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12161",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12159",
+        "highway": "motorway_junction",
+        "name": "Wiesbaden-Mainzer Straße",
+        "ref": "5"
+      }
+    }
+  ]
+}

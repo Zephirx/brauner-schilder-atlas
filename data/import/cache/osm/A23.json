@@ -1,0 +1,695 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T10:47:22Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 131407,
+      "lat": 54.169217,
+      "lon": 9.0862107,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10637",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10638",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "44674",
+        "highway": "motorway_junction",
+        "name": "Heide-Süd",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 131464,
+      "lat": 53.9601325,
+      "lon": 9.4911912,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10632",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "44672",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10631",
+        "highway": "motorway_junction",
+        "name": "Itzehoe-Nord",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 20696491,
+      "lat": 53.6279429,
+      "lon": 9.8744135,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10620",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10621",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10619",
+        "highway": "motorway_junction",
+        "name": "Halstenbek-Krupunder",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 20696555,
+      "lat": 53.6481758,
+      "lon": 9.8252596,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10622",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10623",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10621",
+        "highway": "motorway_junction",
+        "name": "Pinneberg-Süd",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 20696643,
+      "lat": 53.6488978,
+      "lon": 9.8239619,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10622",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10623",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10621",
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Pinneberg-Süd",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 31630950,
+      "lat": 53.8948393,
+      "lon": 9.5170166,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10630",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "49329",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10629",
+        "highway": "motorway_junction",
+        "name": "Itzehoe-Süd",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 46718276,
+      "lat": 54.1188678,
+      "lon": 9.2586934,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10636",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "44674",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10635",
+        "highway": "motorway_junction",
+        "name": "Albersdorf",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 89399395,
+      "lat": 53.6401507,
+      "lon": 9.8384567,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10621",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10622",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10620",
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Halstenbek/Rellingen",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 89399398,
+      "lat": 53.639785,
+      "lon": 9.8390268,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10621",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10622",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10620",
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Halstenbek/Rellingen",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 95170897,
+      "lat": 53.6298282,
+      "lon": 9.8674366,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10620",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10621",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10619",
+        "highway": "motorway_junction",
+        "name": "Halstenbek-Krupunder",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 95171201,
+      "lat": 53.6546807,
+      "lon": 9.8211244,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10623",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10624",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10622",
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Pinneberg-Mitte",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 95171258,
+      "lat": 53.6555014,
+      "lon": 9.8211523,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10623",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10624",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10622",
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Pinneberg-Mitte",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 95204661,
+      "lat": 53.6768162,
+      "lon": 9.7995247,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10624",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "44670",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10623",
+        "highway": "motorway_junction",
+        "name": "Pinneberg-Nord",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 95204711,
+      "lat": 53.6783591,
+      "lon": 9.7975285,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10624",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "44670",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10623",
+        "highway": "motorway_junction",
+        "name": "Pinneberg-Nord",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 95205148,
+      "lat": 53.7151083,
+      "lon": 9.7591196,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10625",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10626",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "44670",
+        "highway": "motorway_junction",
+        "name": "Tornesch",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 95205195,
+      "lat": 53.7184023,
+      "lon": 9.7519009,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10625",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10626",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "44670",
+        "highway": "motorway_junction",
+        "name": "Tornesch",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 95205447,
+      "lat": 53.7442432,
+      "lon": 9.712691,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10626",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10627",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10625",
+        "highway": "motorway_junction",
+        "name": "Elmshorn",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 95205492,
+      "lat": 53.7457987,
+      "lon": 9.7117965,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10626",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10627",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10625",
+        "highway": "motorway_junction",
+        "name": "Elmshorn",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 95771094,
+      "lat": 53.8092663,
+      "lon": 9.6713015,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10627",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "44671",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10626",
+        "highway": "motorway_junction",
+        "name": "Horst / Elmshorn",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 95771096,
+      "lat": 53.8044266,
+      "lon": 9.6804394,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10627",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "44671",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10626",
+        "highway": "motorway_junction",
+        "name": "Horst / Elmshorn",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 95772029,
+      "lat": 53.8413353,
+      "lon": 9.6046606,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10628",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10629",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "44671",
+        "highway": "motorway_junction",
+        "name": "Hohenfelde",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 95772066,
+      "lat": 53.8434852,
+      "lon": 9.599308,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10628",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10629",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "44671",
+        "highway": "motorway_junction",
+        "name": "Hohenfelde",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 95772162,
+      "lat": 53.8707474,
+      "lon": 9.5613323,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10629",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10630",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10628",
+        "highway": "motorway_junction",
+        "name": "Lägerdorf",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 95772249,
+      "lat": 53.8714215,
+      "lon": 9.5603441,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10629",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10630",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10628",
+        "highway": "motorway_junction",
+        "name": "Lägerdorf",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 189225673,
+      "lat": 54.1903326,
+      "lon": 9.0462289,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10638",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10637",
+        "highway": "motorway_junction",
+        "name": "Heide-West",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 189234486,
+      "lat": 54.1689118,
+      "lon": 9.0890293,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10637",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10638",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "44674",
+        "highway": "motorway_junction",
+        "name": "Heide-Süd",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 189350309,
+      "lat": 54.1891673,
+      "lon": 9.0465369,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10638",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10637",
+        "highway": "motorway_junction",
+        "name": "Heide-West",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 190935135,
+      "lat": 54.0731019,
+      "lon": 9.296147,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10635",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10636",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "44564",
+        "highway": "motorway_junction",
+        "name": "Schafstedt",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 190936015,
+      "lat": 54.0752251,
+      "lon": 9.2827564,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10635",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10636",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "44564",
+        "highway": "motorway_junction",
+        "name": "Schafstedt",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 279993182,
+      "lat": 53.9583267,
+      "lon": 9.4909033,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10632",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "44672",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10631",
+        "highway": "motorway_junction",
+        "name": "Itzehoe-Nord",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 281253264,
+      "lat": 54.0582295,
+      "lon": 9.3667841,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10634",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "44673",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10633",
+        "highway": "motorway_junction",
+        "name": "Hanerau-Hademarschen",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 281758666,
+      "lat": 54.0304306,
+      "lon": 9.4421541,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10633",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10634",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "44672",
+        "highway": "motorway_junction",
+        "name": "Schenefeld",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 283280558,
+      "lat": 54.0293976,
+      "lon": 9.4440257,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10633",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10634",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "44672",
+        "highway": "motorway_junction",
+        "name": "Schenefeld",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 283281588,
+      "lat": 54.0588018,
+      "lon": 9.3642672,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10634",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "44673",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10633",
+        "highway": "motorway_junction",
+        "name": "Hanerau-Hademarschen",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 321711202,
+      "lat": 53.9349751,
+      "lon": 9.482944,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10631",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10632",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "49329",
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Itzehoe-Mitte",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 338910065,
+      "lat": 54.1155941,
+      "lon": 9.259809,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10636",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "44674",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10635",
+        "highway": "motorway_junction",
+        "name": "Albersdorf",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1412129834,
+      "lat": 53.6202783,
+      "lon": 9.9047841,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10619",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10620",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10618",
+        "highway": "motorway_junction",
+        "name": "Hamburg-Eidelstedt",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1412129883,
+      "lat": 53.6166979,
+      "lon": 9.9104582,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Hamburg-Nordwest",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1412142435,
+      "lat": 53.6169255,
+      "lon": 9.910608,
+      "tags": {
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Hamburg-Eidelstedt",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1587353771,
+      "lat": 53.8974027,
+      "lon": 9.5113042,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Itzehoe-Süd",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1593398851,
+      "lat": 53.9342085,
+      "lon": 9.4826217,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10631",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10632",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "49329",
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Itzehoe-Mitte",
+        "ref": "9"
+      }
+    }
+  ]
+}

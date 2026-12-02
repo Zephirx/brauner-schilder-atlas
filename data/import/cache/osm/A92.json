@@ -1,0 +1,1018 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T10:46:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 129082,
+      "lat": 48.2313493,
+      "lon": 11.5424242,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12816",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12817",
+        "highway": "motorway_junction",
+        "name": "Dreieck München-Feldmoching",
+        "ref": "1",
+        "tmc": "DE:12816"
+      }
+    },
+    {
+      "type": "node",
+      "id": 129095,
+      "lat": 48.2524286,
+      "lon": 11.5328508,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12817",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12818",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12816",
+        "highway": "motorway_junction",
+        "name": "Oberschleißheim",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 129100,
+      "lat": 48.2524403,
+      "lon": 11.5325551,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12817",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12818",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12816",
+        "highway": "motorway_junction",
+        "name": "Oberschleißheim",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 129141,
+      "lat": 48.3124994,
+      "lon": 11.6130038,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12819",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "31769",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12818",
+        "highway": "motorway_junction",
+        "name": "Kreuz Neufahrn;Eching-Ost",
+        "ref": "4",
+        "smoothness": "good"
+      }
+    },
+    {
+      "type": "node",
+      "id": 129155,
+      "lat": 48.3238102,
+      "lon": 11.6362915,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Eching-Ost;Kreuz Neufahrn",
+        "ref": "4",
+        "smoothness": "good"
+      }
+    },
+    {
+      "type": "node",
+      "id": 129177,
+      "lat": 48.3335504,
+      "lon": 11.6970532,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12820",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12821",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "31769",
+        "highway": "motorway_junction",
+        "name": "Freising-Süd",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 129180,
+      "lat": 48.3342048,
+      "lon": 11.6995339,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12820",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12821",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "31769",
+        "highway": "motorway_junction",
+        "name": "Freising-Süd",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 129197,
+      "lat": 48.3471582,
+      "lon": 11.7215534,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12821",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "60765",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12820",
+        "highway": "motorway_junction",
+        "name": "Dreieck München-Flughafen",
+        "ref": "6",
+        "smoothness": "good",
+        "wikidata": "Q13427730"
+      }
+    },
+    {
+      "type": "node",
+      "id": 129230,
+      "lat": 48.3876933,
+      "lon": 11.7800117,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12823",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12824",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12822",
+        "highway": "motorway_junction",
+        "name": "Freising-Ost",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 129385,
+      "lat": 48.57329,
+      "lon": 12.1329255,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12829",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12830",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12828",
+        "highway": "motorway_junction",
+        "name": "Landshut-Nord",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 129386,
+      "lat": 48.5738399,
+      "lon": 12.1343906,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12829",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12830",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12828",
+        "highway": "motorway_junction",
+        "name": "Landshut-Nord",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 129543,
+      "lat": 48.6561312,
+      "lon": 12.4683145,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12833",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "31768",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "60770",
+        "highway": "motorway_junction",
+        "name": "Dingolfing-Mitte",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 129573,
+      "lat": 48.6629645,
+      "lon": 12.5259045,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "31768",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12834",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12833",
+        "highway": "motorway_junction",
+        "name": "Dingolfing-Ost",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 129628,
+      "lat": 48.6898212,
+      "lon": 12.6533918,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "60772",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12835",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12834",
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 129633,
+      "lat": 48.6905649,
+      "lon": 12.6563173,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "60772",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12835",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12834",
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 129639,
+      "lat": 48.6961766,
+      "lon": 12.6748082,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12835",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12836",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "60772",
+        "highway": "motorway_junction",
+        "name": "Landau an der Isar",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 129754,
+      "lat": 48.8019317,
+      "lon": 12.8770268,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "60776",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12839",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12838",
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 129778,
+      "lat": 48.7971235,
+      "lon": 12.9052774,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12839",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12840",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "60776",
+        "highway": "motorway_junction",
+        "name": "Plattling-Nord",
+        "ref": "27"
+      }
+    },
+    {
+      "type": "node",
+      "id": 357734,
+      "lat": 48.6960971,
+      "lon": 12.674893,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12835",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12836",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "60772",
+        "highway": "motorway_junction",
+        "name": "Landau an der Isar",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 399068,
+      "lat": 48.7895707,
+      "lon": 12.8325659,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12838",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "60776",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "60774",
+        "highway": "motorway_junction",
+        "name": "Plattling-West",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 399763,
+      "lat": 48.814788,
+      "lon": 12.9354352,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12840",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12841",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12839",
+        "highway": "motorway_junction",
+        "name": "Kreuz Deggendorf",
+        "ref": "28"
+      }
+    },
+    {
+      "type": "node",
+      "id": 595349,
+      "lat": 48.629212,
+      "lon": 12.3255336,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "12.0",
+        "TMC:cid_58:tabcd_1:LocationCode": "12831",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "8067",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "60769",
+        "highway": "motorway_junction",
+        "name": "Wörth an der Isar",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1825168,
+      "lat": 48.3967422,
+      "lon": 11.856611,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12824",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "60767",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12823",
+        "check_date": "2024-03-15",
+        "highway": "motorway_junction",
+        "name": "Erding",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9489430,
+      "lat": 48.2974471,
+      "lon": 11.5814992,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12818",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12819",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12817",
+        "highway": "motorway_junction",
+        "name": "Unterschleißheim",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 20421481,
+      "lat": 48.5662156,
+      "lon": 12.0925681,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12828",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12829",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12827",
+        "highway": "motorway_junction",
+        "name": "Altdorf",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21309918,
+      "lat": 48.7971655,
+      "lon": 12.9039315,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12839",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12840",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "60776",
+        "highway": "motorway_junction",
+        "name": "Plattling-Nord",
+        "ref": "27"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21517185,
+      "lat": 48.6573843,
+      "lon": 12.4736851,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12833",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "31768",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "60770",
+        "highway": "motorway_junction",
+        "name": "Dingolfing-Mitte",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21582784,
+      "lat": 48.295996,
+      "lon": 11.5787853,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12818",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12819",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12817",
+        "highway": "motorway_junction",
+        "name": "Unterschleißheim",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25580569,
+      "lat": 48.7461691,
+      "lon": 12.7444913,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12837",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "60774",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12836",
+        "highway": "motorway_junction",
+        "name": "Wallersdorf-Nord",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25639798,
+      "lat": 48.5857573,
+      "lon": 12.1879552,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "14.0",
+        "TMC:cid_58:tabcd_1:LocationCode": "12830",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "7548",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12829",
+        "highway": "motorway_junction",
+        "name": "Landshut/Essenbach",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26194483,
+      "lat": 48.5352875,
+      "lon": 12.0719248,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12827",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12828",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12826",
+        "highway": "motorway_junction",
+        "name": "Landshut-West",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26194484,
+      "lat": 48.4821837,
+      "lon": 11.993051,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12826",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12827",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12825",
+        "highway": "motorway_junction",
+        "name": "Moosburg-Nord",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26196838,
+      "lat": 48.3740389,
+      "lon": 11.7482228,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12822",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12823",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "60765",
+        "highway": "motorway_junction",
+        "name": "Freising-Mitte",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27428120,
+      "lat": 48.3968751,
+      "lon": 11.8578302,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12824",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "60767",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12823",
+        "check_date": "2024-03-15",
+        "highway": "motorway_junction",
+        "name": "Erding",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27485339,
+      "lat": 48.3873293,
+      "lon": 11.7780202,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12823",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12824",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12822",
+        "highway": "motorway_junction",
+        "name": "Freising-Ost",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29998856,
+      "lat": 48.5678318,
+      "lon": 12.0976168,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12828",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12829",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12827",
+        "highway": "motorway_junction",
+        "name": "Altdorf",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30413580,
+      "lat": 48.728261,
+      "lon": 12.7288455,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12836",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12837",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12835",
+        "highway": "motorway_junction",
+        "name": "Wallersdorf-West",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30745401,
+      "lat": 48.8206032,
+      "lon": 12.9418363,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12840",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12841",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12839",
+        "highway": "motorway_junction",
+        "name": "Kreuz Deggendorf",
+        "ref": "28"
+      }
+    },
+    {
+      "type": "node",
+      "id": 173712689,
+      "lat": 48.5312075,
+      "lon": 12.0714078,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12827",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12828",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12826",
+        "highway": "motorway_junction",
+        "name": "Landshut-West",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 206099290,
+      "lat": 48.5857949,
+      "lon": 12.189431,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "14.0",
+        "TMC:cid_58:tabcd_1:LocationCode": "12830",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "7548",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12829",
+        "highway": "motorway_junction",
+        "name": "Landshut/Essenbach",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 265698326,
+      "lat": 48.6824835,
+      "lon": 12.6116432,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12834",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "60772",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "31768",
+        "highway": "motorway_junction",
+        "name": "Pilsting-Großköllnbach",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 265698334,
+      "lat": 48.6813396,
+      "lon": 12.6060487,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12834",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "60772",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "31768",
+        "highway": "motorway_junction",
+        "name": "Pilsting-Großköllnbach",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 267897551,
+      "lat": 48.6270092,
+      "lon": 12.3187851,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "12.0",
+        "TMC:cid_58:tabcd_1:LocationCode": "12831",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "8067",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "60769",
+        "highway": "motorway_junction",
+        "name": "Wörth an der Isar",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 292872709,
+      "lat": 48.8335696,
+      "lon": 12.9537237,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12841",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12840",
+        "highway": "motorway_junction",
+        "name": "Deggendorf-Mitte",
+        "ref": "29"
+      }
+    },
+    {
+      "type": "node",
+      "id": 315569092,
+      "lat": 48.7458164,
+      "lon": 12.7432247,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12837",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "60774",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12836",
+        "highway": "motorway_junction",
+        "name": "Wallersdorf-Nord",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 320621102,
+      "lat": 48.4456693,
+      "lon": 11.9618061,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12825",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12826",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "60767",
+        "highway": "motorway_junction",
+        "name": "Moosburg-Süd",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 320621211,
+      "lat": 48.4501037,
+      "lon": 11.9659638,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12825",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12826",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "60767",
+        "check_date": "2024-03-15",
+        "highway": "motorway_junction",
+        "name": "Moosburg-Süd",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 324882961,
+      "lat": 48.6178591,
+      "lon": 12.289736,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "14.0",
+        "TMC:cid_58:tabcd_1:LocationCode": "60769",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12831",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "7548",
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1394846267,
+      "lat": 48.6042138,
+      "lon": 12.2374207,
+      "tags": {
+        "destination": "B 15n;Regensburg",
+        "highway": "motorway_junction",
+        "name": "Kreuz Landshut",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1618156268,
+      "lat": 48.3712338,
+      "lon": 11.7447217,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12822",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12823",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "60765",
+        "highway": "motorway_junction",
+        "name": "Freising-Mitte",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1618156278,
+      "lat": 48.4793762,
+      "lon": 11.9909051,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12826",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12827",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12825",
+        "highway": "motorway_junction",
+        "name": "Moosburg-Nord",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1661566523,
+      "lat": 48.8309492,
+      "lon": 12.9508572,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12841",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12840",
+        "highway": "motorway_junction",
+        "name": "Deggendorf-Mitte",
+        "ref": "29"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1677677303,
+      "lat": 48.6617198,
+      "lon": 12.5208912,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "31768",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12834",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12833",
+        "highway": "motorway_junction",
+        "name": "Dingolfing-Ost",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1677677312,
+      "lat": 48.7258002,
+      "lon": 12.7269152,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12836",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12837",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12835",
+        "highway": "motorway_junction",
+        "name": "Wallersdorf-West",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1885305306,
+      "lat": 48.8019683,
+      "lon": 12.8750921,
+      "tags": {
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1944618306,
+      "lat": 48.6173852,
+      "lon": 12.2876385,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "14.0",
+        "TMC:cid_58:tabcd_1:LocationCode": "7548",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "60769",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12830",
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2362208719,
+      "lat": 48.6461191,
+      "lon": 12.4331934,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "13.0",
+        "TMC:cid_58:tabcd_1:LocationCode": "8067",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "60770",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12831",
+        "highway": "motorway_junction",
+        "name": "Dingolfing-West",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2362208755,
+      "lat": 48.647597,
+      "lon": 12.4394421,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "13.0",
+        "TMC:cid_58:tabcd_1:LocationCode": "8067",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "60770",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12831",
+        "highway": "motorway_junction",
+        "name": "Dingolfing-West",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2703907178,
+      "lat": 48.7930835,
+      "lon": 12.8370759,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12838",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "60776",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "60774",
+        "highway": "motorway_junction",
+        "name": "Plattling-West",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2994435100,
+      "lat": 48.6945672,
+      "lon": 12.671097,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Landau an der Isar",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6979567676,
+      "lat": 48.597851,
+      "lon": 12.2251178,
+      "tags": {
+        "destination": "B 15n;Regensburg",
+        "highway": "motorway_junction",
+        "name": "Kreuz Landshut",
+        "ref": "16"
+      }
+    }
+  ]
+}
