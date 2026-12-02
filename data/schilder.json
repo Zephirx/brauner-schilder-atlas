@@ -72455,5 +72455,827 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1298",
+    "slug": "schloss-koenigs-wusterhausen",
+    "titel": "Schloss Königs Wusterhausen",
+    "schildtext": "Schloss Königs Wusterhausen",
+    "autobahn": "A13",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 10.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "burg",
+    "ort": "Königs Wusterhausen",
+    "koordinaten_schild": {
+      "lat": 52.2822,
+      "lng": 13.56586,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.2983,
+      "lng": 13.625
+    },
+    "beschreibung": "Schloss Königs Wusterhausen liegt in der gleichnamigen Stadt südöstlich von Berlin. Es war die bevorzugte Residenz des preußischen Königs Friedrich Wilhelm I., der als Soldatenkönig in die Geschichte einging. Er liebte die Jagd in den Wäldern ringsum und verbrachte hier viel Zeit, abseits des Hoflebens in Berlin.\n\nDas Schloss ist eher schlicht und erinnert an ein Jagdhaus. Im Inneren sind Räume aus der Zeit des Königs zu sehen, darunter der Saal, in dem das Tabakskollegium tagte: eine Runde von Vertrauten, die mit dem König rauchte, trank und über Politik sprach. Viele Gemälde zeigen Soldaten und Jagdszenen, einige malte der König selbst. Der junge Kronprinz Friedrich, später Friedrich der Große, verbrachte hier Teile seiner strengen Kindheit.\n\nRund um das Schloss liegt ein kleiner Park an der Notte. Für den Besuch sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Schloss Königs Wusterhausen“ steht laut unserer Quelle an der A13 bei Kilometer 10,4 in Fahrtrichtung Norden. Von der Autobahn bis Königs Wusterhausen sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Koenigs_Wusterhausen_08-13_Schloss.jpg/1920px-Koenigs_Wusterhausen_08-13_Schloss.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Koenigs_Wusterhausen_08-13_Schloss.jpg",
+      "urheber": "A.Savin",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Schloss Königs Wusterhausen (Koenigs Wusterhausen 08 13 Schloss)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Schloss Königs Wusterhausen",
+        "url": "https://de.wikipedia.org/wiki/Schloss_K%C3%B6nigs_Wusterhausen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1299",
+    "slug": "dahme-seengebiet",
+    "titel": "Dahme-Seengebiet",
+    "schildtext": "Dahme-Seengebiet",
+    "autobahn": "A13",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 10.5
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 28
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "natur",
+    "ort": "Dahme-Seengebiet",
+    "koordinaten_schild": {
+      "lat": 52.20787,
+      "lng": 13.60856,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.25,
+      "lng": 13.75
+    },
+    "beschreibung": "Das Dahme-Seengebiet liegt südöstlich von Berlin rund um Königs Wusterhausen. Die Dahme, ein Nebenfluss der Spree, durchfließt hier eine Kette von Seen, die durch Flüsse, Kanäle und Fließe miteinander verbunden sind. Zusammen mit kleineren Seen in den Wäldern ringsum entsteht eine wasserreiche Landschaft.\n\nDie Region ist bei Wassersportlern, Paddlern und Bootsfahrern sehr beliebt. Man kann von See zu See fahren, an Badestellen schwimmen oder vom Ufer aus angeln. Dazwischen liegen Kiefernwälder, kleine Dörfer und Ferienorte. Ein großer Teil gehört zum Naturpark Dahme-Heideseen mit zahlreichen kleinen, klaren Seen.\n\nFür einen Abstecher eignen sich eine Kanutour, eine Schifffahrt, eine Radtour auf dem Dahme-Radweg oder ein Bad im Sommer. Die Seen sind von Berlin und von der A13 aus schnell erreichbar. Man sollte einen halben Tag einplanen.\n\nAn der A13 gibt es laut unserer Quelle zwei Tafeln für „Dahme-Seengebiet“: bei Kilometer 10,5 in Fahrtrichtung Süden und bei Kilometer 28 in Fahrtrichtung Norden. Von der Autobahn bis Dahme-Seengebiet sind es nach unserer Schätzung rund 21 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 21,
+    "abstecher_min": 37,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1300",
+    "slug": "naturpark-dahme-heideseen",
+    "titel": "Naturpark Dahme-Heideseen",
+    "schildtext": "Naturpark Dahme-Heideseen",
+    "autobahn": "A13",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 15.8
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 32.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "natur",
+    "ort": "Prieros",
+    "koordinaten_schild": {
+      "lat": 52.16606,
+      "lng": 13.64055,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.2224,
+      "lng": 13.7665
+    },
+    "beschreibung": "Der Naturpark Dahme-Heideseen ist eines der Großschutzgebiete in Brandenburg und liegt südöstlich von Berlin und Königs Wusterhausen in den Landkreisen Dahme-Spreewald und Oder-Spree. Er umfasst eine von der Eiszeit geprägte Landschaft mit über hundert Seen.\n\nViele Seen liegen versteckt in Kiefern- und Mischwäldern, manche sind klein und klar, andere groß und von Schilf umgeben. Dazwischen gibt es Heideflächen, Moore, Dünen und Flusstäler. Hier leben Seeadler, Fischotter, Kraniche und Biber. Die Dörfer sind klein und ruhig, viele mit Feldsteinkirchen und alten Bauernhäusern.\n\nFür einen Abstecher eignen sich Wanderungen und Radtouren auf gut markierten Wegen, Kanufahrten oder ein Bad in einem der Seen. Ein Naturparkzentrum informiert über Natur und Landschaft. Für einen Ausflug sollte man einen halben Tag einplanen.\n\nAn der A13 gibt es laut unserer Quelle zwei Tafeln für „Naturpark Dahme-Heideseen“: bei Kilometer 15,8 in Fahrtrichtung Süden und bei Kilometer 32,2 in Fahrtrichtung Norden. Von der Autobahn bis Prieros sind es nach unserer Schätzung rund 24 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 24,
+    "abstecher_min": 23,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/Alt_Stahnsdorf_Lake_with_boats.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Alt_Stahnsdorf_Lake_with_boats.jpg",
+      "urheber": "Anszu",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Naturpark Dahme-Heideseen (Alt Stahnsdorf Lake with boats)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Naturpark Dahme-Heideseen",
+        "url": "https://de.wikipedia.org/wiki/Naturpark_Dahme-Heideseen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1301",
+    "slug": "waldfriedhof-halbe",
+    "titel": "Waldfriedhof Halbe",
+    "schildtext": "Kriegsgräberstätte · Waldfriedhof Halbe",
+    "autobahn": "A13",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 21.1
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 25.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "museum",
+    "ort": "Halbe",
+    "koordinaten_schild": {
+      "lat": 52.10611,
+      "lng": 13.64666,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.1046,
+      "lng": 13.6941
+    },
+    "beschreibung": "Der Waldfriedhof Halbe im Landkreis Dahme-Spreewald ist eine der größten Kriegsgräberstätten in Deutschland. Hier ruhen über 28.000 Tote, die meisten von ihnen Opfer der Kesselschlacht von Halbe im April 1945. In den letzten Kriegstagen wurden in den Wäldern südlich von Berlin deutsche Truppen eingeschlossen, und bei den Kämpfen starben Soldaten beider Seiten, aber auch viele Zivilisten und Flüchtlinge.\n\nAußerdem sind hier Menschen begraben, die nach dem Krieg im sowjetischen Speziallager Ketschendorf ums Leben kamen, sowie Opfer der nationalsozialistischen Militärjustiz. Viele der Toten sind bis heute nicht namentlich bekannt.\n\nDer Friedhof liegt ruhig im Wald, mit schlichten Grabsteinen und Gedenkorten. Eine Ausstellung im Besucherzentrum erzählt die Geschichte der Schlacht und der Toten. Der Besuch ist ein Ort des Innehaltens und der Mahnung für den Frieden. Man sollte etwa eine Stunde einplanen.\n\nAn der A13 gibt es laut unserer Quelle zwei Tafeln für „Waldfriedhof Halbe“: bei Kilometer 21,1 in Fahrtrichtung Süden und bei Kilometer 25,8 in Fahrtrichtung Norden. Von der Autobahn bis Halbe sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Waldfriedhof_Halbe_-_Soldatenfriedhof_-_panoramio.jpg/1920px-Waldfriedhof_Halbe_-_Soldatenfriedhof_-_panoramio.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Waldfriedhof_Halbe_-_Soldatenfriedhof_-_panoramio.jpg",
+      "urheber": "Löwe 48",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Waldfriedhof Halbe (Waldfriedhof Halbe   Soldatenfriedhof   panoramio)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Waldfriedhof Halbe",
+        "url": "https://de.wikipedia.org/wiki/Waldfriedhof_Halbe"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1302",
+    "slug": "museumsdorf-baruther-glashuette",
+    "titel": "Museumsdorf Baruther Glashütte",
+    "schildtext": "Museumsdorf Glashütte",
+    "autobahn": "A13",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 26.2
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 34.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "industrie",
+    "ort": "Baruth/Mark-Glashütte",
+    "koordinaten_schild": {
+      "lat": 52.05109,
+      "lng": 13.65743,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.0273,
+      "lng": 13.5805
+    },
+    "beschreibung": "Glashütte ist ein kleiner Ort im Süden des Landkreises Teltow-Fläming, der seinen Namen der Glasherstellung verdankt. Von 1716 bis 1980 wurde hier Glas produziert. Heute ist der ganze Ort ein Technisches Denkmal und Museumsdorf, das die Sozial- und Technikgeschichte des Glasmacherortes erzählt.\n\nIm Museum sieht man, wie Glas hergestellt wurde: aus Sand, Kalk und Soda, geschmolzen in heißen Öfen und von Glasbläsern zu Flaschen, Lampenschirmen und Gebrauchsglas geformt. In einer Schauwerkstatt kann man Glasbläsern bei der Arbeit zusehen und Glas kaufen. Die alten Arbeiterhäuser, die Hütte und Werkstätten bilden ein geschlossenes Ensemble.\n\nIm Dorf gibt es außerdem Werkstätten von Kunsthandwerkern, Cafés und eine Gaststätte. Rund um Glashütte liegen Wälder und das Baruther Urstromtal. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nAn der A13 gibt es laut unserer Quelle zwei Tafeln für „Museumsdorf Baruther Glashütte“: bei Kilometer 26,2 in Fahrtrichtung Süden und bei Kilometer 34,7 in Fahrtrichtung Norden. Von der Autobahn bis Baruth/Mark-Glashütte sind es nach unserer Schätzung rund 10 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 10,
+    "abstecher_min": 10,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Die_Alte_H%C3%BCtte_%281844%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Die_Alte_H%C3%BCtte_(1844).jpg",
+      "urheber": "Georg Goes at de.wikipedia",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Museumsdorf Baruther Glashütte (Die Alte Hütte (1844))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Museumsdorf Baruther Glashütte",
+        "url": "https://de.wikipedia.org/wiki/Museumsdorf_Baruther_Glash%C3%BCtte"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1303",
+    "slug": "historischer-stadtkern-dahme-mark",
+    "titel": "Historischer Stadtkern Dahme/Mark",
+    "schildtext": "Historischer Stadtkern · Dahme/Mark",
+    "autobahn": "A13",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 27.2
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 38.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "stadt",
+    "ort": "Dahme/Mark",
+    "koordinaten_schild": {
+      "lat": 51.93408,
+      "lng": 13.76445,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.87,
+      "lng": 13.43
+    },
+    "beschreibung": "Dahme/Mark ist eine kleine Stadt im Landkreis Teltow-Fläming im Süden Brandenburgs. Sie gehört zur Arbeitsgemeinschaft der Städte mit historischen Stadtkernen in Brandenburg und hat ihren mittelalterlichen Grundriss bewahrt.\n\nDer Stadtkern ist noch teilweise von einer Stadtmauer umgeben, und am Rand liegt die Ruine eines Schlosses, das im 17. Jahrhundert ausgebaut und im 20. Jahrhundert zerstört wurde; Teile der Mauern und ein Park sind erhalten. Rund um den Marktplatz stehen Bürgerhäuser, die Stadtkirche St. Marien und weitere kleine Kirchen. Die Stadt liegt am Oberlauf der Dahme, nach der sie benannt ist.\n\nDahme ist ruhig und überschaubar, ein Ort für einen kurzen Spaziergang durch die Gassen und den Schlosspark. Für Reisende auf der A13 ist die Stadt ein Halt abseits der bekannten Ziele. Man sollte etwa eine Stunde einplanen.\n\nAn der A13 gibt es laut unserer Quelle zwei Tafeln für „Historischer Stadtkern Dahme/Mark“: bei Kilometer 27,2 in Fahrtrichtung Süden und bei Kilometer 38,6 in Fahrtrichtung Norden. Von der Autobahn bis Dahme/Mark sind es nach unserer Schätzung rund 33 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 33,
+    "abstecher_min": 35,
+    "abstecher_index": 2,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Dahme/Mark",
+        "url": "https://de.wikipedia.org/wiki/Dahme%2FMark"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1304",
+    "slug": "unesco-biosphaerenreservat-spreewald",
+    "titel": "UNESCO-Biosphärenreservat Spreewald",
+    "schildtext": "Biosphärenreservat · Spreewald/Błota",
+    "autobahn": "A13",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 34
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 72.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "natur",
+    "ort": "Spreewald",
+    "koordinaten_schild": {
+      "lat": 51.84358,
+      "lng": 13.92206,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.8598,
+      "lng": 14.0589
+    },
+    "beschreibung": "Der Spreewald liegt etwa 100 Kilometer südlich von Berlin. Das Biosphärenreservat umfasst rund 475 Quadratkilometer und ist seit 1991 von der UNESCO anerkannt. Es schützt eine in Mitteleuropa einzigartige Landschaft, in der sich die Spree in Hunderte kleine Wasserläufe, die Fließe, verzweigt.\n\nZwischen den Fließen liegen Wiesen, Erlenwälder, Felder und Dörfer, die zum Teil nur mit dem Boot zu erreichen sind. Traditionell bewegen sich die Bewohner mit flachen Kähnen fort, die mit einer Stange gestakt werden. Eine Kahnfahrt durch die Fließe ist das typische Erlebnis im Spreewald. Die Region ist auch Heimat der Sorben, deren Sprache und Bräuche hier gepflegt werden; der sorbische Name des Spreewalds ist Błota. Bekannt sind die Spreewaldgurken.\n\nFür einen Abstecher eignen sich eine Kahnfahrt, eine Paddeltour oder eine Radtour. Man sollte mindestens einen ganzen Tag einplanen.\n\nAn der A13 gibt es laut unserer Quelle zwei Tafeln für „UNESCO-Biosphärenreservat Spreewald“: bei Kilometer 34 in Fahrtrichtung Süden und bei Kilometer 72,8 in Fahrtrichtung Norden. Von der Autobahn bis Spreewald sind es nach unserer Schätzung rund 24 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 24,
+    "abstecher_min": 26,
+    "abstecher_index": 2,
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/2018_Spreewald_02.jpg/1920px-2018_Spreewald_02.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:2018_Spreewald_02.jpg",
+      "urheber": "Derzno",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Biosphärenreservat Spreewald (2018 Spreewald 02)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Biosphärenreservat Spreewald",
+        "url": "https://de.wikipedia.org/wiki/Biosph%C3%A4renreservat_Spreewald"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1305",
+    "slug": "schlossinsel-luebben",
+    "titel": "Schlossinsel Lübben",
+    "schildtext": "Schlossinsel · Lübben (Spreewald)",
+    "autobahn": "A13",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 39.9
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 48.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "burg",
+    "ort": "Lübben (Spreewald)",
+    "koordinaten_schild": {
+      "lat": 51.88308,
+      "lng": 13.86523,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.9401,
+      "lng": 13.899
+    },
+    "beschreibung": "Lübben im Spreewald ist eine Kreisstadt im Landkreis Dahme-Spreewald und gilt als Tor zum Unterspreewald. Zwei Tafeln weisen auf die Schlossinsel hin, eine von Spreearmen umgebene Insel mit dem Schloss Lübben und einem modernen Park.\n\nDas Schloss geht auf eine Burg aus dem Hochmittelalter zurück und wurde später zum Sitz der Landstände der Niederlausitz. Bekannt ist es vor allem durch seinen neugotischen Wappensaal aus dem Jahr 1915, dessen Wände und Decke mit Hunderten Wappen geschmückt sind. Im Schloss erzählt ein Museum die Geschichte der Stadt und der Niederlausitz.\n\nDie Schlossinsel wurde für eine Landesgartenschau umgestaltet und ist heute ein Park mit Spielplätzen, Wasserflächen, Wegen und einem Hafen, von dem Kähne in den Spreewald starten. In Lübben wirkte im 17. Jahrhundert der Kirchenlieddichter Paul Gerhardt; die Paul-Gerhardt-Kirche erinnert an ihn. Für einen Besuch sollte man etwa zwei Stunden einplanen.\n\nAn der A13 gibt es laut unserer Quelle zwei Tafeln für „Schlossinsel Lübben“: bei Kilometer 39,9 in Fahrtrichtung Süden und bei Kilometer 48,8 in Fahrtrichtung Norden. Von der Autobahn bis Lübben (Spreewald) sind es nach unserer Schätzung rund 13 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 13,
+    "abstecher_min": 13,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Luebben_Schloss_26.jpg/1920px-Luebben_Schloss_26.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Luebben_Schloss_26.jpg",
+      "urheber": "J.-H. Janßen",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Schloss Lübben (Luebben Schloss 26)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Schloss Lübben",
+        "url": "https://de.wikipedia.org/wiki/Schloss_L%C3%BCbben"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1306",
+    "slug": "tropical-islands",
+    "titel": "Tropical Islands",
+    "schildtext": "Tropical Islands",
+    "autobahn": "A13",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 41.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "natur",
+    "ort": "Krausnick",
+    "koordinaten_schild": {
+      "lat": 52.00897,
+      "lng": 13.70993,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.0384,
+      "lng": 13.7482
+    },
+    "beschreibung": "Tropical Islands ist ein großer Freizeit- und Wasserpark in Krausnick im Landkreis Dahme-Spreewald. Er befindet sich seit 2004 in einer riesigen Halle, die ursprünglich für den Bau von Luftschiffen errichtet wurde. Die Halle gehört zu den größten freitragenden Hallen der Welt und ist schon von der Autobahn aus zu sehen.\n\nIm Inneren herrscht das ganze Jahr tropisches Klima. Ein Regenwald mit Tausenden Pflanzen, ein Sandstrand an einem großen Becken, eine Lagune, Rutschen und Saunen schaffen das Gefühl eines Urlaubs in der Südsee. Dazu kommen Shows, Restaurants und Übernachtungsmöglichkeiten in Zelten, Lodges und Zimmern. Draußen gibt es im Sommer weitere Becken und eine Liegewiese.\n\nTropical Islands ist besonders bei Familien beliebt, die dem grauen Wetter entfliehen möchten. Für den Besuch sollte man einen ganzen Tag einplanen; die Eintrittspreise sind nicht gering.\n\nDie braune Tafel für „Tropical Islands“ steht laut unserer Quelle an der A13 bei Kilometer 41,7 in Fahrtrichtung Norden. Von der Autobahn bis Krausnick sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "ein Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/20-05-13-Tropical-Islands-0883_1-RalfR.jpg/1920px-20-05-13-Tropical-Islands-0883_1-RalfR.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:20-05-13-Tropical-Islands-0883_1-RalfR.jpg",
+      "urheber": "Ralf Roletschek",
+      "lizenz": "CC BY-SA 1.0 fi",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/1.0/fi/deed.en",
+      "alt": "Foto: Tropical Islands (20 05 13 Tropical Islands 0883 1 RalfR)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Tropical Islands",
+        "url": "https://de.wikipedia.org/wiki/Tropical_Islands"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1307",
+    "slug": "jueterbog-staette-der-reformation",
+    "titel": "Jüterbog – Stätte der Reformation",
+    "schildtext": "Stadt Jüterbog · Stätte der Reformation",
+    "autobahn": "A13",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 42.4
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 46.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "stadt",
+    "ort": "Jüterbog",
+    "koordinaten_schild": {
+      "lat": 52.05666,
+      "lng": 13.65407,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.9933,
+      "lng": 13.0728
+    },
+    "beschreibung": "Jüterbog ist eine Kleinstadt im Landkreis Teltow-Fläming. Die Tafel nennt sie eine Stätte der Reformation, denn hier spielte sich ein Vorspiel zu Martin Luthers Thesenanschlag ab. 1517 predigte der Dominikanermönch Johann Tetzel in Jüterbog und verkaufte Ablassbriefe, mit denen sich Gläubige von Sündenstrafen freikaufen konnten. Viele Menschen aus dem nahen Wittenberg kamen dazu, was Luther empörte und ihn zu seinen 95 Thesen veranlasste.\n\nIn der Nikolaikirche ist der sogenannte Tetzelkasten zu sehen, eine Truhe, in der angeblich das Ablassgeld gesammelt wurde. Die Altstadt ist noch von Teilen der Stadtmauer mit drei prächtigen Toren umgeben. Rathaus, Kirchen und das frühere Mönchenkloster mit einem Kulturzentrum prägen das Stadtbild.\n\nWenige Kilometer entfernt liegt das Kloster Zinna, eine Zisterzienserabtei. Für Jüterbog sollte man etwa zwei Stunden einplanen.\n\nAn der A13 gibt es laut unserer Quelle zwei Tafeln für „Jüterbog – Stätte der Reformation“: bei Kilometer 42,4 in Fahrtrichtung Süden und bei Kilometer 46,8 in Fahrtrichtung Norden. Von der Autobahn bis Jüterbog sind es nach unserer Schätzung rund 50 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 50,
+    "abstecher_min": 53,
+    "abstecher_index": 1,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/J%C3%BCterbog_April_2019_%289%29.jpg/1920px-J%C3%BCterbog_April_2019_%289%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:J%C3%BCterbog_April_2019_(9).jpg",
+      "urheber": "Edelseider",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Jüterbog (Jüterbog April 2019 (9))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Jüterbog",
+        "url": "https://de.wikipedia.org/wiki/J%C3%BCterbog"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1308",
+    "slug": "naturpark-niederlausitzer-landruecken",
+    "titel": "Naturpark Niederlausitzer Landrücken",
+    "schildtext": "Naturpark Niederlausitzer Landrücken",
+    "autobahn": "A13",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 46.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "natur",
+    "ort": "Luckau",
+    "koordinaten_schild": {
+      "lat": 51.75812,
+      "lng": 13.86365,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.7612,
+      "lng": 13.8053
+    },
+    "beschreibung": "Der Naturpark Niederlausitzer Landrücken liegt westlich des Spreewalds im Süden Brandenburgs und ist rund 580 Quadratkilometer groß. Er umfasst einen Höhenzug aus der vorletzten Eiszeit, den Niederlausitzer Landrücken, und die angrenzenden Niederungen.\n\nDie Landschaft ist abwechslungsreich: Wälder, Heiden, Moore, Seen und kleine Dörfer wechseln sich ab. Ein Teil des Gebiets war früher Braunkohletagebau, und dort sind heute neue Seen und Wildnisflächen entstanden, auf denen sich die Natur ungestört entwickelt. In der Naturlandschaft Wanninchen, einem Naturschutzzentrum, rasten im Herbst Tausende Kraniche. Wölfe, Fischadler und Wiedehopfe leben ebenfalls hier.\n\nFür einen Abstecher eignen sich Wanderungen und Radtouren, eine Beobachtung der Kraniche im Herbst oder ein Besuch des Wasserschlosses Fürstlich Drehna. Man sollte einen halben Tag einplanen.\n\nDie braune Tafel für „Naturpark Niederlausitzer Landrücken“ steht laut unserer Quelle an der A13 bei Kilometer 46,6 in Fahrtrichtung Süden. Von der Autobahn bis Luckau sind es nach unserer Schätzung rund 14 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 14,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Naturpark Niederlausitzer Landrücken",
+        "url": "https://de.wikipedia.org/wiki/Naturpark_Niederlausitzer_Landr%C3%BCcken"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1309",
+    "slug": "historischer-stadtkern-luckau",
+    "titel": "Historischer Stadtkern Luckau",
+    "schildtext": "Historischer Stadtkern · Luckau",
+    "autobahn": "A13",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 47.5
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 56.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "stadt",
+    "ort": "Luckau",
+    "koordinaten_schild": {
+      "lat": 51.90832,
+      "lng": 13.7994,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.8528,
+      "lng": 13.7158
+    },
+    "beschreibung": "Luckau ist eine Stadt im Landkreis Dahme-Spreewald und war vor allem vor dem Dreißigjährigen Krieg eine der wichtigsten Städte der Niederlausitz. Der Stadtkern hat sich viel von seinem historischen Gesicht bewahrt und gehört zu den Städten mit historischen Stadtkernen in Brandenburg.\n\nDer Marktplatz ist von prächtigen Bürgerhäusern mit verzierten Giebeln aus Barock und Renaissance umgeben. Die große Nikolaikirche mit ihrer reichen Barockausstattung überragt die Altstadt. Ein großer Teil der Stadtmauer mit Wiekhäusern und einem Wall ist erhalten. Das frühere Gefängnis in einem alten Kloster, in dem unter anderem Karl Liebknecht inhaftiert war, beherbergt heute ein Museum zur Geschichte der Niederlausitz.\n\nRund um die Stadtmauer führt ein Grüngürtel mit Wegen. Für einen Rundgang durch die Altstadt sollte man ein bis zwei Stunden einplanen.\n\nAn der A13 gibt es laut unserer Quelle zwei Tafeln für „Historischer Stadtkern Luckau“: bei Kilometer 47,5 in Fahrtrichtung Süden und bei Kilometer 56,9 in Fahrtrichtung Norden. Von der Autobahn bis Luckau sind es nach unserer Schätzung rund 11 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 11,
+    "abstecher_min": 11,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Luckau_%28%C5%81ukow%29_-_Am_Markt_29_und_30.jpg/1920px-Luckau_%28%C5%81ukow%29_-_Am_Markt_29_und_30.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Luckau_(%C5%81ukow)_-_Am_Markt_29_und_30.jpg",
+      "urheber": "Pudelek (Marcin Szala)",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Luckau (Luckau (Łukow)   Am Markt 29 und 30)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Luckau",
+        "url": "https://de.wikipedia.org/wiki/Luckau"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1310",
+    "slug": "schloss-luebbenau",
+    "titel": "Schloss Lübbenau",
+    "schildtext": "Schloss Lübbenau",
+    "autobahn": "A13",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 58.1
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 68
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "burg",
+    "ort": "Lübbenau/Spreewald",
+    "koordinaten_schild": {
+      "lat": 51.84496,
+      "lng": 13.92115,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.8692,
+      "lng": 13.9742
+    },
+    "beschreibung": "Schloss Lübbenau ist ein klassizistisches Schloss in Lübbenau im Spreewald, das zwischen 1817 und 1839 für die Grafen zu Lynar erbaut wurde. Die Familie besaß die Herrschaft Lübbenau über Jahrhunderte. Heute ist das Schloss ein Hotel mit Restaurant.\n\nDas Schloss liegt in einem großen Landschaftspark an der Spree, mit alten Bäumen, Wiesen und Wasserläufen. Zum Ensemble gehören eine Orangerie, in der das Spreewald-Museum Ausstellungen zeigt, und ein Marstall. Der Park ist frei zugänglich und lädt zu einem Spaziergang ein.\n\nLübbenau ist einer der wichtigsten Ausgangsorte für Kahnfahrten in den Oberspreewald. Am Hafen warten die Kähne, mit denen man durch die Fließe nach Lehde mit seinem Freilandmuseum fahren kann. Die kleine Altstadt hat eine barocke Kirche. Für Schlosspark und Altstadt sollte man ein bis zwei Stunden einplanen.\n\nAn der A13 gibt es laut unserer Quelle zwei Tafeln für „Schloss Lübbenau“: bei Kilometer 58,1 in Fahrtrichtung Süden und bei Kilometer 68 in Fahrtrichtung Norden. Von der Autobahn bis Lübbenau/Spreewald sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 11,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b9/L%C3%BCbbenau_Schloss.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:L%C3%BCbbenau_Schloss.jpg",
+      "urheber": "Uwe Barghaan",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Schloss Lübbenau (Lübbenau Schloss)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Schloss Lübbenau",
+        "url": "https://de.wikipedia.org/wiki/Schloss_L%C3%BCbbenau"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1311",
+    "slug": "freilandmuseum-lehde",
+    "titel": "Freilandmuseum Lehde",
+    "schildtext": "Lübbenau/Spreewald · Freilandmuseum Lehde/Lědy",
+    "autobahn": "A13",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 66.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "museum",
+    "ort": "Lübbenau/Spreewald-Lehde",
+    "koordinaten_schild": {
+      "lat": 51.84535,
+      "lng": 13.92063,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.871,
+      "lng": 13.964
+    },
+    "beschreibung": "Lehde ist ein kleines Dorf im Spreewald, das zu Lübbenau gehört. Es liegt mitten zwischen den Fließen, und lange Zeit war es nur mit dem Kahn zu erreichen. Heute gibt es auch einen Fußweg, doch die typische Anreise ist immer noch die Kahnfahrt von Lübbenau. Der sorbische Name des Ortes ist Lědy.\n\nIm Freilandmuseum Lehde sind alte Bauernhöfe aus dem Spreewald zu sehen, mit Wohnhäusern, Ställen und Scheunen aus Holz und mit Schilf gedeckten Dächern. Die Häuser sind eingerichtet und zeigen, wie die Menschen hier im 19. Jahrhundert lebten und arbeiteten, wie sie fischten, Gemüse anbauten und ihre Kähne nutzten. Auch die sorbische Kultur mit ihren Trachten und Bräuchen wird vorgestellt.\n\nDas Dorf Lehde selbst ist malerisch, mit Gärten, Brücken und Gasthäusern am Wasser. Für Museum und Kahnfahrt sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Freilandmuseum Lehde“ steht laut unserer Quelle an der A13 bei Kilometer 66,7 in Fahrtrichtung Norden. Von der Autobahn bis Lübbenau/Spreewald-Lehde sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 9,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Freilandmuseum Lehde",
+        "url": "https://de.wikipedia.org/wiki/Freilandmuseum_Lehde"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1312",
+    "slug": "wasserschloss-fuerstlich-drehna",
+    "titel": "Wasserschloss Fürstlich Drehna",
+    "schildtext": "Fürstlich Drehna",
+    "autobahn": "A13",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 67.7
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 74.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "burg",
+    "ort": "Luckau-Fürstlich Drehna",
+    "koordinaten_schild": {
+      "lat": 51.75361,
+      "lng": 13.86259,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.76,
+      "lng": 13.8058
+    },
+    "beschreibung": "Fürstlich Drehna ist ein Ortsteil der Stadt Luckau im Landkreis Dahme-Spreewald. Sein Mittelpunkt ist ein Wasserschloss im Stil der Renaissance, das von einem Graben umgeben ist und in einem großen Landschaftspark liegt.\n\nDas Schloss geht auf eine mittelalterliche Wasserburg zurück und wurde im 16. Jahrhundert ausgebaut. Über die Jahrhunderte gehörte es verschiedenen Adelsfamilien, zuletzt den Fürsten zu Lynar, nach denen der Ort seinen Namen trägt. Heute ist im Schloss ein Hotel untergebracht, und der Park mit alten Bäumen, Teichen und Wegen ist frei zugänglich. Zum Ort gehören auch eine kleine Brauerei und ein Gasthaus.\n\nFürstlich Drehna liegt im Naturpark Niederlausitzer Landrücken, und ganz in der Nähe gibt es Seen, die aus früheren Tagebauen entstanden sind. Für einen Spaziergang durch Park und Ort sollte man ein bis zwei Stunden einplanen.\n\nAn der A13 gibt es laut unserer Quelle zwei Tafeln für „Wasserschloss Fürstlich Drehna“: bei Kilometer 67,7 in Fahrtrichtung Süden und bei Kilometer 74,1 in Fahrtrichtung Norden. Von der Autobahn bis Luckau-Fürstlich Drehna sind es nach unserer Schätzung rund 15 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 15,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/F%C3%BCrstlich_Drehna_Schloss_Lindenplatz_Luckau.jpg/1920px-F%C3%BCrstlich_Drehna_Schloss_Lindenplatz_Luckau.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:F%C3%BCrstlich_Drehna_Schloss_Lindenplatz_Luckau.jpg",
+      "urheber": "Clemensfranz",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Fürstlich Drehna (Fürstlich Drehna Schloss Lindenplatz Luckau)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Fürstlich Drehna",
+        "url": "https://de.wikipedia.org/wiki/F%C3%BCrstlich_Drehna"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
   }
 ]

@@ -1,0 +1,187 @@
+[
+  {
+    "kandidaten": [
+      "schloss-koenigs-wusterhausen"
+    ],
+    "titel": "Schloss Königs Wusterhausen",
+    "kategorie": "burg",
+    "ort": "Königs Wusterhausen",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Schloss Königs Wusterhausen liegt in der gleichnamigen Stadt südöstlich von Berlin. Es war die bevorzugte Residenz des preußischen Königs Friedrich Wilhelm I., der als Soldatenkönig in die Geschichte einging. Er liebte die Jagd in den Wäldern ringsum und verbrachte hier viel Zeit, abseits des Hoflebens in Berlin.\n\nDas Schloss ist eher schlicht und erinnert an ein Jagdhaus. Im Inneren sind Räume aus der Zeit des Königs zu sehen, darunter der Saal, in dem das Tabakskollegium tagte: eine Runde von Vertrauten, die mit dem König rauchte, trank und über Politik sprach. Viele Gemälde zeigen Soldaten und Jagdszenen, einige malte der König selbst. Der junge Kronprinz Friedrich, später Friedrich der Große, verbrachte hier Teile seiner strengen Kindheit.\n\nRund um das Schloss liegt ein kleiner Park an der Notte. Für den Besuch sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "dahme-seengebiet"
+    ],
+    "titel": "Dahme-Seengebiet",
+    "kategorie": "natur",
+    "ort": "Dahme-Seengebiet",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 52.25,
+      "lng": 13.75
+    },
+    "bundesland": "Brandenburg",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Das Dahme-Seengebiet liegt südöstlich von Berlin rund um Königs Wusterhausen. Die Dahme, ein Nebenfluss der Spree, durchfließt hier eine Kette von Seen, die durch Flüsse, Kanäle und Fließe miteinander verbunden sind. Zusammen mit kleineren Seen in den Wäldern ringsum entsteht eine wasserreiche Landschaft.\n\nDie Region ist bei Wassersportlern, Paddlern und Bootsfahrern sehr beliebt. Man kann von See zu See fahren, an Badestellen schwimmen oder vom Ufer aus angeln. Dazwischen liegen Kiefernwälder, kleine Dörfer und Ferienorte. Ein großer Teil gehört zum Naturpark Dahme-Heideseen mit zahlreichen kleinen, klaren Seen.\n\nFür einen Abstecher eignen sich eine Kanutour, eine Schifffahrt, eine Radtour auf dem Dahme-Radweg oder ein Bad im Sommer. Die Seen sind von Berlin und von der A13 aus schnell erreichbar. Man sollte einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "naturpark-dahme-heideseen"
+    ],
+    "titel": "Naturpark Dahme-Heideseen",
+    "kategorie": "natur",
+    "ort": "Prieros",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Der Naturpark Dahme-Heideseen ist eines der Großschutzgebiete in Brandenburg und liegt südöstlich von Berlin und Königs Wusterhausen in den Landkreisen Dahme-Spreewald und Oder-Spree. Er umfasst eine von der Eiszeit geprägte Landschaft mit über hundert Seen.\n\nViele Seen liegen versteckt in Kiefern- und Mischwäldern, manche sind klein und klar, andere groß und von Schilf umgeben. Dazwischen gibt es Heideflächen, Moore, Dünen und Flusstäler. Hier leben Seeadler, Fischotter, Kraniche und Biber. Die Dörfer sind klein und ruhig, viele mit Feldsteinkirchen und alten Bauernhäusern.\n\nFür einen Abstecher eignen sich Wanderungen und Radtouren auf gut markierten Wegen, Kanufahrten oder ein Bad in einem der Seen. Ein Naturparkzentrum informiert über Natur und Landschaft. Für einen Ausflug sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "kriegsgraeberstaette-waldfriedhof-halbe"
+    ],
+    "titel": "Waldfriedhof Halbe",
+    "kategorie": "museum",
+    "ort": "Halbe",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Der Waldfriedhof Halbe im Landkreis Dahme-Spreewald ist eine der größten Kriegsgräberstätten in Deutschland. Hier ruhen über 28.000 Tote, die meisten von ihnen Opfer der Kesselschlacht von Halbe im April 1945. In den letzten Kriegstagen wurden in den Wäldern südlich von Berlin deutsche Truppen eingeschlossen, und bei den Kämpfen starben Soldaten beider Seiten, aber auch viele Zivilisten und Flüchtlinge.\n\nAußerdem sind hier Menschen begraben, die nach dem Krieg im sowjetischen Speziallager Ketschendorf ums Leben kamen, sowie Opfer der nationalsozialistischen Militärjustiz. Viele der Toten sind bis heute nicht namentlich bekannt.\n\nDer Friedhof liegt ruhig im Wald, mit schlichten Grabsteinen und Gedenkorten. Eine Ausstellung im Besucherzentrum erzählt die Geschichte der Schlacht und der Toten. Der Besuch ist ein Ort des Innehaltens und der Mahnung für den Frieden. Man sollte etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "museumsdorf-glashuette"
+    ],
+    "titel": "Museumsdorf Baruther Glashütte",
+    "kategorie": "industrie",
+    "ort": "Baruth/Mark-Glashütte",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Glashütte ist ein kleiner Ort im Süden des Landkreises Teltow-Fläming, der seinen Namen der Glasherstellung verdankt. Von 1716 bis 1980 wurde hier Glas produziert. Heute ist der ganze Ort ein Technisches Denkmal und Museumsdorf, das die Sozial- und Technikgeschichte des Glasmacherortes erzählt.\n\nIm Museum sieht man, wie Glas hergestellt wurde: aus Sand, Kalk und Soda, geschmolzen in heißen Öfen und von Glasbläsern zu Flaschen, Lampenschirmen und Gebrauchsglas geformt. In einer Schauwerkstatt kann man Glasbläsern bei der Arbeit zusehen und Glas kaufen. Die alten Arbeiterhäuser, die Hütte und Werkstätten bilden ein geschlossenes Ensemble.\n\nIm Dorf gibt es außerdem Werkstätten von Kunsthandwerkern, Cafés und eine Gaststätte. Rund um Glashütte liegen Wälder und das Baruther Urstromtal. Für den Besuch sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "historischer-stadtkern-dahme-mark"
+    ],
+    "titel": "Historischer Stadtkern Dahme/Mark",
+    "kategorie": "stadt",
+    "ort": "Dahme/Mark",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Dahme/Mark ist eine kleine Stadt im Landkreis Teltow-Fläming im Süden Brandenburgs. Sie gehört zur Arbeitsgemeinschaft der Städte mit historischen Stadtkernen in Brandenburg und hat ihren mittelalterlichen Grundriss bewahrt.\n\nDer Stadtkern ist noch teilweise von einer Stadtmauer umgeben, und am Rand liegt die Ruine eines Schlosses, das im 17. Jahrhundert ausgebaut und im 20. Jahrhundert zerstört wurde; Teile der Mauern und ein Park sind erhalten. Rund um den Marktplatz stehen Bürgerhäuser, die Stadtkirche St. Marien und weitere kleine Kirchen. Die Stadt liegt am Oberlauf der Dahme, nach der sie benannt ist.\n\nDahme ist ruhig und überschaubar, ein Ort für einen kurzen Spaziergang durch die Gassen und den Schlosspark. Für Reisende auf der A13 ist die Stadt ein Halt abseits der bekannten Ziele. Man sollte etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "biosphaerenreservat-spreewald-b-ota"
+    ],
+    "titel": "UNESCO-Biosphärenreservat Spreewald",
+    "kategorie": "natur",
+    "ort": "Spreewald",
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Der Spreewald liegt etwa 100 Kilometer südlich von Berlin. Das Biosphärenreservat umfasst rund 475 Quadratkilometer und ist seit 1991 von der UNESCO anerkannt. Es schützt eine in Mitteleuropa einzigartige Landschaft, in der sich die Spree in Hunderte kleine Wasserläufe, die Fließe, verzweigt.\n\nZwischen den Fließen liegen Wiesen, Erlenwälder, Felder und Dörfer, die zum Teil nur mit dem Boot zu erreichen sind. Traditionell bewegen sich die Bewohner mit flachen Kähnen fort, die mit einer Stange gestakt werden. Eine Kahnfahrt durch die Fließe ist das typische Erlebnis im Spreewald. Die Region ist auch Heimat der Sorben, deren Sprache und Bräuche hier gepflegt werden; der sorbische Name des Spreewalds ist Błota. Bekannt sind die Spreewaldgurken.\n\nFür einen Abstecher eignen sich eine Kahnfahrt, eine Paddeltour oder eine Radtour. Man sollte mindestens einen ganzen Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "schlossinsel-luebben-spreewald",
+      "schlossinsel-luebben"
+    ],
+    "slug": "schlossinsel-luebben",
+    "titel": "Schlossinsel Lübben",
+    "kategorie": "burg",
+    "ort": "Lübben (Spreewald)",
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "beschreibung": "Lübben im Spreewald ist eine Kreisstadt im Landkreis Dahme-Spreewald und gilt als Tor zum Unterspreewald. Zwei Tafeln weisen auf die Schlossinsel hin, eine von Spreearmen umgebene Insel mit dem Schloss Lübben und einem modernen Park.\n\nDas Schloss geht auf eine Burg aus dem Hochmittelalter zurück und wurde später zum Sitz der Landstände der Niederlausitz. Bekannt ist es vor allem durch seinen neugotischen Wappensaal aus dem Jahr 1915, dessen Wände und Decke mit Hunderten Wappen geschmückt sind. Im Schloss erzählt ein Museum die Geschichte der Stadt und der Niederlausitz.\n\nDie Schlossinsel wurde für eine Landesgartenschau umgestaltet und ist heute ein Park mit Spielplätzen, Wasserflächen, Wegen und einem Hafen, von dem Kähne in den Spreewald starten. In Lübben wirkte im 17. Jahrhundert der Kirchenlieddichter Paul Gerhardt; die Paul-Gerhardt-Kirche erinnert an ihn. Für einen Besuch sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "tropical-islands"
+    ],
+    "titel": "Tropical Islands",
+    "kategorie": "natur",
+    "ort": "Krausnick",
+    "besuchsdauer": "ein Tag",
+    "eintritt": true,
+    "beschreibung": "Tropical Islands ist ein großer Freizeit- und Wasserpark in Krausnick im Landkreis Dahme-Spreewald. Er befindet sich seit 2004 in einer riesigen Halle, die ursprünglich für den Bau von Luftschiffen errichtet wurde. Die Halle gehört zu den größten freitragenden Hallen der Welt und ist schon von der Autobahn aus zu sehen.\n\nIm Inneren herrscht das ganze Jahr tropisches Klima. Ein Regenwald mit Tausenden Pflanzen, ein Sandstrand an einem großen Becken, eine Lagune, Rutschen und Saunen schaffen das Gefühl eines Urlaubs in der Südsee. Dazu kommen Shows, Restaurants und Übernachtungsmöglichkeiten in Zelten, Lodges und Zimmern. Draußen gibt es im Sommer weitere Becken und eine Liegewiese.\n\nTropical Islands ist besonders bei Familien beliebt, die dem grauen Wetter entfliehen möchten. Für den Besuch sollte man einen ganzen Tag einplanen; die Eintrittspreise sind nicht gering."
+  },
+  {
+    "kandidaten": [
+      "stadt-jueterbog-staette-der-reformation"
+    ],
+    "titel": "Jüterbog – Stätte der Reformation",
+    "kategorie": "stadt",
+    "ort": "Jüterbog",
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "beschreibung": "Jüterbog ist eine Kleinstadt im Landkreis Teltow-Fläming. Die Tafel nennt sie eine Stätte der Reformation, denn hier spielte sich ein Vorspiel zu Martin Luthers Thesenanschlag ab. 1517 predigte der Dominikanermönch Johann Tetzel in Jüterbog und verkaufte Ablassbriefe, mit denen sich Gläubige von Sündenstrafen freikaufen konnten. Viele Menschen aus dem nahen Wittenberg kamen dazu, was Luther empörte und ihn zu seinen 95 Thesen veranlasste.\n\nIn der Nikolaikirche ist der sogenannte Tetzelkasten zu sehen, eine Truhe, in der angeblich das Ablassgeld gesammelt wurde. Die Altstadt ist noch von Teilen der Stadtmauer mit drei prächtigen Toren umgeben. Rathaus, Kirchen und das frühere Mönchenkloster mit einem Kulturzentrum prägen das Stadtbild.\n\nWenige Kilometer entfernt liegt das Kloster Zinna, eine Zisterzienserabtei. Für Jüterbog sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "naturpark-niederlausitzer-landruecken"
+    ],
+    "titel": "Naturpark Niederlausitzer Landrücken",
+    "kategorie": "natur",
+    "ort": "Luckau",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Der Naturpark Niederlausitzer Landrücken liegt westlich des Spreewalds im Süden Brandenburgs und ist rund 580 Quadratkilometer groß. Er umfasst einen Höhenzug aus der vorletzten Eiszeit, den Niederlausitzer Landrücken, und die angrenzenden Niederungen.\n\nDie Landschaft ist abwechslungsreich: Wälder, Heiden, Moore, Seen und kleine Dörfer wechseln sich ab. Ein Teil des Gebiets war früher Braunkohletagebau, und dort sind heute neue Seen und Wildnisflächen entstanden, auf denen sich die Natur ungestört entwickelt. In der Naturlandschaft Wanninchen, einem Naturschutzzentrum, rasten im Herbst Tausende Kraniche. Wölfe, Fischadler und Wiedehopfe leben ebenfalls hier.\n\nFür einen Abstecher eignen sich Wanderungen und Radtouren, eine Beobachtung der Kraniche im Herbst oder ein Besuch des Wasserschlosses Fürstlich Drehna. Man sollte einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "historischer-stadtkern-luckau"
+    ],
+    "titel": "Historischer Stadtkern Luckau",
+    "kategorie": "stadt",
+    "ort": "Luckau",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "Luckau ist eine Stadt im Landkreis Dahme-Spreewald und war vor allem vor dem Dreißigjährigen Krieg eine der wichtigsten Städte der Niederlausitz. Der Stadtkern hat sich viel von seinem historischen Gesicht bewahrt und gehört zu den Städten mit historischen Stadtkernen in Brandenburg.\n\nDer Marktplatz ist von prächtigen Bürgerhäusern mit verzierten Giebeln aus Barock und Renaissance umgeben. Die große Nikolaikirche mit ihrer reichen Barockausstattung überragt die Altstadt. Ein großer Teil der Stadtmauer mit Wiekhäusern und einem Wall ist erhalten. Das frühere Gefängnis in einem alten Kloster, in dem unter anderem Karl Liebknecht inhaftiert war, beherbergt heute ein Museum zur Geschichte der Niederlausitz.\n\nRund um die Stadtmauer führt ein Grüngürtel mit Wegen. Für einen Rundgang durch die Altstadt sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "schloss-luebbenau"
+    ],
+    "titel": "Schloss Lübbenau",
+    "kategorie": "burg",
+    "ort": "Lübbenau/Spreewald",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Schloss Lübbenau ist ein klassizistisches Schloss in Lübbenau im Spreewald, das zwischen 1817 und 1839 für die Grafen zu Lynar erbaut wurde. Die Familie besaß die Herrschaft Lübbenau über Jahrhunderte. Heute ist das Schloss ein Hotel mit Restaurant.\n\nDas Schloss liegt in einem großen Landschaftspark an der Spree, mit alten Bäumen, Wiesen und Wasserläufen. Zum Ensemble gehören eine Orangerie, in der das Spreewald-Museum Ausstellungen zeigt, und ein Marstall. Der Park ist frei zugänglich und lädt zu einem Spaziergang ein.\n\nLübbenau ist einer der wichtigsten Ausgangsorte für Kahnfahrten in den Oberspreewald. Am Hafen warten die Kähne, mit denen man durch die Fließe nach Lehde mit seinem Freilandmuseum fahren kann. Die kleine Altstadt hat eine barocke Kirche. Für Schlosspark und Altstadt sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "luebbenau-spreewald-freilandmuseum-lehde-ledy"
+    ],
+    "titel": "Freilandmuseum Lehde",
+    "kategorie": "museum",
+    "ort": "Lübbenau/Spreewald-Lehde",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "koordinaten_ziel": {
+      "lat": 51.871,
+      "lng": 13.964
+    },
+    "bundesland": "Brandenburg",
+    "artikel": {
+      "titel": "Wikipedia: Freilandmuseum Lehde",
+      "url": "https://de.wikipedia.org/wiki/Freilandmuseum_Lehde"
+    },
+    "beschreibung": "Lehde ist ein kleines Dorf im Spreewald, das zu Lübbenau gehört. Es liegt mitten zwischen den Fließen, und lange Zeit war es nur mit dem Kahn zu erreichen. Heute gibt es auch einen Fußweg, doch die typische Anreise ist immer noch die Kahnfahrt von Lübbenau. Der sorbische Name des Ortes ist Lědy.\n\nIm Freilandmuseum Lehde sind alte Bauernhöfe aus dem Spreewald zu sehen, mit Wohnhäusern, Ställen und Scheunen aus Holz und mit Schilf gedeckten Dächern. Die Häuser sind eingerichtet und zeigen, wie die Menschen hier im 19. Jahrhundert lebten und arbeiteten, wie sie fischten, Gemüse anbauten und ihre Kähne nutzten. Auch die sorbische Kultur mit ihren Trachten und Bräuchen wird vorgestellt.\n\nDas Dorf Lehde selbst ist malerisch, mit Gärten, Brücken und Gasthäusern am Wasser. Für Museum und Kahnfahrt sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "fuerstlich-drehna"
+    ],
+    "titel": "Wasserschloss Fürstlich Drehna",
+    "kategorie": "burg",
+    "ort": "Luckau-Fürstlich Drehna",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Fürstlich Drehna ist ein Ortsteil der Stadt Luckau im Landkreis Dahme-Spreewald. Sein Mittelpunkt ist ein Wasserschloss im Stil der Renaissance, das von einem Graben umgeben ist und in einem großen Landschaftspark liegt.\n\nDas Schloss geht auf eine mittelalterliche Wasserburg zurück und wurde im 16. Jahrhundert ausgebaut. Über die Jahrhunderte gehörte es verschiedenen Adelsfamilien, zuletzt den Fürsten zu Lynar, nach denen der Ort seinen Namen trägt. Heute ist im Schloss ein Hotel untergebracht, und der Park mit alten Bäumen, Teichen und Wegen ist frei zugänglich. Zum Ort gehören auch eine kleine Brauerei und ein Gasthaus.\n\nFürstlich Drehna liegt im Naturpark Niederlausitzer Landrücken, und ganz in der Nähe gibt es Seen, die aus früheren Tagebauen entstanden sind. Für einen Spaziergang durch Park und Ort sollte man ein bis zwei Stunden einplanen."
+  }
+]
