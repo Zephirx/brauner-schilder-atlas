@@ -64410,5 +64410,822 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1154",
+    "slug": "schloss-rosenau-und-glasmuseum-roedental",
+    "titel": "Schloss Rosenau und Glasmuseum Rödental",
+    "schildtext": "Rödental · Schloss Rosenau/Glasmuseum",
+    "autobahn": "A73",
+    "richtung": null,
+    "tafeln": [],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "burg",
+    "ort": "Rödental",
+    "koordinaten_schild": {
+      "lat": 50.28775,
+      "lng": 11.011,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.2903,
+      "lng": 11.0247
+    },
+    "beschreibung": "Rödental ist eine Stadt im Landkreis Coburg, etwa sieben Kilometer nordöstlich von Coburg. Hier steht Schloss Rosenau, in dem 1819 Prinz Albert von Sachsen-Coburg und Gotha geboren wurde, der spätere Ehemann der britischen Königin Victoria. Victoria besuchte das Schloss später und schwärmte von seiner Lage.\n\nDas Schloss wurde Anfang des 19. Jahrhunderts im Stil der Neugotik umgebaut, mit Zinnen, Türmen und spitzbogigen Fenstern. Die Innenräume sind mit Möbeln und Dekorationen aus der Zeit des Biedermeier und der Romantik ausgestattet und können bei Führungen besichtigt werden. Rund um das Schloss liegt ein Landschaftspark im englischen Stil mit Teichen, Wasserfällen und alten Bäumen.\n\nIn der früheren Orangerie zeigt das Europäische Museum für Modernes Glas Werke zeitgenössischer Glaskunst aus vielen Ländern. Für Schloss, Park und Museum sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Schloss Rosenau und Glasmuseum Rödental“ steht laut unserer Quelle an der A73; Kilometer und Fahrtrichtung haben wir noch nicht erfasst. Von der Autobahn bis Rödental sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Schloss Rosenau (Rödental)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Rosenau_(R%C3%B6dental)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1155",
+    "slug": "therme-bad-rodach",
+    "titel": "Therme Bad Rodach",
+    "schildtext": "Therme Bad Rodach",
+    "autobahn": "A73",
+    "richtung": null,
+    "tafeln": [],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Bad Rodach",
+    "koordinaten_schild": {
+      "lat": 50.35288,
+      "lng": 10.91859,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.3411,
+      "lng": 10.7786
+    },
+    "beschreibung": "Bad Rodach ist eine kleine Stadt im Landkreis Coburg, direkt an der Grenze zu Thüringen. Seit 1999 ist sie als Heilbad anerkannt, mit der wärmsten Thermalquelle Frankens. Das Wasser kommt aus großer Tiefe und ist reich an Mineralien.\n\nIn der Therme kann man in Becken innen und außen in warmem Thermalwasser baden, und es gibt eine Saunalandschaft sowie Angebote für Gesundheit und Entspannung. Das Wasser wird bei Beschwerden von Gelenken, Rücken und Kreislauf genutzt. Rund um die Therme liegt ein Kurpark mit Wegen und Ruheplätzen.\n\nBad Rodach selbst hat eine kleine Altstadt mit Marktplatz, einem Jagdschloss der Coburger Herzöge und Fachwerkhäusern. Bis 1990 lag der Ort direkt an der innerdeutschen Grenze. Für Reisende auf der A73 ist ein Bad in der Therme eine erholsame Pause; man sollte etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Therme Bad Rodach“ steht laut unserer Quelle an der A73; Kilometer und Fahrtrichtung haben wir noch nicht erfasst. Von der Autobahn bis Bad Rodach sind es nach unserer Schätzung rund 19 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 19,
+    "abstecher_min": 19,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Bad_Rodach%2C_CO_-_Gr_Georgenberg_-_Henneberger_Warte_-_Bad_Rodach_v_SW_01.jpg/1920px-Bad_Rodach%2C_CO_-_Gr_Georgenberg_-_Henneberger_Warte_-_Bad_Rodach_v_SW_01.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bad_Rodach,_CO_-_Gr_Georgenberg_-_Henneberger_Warte_-_Bad_Rodach_v_SW_01.jpg",
+      "urheber": "Flodur63",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Bad Rodach (Bad Rodach, CO   Gr Georgenberg   Henneberger Warte   Bad Rodach v SW 01)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Bad Rodach",
+        "url": "https://de.wikipedia.org/wiki/Bad_Rodach"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1156",
+    "slug": "markt-feucht-und-das-zeidelwesen",
+    "titel": "Markt Feucht und das Zeidelwesen",
+    "schildtext": "Markt Feucht · Zeidelwesen",
+    "autobahn": "A73",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "museum",
+    "ort": "Feucht",
+    "koordinaten_schild": {
+      "lat": 49.38154,
+      "lng": 11.13047,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.3757,
+      "lng": 11.213
+    },
+    "beschreibung": "Feucht ist ein Markt im Landkreis Nürnberger Land am südöstlichen Stadtrand von Nürnberg. Die Tafel erinnert an das Zeidelwesen, eine alte Form der Bienenhaltung, die in Feucht eine besondere Rolle spielte.\n\nZeidler waren Waldbienenhalter. Sie hielten Bienen in ausgehöhlten Bäumen im Nürnberger Reichswald und ernteten deren Honig und Wachs. Für Nürnberg war das wichtig, denn Honig wurde für die berühmten Lebkuchen gebraucht und Wachs für Kerzen. Die Zeidler in Feucht hatten deshalb besondere Rechte, die ihnen der Kaiser verliehen hatte, darunter eine eigene Gerichtsbarkeit. Im Zeidelmuseum erfährt man mehr über dieses alte Handwerk und über die Bienen.\n\nFeucht ist außerdem mit dem Raumfahrtpionier Hermann Oberth verbunden, der hier lebte; ein Museum ist ihm gewidmet. Für einen Museumsbesuch sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Markt Feucht und das Zeidelwesen“ steht laut unserer Quelle an der A73 bei Kilometer 4 in Fahrtrichtung Süden. Von der Autobahn bis Feucht sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Tucherschloss_in_der_Hauptstra%C3%9Fe_Feucht_3.JPG/1920px-Tucherschloss_in_der_Hauptstra%C3%9Fe_Feucht_3.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Tucherschloss_in_der_Hauptstra%C3%9Fe_Feucht_3.JPG",
+      "urheber": "Aarp65",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Feucht (Mittelfranken) (Tucherschloss in der Hauptstraße Feucht 3)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Feucht (Mittelfranken)",
+        "url": "https://de.wikipedia.org/wiki/Feucht_(Mittelfranken)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1157",
+    "slug": "schloss-bertholdsburg-schleusingen",
+    "titel": "Schloss Bertholdsburg Schleusingen",
+    "schildtext": "Schloss Bertholdsburg Schleusingen · Naturhistorisches Museum",
+    "autobahn": "A73",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 11.4
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 19.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Thüringen",
+    "kategorie": "museum",
+    "ort": "Schleusingen",
+    "koordinaten_schild": {
+      "lat": 50.52006,
+      "lng": 10.75974,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.5093,
+      "lng": 10.7498
+    },
+    "beschreibung": "Schloss Bertholdsburg steht am Rand der Altstadt von Schleusingen im Landkreis Hildburghausen, über dem Zusammenfluss zweier Bäche. Es war ab dem 13. Jahrhundert die Residenz der Grafen von Henneberg, die über weite Teile Südthüringens herrschten, und wurde im 16. Jahrhundert zu einem Renaissanceschloss ausgebaut.\n\nHeute beherbergt das Schloss das Naturhistorische Museum. Es zeigt die Geologie und Natur Südthüringens: Minerale und Gesteine aus dem Thüringer Wald, Fossilien aus vielen Erdzeitaltern, darunter Saurierfährten, und Tiere der Region. Ein Schwerpunkt ist die Erdgeschichte, die man an Exponaten und Modellen verfolgen kann. Daneben gibt es Ausstellungen zur Geschichte des Schlosses und der Henneberger Grafen.\n\nDie Altstadt von Schleusingen liegt direkt unterhalb des Schlosses. Für das Museum sollte man etwa zwei Stunden einplanen.\n\nAn der A73 gibt es laut unserer Quelle zwei Tafeln für „Schloss Bertholdsburg Schleusingen“: bei Kilometer 11,4 in Fahrtrichtung Süden und bei Kilometer 19,5 in Fahrtrichtung Norden. Von der Autobahn bis Schleusingen sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/2c/SchleusingenSchlo%C3%9FBertholdsburg2005-07-07.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:SchleusingenSchlo%C3%9FBertholdsburg2005-07-07.jpg",
+      "urheber": "Winfried Gänßler ©WinG",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Schloss Bertholdsburg (SchleusingenSchloßBertholdsburg2005 07 07)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Schloss Bertholdsburg",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Bertholdsburg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1158",
+    "slug": "kloster-vessra-hennebergisches-museum",
+    "titel": "Kloster Veßra – Hennebergisches Museum",
+    "schildtext": "Kloster Veßra · Hennebergisches Museum",
+    "autobahn": "A73",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 12.3
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 21
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Thüringen",
+    "kategorie": "museum",
+    "ort": "Kloster Veßra",
+    "koordinaten_schild": {
+      "lat": 50.53076,
+      "lng": 10.74418,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.5,
+      "lng": 10.65
+    },
+    "beschreibung": "Kloster Veßra im Landkreis Hildburghausen war ein Stift der Prämonstratenser, das 1131 von Graf Gotebold von Henneberg gegründet wurde. Es diente den Grafen von Henneberg als Hauskloster und Grablege. Nach der Reformation wurde es aufgelöst und später als Gutshof genutzt. Heute ist Kloster Veßra eine Gemeinde, die nach dem Kloster benannt ist.\n\nDie Anlage ist ungewöhnlich gut erhalten. Die Ruine der romanischen Klosterkirche, die Torkirche, die Mauern und Wirtschaftsgebäude bilden ein großes Ensemble. Darin ist das Hennebergische Museum untergebracht, ein Freilichtmuseum, das die Geschichte des Klosters und die ländliche Kultur Südthüringens zeigt. Bauernhäuser, Scheunen und Werkstätten aus der Region wurden hier wieder aufgebaut.\n\nAn Aktionstagen werden Handwerk und Landwirtschaft vorgeführt. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nAn der A73 gibt es laut unserer Quelle zwei Tafeln für „Kloster Veßra – Hennebergisches Museum“: bei Kilometer 12,3 in Fahrtrichtung Süden und bei Kilometer 21 in Fahrtrichtung Norden. Von der Autobahn bis Kloster Veßra sind es nach unserer Schätzung rund 17 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 17,
+    "abstecher_min": 16,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Themar_Kloster_Ve%C3%9Fra_P3RM1913-Pano.jpg/1920px-Themar_Kloster_Ve%C3%9Fra_P3RM1913-Pano.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Themar_Kloster_Ve%C3%9Fra_P3RM1913-Pano.jpg",
+      "urheber": "Ermell",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Kloster Veßra (Themar Kloster Veßra P3RM1913 Pano)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Kloster Veßra",
+        "url": "https://de.wikipedia.org/wiki/Kloster_Ve%C3%9Fra"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1159",
+    "slug": "denkmalstadt-fuerth",
+    "titel": "Denkmalstadt Fürth",
+    "schildtext": "Denkmalstadt Fürth",
+    "autobahn": "A73",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 19.4
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 149
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Fürth",
+    "koordinaten_schild": {
+      "lat": 49.48154,
+      "lng": 11.00519,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.4774,
+      "lng": 10.9884
+    },
+    "beschreibung": "Fürth ist eine kreisfreie Stadt in Mittelfranken, die mit Nürnberg und Erlangen ein Städtedreieck bildet. Weil sie im Zweiten Weltkrieg vergleichsweise wenig zerstört wurde, hat Fürth eine der höchsten Dichten an Baudenkmälern unter den deutschen Großstädten: Rund 2000 Gebäude stehen unter Denkmalschutz.\n\nIn der Altstadt rund um den Gustavsplatz und den Grünen Markt stehen barocke und mittelalterliche Häuser. Die Königstraße und die Hornschuchpromenade zeigen prächtige Fassaden aus der Gründerzeit. Das Rathaus mit seinem Turm nach dem Vorbild des Palazzo Vecchio in Florenz ist ein Wahrzeichen. Fürth hatte eine der bedeutendsten jüdischen Gemeinden in Süddeutschland, an die das Jüdische Museum Franken erinnert.\n\n1835 fuhr zwischen Nürnberg und Fürth die erste Eisenbahn in Deutschland. Für einen Stadtrundgang sollte man einen halben Tag einplanen.\n\nAn der A73 gibt es laut unserer Quelle zwei Tafeln für „Denkmalstadt Fürth“: bei Kilometer 19,4 in Fahrtrichtung Norden und bei Kilometer 149 in Fahrtrichtung Süden. Von der Autobahn bis Fürth sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 9,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Fuerther_Innenstadt_Mrz_2020.jpg/1920px-Fuerther_Innenstadt_Mrz_2020.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Fuerther_Innenstadt_Mrz_2020.jpg",
+      "urheber": "Kamran Salimi",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Fürth (Fuerther Innenstadt Mrz 2020)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Fürth",
+        "url": "https://de.wikipedia.org/wiki/F%C3%BCrth"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1160",
+    "slug": "glasstadt-lauscha",
+    "titel": "Glasstadt Lauscha",
+    "schildtext": "Glasstadt Lauscha",
+    "autobahn": "A73",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 23.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Thüringen",
+    "kategorie": "industrie",
+    "ort": "Lauscha",
+    "koordinaten_schild": {
+      "lat": 50.3967,
+      "lng": 10.91557,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.4753,
+      "lng": 11.1592
+    },
+    "beschreibung": "Lauscha ist eine kleine Stadt im Landkreis Sonneberg im Thüringer Schiefergebirge. Seit dem 16. Jahrhundert wird hier Glas hergestellt, und der Ort ist durch das Glasbläserhandwerk weltberühmt geworden. In Lauscha wurde im 19. Jahrhundert der gläserne Christbaumschmuck erfunden, der heute an Weihnachtsbäumen in aller Welt hängt.\n\nIn vielen Werkstätten kann man Glasbläsern zusehen, wie sie vor der Flamme Kugeln, Figuren und Vasen formen. Das Museum für Glaskunst zeigt die Geschichte des Glases in Lauscha mit Christbaumschmuck, Kunstglas, Glasaugen und Gebrauchsglas. In einer Farbglashütte wird noch heute farbiges Glas geschmolzen.\n\nLauscha liegt in einem engen Tal, und die Häuser ziehen sich die Hänge hinauf. Rund um den Ort laden Wanderwege und im Winter Skipisten ein. In der Adventszeit ist der Ort besonders stimmungsvoll. Für einen Besuch sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Glasstadt Lauscha“ steht laut unserer Quelle an der A73 bei Kilometer 23,5 in Fahrtrichtung Süden. Von der Autobahn bis Lauscha sind es nach unserer Schätzung rund 34 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 34,
+    "abstecher_min": 33,
+    "abstecher_index": 2,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/10_Lauscha_%2830%29.JPG/1920px-10_Lauscha_%2830%29.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:10_Lauscha_(30).JPG",
+      "urheber": "Hajotthu",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Lauscha (10 Lauscha (30))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Lauscha",
+        "url": "https://de.wikipedia.org/wiki/Lauscha"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1161",
+    "slug": "deutsches-spielzeugmuseum-sonneberg",
+    "titel": "Deutsches Spielzeugmuseum Sonneberg",
+    "schildtext": "Deutsches Spielzeugmuseum Sonneberg",
+    "autobahn": "A73",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 24.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Thüringen",
+    "kategorie": "museum",
+    "ort": "Sonneberg",
+    "koordinaten_schild": {
+      "lat": 50.2926,
+      "lng": 11.00849,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.3617,
+      "lng": 11.1778
+    },
+    "beschreibung": "Sonneberg im Süden Thüringens war über lange Zeit ein Weltzentrum der Spielzeugherstellung. Im 19. und frühen 20. Jahrhundert kamen hier ein großer Teil der Puppen und Spielwaren her, die in alle Welt verkauft wurden. Daran erinnert das Deutsche Spielzeugmuseum, das 1901 gegründet wurde und als ältestes Spielzeugmuseum Deutschlands gilt.\n\nDie Sammlung umfasst Puppen, Teddybären, Blechspielzeug, Holzfiguren, Puppenstuben und Spiele aus mehreren Jahrhunderten und vielen Ländern. Berühmt ist die Thüringer Kirmes, eine große Szene mit Dutzenden lebensgroßer Figuren, die für die Weltausstellung 1910 in Brüssel geschaffen wurde und ein Dorffest darstellt.\n\nDas Museum ist für Kinder und Erwachsene gleichermaßen interessant, denn viele finden hier Spielzeug aus ihrer eigenen Kindheit wieder. Gleich über der früheren Grenze liegt Neustadt bei Coburg, die Bayerische Puppenstadt. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Deutsches Spielzeugmuseum Sonneberg“ steht laut unserer Quelle an der A73 bei Kilometer 24,4 in Fahrtrichtung Süden. Von der Autobahn bis Sonneberg sind es nach unserer Schätzung rund 19 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 19,
+    "abstecher_min": 19,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Sonneberg_Spielzeugmuseum_01.jpg/1920px-Sonneberg_Spielzeugmuseum_01.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Sonneberg_Spielzeugmuseum_01.jpg",
+      "urheber": "ErwinMeier",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Deutsches Spielzeugmuseum (Sonneberg Spielzeugmuseum 01)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Deutsches Spielzeugmuseum",
+        "url": "https://de.wikipedia.org/wiki/Deutsches_Spielzeugmuseum"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1162",
+    "slug": "ferienregion-masserberg",
+    "titel": "Ferienregion Masserberg",
+    "schildtext": "Ferien-Region Masserberg",
+    "autobahn": "A73",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 31.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Thüringen",
+    "kategorie": "natur",
+    "ort": "Masserberg",
+    "koordinaten_schild": {
+      "lat": 50.45042,
+      "lng": 10.86733,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.52,
+      "lng": 10.9697
+    },
+    "beschreibung": "Masserberg ist eine Gemeinde im Landkreis Hildburghausen auf dem Kamm des Thüringer Schiefergebirges, in rund 800 Metern Höhe. Sie ist ein staatlich anerkannter heilklimatischer Kurort, denn die Luft hier oben ist besonders klar und frisch.\n\nDer Ort liegt direkt am Rennsteig, dem bekanntesten Höhenwanderweg Deutschlands, und ist ein guter Ausgangspunkt für Wanderungen über den Kamm. Die Rennsteigwarte, ein Aussichtsturm, bietet einen weiten Blick über die bewaldeten Höhen bis nach Franken. Im Kurort gibt es ein Badehaus mit Becken und Sauna sowie einen Kurpark.\n\nIm Winter ist Masserberg ein Ziel für Langläufer, denn viele Loipen führen über die Höhen. Im Sommer laden Bergwiesen und Wälder zum Wandern ein. Für einen Abstecher sollte man einen halben Tag einplanen, etwa für eine Wanderung auf dem Rennsteig.\n\nDie braune Tafel für „Ferienregion Masserberg“ steht laut unserer Quelle an der A73 bei Kilometer 31,5 in Fahrtrichtung Norden. Von der Autobahn bis Masserberg sind es nach unserer Schätzung rund 20 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 20,
+    "abstecher_min": 19,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Masserberg_im_Th%C3%BCringer_Wald_Rathaus_Foto_2005_Wolfgang_Pehlemann_Wiesbaden_V0000303.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Masserberg_im_Th%C3%BCringer_Wald_Rathaus_Foto_2005_Wolfgang_Pehlemann_Wiesbaden_V0000303.jpg",
+      "urheber": "Wolfgang Pehlemann Wiesbaden Germany",
+      "lizenz": "CC BY-SA 3.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "alt": "Foto: Masserberg (Masserberg im Thüringer Wald Rathaus Foto 2005 Wolfgang Pehlemann Wiesbaden V0000303)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Masserberg",
+        "url": "https://de.wikipedia.org/wiki/Masserberg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1163",
+    "slug": "saalfelder-feengrotten",
+    "titel": "Saalfelder Feengrotten",
+    "schildtext": "Saalfelder Feengrotten",
+    "autobahn": "A73",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 32.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Thüringen",
+    "kategorie": "natur",
+    "ort": "Saalfeld/Saale",
+    "koordinaten_schild": {
+      "lat": 50.44268,
+      "lng": 10.87794,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.635,
+      "lng": 11.3414
+    },
+    "beschreibung": "Die Feengrotten am Rand von Saalfeld sind ein Schaubergwerk am Rand des Thüringer Schiefergebirges. Vom 16. bis ins 19. Jahrhundert wurde hier Alaunschiefer abgebaut, der zum Gerben und Färben gebraucht wurde. Nach der Stilllegung tropfte mineralhaltiges Wasser durch das Gestein und schuf über die Jahrzehnte farbige Tropfsteine und Ablagerungen.\n\n1914 wurden die Grotten für Besucher geöffnet. Sie gelten als die farbenreichsten Schaugrotten der Welt: Die Wände und Tropfsteine leuchten in Braun, Ocker, Rot, Grün und Blau. Höhepunkt ist der Märchendom, eine Halle, in der die Farben besonders eindrucksvoll wirken und in der eine Gralsburg-Formation zu sehen ist. Führungen erklären Bergbau und Entstehung.\n\nRund um die Grotten gibt es einen Erlebnispark mit Spielplätzen und dem Feenweltchen für Kinder. Im Inneren ist es kühl, eine Jacke ist sinnvoll. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Saalfelder Feengrotten“ steht laut unserer Quelle an der A73 bei Kilometer 32,5 in Fahrtrichtung Norden. Von der Autobahn bis Saalfeld/Saale sind es nach unserer Schätzung rund 54 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 54,
+    "abstecher_min": 57,
+    "abstecher_index": 1,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/140823_M%C3%A4rchendom_Saalfelder_Feengrotten.jpg/1920px-140823_M%C3%A4rchendom_Saalfelder_Feengrotten.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:140823_M%C3%A4rchendom_Saalfelder_Feengrotten.jpg",
+      "urheber": "Ansgar Koreng",
+      "lizenz": "CC BY 3.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+      "alt": "Foto: Feengrotten (140823 Märchendom Saalfelder Feengrotten)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Feengrotten",
+        "url": "https://de.wikipedia.org/wiki/Feengrotten"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1164",
+    "slug": "schloss-callenberg",
+    "titel": "Schloss Callenberg",
+    "schildtext": "Schloss Callenberg · Deutsches Schützenmuseum",
+    "autobahn": "A73",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 41.6
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 53.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "burg",
+    "ort": "Coburg",
+    "koordinaten_schild": {
+      "lat": 50.29474,
+      "lng": 10.96506,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.2778,
+      "lng": 10.9228
+    },
+    "beschreibung": "Schloss Callenberg liegt auf einer Anhöhe am nordwestlichen Stadtrand von Coburg. Es war Jagdschloss und Sommerresidenz der Herzöge von Sachsen-Coburg und Gotha und zuletzt lange ihr Hauptwohnsitz in Coburg. Seine heutige Gestalt im Stil der Neugotik erhielt es im 19. Jahrhundert.\n\nBei Führungen sieht man die Wohnräume der herzoglichen Familie mit Möbeln, Gemälden und Porzellan. Die Herzogsfamilie war mit vielen europäischen Königshäusern verwandt, etwa mit dem britischen, belgischen und bulgarischen, und das Schloss erzählt davon. Im Schloss befindet sich außerdem das Deutsche Schützenmuseum, das die Geschichte des Schützenwesens in Deutschland zeigt.\n\nRund um das Schloss erstreckt sich ein Landschaftspark mit alten Bäumen und Ausblicken über das Coburger Land. Für Schloss und Museum sollte man etwa zwei Stunden einplanen.\n\nAn der A73 gibt es laut unserer Quelle zwei Tafeln für „Schloss Callenberg“: bei Kilometer 41,6 in Fahrtrichtung Süden und bei Kilometer 53,3 in Fahrtrichtung Norden. Von der Autobahn bis Coburg sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 20,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Schloss_Callenberg_Luftbild.jpg/1920px-Schloss_Callenberg_Luftbild.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schloss_Callenberg_Luftbild.jpg",
+      "urheber": "Presse03",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Schloss Callenberg (Schloss Callenberg Luftbild)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Schloss Callenberg",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Callenberg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1165",
+    "slug": "oberes-maintal-coburger-land",
+    "titel": "Oberes Maintal – Coburger Land",
+    "schildtext": "Oberes Maintal– · Coburger Land",
+    "autobahn": "A73",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 41.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "natur",
+    "ort": "Obermain",
+    "koordinaten_schild": {
+      "lat": 50.15238,
+      "lng": 11.02558,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.15,
+      "lng": 11.02
+    },
+    "beschreibung": "Das Obere Maintal und das Coburger Land liegen im Norden Oberfrankens. Hier fließen der Weiße und der Rote Main zusammen und bilden den Main, der sich in einem breiten Tal durch eine Hügellandschaft windet.\n\nDer Abschnitt zwischen Lichtenfels und Bad Staffelstein wird Gottesgarten genannt. Dort stehen auf gegenüberliegenden Anhöhen zwei der bedeutendsten Barockbauten Frankens: Kloster Banz und die Basilika Vierzehnheiligen. Darüber erhebt sich der Staffelberg mit seiner Kapelle. Weiter nördlich liegt das Coburger Land mit der Veste Coburg, Schlössern und Dörfern. Lichtenfels ist die Deutsche Korbstadt, und in Bad Staffelstein sprudelt die Obermain Therme.\n\nFür einen Abstecher eignen sich eine Radtour auf dem Mainradweg, eine Wanderung auf den Staffelberg oder ein Besuch von Banz und Vierzehnheiligen. Die Region ist auch für ihre vielen kleinen Brauereien bekannt.\n\nDie braune Tafel für „Oberes Maintal – Coburger Land“ steht laut unserer Quelle an der A73 bei Kilometer 41,9 in Fahrtrichtung Süden. Von der Autobahn bis Obermain sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 4,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Banzer_Wald_und_Obermaintal_Staffelberg.jpg/1920px-Banzer_Wald_und_Obermaintal_Staffelberg.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Banzer_Wald_und_Obermaintal_Staffelberg.jpg",
+      "urheber": "Trollhead",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Obermainland (Banzer Wald und Obermaintal Staffelberg)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Obermainland",
+        "url": "https://de.wikipedia.org/wiki/Obermainland"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1166",
+    "slug": "veste-und-stadt-coburg",
+    "titel": "Veste und Stadt Coburg",
+    "schildtext": "Veste Stadt Coburg",
+    "autobahn": "A73",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 43.6
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 52.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "burg",
+    "ort": "Coburg",
+    "koordinaten_schild": {
+      "lat": 50.26481,
+      "lng": 11.0174,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.2639,
+      "lng": 10.9814
+    },
+    "beschreibung": "Die Veste Coburg überragt die Stadt Coburg im Norden Oberfrankens und wird wegen ihrer Lage und Größe Fränkische Krone genannt. Sie ist eine der größten Burganlagen Deutschlands. Die mittelalterliche Burg wurde im 16. Jahrhundert zu einer Festung ausgebaut. 1530 lebte Martin Luther hier ein halbes Jahr, während in Augsburg der Reichstag tagte, an dem er nicht teilnehmen durfte.\n\nHeute beherbergt die Veste die Kunstsammlungen mit Gemälden, darunter Werke von Lucas Cranach, einer großen Sammlung von Kupferstichen, Gläsern, Waffen, Rüstungen und Prunkwagen. Die Lutherzimmer erinnern an den Reformator.\n\nUnterhalb der Veste liegt die Stadt Coburg, über Jahrhunderte Residenz der Herzöge von Sachsen-Coburg und Gotha, deren Familie mit vielen Königshäusern Europas verbunden war. Schloss Ehrenburg, der Marktplatz und das Landestheater lohnen einen Rundgang. Für Veste und Stadt sollte man einen halben Tag einplanen.\n\nAn der A73 gibt es laut unserer Quelle zwei Tafeln für „Veste und Stadt Coburg“: bei Kilometer 43,6 in Fahrtrichtung Süden und bei Kilometer 52,9 in Fahrtrichtung Norden. Von der Autobahn bis Coburg sind es nach unserer Schätzung rund 11 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 11,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Aerial_image_of_the_Coburg_Fortress.jpg/1920px-Aerial_image_of_the_Coburg_Fortress.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Coburg_Fortress.jpg",
+      "urheber": "Carsten Steger",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Veste Coburg (Aerial image of the Coburg Fortress)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Veste Coburg",
+        "url": "https://de.wikipedia.org/wiki/Veste_Coburg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1167",
+    "slug": "bayerische-puppenstadt-neustadt-bei-coburg",
+    "titel": "Bayerische Puppenstadt Neustadt bei Coburg",
+    "schildtext": "Neustadt bei Coburg · Bayerische Puppenstadt",
+    "autobahn": "A73",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 52.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "museum",
+    "ort": "Neustadt bei Coburg",
+    "koordinaten_schild": {
+      "lat": 50.29236,
+      "lng": 11.00871,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.3289,
+      "lng": 11.1211
+    },
+    "beschreibung": "Neustadt bei Coburg ist eine Große Kreisstadt im Landkreis Coburg, direkt an der Grenze zu Thüringen. Sie bildet mit der benachbarten thüringischen Stadt Sonneberg eine Doppelstadt, die bis 1990 durch die innerdeutsche Grenze getrennt war. Wie Sonneberg ist Neustadt ein traditionelles Zentrum der Spielzeug- und Puppenherstellung.\n\nDen Beinamen Bayerische Puppenstadt verdankt Neustadt den vielen Puppenmachern, die hier über Generationen arbeiteten. Im Museum der Deutschen Spielzeugindustrie sind Puppen, Teddybären, Holzspielzeug und Spiele aus verschiedenen Epochen zu sehen, dazu eine Sammlung von Trachtenpuppen aus aller Welt. Werkstätten zeigen die Herstellung von Puppen.\n\nJedes Jahr findet in Neustadt eine Puppenfestwoche statt. Gemeinsam mit dem Deutschen Spielzeugmuseum in Sonneberg ergibt sich ein schöner Ausflug für Familien. Für das Museum sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Bayerische Puppenstadt Neustadt bei Coburg“ steht laut unserer Quelle an der A73 bei Kilometer 52,4 in Fahrtrichtung Norden. Von der Autobahn bis Neustadt bei Coburg sind es nach unserer Schätzung rund 11 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 11,
+    "abstecher_min": 11,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/22/Neustadt-Co-Stadtkirche.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Neustadt-Co-Stadtkirche.jpg",
+      "urheber": "Störfix",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Neustadt bei Coburg (Neustadt Co Stadtkirche)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Neustadt bei Coburg",
+        "url": "https://de.wikipedia.org/wiki/Neustadt_bei_Coburg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1168",
+    "slug": "wasserschloss-mitwitz",
+    "titel": "Wasserschloss Mitwitz",
+    "schildtext": "Wasserschloss Mitwitz",
+    "autobahn": "A73",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 54.5
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 60.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "burg",
+    "ort": "Mitwitz",
+    "koordinaten_schild": {
+      "lat": 50.23403,
+      "lng": 11.05013,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.2481,
+      "lng": 11.2064
+    },
+    "beschreibung": "Das Wasserschloss Mitwitz steht in der Marktgemeinde Mitwitz zwischen Coburg und Kronach, im Steinachgrund an der Mündung der Föritz in die Steinach. Es gehört zu den schönsten Wasserschlössern in Franken.\n\nDas Schloss geht auf eine mittelalterliche Wasserburg zurück und wurde im 16. und 17. Jahrhundert zu einer Renaissanceanlage ausgebaut. Es ist ringsum von einem Wassergraben umgeben, über den eine Brücke zum Tor führt. Türme, Erker und Giebel spiegeln sich im Wasser. Über Jahrhunderte gehörte es der Familie von Würtzburg, später anderen Besitzern. Heute ist das Schloss im Besitz des Landkreises Kronach und wird für Ausstellungen, Seminare und Veranstaltungen genutzt.\n\nIn Mitwitz gibt es außerdem ein zweites Schloss, das Obere Schloss, und eine Ökologische Bildungsstätte. Für einen Spaziergang rund um das Wasserschloss sollte man etwa eine Stunde einplanen.\n\nAn der A73 gibt es laut unserer Quelle zwei Tafeln für „Wasserschloss Mitwitz“: bei Kilometer 54,5 in Fahrtrichtung Süden und bei Kilometer 60,4 in Fahrtrichtung Norden. Von der Autobahn bis Mitwitz sind es nach unserer Schätzung rund 16 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 16,
+    "abstecher_min": 16,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Mitwitz_Schloss_8231596.jpg/1920px-Mitwitz_Schloss_8231596.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Mitwitz_Schloss_8231596.jpg",
+      "urheber": "Ermell",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Wasserschloss Mitwitz (Mitwitz Schloss 8231596)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Wasserschloss Mitwitz",
+        "url": "https://de.wikipedia.org/wiki/Wasserschloss_Mitwitz"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
   }
 ]
