@@ -400,5 +400,281 @@
     "besuchsdauer": "2 Std.",
     "eintritt": null,
     "beschreibung": "Bad Nenndorf ist ein Heilbad im Landkreis Schaumburg westlich von Hannover. Die Tafel nennt die drei Heilmittel des Ortes: Schwefel, Moor und Sole. Die Schwefelquellen wurden schon im 18. Jahrhundert genutzt, als Landgraf Wilhelm von Hessen-Kassel hier ein Bad gründete.\n\nAus dieser Zeit stammen das Schlösschen und die klassizistischen Badehäuser rund um den Kurpark, der mit seinen alten Bäumen zum Spazieren einlädt. Heute werden Schwefelbäder, Moorpackungen und Solebäder vor allem bei Erkrankungen der Gelenke und der Haut angewandt. Ein großes Thermalbad mit Sole steht auch Tagesgästen offen.\n\nDie Esplanade mit Geschäften und Cafés bildet das Zentrum des Ortes. Bad Nenndorf liegt direkt an der A2 und eignet sich für eine längere, erholsame Pause. Wer mag, wandert vom Kurpark aus in den nahen Deister."
+  },
+  {
+    "kandidaten": [
+      "schloss-bueckeburg"
+    ],
+    "titel": "Schloss Bückeburg und Hubschraubermuseum",
+    "kategorie": "burg",
+    "ort": "Bückeburg",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "beschreibung": "Bückeburg war bis 1918 Hauptstadt des kleinen Fürstentums Schaumburg-Lippe. Das Schloss ist bis heute Stammsitz des Fürstenhauses und wird von der Familie bewohnt. Teile davon können bei Führungen besichtigt werden.\n\nDas Schloss entstand aus einer Wasserburg und wurde in der Renaissance und im Barock prächtig ausgebaut. Höhepunkte sind die Schlosskapelle mit ihrer üppigen Ausstattung und der Goldene Saal mit der Götterpforte, einem kunstvoll geschnitzten Portal. Zum Schloss gehören ein großer Park, ein Mausoleum und die Fürstliche Hofreitschule, in der klassische Reitkunst vorgeführt wird.\n\nDie Tafel nennt außerdem das Hubschraubermuseum. Bückeburg ist seit Jahrzehnten Standort der Heeresfliegerschule, und das Museum zeigt Dutzende Hubschrauber aus vielen Ländern und erklärt die Technik des senkrechten Fliegens. Für Schloss und Museum sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "historische-altstadt-rinteln"
+    ],
+    "titel": "Historische Altstadt Rinteln",
+    "kategorie": "stadt",
+    "ort": "Rinteln",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Rinteln liegt an der Weser im Landkreis Schaumburg, mitten im Weserbergland. Die Altstadt ist von zahlreichen Fachwerkhäusern und Bauten der Weserrenaissance geprägt und gehört zu den schönsten an der Weser.\n\nAm Marktplatz stehen das alte Rathaus mit seinen verzierten Giebeln, der Ratskeller und die Nikolaikirche. Von 1621 bis 1810 hatte Rinteln eine Universität, an die mehrere Gebäude erinnern. Die Stadt war außerdem eine Festung, deren Wälle im 19. Jahrhundert in Grünanlagen umgewandelt wurden. Im Eulenburg-Museum erfährt man mehr über die Geschichte der Stadt und der Grafschaft Schaumburg.\n\nRinteln ist ein guter Ausgangspunkt für Ausflüge an der Weser, etwa mit dem Fahrrad auf dem Weserradweg oder mit einem Ausflugsschiff. Für Reisende auf der A2 ist ein Bummel durch die Gassen eine schöne Pause."
+  },
+  {
+    "kandidaten": [
+      "historische-altstadt-minden"
+    ],
+    "titel": "Historische Altstadt Minden",
+    "kategorie": "stadt",
+    "ort": "Minden",
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "beschreibung": "Minden liegt an der Weser im Nordosten Nordrhein-Westfalens. Die Stadt ist über 1200 Jahre alt und war Sitz eines Bistums, das Karl der Große gegründet haben soll. Ihr Wahrzeichen ist der Dom mit seinem mächtigen romanischen Westwerk.\n\nIn der Altstadt stehen Bauten aus vielen Jahrhunderten, darunter das Rathaus mit seinen Laubengängen, Bürgerhäuser der Weserrenaissance und Kirchen. Die Oberstadt und die Unterstadt sind durch Treppen und steile Gassen verbunden. Im Mindener Museum wird die Geschichte der Stadt erzählt.\n\nEine Besonderheit ist das Wasserstraßenkreuz Minden: Hier überquert der Mittellandkanal die Weser auf einer Kanalbrücke, und Schleusen verbinden die beiden Wasserwege. Schiffsfahrten führen über die Brücke. Wenige Kilometer südlich liegt die Porta Westfalica mit dem Kaiser-Wilhelm-Denkmal. Für Minden sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "bad-oeynhausen-historischer-kurpark"
+    ],
+    "titel": "Historischer Kurpark Bad Oeynhausen",
+    "kategorie": "natur",
+    "ort": "Bad Oeynhausen",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Bad Oeynhausen im Kreis Minden-Lübbecke wurde im 19. Jahrhundert als Kurbad gegründet, nachdem man bei Bohrungen nach Salz auf eine warme, kohlensäurehaltige Quelle gestoßen war. Benannt ist die Stadt nach dem Oberberghauptmann Karl von Oeynhausen, der die Bohrungen leitete.\n\nMittelpunkt ist der historische Kurpark, der nach Plänen des Gartenarchitekten Peter Joseph Lenné angelegt wurde. Rund um den Park stehen das Kurhaus, das Badehaus und andere Gebäude aus der Glanzzeit des Kurbetriebs. Der Jordansprudel ist eine der stärksten Thermalquellen dieser Art; seine Wasserfontäne ist ein beliebtes Fotomotiv. Im ehemaligen Kaiserpalais befindet sich heute ein Varieté-Theater.\n\nDer Park lädt zu einem Spaziergang unter alten Bäumen ein. Bad Oeynhausen liegt direkt an der A2 und eignet sich gut für eine kurze, erholsame Pause."
+  },
+  {
+    "kandidaten": [
+      "marta-herford"
+    ],
+    "titel": "MARTa Herford",
+    "kategorie": "museum",
+    "ort": "Herford",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Das MARTa in Herford ist ein Museum für zeitgenössische Kunst, das auch Verbindungen zu Design und Architektur herstellt. Der Name setzt sich aus diesen Bereichen zusammen: M für Möbel, ART für Kunst und a für Ambiente. Herford war lange ein Zentrum der Möbelindustrie.\n\nDas Gebäude wurde vom amerikanischen Architekten Frank Gehry entworfen und 2005 eröffnet. Mit seinen geschwungenen Wänden aus rotem Klinker und den glänzenden Edelstahldächern ist es selbst ein Kunstwerk und schon von außen sehenswert. Im Inneren wechseln sich Ausstellungen zu Gegenwartskunst, Design und Architektur ab; eine feste Sammlung gibt es nur in kleinem Umfang.\n\nHerford selbst hat eine schöne Altstadt mit Kirchen und Fachwerkhäusern. Für einen Abstecher von der A2 eignet sich ein Besuch des Museums mit einem anschließenden Bummel durch die Stadt."
+  },
+  {
+    "kandidaten": [
+      "externsteine"
+    ],
+    "titel": "Externsteine",
+    "kategorie": "natur",
+    "ort": "Horn-Bad Meinberg",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "beschreibung": "Die Externsteine sind eine markante Felsformation aus Sandstein im Teutoburger Wald bei Horn-Bad Meinberg. Die bis zu rund 40 Meter hohen Felsen ragen wie Türme aus dem Wald und spiegeln sich in einem Teich. Sie gehören zu den bekanntesten Natursehenswürdigkeiten Deutschlands.\n\nIn den Felsen gibt es künstlich angelegte Höhlen und Kammern, deren Ursprung nicht ganz geklärt ist. An der Außenwand ist ein großes Relief der Kreuzabnahme Christi aus dem 12. Jahrhundert eingemeißelt, eines der bedeutendsten Werke romanischer Bildhauerei in Deutschland. Über Treppen und eine Brücke gelangt man auf einen der Felsen, von dem man über den Wald blickt.\n\nUm die Externsteine ranken sich viele Legenden, und sie wurden immer wieder mit germanischen Kultstätten in Verbindung gebracht, wofür es keine Belege gibt. Ein Infozentrum erklärt Geologie und Geschichte. Der Besuch lässt sich gut mit dem Hermannsdenkmal verbinden."
+  },
+  {
+    "kandidaten": [
+      "historische-stadtkerne-bad-salzuflen-und-detmold"
+    ],
+    "titel": "Bad Salzuflen und Detmold",
+    "kategorie": "stadt",
+    "ort": "Bad Salzuflen",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "beschreibung": "Die Tafel weist auf zwei Städte in Lippe mit historischen Stadtkernen hin. Bad Salzuflen ist ein Thermal- und Kneippheilbad. Seine Altstadt hat zahlreiche Fachwerkhäuser und Bauten der Weserrenaissance rund um den Salzhof und den Marktplatz. Im großen Kurpark stehen Gradierwerke, an denen salzhaltiges Wasser verdunstet und die Luft mit Sole anreichert.\n\nDetmold war die Residenzstadt der Fürsten zur Lippe. Mitten in der Stadt liegt das Residenzschloss, ein Bau der Weserrenaissance, der bei Führungen besichtigt werden kann. Die Altstadt mit ihren Fachwerkhäusern lädt zu einem Bummel ein. Am Stadtrand liegt das LWL-Freilichtmuseum Detmold, eines der größten Freilichtmuseen Deutschlands. Über der Stadt steht auf einer Höhe des Teutoburger Waldes das Hermannsdenkmal.\n\nFür beide Städte zusammen sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "historischer-stadtkern-lemgo"
+    ],
+    "titel": "Historischer Stadtkern Lemgo",
+    "kategorie": "stadt",
+    "ort": "Lemgo",
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "beschreibung": "Lemgo ist die älteste Stadt im Kreis Lippe und liegt rund 25 Kilometer östlich von Bielefeld. Im Mittelalter war sie Mitglied der Hanse und wurde durch den Handel reich. Davon zeugen die prächtigen Bürgerhäuser, die die Altstadt bis heute prägen.\n\nLemgo gilt als eines der Zentren der Weserrenaissance. Am Marktplatz stehen das Rathaus mit seinen verzierten Giebeln und Erkern und die Nicolaikirche. In der Breiten Straße reihen sich Häuser mit reichem Schmuck aneinander. Das Hexenbürgermeisterhaus erinnert an die Hexenverfolgungen des 17. Jahrhunderts, bei denen in Lemgo besonders viele Menschen hingerichtet wurden; heute ist es ein Museum.\n\nAm Stadtrand liegt Schloss Brake mit dem Weserrenaissance-Museum. Ungewöhnlich ist das Junkerhaus, ein von einem Künstler über Jahrzehnte mit Schnitzereien gestaltetes Wohnhaus. Für Lemgo sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "industriemuseum-ziegelei-lage"
+    ],
+    "titel": "LWL-Museum Ziegelei Lage",
+    "kategorie": "industrie",
+    "ort": "Lage (Lippe)",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Die Ziegelei Lage im Kreis Lippe produzierte von 1909 bis 1979 Mauerziegel. Nach der Stilllegung blieb die Anlage vollständig erhalten, und 2001 wurde sie als Museum eröffnet. Sie gehört zu den LWL-Museen für Industriekultur und ist ein Ankerpunkt der Europäischen Route der Industriekultur.\n\nDas Museum erzählt die Geschichte der lippischen Ziegler. Aus Lippe zogen über Jahrhunderte Tausende Männer als Wanderarbeiter in andere Regionen und ins Ausland, um in Ziegeleien zu arbeiten, oft unter harten Bedingungen. Auf dem Gelände kann man den Weg vom Ton zum fertigen Ziegel verfolgen: Tongrube, Maschinenhaus, Trockenschuppen und der große Ringofen, in dem die Ziegel gebrannt wurden.\n\nAn Aktionstagen werden Ziegel von Hand gestrichen, und Kinder können selbst mitmachen. Eine Feldbahn fährt über das Gelände. Für den Besuch sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "teutoburger-wald"
+    ],
+    "titel": "Teutoburger Wald",
+    "kategorie": "natur",
+    "ort": "Teutoburger Wald",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 51.95,
+      "lng": 8.75
+    },
+    "bundesland": "Nordrhein-Westfalen",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Der Teutoburger Wald ist ein Mittelgebirge in Nordrhein-Westfalen und Niedersachsen. Er erstreckt sich als schmaler Höhenzug vom Tecklenburger Land an Osnabrück und Bielefeld vorbei bis nach Horn-Bad Meinberg und erreicht knapp 450 Meter. Bis ins 17. Jahrhundert hieß er Osning.\n\nBekannt ist der Teutoburger Wald vor allem durch die Varusschlacht im Jahr 9 nach Christus, in der germanische Stämme unter Arminius drei römische Legionen vernichteten. Wo genau die Schlacht stattfand, ist umstritten; viele Forscher vermuten den Ort bei Kalkriese nördlich von Osnabrück. Das Hermannsdenkmal bei Detmold erinnert an Arminius.\n\nDer Teutoburger Wald ist ein beliebtes Wandergebiet mit Buchenwäldern, Felsen wie den Externsteinen und weiten Ausblicken. Der Hermannsweg führt über den ganzen Kamm. Für einen Abstecher eignen sich eine Wanderung oder ein Besuch des Hermannsdenkmals."
+  },
+  {
+    "kandidaten": [
+      "kunsthalle-bielefeld"
+    ],
+    "titel": "Kunsthalle Bielefeld",
+    "kategorie": "museum",
+    "ort": "Bielefeld",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Die Kunsthalle Bielefeld ist ein Museum und Ausstellungshaus für moderne und zeitgenössische Kunst in der Bielefelder Innenstadt. Das Gebäude entwarf der amerikanische Architekt Philip Johnson; es wurde 1968 eröffnet und ist sein einziger Museumsbau in Europa.\n\nDer kubische Bau mit seiner Fassade aus rotem Sandstein steht in einem Skulpturenpark mit Werken bekannter Bildhauer. Die Sammlung umfasst Kunst des 20. und 21. Jahrhunderts, etwa des Expressionismus und der Klassischen Moderne. Dazu kommen wechselnde Ausstellungen, die oft große Aufmerksamkeit finden.\n\nDie Finanzierung des Baus war lange umstritten, weil sie mit dem Namen eines Unternehmers mit nationalsozialistischer Vergangenheit verbunden war; das Museum stellt sich dieser Geschichte heute offen. Für Reisende auf der A2 ist ein Besuch der Kunsthalle mit einem Spaziergang durch die Bielefelder Altstadt oder zur Sparrenburg gut zu verbinden."
+  },
+  {
+    "kandidaten": [
+      "historische-stadtkerne-rheda-wiedenbrueck-rietberg"
+    ],
+    "titel": "Rheda-Wiedenbrück und Rietberg",
+    "kategorie": "stadt",
+    "ort": "Rheda-Wiedenbrück",
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "beschreibung": "Die Tafel weist auf die historischen Stadtkerne von Rheda-Wiedenbrück und Rietberg im Kreis Gütersloh hin. Rheda-Wiedenbrück entstand 1970 aus den beiden Städten Rheda und Wiedenbrück, die sich bis heute deutlich unterscheiden.\n\nWiedenbrück hat eine der schönsten Fachwerkaltstädte in Westfalen, mit Hunderten Fachwerkhäusern, deren Balken oft mit Inschriften und Schnitzereien verziert sind. Die Stadt war bekannt für ihre Bildhauer- und Schnitzerwerkstätten, die Wiedenbrücker Schule. In Rheda steht das Schloss Rheda, ein Wasserschloss der Fürsten zu Bentheim-Tecklenburg mit einem Park an der Ems.\n\nRietberg ist ein kleines Städtchen mit Fachwerkhäusern rund um den Marktplatz. Auf dem Gelände der Landesgartenschau von 2008 entstand ein großer Gartenschaupark mit Seen und Spielflächen. Für einen Abstecher sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "literaturmuseum-haus-nottbeck"
+    ],
+    "titel": "Literaturmuseum Haus Nottbeck",
+    "kategorie": "museum",
+    "ort": "Oelde-Stromberg",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Haus Nottbeck ist ein früherer Adelssitz am Rand des Oelder Ortsteils Stromberg im Kreis Warendorf. Auf dem Gut wurde 2001 das Museum für Westfälische Literatur eröffnet, das einzige seiner Art.\n\nDas Museum stellt die Literatur Westfalens vom Mittelalter bis zur Gegenwart vor. Bekannte Namen sind Annette von Droste-Hülshoff, die mit der Judenbuche eine der bekanntesten deutschen Novellen schrieb, Christian Dietrich Grabbe, Peter Hille und viele zeitgenössische Autoren. Die Ausstellung arbeitet mit Hörstationen und Bildern und macht Literatur auch für Menschen erlebbar, die sonst wenig lesen.\n\nZum Kulturgut Haus Nottbeck gehören außerdem Veranstaltungsräume, in denen Lesungen und Konzerte stattfinden, sowie ein Park mit alten Bäumen. Für literarisch Interessierte ist das Museum ein lohnender Halt nahe der A2. Die Kreuzkirche in Stromberg liegt ganz in der Nähe."
+  },
+  {
+    "kandidaten": [
+      "wallfahrtsort-stromberg"
+    ],
+    "titel": "Wallfahrtsort Stromberg",
+    "kategorie": "kirche",
+    "ort": "Oelde-Stromberg",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Stromberg ist ein Ortsteil von Oelde im Kreis Warendorf am Rand des Münsterlands. Auf dem Burgberg über dem Ort steht die Kreuzkirche, eine gotische Hallenkirche, die wegen des darin aufbewahrten Heiligen Kreuzes ein bekannter Wallfahrtsort ist.\n\nDas Kreuz wird seit dem Mittelalter verehrt, und jedes Jahr kommen Tausende Pilger, besonders zur Kreuztracht im September, wenn das Kreuz in einer Prozession durch den Ort getragen wird. Die Kirche stand früher innerhalb einer Burg, von der noch Mauerreste und ein Torturm erhalten sind. Ein Kreuzweg führt hinauf.\n\nVom Burgberg hat man einen Blick über die flache Münsterländer Landschaft. Stromberg ist außerdem für seine Pflaumen bekannt, die hier traditionell angebaut werden und im Herbst bei einem Pflaumenmarkt gefeiert werden. Das Literaturmuseum Haus Nottbeck liegt in der Nähe."
+  },
+  {
+    "kandidaten": [
+      "industrie-kultur-landschaft-metropole-ruhr"
+    ],
+    "titel": "Metropole Ruhr",
+    "kategorie": "industrie",
+    "ort": "Ruhrgebiet",
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 51.5,
+      "lng": 7.25
+    },
+    "bundesland": "Nordrhein-Westfalen",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Das Ruhrgebiet, heute oft Metropole Ruhr genannt, ist mit über fünf Millionen Einwohnern der größte Ballungsraum Deutschlands. Mehr als 150 Jahre lang prägten Kohle und Stahl die Region: Zechen, Kokereien und Hochöfen bestimmten das Bild, und Menschen aus vielen Ländern kamen zur Arbeit hierher.\n\nMit dem Ende des Bergbaus – die letzte Zeche schloss 2018 – hat sich das Ruhrgebiet stark gewandelt. Viele Industrieanlagen wurden nicht abgerissen, sondern zu Museen, Parks und Veranstaltungsorten umgebaut. Die Route der Industriekultur verbindet über 50 dieser Orte, darunter die Zeche Zollverein in Essen, die zum UNESCO-Welterbe gehört, den Landschaftspark Duisburg-Nord und den Gasometer Oberhausen. Auf Halden stehen Landmarken mit weitem Ausblick.\n\nDie Tafel steht für diese Verbindung von Industrie, Kultur und Landschaft. Für einen Abstecher sollte man mindestens einen Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "industriekultur-maximilianpark"
+    ],
+    "titel": "Maximilianpark Hamm",
+    "kategorie": "industrie",
+    "ort": "Hamm",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Der Maximilianpark in Hamm entstand für die Landesgartenschau 1984 auf dem Gelände der stillgelegten Zeche Maximilian. Die Zeche hatte wegen großer Probleme mit Wassereinbrüchen nur kurz gefördert und war schon in den 1910er-Jahren aufgegeben worden.\n\nWahrzeichen des Parks ist der Glaselefant, eine rund 40 Meter hohe begehbare Plastik, die der Künstler Horst Rellecke aus der früheren Kohlenwäsche schuf. Vom Rücken des Elefanten hat man einen Blick über den Park und die Stadt. Im Park gibt es Gärten, Spielplätze, ein großes Schmetterlingshaus mit tropischen Faltern und Veranstaltungsflächen für Konzerte und Feste.\n\nDer Maximilianpark ist besonders für Familien mit Kindern ein lohnendes Ziel. Er gehört zur Route der Industriekultur und verbindet Erholung mit Spuren der Bergbaugeschichte. Für den Besuch sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "deutsches-fussballmuseum-dortmund"
+    ],
+    "titel": "Deutsches Fußballmuseum",
+    "kategorie": "museum",
+    "ort": "Dortmund",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Das Deutsche Fußballmuseum wurde im Oktober 2015 als nationales Fußballmuseum des Deutschen Fußball-Bunds in Dortmund eröffnet. Es liegt direkt gegenüber dem Hauptbahnhof und ist kaum zu verfehlen.\n\nAuf mehreren Ebenen wird die Geschichte des Fußballs in Deutschland erzählt, von den Anfängen im 19. Jahrhundert über das Wunder von Bern 1954 bis zu den Weltmeistertiteln 1974, 1990 und 2014. Zu sehen sind Trikots, Bälle, Pokale und andere Erinnerungsstücke, darunter Originalobjekte aus berühmten Spielen. Auch der Frauenfußball, die Bundesliga und die Fankultur haben ihren Platz. Viele Stationen sind interaktiv; auf einem kleinen Spielfeld kann man selbst Bälle schießen.\n\nDortmund ist eine Fußballstadt, und das Stadion von Borussia Dortmund liegt nicht weit entfernt. Für Fußballfans ist das Museum ein Pflichtziel; man sollte etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "dortmunder-u"
+    ],
+    "titel": "Dortmunder U",
+    "kategorie": "museum",
+    "ort": "Dortmund",
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "beschreibung": "Das Dortmunder U ist ein Hochhaus am westlichen Rand der Dortmunder Innenstadt. Es wurde 1926 und 1927 als Gär- und Lagerkeller der Dortmunder Union-Brauerei gebaut. Auf dem Dach steht seit 1968 ein riesiges, vierseitiges goldenes U, das Firmenzeichen der Brauerei, das nachts leuchtet und dem Gebäude seinen Namen gab.\n\nNach dem Ende der Brauerei wurde das Gebäude umgebaut und 2010 als Zentrum für Kunst und Kreativität eröffnet. Darin befinden sich das Museum Ostwall mit Kunst des 20. und 21. Jahrhunderts, Ausstellungsflächen für Medienkunst, Räume für Bildung und Veranstaltungen sowie ein Restaurant mit Blick über die Stadt. Auf der Fassade unter dem U laufen bewegte Bilder, die Fliegenden Bilder.\n\nDas U ist ein Wahrzeichen Dortmunds und ein gutes Beispiel für den Wandel des Ruhrgebiets. Für einen Besuch sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "industriekultur-schiffshebewerk"
+    ],
+    "titel": "Schiffshebewerk Henrichenburg",
+    "kategorie": "industrie",
+    "ort": "Waltrop",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Das Schiffshebewerk Henrichenburg in Waltrop wurde 1899 in Betrieb genommen, im Beisein von Kaiser Wilhelm II. Es war das spektakulärste Bauwerk des Dortmund-Ems-Kanals und das erste Schiffshebewerk der Welt, das nach dem Schwimmerprinzip arbeitete. Es hob Schiffe in einem mit Wasser gefüllten Trog um rund 14 Meter an, um den Dortmunder Hafen an das Kanalnetz anzuschließen.\n\n1970 wurde das alte Hebewerk stillgelegt und durch ein neues ersetzt. Heute ist es ein Museum der LWL-Museen für Industriekultur. Man kann die imposante Stahlkonstruktion mit ihren Türmen besteigen und die Technik aus der Nähe sehen. Im oberen Kanal liegen historische Schiffe, darunter Lastkähne und Schlepper, die besichtigt werden können.\n\nGanz in der Nähe stehen weitere Schleusen und das neue Hebewerk, sodass man einen Überblick über mehr als hundert Jahre Wasserbautechnik bekommt. Für den Besuch sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "industriekultur-umspannwerk-recklinghausen"
+    ],
+    "titel": "Umspannwerk Recklinghausen",
+    "kategorie": "museum",
+    "ort": "Recklinghausen",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Das Umspannwerk Recklinghausen ist ein denkmalgeschütztes Umspannwerk aus den 1920er-Jahren, das noch heute zur Stromversorgung genutzt wird. Seit Dezember 2000 beherbergt es außerdem ein Museum: die Zeitreise Strom, das größte Elektrizitätsmuseum in Deutschland.\n\nDas Museum zeigt, wie die Elektrizität das Leben der Menschen verändert hat. Zu sehen sind historische Haushaltsgeräte, Radios, Fernseher, Kraftwerkstechnik und eine Straßenbahn. Eine nachgebaute Straße mit Läden und Wohnungen aus verschiedenen Jahrzehnten zeigt den Alltag mit und ohne Strom. Viele Stationen laden zum Ausprobieren ein, etwa ein Hochspannungslabor mit Vorführungen.\n\nDas Umspannwerk ist Teil der Route der Industriekultur im Ruhrgebiet. Für Familien und Technikinteressierte ist es ein lohnender Abstecher. Für den Besuch sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "industriekultur-zeche-ewald-halde-hoheward"
+    ],
+    "titel": "Zeche Ewald und Halde Hoheward",
+    "kategorie": "industrie",
+    "ort": "Herten",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "beschreibung": "Die Zeche Ewald in Herten war bis 2000 ein Steinkohlenbergwerk. Heute ist das Gelände ein Ort für Gewerbe, Gastronomie und Freizeit, und die erhaltenen Fördertürme und Maschinenhallen erinnern an die Bergbaugeschichte. Hier befindet sich auch ein Besucherzentrum für den Landschaftspark Hoheward.\n\nGleich daneben erhebt sich die Halde Hoheward, eine der größten Bergehalden im Ruhrgebiet, aufgeschüttet aus dem Gestein, das beim Kohleabbau anfiel. Auf ihrem Gipfel stehen zwei große Stahlbögen, die zum Horizontobservatorium gehören, sowie eine riesige Sonnenuhr mit einem Obelisken als Zeiger. Von oben hat man einen Rundblick über das Ruhrgebiet, an klaren Tagen bis zu den Fernsehtürmen von Dortmund und Essen.\n\nDer Aufstieg dauert je nach Weg eine halbe bis eine Stunde. Wege führen auch auf die benachbarte Halde Hoppenbruch. Für den Besuch sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "industriekultur-nordsternpark"
+    ],
+    "titel": "Nordsternpark Gelsenkirchen",
+    "kategorie": "industrie",
+    "ort": "Gelsenkirchen",
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "beschreibung": "Der Nordsternpark ist ein Landschaftspark auf dem Gelände der früheren Zeche Nordstern in Gelsenkirchen. Nach der Stilllegung 1993 wurde das Gelände saniert und in einen Park verwandelt, in dem 1997 die Bundesgartenschau stattfand.\n\nDer Park liegt am Rhein-Herne-Kanal und an der Emscher und verbindet Industriebauten mit Grünflächen, Wasser und Spielplätzen. Auf dem Förderturm der Zeche steht seit 2011 eine riesige Herkules-Figur des Künstlers Markus Lüpertz, die weithin zu sehen ist. Der Turm selbst kann besichtigt werden, und von seiner Aussichtsplattform hat man einen weiten Blick über das Ruhrgebiet.\n\nIm Park gibt es ein Amphitheater am Kanal, in dem Konzerte stattfinden, sowie Rad- und Spazierwege. Für eine Pause im Grünen mit einem Stück Industriegeschichte ist der Nordsternpark ein gutes Ziel. Die ZOOM Erlebniswelt liegt ganz in der Nähe."
+  },
+  {
+    "kandidaten": [
+      "zoom-erlebniswelt-gelsenkirchen"
+    ],
+    "titel": "ZOOM Erlebniswelt Gelsenkirchen",
+    "kategorie": "natur",
+    "ort": "Gelsenkirchen",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "beschreibung": "Die ZOOM Erlebniswelt in Gelsenkirchen ist der umgestaltete frühere Ruhr-Zoo. Ab den 2000er-Jahren wurde er völlig neu angelegt und in drei große Themenwelten gegliedert: Alaska, Afrika und Asien.\n\nStatt klassischer Käfige gibt es naturnahe Landschaften, in denen die Tiere möglichst wie in freier Wildbahn leben. In Alaska begegnet man Eisbären, Braunbären, Seelöwen und Wölfen; eine Bootsfahrt führt durch die Landschaft. In Afrika leben Löwen, Giraffen, Zebras und Nashörner in einer Savanne, und in der Tropenhalle von Asien gibt es Orang-Utans und andere Affen. Besucher erkunden die Welten auf Wegen, Stegen und Hängebrücken.\n\nFür Familien ist ZOOM ein Ziel für einen halben Tag oder mehr. Der Zoo liegt nahe der Veltins-Arena, dem Stadion des FC Schalke 04, und nur wenige Minuten von der A2 entfernt."
+  },
+  {
+    "kandidaten": [
+      "industriekultur-maschinenhalle-gladbeck-zweckel"
+    ],
+    "titel": "Maschinenhalle Zweckel",
+    "kategorie": "industrie",
+    "ort": "Gladbeck",
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "beschreibung": "Die Zeche Zweckel war ein Steinkohlenbergwerk im nördlichsten Gladbecker Ortsteil Zweckel. Sie wurde Anfang des 20. Jahrhunderts errichtet und förderte bis in die 1960er-Jahre Kohle. Danach wurde der größte Teil der Anlagen abgerissen.\n\nErhalten blieben die beiden Fördergerüste und die Maschinenhalle. Die Halle ist ein eindrucksvolles Beispiel für die Industriearchitektur ihrer Zeit, mit großen Fenstern, Stahlträgern und Jugendstilelementen. In ihr stehen noch die gewaltigen Fördermaschinen, die einst die Körbe mit Bergleuten und Kohle in den Schacht hinab- und heraufzogen.\n\nHeute ist die Maschinenhalle ein Veranstaltungsort für Konzerte, Theater und Ausstellungen, etwa im Rahmen der Ruhrtriennale. Sie gehört zur Route der Industriekultur. Außerhalb von Veranstaltungen ist die Halle nur zu bestimmten Zeiten zugänglich; ein Blick auf die Fördergerüste lohnt sich aber auch von außen."
   }
 ]

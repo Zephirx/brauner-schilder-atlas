@@ -46741,5 +46741,1325 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-836",
+    "slug": "schloss-bueckeburg-und-hubschraubermuseum",
+    "titel": "Schloss Bückeburg und Hubschraubermuseum",
+    "schildtext": "Schloss Bückeburg • Hubschraubermuseum · Historische Residenzstadt Bückeburg",
+    "autobahn": "A2",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 274.1
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 282.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "burg",
+    "ort": "Bückeburg",
+    "koordinaten_schild": {
+      "lat": 52.22117,
+      "lng": 9.03312,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.2589,
+      "lng": 9.0436
+    },
+    "beschreibung": "Bückeburg war bis 1918 Hauptstadt des kleinen Fürstentums Schaumburg-Lippe. Das Schloss ist bis heute Stammsitz des Fürstenhauses und wird von der Familie bewohnt. Teile davon können bei Führungen besichtigt werden.\n\nDas Schloss entstand aus einer Wasserburg und wurde in der Renaissance und im Barock prächtig ausgebaut. Höhepunkte sind die Schlosskapelle mit ihrer üppigen Ausstattung und der Goldene Saal mit der Götterpforte, einem kunstvoll geschnitzten Portal. Zum Schloss gehören ein großer Park, ein Mausoleum und die Fürstliche Hofreitschule, in der klassische Reitkunst vorgeführt wird.\n\nDie Tafel nennt außerdem das Hubschraubermuseum. Bückeburg ist seit Jahrzehnten Standort der Heeresfliegerschule, und das Museum zeigt Dutzende Hubschrauber aus vielen Ländern und erklärt die Technik des senkrechten Fliegens. Für Schloss und Museum sollte man einen halben Tag einplanen.\n\nAn der A2 gibt es laut unserer Quelle zwei Tafeln für „Schloss Bückeburg und Hubschraubermuseum“: bei Kilometer 274,1 in Fahrtrichtung Westen und bei Kilometer 282,3 in Fahrtrichtung Osten. Von der Autobahn bis Bückeburg sind es nach unserer Schätzung rund 12 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 12,
+    "abstecher_min": 13,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Bueckeburg_Schloss_v_O.JPG/1920px-Bueckeburg_Schloss_v_O.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bueckeburg_Schloss_v_O.JPG",
+      "urheber": "Beckstet",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Schloss Bückeburg (Bueckeburg Schloss v O)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Schloss Bückeburg",
+        "url": "https://de.wikipedia.org/wiki/Schloss_B%C3%BCckeburg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-837",
+    "slug": "historische-altstadt-rinteln",
+    "titel": "Historische Altstadt Rinteln",
+    "schildtext": "Historische Altstadt Rinteln",
+    "autobahn": "A2",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 274.7
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 282.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "stadt",
+    "ort": "Rinteln",
+    "koordinaten_schild": {
+      "lat": 52.2202,
+      "lng": 9.08661,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.1874,
+      "lng": 9.0813
+    },
+    "beschreibung": "Rinteln liegt an der Weser im Landkreis Schaumburg, mitten im Weserbergland. Die Altstadt ist von zahlreichen Fachwerkhäusern und Bauten der Weserrenaissance geprägt und gehört zu den schönsten an der Weser.\n\nAm Marktplatz stehen das alte Rathaus mit seinen verzierten Giebeln, der Ratskeller und die Nikolaikirche. Von 1621 bis 1810 hatte Rinteln eine Universität, an die mehrere Gebäude erinnern. Die Stadt war außerdem eine Festung, deren Wälle im 19. Jahrhundert in Grünanlagen umgewandelt wurden. Im Eulenburg-Museum erfährt man mehr über die Geschichte der Stadt und der Grafschaft Schaumburg.\n\nRinteln ist ein guter Ausgangspunkt für Ausflüge an der Weser, etwa mit dem Fahrrad auf dem Weserradweg oder mit einem Ausflugsschiff. Für Reisende auf der A2 ist ein Bummel durch die Gassen eine schöne Pause.\n\nAn der A2 gibt es laut unserer Quelle zwei Tafeln für „Historische Altstadt Rinteln“: bei Kilometer 274,7 in Fahrtrichtung Westen und bei Kilometer 282,5 in Fahrtrichtung Osten. Von der Autobahn bis Rinteln sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 11,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Rinteln_Marktplatz.jpg/1920px-Rinteln_Marktplatz.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Rinteln_Marktplatz.jpg",
+      "urheber": "Stebra",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Rinteln (Rinteln Marktplatz)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Rinteln",
+        "url": "https://de.wikipedia.org/wiki/Rinteln"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-838",
+    "slug": "historische-altstadt-minden",
+    "titel": "Historische Altstadt Minden",
+    "schildtext": "Historische Altstadt Minden",
+    "autobahn": "A2",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 291.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "stadt",
+    "ort": "Minden",
+    "koordinaten_schild": {
+      "lat": 52.2158,
+      "lng": 8.95791,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.288,
+      "lng": 8.9169
+    },
+    "beschreibung": "Minden liegt an der Weser im Nordosten Nordrhein-Westfalens. Die Stadt ist über 1200 Jahre alt und war Sitz eines Bistums, das Karl der Große gegründet haben soll. Ihr Wahrzeichen ist der Dom mit seinem mächtigen romanischen Westwerk.\n\nIn der Altstadt stehen Bauten aus vielen Jahrhunderten, darunter das Rathaus mit seinen Laubengängen, Bürgerhäuser der Weserrenaissance und Kirchen. Die Oberstadt und die Unterstadt sind durch Treppen und steile Gassen verbunden. Im Mindener Museum wird die Geschichte der Stadt erzählt.\n\nEine Besonderheit ist das Wasserstraßenkreuz Minden: Hier überquert der Mittellandkanal die Weser auf einer Kanalbrücke, und Schleusen verbinden die beiden Wasserwege. Schiffsfahrten führen über die Brücke. Wenige Kilometer südlich liegt die Porta Westfalica mit dem Kaiser-Wilhelm-Denkmal. Für Minden sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Historische Altstadt Minden“ steht laut unserer Quelle an der A2 bei Kilometer 291,8 in Fahrtrichtung Westen. Von der Autobahn bis Minden sind es nach unserer Schätzung rund 18 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 18,
+    "abstecher_min": 20,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Minden_ueber_weser_von_norden.jpg/1920px-Minden_ueber_weser_von_norden.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Minden_ueber_weser_von_norden.jpg",
+      "urheber": "Aeggy",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Minden (Minden ueber weser von norden)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Minden",
+        "url": "https://de.wikipedia.org/wiki/Minden"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-839",
+    "slug": "historischer-kurpark-bad-oeynhausen",
+    "titel": "Historischer Kurpark Bad Oeynhausen",
+    "schildtext": "Bad Oeynhausen · Historischer Kurpark",
+    "autobahn": "A2",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 304.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "natur",
+    "ort": "Bad Oeynhausen",
+    "koordinaten_schild": {
+      "lat": 52.19312,
+      "lng": 8.82712,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.2,
+      "lng": 8.8
+    },
+    "beschreibung": "Bad Oeynhausen im Kreis Minden-Lübbecke wurde im 19. Jahrhundert als Kurbad gegründet, nachdem man bei Bohrungen nach Salz auf eine warme, kohlensäurehaltige Quelle gestoßen war. Benannt ist die Stadt nach dem Oberberghauptmann Karl von Oeynhausen, der die Bohrungen leitete.\n\nMittelpunkt ist der historische Kurpark, der nach Plänen des Gartenarchitekten Peter Joseph Lenné angelegt wurde. Rund um den Park stehen das Kurhaus, das Badehaus und andere Gebäude aus der Glanzzeit des Kurbetriebs. Der Jordansprudel ist eine der stärksten Thermalquellen dieser Art; seine Wasserfontäne ist ein beliebtes Fotomotiv. Im ehemaligen Kaiserpalais befindet sich heute ein Varieté-Theater.\n\nDer Park lädt zu einem Spaziergang unter alten Bäumen ein. Bad Oeynhausen liegt direkt an der A2 und eignet sich gut für eine kurze, erholsame Pause.\n\nDie braune Tafel für „Historischer Kurpark Bad Oeynhausen“ steht laut unserer Quelle an der A2 bei Kilometer 304,3 in Fahrtrichtung Osten. Von der Autobahn bis Bad Oeynhausen sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 10,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Bad_Oeynhausen_S%C3%BCltemeierbrunnen_2011.jpg/1920px-Bad_Oeynhausen_S%C3%BCltemeierbrunnen_2011.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bad_Oeynhausen_S%C3%BCltemeierbrunnen_2011.jpg",
+      "urheber": "Ub12vow",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Bad Oeynhausen (Bad Oeynhausen Sültemeierbrunnen 2011)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Bad Oeynhausen",
+        "url": "https://de.wikipedia.org/wiki/Bad_Oeynhausen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-840",
+    "slug": "marta-herford",
+    "titel": "MARTa Herford",
+    "schildtext": "MARTa Herford",
+    "autobahn": "A2",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 306.7
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 319
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "museum",
+    "ort": "Herford",
+    "koordinaten_schild": {
+      "lat": 52.0955,
+      "lng": 8.70584,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.121,
+      "lng": 8.6683
+    },
+    "beschreibung": "Das MARTa in Herford ist ein Museum für zeitgenössische Kunst, das auch Verbindungen zu Design und Architektur herstellt. Der Name setzt sich aus diesen Bereichen zusammen: M für Möbel, ART für Kunst und a für Ambiente. Herford war lange ein Zentrum der Möbelindustrie.\n\nDas Gebäude wurde vom amerikanischen Architekten Frank Gehry entworfen und 2005 eröffnet. Mit seinen geschwungenen Wänden aus rotem Klinker und den glänzenden Edelstahldächern ist es selbst ein Kunstwerk und schon von außen sehenswert. Im Inneren wechseln sich Ausstellungen zu Gegenwartskunst, Design und Architektur ab; eine feste Sammlung gibt es nur in kleinem Umfang.\n\nHerford selbst hat eine schöne Altstadt mit Kirchen und Fachwerkhäusern. Für einen Abstecher von der A2 eignet sich ein Besuch des Museums mit einem anschließenden Bummel durch die Stadt.\n\nAn der A2 gibt es laut unserer Quelle zwei Tafeln für „MARTa Herford“: bei Kilometer 306,7 in Fahrtrichtung Westen und bei Kilometer 319 in Fahrtrichtung Osten. Von der Autobahn bis Herford sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 10,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Martadach.jpg/1920px-Martadach.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Martadach.jpg",
+      "urheber": "007-IAIM",
+      "lizenz": "CC BY-SA 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt": "Foto: Marta Herford (Martadach)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Marta Herford",
+        "url": "https://de.wikipedia.org/wiki/Marta_Herford"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-841",
+    "slug": "externsteine",
+    "titel": "Externsteine",
+    "schildtext": "Externsteine",
+    "autobahn": "A2",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 310
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "natur",
+    "ort": "Horn-Bad Meinberg",
+    "koordinaten_schild": {
+      "lat": 51.97272,
+      "lng": 8.61387,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.8689,
+      "lng": 8.9175
+    },
+    "beschreibung": "Die Externsteine sind eine markante Felsformation aus Sandstein im Teutoburger Wald bei Horn-Bad Meinberg. Die bis zu rund 40 Meter hohen Felsen ragen wie Türme aus dem Wald und spiegeln sich in einem Teich. Sie gehören zu den bekanntesten Natursehenswürdigkeiten Deutschlands.\n\nIn den Felsen gibt es künstlich angelegte Höhlen und Kammern, deren Ursprung nicht ganz geklärt ist. An der Außenwand ist ein großes Relief der Kreuzabnahme Christi aus dem 12. Jahrhundert eingemeißelt, eines der bedeutendsten Werke romanischer Bildhauerei in Deutschland. Über Treppen und eine Brücke gelangt man auf einen der Felsen, von dem man über den Wald blickt.\n\nUm die Externsteine ranken sich viele Legenden, und sie wurden immer wieder mit germanischen Kultstätten in Verbindung gebracht, wofür es keine Belege gibt. Ein Infozentrum erklärt Geologie und Geschichte. Der Besuch lässt sich gut mit dem Hermannsdenkmal verbinden.\n\nDie braune Tafel für „Externsteine“ steht laut unserer Quelle an der A2 bei Kilometer 310 in Fahrtrichtung Westen. Von der Autobahn bis Horn-Bad Meinberg sind es nach unserer Schätzung rund 35 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 35,
+    "abstecher_min": 52,
+    "abstecher_index": 2,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Externsteine_pano.jpg/1920px-Externsteine_pano.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Externsteine_pano.jpg",
+      "urheber": "Daniel Schwen",
+      "lizenz": "CC BY-SA 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt": "Foto: Externsteine (Externsteine pano)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Externsteine",
+        "url": "https://de.wikipedia.org/wiki/Externsteine"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-842",
+    "slug": "bad-salzuflen-und-detmold",
+    "titel": "Bad Salzuflen und Detmold",
+    "schildtext": "Historische Stadtkerne · Bad Salzuflen und Detmold",
+    "autobahn": "A2",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 310.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "stadt",
+    "ort": "Bad Salzuflen",
+    "koordinaten_schild": {
+      "lat": 52.10418,
+      "lng": 8.72373,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.0875,
+      "lng": 8.7506
+    },
+    "beschreibung": "Die Tafel weist auf zwei Städte in Lippe mit historischen Stadtkernen hin. Bad Salzuflen ist ein Thermal- und Kneippheilbad. Seine Altstadt hat zahlreiche Fachwerkhäuser und Bauten der Weserrenaissance rund um den Salzhof und den Marktplatz. Im großen Kurpark stehen Gradierwerke, an denen salzhaltiges Wasser verdunstet und die Luft mit Sole anreichert.\n\nDetmold war die Residenzstadt der Fürsten zur Lippe. Mitten in der Stadt liegt das Residenzschloss, ein Bau der Weserrenaissance, der bei Führungen besichtigt werden kann. Die Altstadt mit ihren Fachwerkhäusern lädt zu einem Bummel ein. Am Stadtrand liegt das LWL-Freilichtmuseum Detmold, eines der größten Freilichtmuseen Deutschlands. Über der Stadt steht auf einer Höhe des Teutoburger Waldes das Hermannsdenkmal.\n\nFür beide Städte zusammen sollte man einen halben Tag einplanen.\n\nDie braune Tafel für „Bad Salzuflen und Detmold“ steht laut unserer Quelle an der A2 bei Kilometer 310,9 in Fahrtrichtung Westen. Von der Autobahn bis Bad Salzuflen sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 11,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/87/Bad-Salzuflen_Altes-Rathaus.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bad-Salzuflen_Altes-Rathaus.jpg",
+      "urheber": "Grugerio",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Bad Salzuflen (Bad Salzuflen Altes Rathaus)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Bad Salzuflen",
+        "url": "https://de.wikipedia.org/wiki/Bad_Salzuflen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-843",
+    "slug": "historischer-stadtkern-lemgo",
+    "titel": "Historischer Stadtkern Lemgo",
+    "schildtext": "Historischer Stadtkern Lemgo",
+    "autobahn": "A2",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 317.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "stadt",
+    "ort": "Lemgo",
+    "koordinaten_schild": {
+      "lat": 52.11136,
+      "lng": 8.73467,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.0272,
+      "lng": 8.9117
+    },
+    "beschreibung": "Lemgo ist die älteste Stadt im Kreis Lippe und liegt rund 25 Kilometer östlich von Bielefeld. Im Mittelalter war sie Mitglied der Hanse und wurde durch den Handel reich. Davon zeugen die prächtigen Bürgerhäuser, die die Altstadt bis heute prägen.\n\nLemgo gilt als eines der Zentren der Weserrenaissance. Am Marktplatz stehen das Rathaus mit seinen verzierten Giebeln und Erkern und die Nicolaikirche. In der Breiten Straße reihen sich Häuser mit reichem Schmuck aneinander. Das Hexenbürgermeisterhaus erinnert an die Hexenverfolgungen des 17. Jahrhunderts, bei denen in Lemgo besonders viele Menschen hingerichtet wurden; heute ist es ein Museum.\n\nAm Stadtrand liegt Schloss Brake mit dem Weserrenaissance-Museum. Ungewöhnlich ist das Junkerhaus, ein von einem Künstler über Jahrzehnte mit Schnitzereien gestaltetes Wohnhaus. Für Lemgo sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Historischer Stadtkern Lemgo“ steht laut unserer Quelle an der A2 bei Kilometer 317,5 in Fahrtrichtung Westen. Von der Autobahn bis Lemgo sind es nach unserer Schätzung rund 22 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 22,
+    "abstecher_min": 24,
+    "abstecher_index": 2,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Lemgo_Marktplatz1_017_4587.jpg/1920px-Lemgo_Marktplatz1_017_4587.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Lemgo_Marktplatz1_017_4587.jpg",
+      "urheber": "Ludvig14",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Lemgo (Lemgo Marktplatz1 017 4587)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Lemgo",
+        "url": "https://de.wikipedia.org/wiki/Lemgo"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-844",
+    "slug": "lwl-museum-ziegelei-lage",
+    "titel": "LWL-Museum Ziegelei Lage",
+    "schildtext": "Industriemuseum · Ziegelei Lage",
+    "autobahn": "A2",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 323
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "industrie",
+    "ort": "Lage (Lippe)",
+    "koordinaten_schild": {
+      "lat": 52.05215,
+      "lng": 8.65684,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.025,
+      "lng": 8.7786
+    },
+    "beschreibung": "Die Ziegelei Lage im Kreis Lippe produzierte von 1909 bis 1979 Mauerziegel. Nach der Stilllegung blieb die Anlage vollständig erhalten, und 2001 wurde sie als Museum eröffnet. Sie gehört zu den LWL-Museen für Industriekultur und ist ein Ankerpunkt der Europäischen Route der Industriekultur.\n\nDas Museum erzählt die Geschichte der lippischen Ziegler. Aus Lippe zogen über Jahrhunderte Tausende Männer als Wanderarbeiter in andere Regionen und ins Ausland, um in Ziegeleien zu arbeiten, oft unter harten Bedingungen. Auf dem Gelände kann man den Weg vom Ton zum fertigen Ziegel verfolgen: Tongrube, Maschinenhaus, Trockenschuppen und der große Ringofen, in dem die Ziegel gebrannt wurden.\n\nAn Aktionstagen werden Ziegel von Hand gestrichen, und Kinder können selbst mitmachen. Eine Feldbahn fährt über das Gelände. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „LWL-Museum Ziegelei Lage“ steht laut unserer Quelle an der A2 bei Kilometer 323 in Fahrtrichtung Osten. Von der Autobahn bis Lage (Lippe) sind es nach unserer Schätzung rund 14 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 14,
+    "abstecher_min": 13,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Ziegelei_Lage_Ansicht.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Ziegelei_Lage_Ansicht.jpg",
+      "urheber": "Axel Hindemith",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Ziegelei Lage (Ziegelei Lage Ansicht)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Ziegelei Lage",
+        "url": "https://de.wikipedia.org/wiki/Ziegelei_Lage"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-845",
+    "slug": "teutoburger-wald",
+    "titel": "Teutoburger Wald",
+    "schildtext": "Teutoburger Wald",
+    "autobahn": "A2",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 324.6
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 339.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "natur",
+    "ort": "Teutoburger Wald",
+    "koordinaten_schild": {
+      "lat": 51.97422,
+      "lng": 8.61482,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.95,
+      "lng": 8.75
+    },
+    "beschreibung": "Der Teutoburger Wald ist ein Mittelgebirge in Nordrhein-Westfalen und Niedersachsen. Er erstreckt sich als schmaler Höhenzug vom Tecklenburger Land an Osnabrück und Bielefeld vorbei bis nach Horn-Bad Meinberg und erreicht knapp 450 Meter. Bis ins 17. Jahrhundert hieß er Osning.\n\nBekannt ist der Teutoburger Wald vor allem durch die Varusschlacht im Jahr 9 nach Christus, in der germanische Stämme unter Arminius drei römische Legionen vernichteten. Wo genau die Schlacht stattfand, ist umstritten; viele Forscher vermuten den Ort bei Kalkriese nördlich von Osnabrück. Das Hermannsdenkmal bei Detmold erinnert an Arminius.\n\nDer Teutoburger Wald ist ein beliebtes Wandergebiet mit Buchenwäldern, Felsen wie den Externsteinen und weiten Ausblicken. Der Hermannsweg führt über den ganzen Kamm. Für einen Abstecher eignen sich eine Wanderung oder ein Besuch des Hermannsdenkmals.\n\nAn der A2 gibt es laut unserer Quelle zwei Tafeln für „Teutoburger Wald“: bei Kilometer 324,6 in Fahrtrichtung Westen und bei Kilometer 339,7 in Fahrtrichtung Osten. Von der Autobahn bis Teutoburger Wald sind es nach unserer Schätzung rund 18 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 18,
+    "abstecher_min": 18,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Bielstein_%28Teutoburger_Wald%29.jpg/1920px-Bielstein_%28Teutoburger_Wald%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bielstein_(Teutoburger_Wald).jpg",
+      "urheber": "Jörg Braukmann",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Teutoburger Wald (Bielstein (Teutoburger Wald))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Teutoburger Wald",
+        "url": "https://de.wikipedia.org/wiki/Teutoburger_Wald"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-846",
+    "slug": "kunsthalle-bielefeld",
+    "titel": "Kunsthalle Bielefeld",
+    "schildtext": "Kunsthalle Bielefeld",
+    "autobahn": "A2",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 332
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 332.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "museum",
+    "ort": "Bielefeld",
+    "koordinaten_schild": {
+      "lat": 52.00009,
+      "lng": 8.62068,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.0182,
+      "lng": 8.5261
+    },
+    "beschreibung": "Die Kunsthalle Bielefeld ist ein Museum und Ausstellungshaus für moderne und zeitgenössische Kunst in der Bielefelder Innenstadt. Das Gebäude entwarf der amerikanische Architekt Philip Johnson; es wurde 1968 eröffnet und ist sein einziger Museumsbau in Europa.\n\nDer kubische Bau mit seiner Fassade aus rotem Sandstein steht in einem Skulpturenpark mit Werken bekannter Bildhauer. Die Sammlung umfasst Kunst des 20. und 21. Jahrhunderts, etwa des Expressionismus und der Klassischen Moderne. Dazu kommen wechselnde Ausstellungen, die oft große Aufmerksamkeit finden.\n\nDie Finanzierung des Baus war lange umstritten, weil sie mit dem Namen eines Unternehmers mit nationalsozialistischer Vergangenheit verbunden war; das Museum stellt sich dieser Geschichte heute offen. Für Reisende auf der A2 ist ein Besuch der Kunsthalle mit einem Spaziergang durch die Bielefelder Altstadt oder zur Sparrenburg gut zu verbinden.\n\nAn der A2 gibt es laut unserer Quelle zwei Tafeln für „Kunsthalle Bielefeld“: bei Kilometer 332 in Fahrtrichtung Westen und bei Kilometer 332,1 in Fahrtrichtung Osten. Von der Autobahn bis Bielefeld sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 13,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Kunsthalle_Bielefeld_Mai_2014_2.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Kunsthalle_Bielefeld_Mai_2014_2.JPG",
+      "urheber": "Bielibob",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Kunsthalle Bielefeld (Kunsthalle Bielefeld Mai 2014 2)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Kunsthalle Bielefeld",
+        "url": "https://de.wikipedia.org/wiki/Kunsthalle_Bielefeld"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-847",
+    "slug": "rheda-wiedenbrueck-und-rietberg",
+    "titel": "Rheda-Wiedenbrück und Rietberg",
+    "schildtext": "Historische Stadtkerne · Rheda-Wiedenbrück · Rietberg",
+    "autobahn": "A2",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 349.1
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 355
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "stadt",
+    "ort": "Rheda-Wiedenbrück",
+    "koordinaten_schild": {
+      "lat": 51.8455,
+      "lng": 8.29595,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.8417,
+      "lng": 8.3
+    },
+    "beschreibung": "Die Tafel weist auf die historischen Stadtkerne von Rheda-Wiedenbrück und Rietberg im Kreis Gütersloh hin. Rheda-Wiedenbrück entstand 1970 aus den beiden Städten Rheda und Wiedenbrück, die sich bis heute deutlich unterscheiden.\n\nWiedenbrück hat eine der schönsten Fachwerkaltstädte in Westfalen, mit Hunderten Fachwerkhäusern, deren Balken oft mit Inschriften und Schnitzereien verziert sind. Die Stadt war bekannt für ihre Bildhauer- und Schnitzerwerkstätten, die Wiedenbrücker Schule. In Rheda steht das Schloss Rheda, ein Wasserschloss der Fürsten zu Bentheim-Tecklenburg mit einem Park an der Ems.\n\nRietberg ist ein kleines Städtchen mit Fachwerkhäusern rund um den Marktplatz. Auf dem Gelände der Landesgartenschau von 2008 entstand ein großer Gartenschaupark mit Seen und Spielflächen. Für einen Abstecher sollte man etwa zwei Stunden einplanen.\n\nAn der A2 gibt es laut unserer Quelle zwei Tafeln für „Rheda-Wiedenbrück und Rietberg“: bei Kilometer 349,1 in Fahrtrichtung Westen und bei Kilometer 355 in Fahrtrichtung Osten. Von der Autobahn bis Rheda-Wiedenbrück sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Rheda-Wiedenbrück",
+        "url": "https://de.wikipedia.org/wiki/Rheda-Wiedenbr%C3%BCck"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-848",
+    "slug": "literaturmuseum-haus-nottbeck",
+    "titel": "Literaturmuseum Haus Nottbeck",
+    "schildtext": "Literaturmuseum · Haus Nottbeck",
+    "autobahn": "A2",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 359.8
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 367.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "museum",
+    "ort": "Oelde-Stromberg",
+    "koordinaten_schild": {
+      "lat": 51.82975,
+      "lng": 8.22621,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.8206,
+      "lng": 8.23
+    },
+    "beschreibung": "Haus Nottbeck ist ein früherer Adelssitz am Rand des Oelder Ortsteils Stromberg im Kreis Warendorf. Auf dem Gut wurde 2001 das Museum für Westfälische Literatur eröffnet, das einzige seiner Art.\n\nDas Museum stellt die Literatur Westfalens vom Mittelalter bis zur Gegenwart vor. Bekannte Namen sind Annette von Droste-Hülshoff, die mit der Judenbuche eine der bekanntesten deutschen Novellen schrieb, Christian Dietrich Grabbe, Peter Hille und viele zeitgenössische Autoren. Die Ausstellung arbeitet mit Hörstationen und Bildern und macht Literatur auch für Menschen erlebbar, die sonst wenig lesen.\n\nZum Kulturgut Haus Nottbeck gehören außerdem Veranstaltungsräume, in denen Lesungen und Konzerte stattfinden, sowie ein Park mit alten Bäumen. Für literarisch Interessierte ist das Museum ein lohnender Halt nahe der A2. Die Kreuzkirche in Stromberg liegt ganz in der Nähe.\n\nAn der A2 gibt es laut unserer Quelle zwei Tafeln für „Literaturmuseum Haus Nottbeck“: bei Kilometer 359,8 in Fahrtrichtung Westen und bei Kilometer 367,2 in Fahrtrichtung Osten. Von der Autobahn bis Oelde-Stromberg sind es nach unserer Schätzung rund 2 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 2,
+    "abstecher_min": 3,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/23Haus_Nottbeck_2.JPG/1920px-23Haus_Nottbeck_2.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:23Haus_Nottbeck_2.JPG",
+      "urheber": "Varus111",
+      "lizenz": "Public domain",
+      "alt": "Foto: Museum für Westfälische Literatur Haus Nottbeck (23Haus Nottbeck 2)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Museum für Westfälische Literatur Haus Nottbeck",
+        "url": "https://de.wikipedia.org/wiki/Museum_f%C3%BCr_Westf%C3%A4lische_Literatur_Haus_Nottbeck"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-849",
+    "slug": "wallfahrtsort-stromberg",
+    "titel": "Wallfahrtsort Stromberg",
+    "schildtext": "Wallfahrtsort Stromberg",
+    "autobahn": "A2",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 367
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 371.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "kirche",
+    "ort": "Oelde-Stromberg",
+    "koordinaten_schild": {
+      "lat": 51.82288,
+      "lng": 8.18481,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.7996,
+      "lng": 8.2031
+    },
+    "beschreibung": "Stromberg ist ein Ortsteil von Oelde im Kreis Warendorf am Rand des Münsterlands. Auf dem Burgberg über dem Ort steht die Kreuzkirche, eine gotische Hallenkirche, die wegen des darin aufbewahrten Heiligen Kreuzes ein bekannter Wallfahrtsort ist.\n\nDas Kreuz wird seit dem Mittelalter verehrt, und jedes Jahr kommen Tausende Pilger, besonders zur Kreuztracht im September, wenn das Kreuz in einer Prozession durch den Ort getragen wird. Die Kirche stand früher innerhalb einer Burg, von der noch Mauerreste und ein Torturm erhalten sind. Ein Kreuzweg führt hinauf.\n\nVom Burgberg hat man einen Blick über die flache Münsterländer Landschaft. Stromberg ist außerdem für seine Pflaumen bekannt, die hier traditionell angebaut werden und im Herbst bei einem Pflaumenmarkt gefeiert werden. Das Literaturmuseum Haus Nottbeck liegt in der Nähe.\n\nAn der A2 gibt es laut unserer Quelle zwei Tafeln für „Wallfahrtsort Stromberg“: bei Kilometer 367 in Fahrtrichtung Westen und bei Kilometer 371,6 in Fahrtrichtung Osten. Von der Autobahn bis Oelde-Stromberg sind es nach unserer Schätzung rund 11 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 11,
+    "abstecher_min": 10,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/19/P1010006_Stromberg_Hl_Kreuz.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:P1010006_Stromberg_Hl_Kreuz.JPG",
+      "urheber": "Chris06",
+      "lizenz": "Public domain",
+      "alt": "Foto: Kreuzkirche (Stromberg) (P1010006 Stromberg Hl Kreuz)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Kreuzkirche (Stromberg)",
+        "url": "https://de.wikipedia.org/wiki/Kreuzkirche_(Stromberg)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-850",
+    "slug": "metropole-ruhr",
+    "titel": "Metropole Ruhr",
+    "schildtext": "Industrie • Kultur • Landschaft · Metropole Ruhr",
+    "autobahn": "A2",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 384.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "industrie",
+    "ort": "Ruhrgebiet",
+    "koordinaten_schild": {
+      "lat": 51.5849,
+      "lng": 7.21309,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.5,
+      "lng": 7.25
+    },
+    "beschreibung": "Das Ruhrgebiet, heute oft Metropole Ruhr genannt, ist mit über fünf Millionen Einwohnern der größte Ballungsraum Deutschlands. Mehr als 150 Jahre lang prägten Kohle und Stahl die Region: Zechen, Kokereien und Hochöfen bestimmten das Bild, und Menschen aus vielen Ländern kamen zur Arbeit hierher.\n\nMit dem Ende des Bergbaus – die letzte Zeche schloss 2018 – hat sich das Ruhrgebiet stark gewandelt. Viele Industrieanlagen wurden nicht abgerissen, sondern zu Museen, Parks und Veranstaltungsorten umgebaut. Die Route der Industriekultur verbindet über 50 dieser Orte, darunter die Zeche Zollverein in Essen, die zum UNESCO-Welterbe gehört, den Landschaftspark Duisburg-Nord und den Gasometer Oberhausen. Auf Halden stehen Landmarken mit weitem Ausblick.\n\nDie Tafel steht für diese Verbindung von Industrie, Kultur und Landschaft. Für einen Abstecher sollte man mindestens einen Tag einplanen.\n\nDie braune Tafel für „Metropole Ruhr“ steht laut unserer Quelle an der A2 bei Kilometer 384,7 in Fahrtrichtung Westen. Von der Autobahn bis Ruhrgebiet sind es nach unserer Schätzung rund 15 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 15,
+    "abstecher_min": 15,
+    "abstecher_index": 3,
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-851",
+    "slug": "maximilianpark-hamm",
+    "titel": "Maximilianpark Hamm",
+    "schildtext": "Industriekultur · Maximilianpark",
+    "autobahn": "A2",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 393.1
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 405
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "industrie",
+    "ort": "Hamm",
+    "koordinaten_schild": {
+      "lat": 51.66518,
+      "lng": 7.92977,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.6802,
+      "lng": 7.8825
+    },
+    "beschreibung": "Der Maximilianpark in Hamm entstand für die Landesgartenschau 1984 auf dem Gelände der stillgelegten Zeche Maximilian. Die Zeche hatte wegen großer Probleme mit Wassereinbrüchen nur kurz gefördert und war schon in den 1910er-Jahren aufgegeben worden.\n\nWahrzeichen des Parks ist der Glaselefant, eine rund 40 Meter hohe begehbare Plastik, die der Künstler Horst Rellecke aus der früheren Kohlenwäsche schuf. Vom Rücken des Elefanten hat man einen Blick über den Park und die Stadt. Im Park gibt es Gärten, Spielplätze, ein großes Schmetterlingshaus mit tropischen Faltern und Veranstaltungsflächen für Konzerte und Feste.\n\nDer Maximilianpark ist besonders für Familien mit Kindern ein lohnendes Ziel. Er gehört zur Route der Industriekultur und verbindet Erholung mit Spuren der Bergbaugeschichte. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nAn der A2 gibt es laut unserer Quelle zwei Tafeln für „Maximilianpark Hamm“: bei Kilometer 393,1 in Fahrtrichtung Westen und bei Kilometer 405 in Fahrtrichtung Osten. Von der Autobahn bis Hamm sind es nach unserer Schätzung rund 14 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 14,
+    "abstecher_min": 16,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/86/Luftbild_Maximilianpark_Werries.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Luftbild_Maximilianpark_Werries.jpg",
+      "urheber": "Tim Reckmann",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Maximilianpark (Luftbild Maximilianpark Werries)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Maximilianpark",
+        "url": "https://de.wikipedia.org/wiki/Maximilianpark"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-852",
+    "slug": "deutsches-fussballmuseum",
+    "titel": "Deutsches Fußballmuseum",
+    "schildtext": "Deutsches Fußballmuseum Dortmund",
+    "autobahn": "A2",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 422.7
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 427.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "museum",
+    "ort": "Dortmund",
+    "koordinaten_schild": {
+      "lat": 51.57877,
+      "lng": 7.5011,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.5163,
+      "lng": 7.4586
+    },
+    "beschreibung": "Das Deutsche Fußballmuseum wurde im Oktober 2015 als nationales Fußballmuseum des Deutschen Fußball-Bunds in Dortmund eröffnet. Es liegt direkt gegenüber dem Hauptbahnhof und ist kaum zu verfehlen.\n\nAuf mehreren Ebenen wird die Geschichte des Fußballs in Deutschland erzählt, von den Anfängen im 19. Jahrhundert über das Wunder von Bern 1954 bis zu den Weltmeistertiteln 1974, 1990 und 2014. Zu sehen sind Trikots, Bälle, Pokale und andere Erinnerungsstücke, darunter Originalobjekte aus berühmten Spielen. Auch der Frauenfußball, die Bundesliga und die Fankultur haben ihren Platz. Viele Stationen sind interaktiv; auf einem kleinen Spielfeld kann man selbst Bälle schießen.\n\nDortmund ist eine Fußballstadt, und das Stadion von Borussia Dortmund liegt nicht weit entfernt. Für Fußballfans ist das Museum ein Pflichtziel; man sollte etwa zwei Stunden einplanen.\n\nAn der A2 gibt es laut unserer Quelle zwei Tafeln für „Deutsches Fußballmuseum“: bei Kilometer 422,7 in Fahrtrichtung Westen und bei Kilometer 427,9 in Fahrtrichtung Osten. Von der Autobahn bis Dortmund sind es nach unserer Schätzung rund 12 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 12,
+    "abstecher_min": 15,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Deutsches_Fu%C3%9Fballmuseum.jpg/1920px-Deutsches_Fu%C3%9Fballmuseum.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Deutsches_Fu%C3%9Fballmuseum.jpg",
+      "urheber": "Lucas Kaufmann",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Deutsches Fußballmuseum (Deutsches Fußballmuseum)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Deutsches Fußballmuseum",
+        "url": "https://de.wikipedia.org/wiki/Deutsches_Fu%C3%9Fballmuseum"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-853",
+    "slug": "dortmunder-u",
+    "titel": "Dortmunder U",
+    "schildtext": "Dortmunder U",
+    "autobahn": "A2",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 429.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "museum",
+    "ort": "Dortmund",
+    "koordinaten_schild": {
+      "lat": 51.57877,
+      "lng": 7.5011,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.515,
+      "lng": 7.4536
+    },
+    "beschreibung": "Das Dortmunder U ist ein Hochhaus am westlichen Rand der Dortmunder Innenstadt. Es wurde 1926 und 1927 als Gär- und Lagerkeller der Dortmunder Union-Brauerei gebaut. Auf dem Dach steht seit 1968 ein riesiges, vierseitiges goldenes U, das Firmenzeichen der Brauerei, das nachts leuchtet und dem Gebäude seinen Namen gab.\n\nNach dem Ende der Brauerei wurde das Gebäude umgebaut und 2010 als Zentrum für Kunst und Kreativität eröffnet. Darin befinden sich das Museum Ostwall mit Kunst des 20. und 21. Jahrhunderts, Ausstellungsflächen für Medienkunst, Räume für Bildung und Veranstaltungen sowie ein Restaurant mit Blick über die Stadt. Auf der Fassade unter dem U laufen bewegte Bilder, die Fliegenden Bilder.\n\nDas U ist ein Wahrzeichen Dortmunds und ein gutes Beispiel für den Wandel des Ruhrgebiets. Für einen Besuch sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Dortmunder U“ steht laut unserer Quelle an der A2 bei Kilometer 429,5 in Fahrtrichtung Osten. Von der Autobahn bis Dortmund sind es nach unserer Schätzung rund 11 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 11,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Union-Brauerei_Dortmund.jpg/1920px-Union-Brauerei_Dortmund.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Union-Brauerei_Dortmund.jpg",
+      "urheber": "Dominik Wesche",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Dortmunder U (Union Brauerei Dortmund)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Dortmunder U",
+        "url": "https://de.wikipedia.org/wiki/Dortmunder_U"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-854",
+    "slug": "schiffshebewerk-henrichenburg",
+    "titel": "Schiffshebewerk Henrichenburg",
+    "schildtext": "Industriekultur · Schiffshebewerk",
+    "autobahn": "A2",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 437
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 442
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "industrie",
+    "ort": "Waltrop",
+    "koordinaten_schild": {
+      "lat": 51.60348,
+      "lng": 7.31991,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.6166,
+      "lng": 7.3259
+    },
+    "beschreibung": "Das Schiffshebewerk Henrichenburg in Waltrop wurde 1899 in Betrieb genommen, im Beisein von Kaiser Wilhelm II. Es war das spektakulärste Bauwerk des Dortmund-Ems-Kanals und das erste Schiffshebewerk der Welt, das nach dem Schwimmerprinzip arbeitete. Es hob Schiffe in einem mit Wasser gefüllten Trog um rund 14 Meter an, um den Dortmunder Hafen an das Kanalnetz anzuschließen.\n\n1970 wurde das alte Hebewerk stillgelegt und durch ein neues ersetzt. Heute ist es ein Museum der LWL-Museen für Industriekultur. Man kann die imposante Stahlkonstruktion mit ihren Türmen besteigen und die Technik aus der Nähe sehen. Im oberen Kanal liegen historische Schiffe, darunter Lastkähne und Schlepper, die besichtigt werden können.\n\nGanz in der Nähe stehen weitere Schleusen und das neue Hebewerk, sodass man einen Überblick über mehr als hundert Jahre Wasserbautechnik bekommt. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nAn der A2 gibt es laut unserer Quelle zwei Tafeln für „Schiffshebewerk Henrichenburg“: bei Kilometer 437 in Fahrtrichtung Westen und bei Kilometer 442 in Fahrtrichtung Osten. Von der Autobahn bis Waltrop sind es nach unserer Schätzung rund 12 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 12,
+    "abstecher_min": 10,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Henrichenburg%2C_Nordrhein-Westfalen_-_Schiffshebewerk_%282%29_%28Zeno_Ansichtskarten%29.jpg/1920px-Henrichenburg%2C_Nordrhein-Westfalen_-_Schiffshebewerk_%282%29_%28Zeno_Ansichtskarten%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Henrichenburg,_Nordrhein-Westfalen_-_Schiffshebewerk_(2)_(Zeno_Ansichtskarten).jpg",
+      "urheber": "Cramers Kunstanstalt, Dortmund",
+      "lizenz": "Public domain",
+      "alt": "Foto: Schiffshebewerk Henrichenburg (Henrichenburg, Nordrhein Westfalen   Schiffshebewerk (2) (Zeno Ansichtskarten))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Schiffshebewerk Henrichenburg",
+        "url": "https://de.wikipedia.org/wiki/Schiffshebewerk_Henrichenburg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-855",
+    "slug": "umspannwerk-recklinghausen",
+    "titel": "Umspannwerk Recklinghausen",
+    "schildtext": "Industriekultur · Umspannwerk Recklinghausen",
+    "autobahn": "A2",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 440.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "museum",
+    "ort": "Recklinghausen",
+    "koordinaten_schild": {
+      "lat": 51.58421,
+      "lng": 7.20608,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.5611,
+      "lng": 7.2078
+    },
+    "beschreibung": "Das Umspannwerk Recklinghausen ist ein denkmalgeschütztes Umspannwerk aus den 1920er-Jahren, das noch heute zur Stromversorgung genutzt wird. Seit Dezember 2000 beherbergt es außerdem ein Museum: die Zeitreise Strom, das größte Elektrizitätsmuseum in Deutschland.\n\nDas Museum zeigt, wie die Elektrizität das Leben der Menschen verändert hat. Zu sehen sind historische Haushaltsgeräte, Radios, Fernseher, Kraftwerkstechnik und eine Straßenbahn. Eine nachgebaute Straße mit Läden und Wohnungen aus verschiedenen Jahrzehnten zeigt den Alltag mit und ohne Strom. Viele Stationen laden zum Ausprobieren ein, etwa ein Hochspannungslabor mit Vorführungen.\n\nDas Umspannwerk ist Teil der Route der Industriekultur im Ruhrgebiet. Für Familien und Technikinteressierte ist es ein lohnender Abstecher. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Umspannwerk Recklinghausen“ steht laut unserer Quelle an der A2 bei Kilometer 440,8 in Fahrtrichtung Osten. Von der Autobahn bis Recklinghausen sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Recklinghausen_-_Uferstra%C3%9Fe_-_Umspannwerk_19_ies.jpg/1920px-Recklinghausen_-_Uferstra%C3%9Fe_-_Umspannwerk_19_ies.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Recklinghausen_-_Uferstra%C3%9Fe_-_Umspannwerk_19_ies.jpg",
+      "urheber": "Frank Vincentz",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Umspannwerk Recklinghausen (Recklinghausen   Uferstraße   Umspannwerk 19 ies)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Umspannwerk Recklinghausen",
+        "url": "https://de.wikipedia.org/wiki/Umspannwerk_Recklinghausen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-856",
+    "slug": "zeche-ewald-und-halde-hoheward",
+    "titel": "Zeche Ewald und Halde Hoheward",
+    "schildtext": "Industriekultur · Zeche Ewald / · Halde Hoheward",
+    "autobahn": "A2",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 449.3
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 456.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "industrie",
+    "ort": "Herten",
+    "koordinaten_schild": {
+      "lat": 51.57498,
+      "lng": 7.14745,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.5719,
+      "lng": 7.1483
+    },
+    "beschreibung": "Die Zeche Ewald in Herten war bis 2000 ein Steinkohlenbergwerk. Heute ist das Gelände ein Ort für Gewerbe, Gastronomie und Freizeit, und die erhaltenen Fördertürme und Maschinenhallen erinnern an die Bergbaugeschichte. Hier befindet sich auch ein Besucherzentrum für den Landschaftspark Hoheward.\n\nGleich daneben erhebt sich die Halde Hoheward, eine der größten Bergehalden im Ruhrgebiet, aufgeschüttet aus dem Gestein, das beim Kohleabbau anfiel. Auf ihrem Gipfel stehen zwei große Stahlbögen, die zum Horizontobservatorium gehören, sowie eine riesige Sonnenuhr mit einem Obelisken als Zeiger. Von oben hat man einen Rundblick über das Ruhrgebiet, an klaren Tagen bis zu den Fernsehtürmen von Dortmund und Essen.\n\nDer Aufstieg dauert je nach Weg eine halbe bis eine Stunde. Wege führen auch auf die benachbarte Halde Hoppenbruch. Für den Besuch sollte man einen halben Tag einplanen.\n\nAn der A2 gibt es laut unserer Quelle zwei Tafeln für „Zeche Ewald und Halde Hoheward“: bei Kilometer 449,3 in Fahrtrichtung Westen und bei Kilometer 456,1 in Fahrtrichtung Osten. Von der Autobahn bis Herten sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Herten_-_Zeche_Ewald_-_RevuePalast_02_ies.jpg/1920px-Herten_-_Zeche_Ewald_-_RevuePalast_02_ies.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Herten_-_Zeche_Ewald_-_RevuePalast_02_ies.jpg",
+      "urheber": "Frank Vincentz",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Zeche Ewald (Herten   Zeche Ewald   RevuePalast 02 ies)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Zeche Ewald",
+        "url": "https://de.wikipedia.org/wiki/Zeche_Ewald"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-857",
+    "slug": "nordsternpark-gelsenkirchen",
+    "titel": "Nordsternpark Gelsenkirchen",
+    "schildtext": "Industriekultur · Nordsternpark",
+    "autobahn": "A2",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 453.5
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 458.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "industrie",
+    "ort": "Gelsenkirchen",
+    "koordinaten_schild": {
+      "lat": 51.55756,
+      "lng": 7.02963,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.5236,
+      "lng": 7.0333
+    },
+    "beschreibung": "Der Nordsternpark ist ein Landschaftspark auf dem Gelände der früheren Zeche Nordstern in Gelsenkirchen. Nach der Stilllegung 1993 wurde das Gelände saniert und in einen Park verwandelt, in dem 1997 die Bundesgartenschau stattfand.\n\nDer Park liegt am Rhein-Herne-Kanal und an der Emscher und verbindet Industriebauten mit Grünflächen, Wasser und Spielplätzen. Auf dem Förderturm der Zeche steht seit 2011 eine riesige Herkules-Figur des Künstlers Markus Lüpertz, die weithin zu sehen ist. Der Turm selbst kann besichtigt werden, und von seiner Aussichtsplattform hat man einen weiten Blick über das Ruhrgebiet.\n\nIm Park gibt es ein Amphitheater am Kanal, in dem Konzerte stattfinden, sowie Rad- und Spazierwege. Für eine Pause im Grünen mit einem Stück Industriegeschichte ist der Nordsternpark ein gutes Ziel. Die ZOOM Erlebniswelt liegt ganz in der Nähe.\n\nAn der A2 gibt es laut unserer Quelle zwei Tafeln für „Nordsternpark Gelsenkirchen“: bei Kilometer 453,5 in Fahrtrichtung Westen und bei Kilometer 458,5 in Fahrtrichtung Osten. Von der Autobahn bis Gelsenkirchen sind es nach unserer Schätzung rund 10 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 10,
+    "abstecher_min": 13,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Gelsenkirchen_-_Nordsternpark_-_Kohlenbunker%2BBandbr%C3%BCcke%2BKohlenmischanlage_%28Pyramide%29_03_ies.jpg/1920px-Gelsenkirchen_-_Nordsternpark_-_Kohlenbunker%2BBandbr%C3%BCcke%2BKohlenmischanlage_%28Pyramide%29_03_ies.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Gelsenkirchen_-_Nordsternpark_-_Kohlenbunker%2BBandbr%C3%BCcke%2BKohlenmischanlage_(Pyramide)_03_ies.jpg",
+      "urheber": "Frank Vincentz",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Nordsternpark (Gelsenkirchen   Nordsternpark   Kohlenbunker+Bandbrücke+Kohlenmischanlage (Pyramide) 03 ies)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Nordsternpark",
+        "url": "https://de.wikipedia.org/wiki/Nordsternpark"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-858",
+    "slug": "zoom-erlebniswelt-gelsenkirchen",
+    "titel": "ZOOM Erlebniswelt Gelsenkirchen",
+    "schildtext": "ZOOM Erlebniswelt Gelsenkirchen",
+    "autobahn": "A2",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 460
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "natur",
+    "ort": "Gelsenkirchen",
+    "koordinaten_schild": {
+      "lat": 51.57,
+      "lng": 7.11189,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.5441,
+      "lng": 7.1109
+    },
+    "beschreibung": "Die ZOOM Erlebniswelt in Gelsenkirchen ist der umgestaltete frühere Ruhr-Zoo. Ab den 2000er-Jahren wurde er völlig neu angelegt und in drei große Themenwelten gegliedert: Alaska, Afrika und Asien.\n\nStatt klassischer Käfige gibt es naturnahe Landschaften, in denen die Tiere möglichst wie in freier Wildbahn leben. In Alaska begegnet man Eisbären, Braunbären, Seelöwen und Wölfen; eine Bootsfahrt führt durch die Landschaft. In Afrika leben Löwen, Giraffen, Zebras und Nashörner in einer Savanne, und in der Tropenhalle von Asien gibt es Orang-Utans und andere Affen. Besucher erkunden die Welten auf Wegen, Stegen und Hängebrücken.\n\nFür Familien ist ZOOM ein Ziel für einen halben Tag oder mehr. Der Zoo liegt nahe der Veltins-Arena, dem Stadion des FC Schalke 04, und nur wenige Minuten von der A2 entfernt.\n\nDie braune Tafel für „ZOOM Erlebniswelt Gelsenkirchen“ steht laut unserer Quelle an der A2 bei Kilometer 460 in Fahrtrichtung Osten. Von der Autobahn bis Gelsenkirchen sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Gelsenkirchen_-_Zoom_-_Afrika_-_African_Queen_06_ies.jpg/1920px-Gelsenkirchen_-_Zoom_-_Afrika_-_African_Queen_06_ies.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Gelsenkirchen_-_Zoom_-_Afrika_-_African_Queen_06_ies.jpg",
+      "urheber": "Frank Vincentz",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Zoom Erlebniswelt Gelsenkirchen (Gelsenkirchen   Zoom   Afrika   African Queen 06 ies)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Zoom Erlebniswelt Gelsenkirchen",
+        "url": "https://de.wikipedia.org/wiki/Zoom_Erlebniswelt_Gelsenkirchen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-859",
+    "slug": "maschinenhalle-zweckel",
+    "titel": "Maschinenhalle Zweckel",
+    "schildtext": "Industriekultur · Maschinenhalle Gladbeck-Zweckel",
+    "autobahn": "A2",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 460.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "industrie",
+    "ort": "Gladbeck",
+    "koordinaten_schild": {
+      "lat": 51.55598,
+      "lng": 6.98515,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.5953,
+      "lng": 6.97
+    },
+    "beschreibung": "Die Zeche Zweckel war ein Steinkohlenbergwerk im nördlichsten Gladbecker Ortsteil Zweckel. Sie wurde Anfang des 20. Jahrhunderts errichtet und förderte bis in die 1960er-Jahre Kohle. Danach wurde der größte Teil der Anlagen abgerissen.\n\nErhalten blieben die beiden Fördergerüste und die Maschinenhalle. Die Halle ist ein eindrucksvolles Beispiel für die Industriearchitektur ihrer Zeit, mit großen Fenstern, Stahlträgern und Jugendstilelementen. In ihr stehen noch die gewaltigen Fördermaschinen, die einst die Körbe mit Bergleuten und Kohle in den Schacht hinab- und heraufzogen.\n\nHeute ist die Maschinenhalle ein Veranstaltungsort für Konzerte, Theater und Ausstellungen, etwa im Rahmen der Ruhrtriennale. Sie gehört zur Route der Industriekultur. Außerhalb von Veranstaltungen ist die Halle nur zu bestimmten Zeiten zugänglich; ein Blick auf die Fördergerüste lohnt sich aber auch von außen.\n\nDie braune Tafel für „Maschinenhalle Zweckel“ steht laut unserer Quelle an der A2 bei Kilometer 460,1 in Fahrtrichtung Westen. Von der Autobahn bis Gladbeck sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 11,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Zeche Zweckel",
+        "url": "https://de.wikipedia.org/wiki/Zeche_Zweckel"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
   }
 ]
