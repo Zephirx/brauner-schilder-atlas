@@ -73277,5 +73277,788 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1313",
+    "slug": "besucherbergwerk-f60",
+    "titel": "Besucherbergwerk F60",
+    "schildtext": "Besucherbergwerk F60",
+    "autobahn": "A13",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 82
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "industrie",
+    "ort": "Lichterfeld-Schacksdorf",
+    "koordinaten_schild": {
+      "lat": 51.55275,
+      "lng": 13.91266,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.5861,
+      "lng": 13.7772
+    },
+    "beschreibung": "Das Besucherbergwerk F60 liegt am Bergheider See nahe Lichterfeld im Landkreis Elbe-Elster. Hier steht eine Abraumförderbrücke, eine der größten beweglichen Arbeitsmaschinen der Welt. Mit über 500 Metern Länge wird sie auch der liegende Eiffelturm der Lausitz genannt.\n\nSolche Förderbrücken wurden im Braunkohletagebau eingesetzt, um die Erdschichten über der Kohle abzutragen und auf der anderen Seite des Tagebaus wieder aufzuschütten. Die F60 in Lichterfeld war nur wenige Jahre in Betrieb, bevor der Tagebau 1992 stillgelegt wurde. Statt sie zu verschrotten, wurde sie als Industriedenkmal erhalten.\n\nBei Führungen steigt man auf die Brücke und läuft über Treppen und Stege bis in luftige Höhe, mit weitem Blick über den See und die Bergbaufolgelandschaft. Am Abend wird die Brücke farbig angestrahlt, und es finden Konzerte statt. Für den Besuch sollte man etwa zwei Stunden einplanen; festes Schuhwerk ist sinnvoll.\n\nDie braune Tafel für „Besucherbergwerk F60“ steht laut unserer Quelle an der A13 bei Kilometer 82 in Fahrtrichtung Süden. Von der Autobahn bis Lichterfeld-Schacksdorf sind es nach unserer Schätzung rund 19 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 19,
+    "abstecher_min": 22,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Lichterfeld_EE_09-2015_Foerderbruecke_F60_img6.jpg/1920px-Lichterfeld_EE_09-2015_Foerderbruecke_F60_img6.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Lichterfeld_EE_09-2015_Foerderbruecke_F60_img6.jpg",
+      "urheber": "A.Savin",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Besucherbergwerk Abraumförderbrücke F60 (Lichterfeld EE 09 2015 Foerderbruecke F60 img6)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Besucherbergwerk Abraumförderbrücke F60",
+        "url": "https://de.wikipedia.org/wiki/Besucherbergwerk_Abraumf%C3%B6rderbr%C3%BCcke_F60"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1314",
+    "slug": "kloster-und-schloss-doberlug",
+    "titel": "Kloster und Schloss Doberlug",
+    "schildtext": "Historischer Stadtkern · Doberlug",
+    "autobahn": "A13",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 88
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "burg",
+    "ort": "Doberlug-Kirchhain",
+    "koordinaten_schild": {
+      "lat": 51.73779,
+      "lng": 13.86457,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.6374,
+      "lng": 13.5629
+    },
+    "beschreibung": "Doberlug-Kirchhain ist eine Doppelstadt im Süden Brandenburgs, die 1950 aus den benachbarten Kleinstädten Doberlug und Kirchhain entstand. Die Tafel weist auf den historischen Stadtkern von Doberlug hin, der um ein Kloster gewachsen ist.\n\nIm 12. Jahrhundert gründeten Zisterziensermönche hier ein Kloster, das zu den bedeutendsten in der Niederlausitz gehörte. Die romanische Klosterkirche aus Backstein ist erhalten und eindrucksvoll. Nach der Reformation wurde aus dem Klosterbesitz das Schloss Doberlug, ein Renaissanceschloss mit Wassergraben, das von sächsischen Herzögen genutzt wurde. Nach aufwendiger Sanierung war es 2014 Ort der Brandenburgischen Landesausstellung und wird heute für Ausstellungen genutzt.\n\nIn Kirchhain erinnert ein Museum an die Tradition der Weißgerber, die hier Leder herstellten. Für Kloster und Schloss sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Kloster und Schloss Doberlug“ steht laut unserer Quelle an der A13 bei Kilometer 88 in Fahrtrichtung Norden. Von der Autobahn bis Doberlug-Kirchhain sind es nach unserer Schätzung rund 38 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 38,
+    "abstecher_min": 39,
+    "abstecher_index": 1,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Doberlug-Kirchhain_May2015_img4_Schloss_Doberlug.jpg/1920px-Doberlug-Kirchhain_May2015_img4_Schloss_Doberlug.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Doberlug-Kirchhain_May2015_img4_Schloss_Doberlug.jpg",
+      "urheber": "A.Savin",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Doberlug-Kirchhain (Doberlug Kirchhain May2015 img4 Schloss Doberlug)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Doberlug-Kirchhain",
+        "url": "https://de.wikipedia.org/wiki/Doberlug-Kirchhain"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1315",
+    "slug": "gartenstadt-marga",
+    "titel": "Gartenstadt Marga",
+    "schildtext": "Gartenstadt Marga · Senftenberg",
+    "autobahn": "A13",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 91.8
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 113.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "stadt",
+    "ort": "Senftenberg-Brieske",
+    "koordinaten_schild": {
+      "lat": 51.5131,
+      "lng": 13.90563,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.5066,
+      "lng": 13.9739
+    },
+    "beschreibung": "Die Gartenstadt Marga in Brieske bei Senftenberg ist eine Werkssiedlung, die von 1907 bis in die 1910er-Jahre für die Arbeiter einer Braunkohlengrube gebaut wurde. Sie gilt als eine der ersten Gartenstädte in Deutschland.\n\nDie Idee der Gartenstadt war damals neu: Statt enger Mietskasernen sollten die Arbeiter in gesunden Häusern mit eigenem Garten wohnen. In Marga gruppieren sich die Häuser kreisförmig um einen zentralen Marktplatz mit Kirche, Schule, Gasthaus und Läden. Die Häuser sind abwechslungsreich gestaltet, mit Giebeln, Erkern und farbigen Fassaden, sodass trotz der einheitlichen Planung kein eintöniges Bild entsteht.\n\nNach der Wende wurde die Siedlung umfassend saniert und ist heute ein gefragter Wohnort und ein Denkmal der Industriekultur. Ein Rundgang mit Infotafeln erklärt die Geschichte. Für einen Spaziergang sollte man etwa eine Stunde einplanen.\n\nAn der A13 gibt es laut unserer Quelle zwei Tafeln für „Gartenstadt Marga“: bei Kilometer 91,8 in Fahrtrichtung Süden und bei Kilometer 113,8 in Fahrtrichtung Norden. Von der Autobahn bis Senftenberg-Brieske sind es nach unserer Schätzung rund 13 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 13,
+    "abstecher_min": 15,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Gartenstadt_Marga_Marktplatz_Panorama.JPG/1920px-Gartenstadt_Marga_Marktplatz_Panorama.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Gartenstadt_Marga_Marktplatz_Panorama.JPG",
+      "urheber": "SPBer",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Gartenstadt Marga (Gartenstadt Marga Marktplatz Panorama)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Gartenstadt Marga",
+        "url": "https://de.wikipedia.org/wiki/Gartenstadt_Marga"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1316",
+    "slug": "lausitzring",
+    "titel": "Lausitzring",
+    "schildtext": "EuroSpeedway Lausitz",
+    "autobahn": "A13",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 97.8
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 104.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "industrie",
+    "ort": "Schipkau-Klettwitz",
+    "koordinaten_schild": {
+      "lat": 51.5348,
+      "lng": 13.90814,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.5317,
+      "lng": 13.9289
+    },
+    "beschreibung": "Der Lausitzring, früher EuroSpeedway Lausitz, ist eine Motorsport-Anlage im Ortsteil Klettwitz der Gemeinde Schipkau in der Niederlausitz, rund 115 Kilometer südlich von Berlin. Er wurde im Jahr 2000 auf einem früheren Braunkohletagebaugelände eröffnet.\n\nZur Anlage gehören ein großes Oval nach amerikanischem Vorbild und eine Rennstrecke im Inneren, die für Rennen von Autos und Motorrädern genutzt wird. Auf dem Lausitzring fanden unter anderem Rennen der Tourenwagen- und Superbike-Serien statt. Heute wird die Anlage auch als Teststrecke für die Fahrzeugentwicklung genutzt, und es gibt Fahrertrainings und Veranstaltungen.\n\nBei Rennen und Events können Zuschauer die Tribünen besuchen. An anderen Tagen ist das Gelände nur eingeschränkt zugänglich, daher sollte man vorher prüfen, was stattfindet. In der Umgebung liegen die Seen des Lausitzer Seenlands und die Förderbrücke F60.\n\nAn der A13 gibt es laut unserer Quelle zwei Tafeln für „Lausitzring“: bei Kilometer 97,8 in Fahrtrichtung Süden und bei Kilometer 104,9 in Fahrtrichtung Norden. Von der Autobahn bis Schipkau-Klettwitz sind es nach unserer Schätzung rund 15 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 15,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/2017_Audi_DTM_Team_photo_%2833936369274%29.jpg/1920px-2017_Audi_DTM_Team_photo_%2833936369274%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:2017_Audi_DTM_Team_photo_(33936369274).jpg",
+      "urheber": "Mattias Ekström",
+      "lizenz": "CC BY 2.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt": "Foto: Lausitzring (2017 Audi DTM Team photo (33936369274))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Lausitzring",
+        "url": "https://de.wikipedia.org/wiki/Lausitzring"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1317",
+    "slug": "saengerstadt-finsterwalde",
+    "titel": "Sängerstadt Finsterwalde",
+    "schildtext": "Sängerstadt Finsterwalde",
+    "autobahn": "A13",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 98
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "stadt",
+    "ort": "Finsterwalde",
+    "koordinaten_schild": {
+      "lat": 51.67212,
+      "lng": 13.90189,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.6282,
+      "lng": 13.7102
+    },
+    "beschreibung": "Finsterwalde ist die größte Stadt im Landkreis Elbe-Elster im Süden Brandenburgs. Den Beinamen Sängerstadt verdankt sie einem Lied: Ende des 19. Jahrhunderts entstand Wir sind die Sänger von Finsterwalde, ein heiteres Lied über eine Gruppe von Sängern, das in ganz Deutschland bekannt wurde.\n\nDie Stadt hat diesen Ruf angenommen und feiert regelmäßig ein Sängerfest, bei dem Chöre aus vielen Orten auftreten. Auf dem Marktplatz steht ein Brunnen mit Sängerfiguren. Das Schloss Finsterwalde, ein Renaissancebau, ist heute ein Sitz der Stadtverwaltung und kann teilweise besichtigt werden. Die Altstadt hat Bürgerhäuser und die Trinitatiskirche.\n\nIm Kreismuseum erfährt man mehr über die Geschichte der Stadt, die durch Tuchmacherei und Industrie geprägt wurde. Für einen Bummel durch die Altstadt sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Sängerstadt Finsterwalde“ steht laut unserer Quelle an der A13 bei Kilometer 98 in Fahrtrichtung Norden. Von der Autobahn bis Finsterwalde sind es nach unserer Schätzung rund 20 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 20,
+    "abstecher_min": 20,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/FI-Rathaus.jpg/1920px-FI-Rathaus.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:FI-Rathaus.jpg",
+      "urheber": "SchiDD",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Finsterwalde (FI Rathaus)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Finsterwalde",
+        "url": "https://de.wikipedia.org/wiki/Finsterwalde"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1318",
+    "slug": "kunstgussmuseum-lauchhammer",
+    "titel": "Kunstgussmuseum Lauchhammer",
+    "schildtext": "Kunstguss-Museum Lauchhammer",
+    "autobahn": "A13",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 102.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "museum",
+    "ort": "Lauchhammer",
+    "koordinaten_schild": {
+      "lat": 51.47259,
+      "lng": 13.86741,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.5035,
+      "lng": 13.7954
+    },
+    "beschreibung": "Lauchhammer im Landkreis Oberspreewald-Lausitz ist seit dem 18. Jahrhundert für seinen Kunstguss bekannt. Im Eisenwerk Lauchhammer wurden erstmals in Deutschland große Figuren aus Eisen gegossen, später auch aus Bronze. Viele Denkmäler, Brunnenfiguren und Plastiken in Deutschland und anderen Ländern stammen aus Lauchhammer.\n\nDas Kunstgussmuseum wurde 1993 eröffnet und zeigt die Geschichte dieser Tradition. Zu sehen sind Gussmodelle, Figuren, Reliefs, Grabdenkmäler und Gebrauchsgegenstände aus Eisen und Bronze sowie Werkzeuge der Gießer. Man erfährt, wie eine Figur vom Modell über die Gussform bis zum fertigen Kunstwerk entsteht.\n\nLauchhammer war außerdem ein Zentrum der Braunkohle- und Energieindustrie. Die Biotürme, frühere Kläranlagen einer Kokerei, sind heute ein Industriedenkmal mit Aussichtsplattform. Für das Museum sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Kunstgussmuseum Lauchhammer“ steht laut unserer Quelle an der A13 bei Kilometer 102,9 in Fahrtrichtung Süden. Von der Autobahn bis Lauchhammer sind es nach unserer Schätzung rund 11 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 11,
+    "abstecher_min": 12,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Kunstgussmuseum_Lauchhammer.JPG/1920px-Kunstgussmuseum_Lauchhammer.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Kunstgussmuseum_Lauchhammer.JPG",
+      "urheber": "LutzBruno",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Kunstgussmuseum Lauchhammer (Kunstgussmuseum Lauchhammer)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Kunstgussmuseum Lauchhammer",
+        "url": "https://de.wikipedia.org/wiki/Kunstgussmuseum_Lauchhammer"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1319",
+    "slug": "naturpark-niederlausitzer-heidelandschaft",
+    "titel": "Naturpark Niederlausitzer Heidelandschaft",
+    "schildtext": "Naturpark Niederlausitzer Heidelandschaft",
+    "autobahn": "A13",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 111.1
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 124.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "natur",
+    "ort": "Bad Liebenwerda",
+    "koordinaten_schild": {
+      "lat": 51.392,
+      "lng": 13.75694,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.5353,
+      "lng": 13.5595
+    },
+    "beschreibung": "Der Naturpark Niederlausitzer Heidelandschaft liegt im Süden Brandenburgs, im Landkreis Elbe-Elster, und umfasst rund 480 Quadratkilometer. Hier ist die älteste Landschaft Brandenburgs zu finden: Sie wurde von Gletschern der vorletzten Eiszeit vor etwa 180.000 Jahren geformt und später kaum noch verändert.\n\nDie Landschaft wird von Kiefernwäldern, Heideflächen, Mooren, Teichen und den Auen der Schwarzen Elster geprägt. Weite Teile waren früher Truppenübungsplatz oder Tagebau und haben sich zu wertvollen Lebensräumen entwickelt. Im Spätsommer blüht die Heide lila. Hier leben Wölfe, Kraniche, Ziegenmelker und viele Insektenarten.\n\nAm Rand des Naturparks liegen Kurorte wie Bad Liebenwerda und die Stadt Uebigau. Für einen Abstecher eignen sich Radtouren, Wanderungen durch die Heide oder ein Besuch der Teiche. Man sollte einen halben Tag einplanen.\n\nAn der A13 gibt es laut unserer Quelle zwei Tafeln für „Naturpark Niederlausitzer Heidelandschaft“: bei Kilometer 111,1 in Fahrtrichtung Süden und bei Kilometer 124,3 in Fahrtrichtung Norden. Von der Autobahn bis Bad Liebenwerda sind es nach unserer Schätzung rund 29 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 29,
+    "abstecher_min": 55,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Streuobstwiesen_Hohenleipisch_Mai_2013_2.jpg/1920px-Streuobstwiesen_Hohenleipisch_Mai_2013_2.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Streuobstwiesen_Hohenleipisch_Mai_2013_2.jpg",
+      "urheber": "S. John, Elsterwerda",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Naturpark Niederlausitzer Heidelandschaft (Streuobstwiesen Hohenleipisch Mai 2013 2)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Naturpark Niederlausitzer Heidelandschaft",
+        "url": "https://de.wikipedia.org/wiki/Naturpark_Niederlausitzer_Heidelandschaft"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1320",
+    "slug": "kulturschloss-grossenhain",
+    "titel": "Kulturschloss Großenhain",
+    "schildtext": "Kulturschloss Großenhain",
+    "autobahn": "A13",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 124.9
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 131.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "burg",
+    "ort": "Großenhain",
+    "koordinaten_schild": {
+      "lat": 51.32357,
+      "lng": 13.71939,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.2902,
+      "lng": 13.5335
+    },
+    "beschreibung": "Großenhain ist eine Große Kreisstadt im Landkreis Meißen, nördlich von Dresden. Mitten in der Stadt steht das Schloss Großenhain, das heute unter dem Namen Kulturschloss als Kulturzentrum genutzt wird.\n\nDas Schloss geht auf eine mittelalterliche Burg zurück und wurde in der Renaissance umgebaut. Nach Jahren des Verfalls wurde es saniert und beherbergt heute Räume für Kunst, Konzerte, Theater, Tagungen und Ausstellungen. Der Schlosshof und die Wehrmauern vermitteln noch einen Eindruck von der alten Anlage.\n\nGroßenhain hat außerdem einen großen Marktplatz mit dem Rathaus und die Marienkirche. Die Stadt war lange von der Textilindustrie geprägt. In der Nähe liegen der Barockgarten Zabeltitz und das Schloss Schönfeld. Für einen Besuch des Kulturschlosses und einen Bummel durch die Stadt sollte man etwa eine Stunde einplanen.\n\nAn der A13 gibt es laut unserer Quelle zwei Tafeln für „Kulturschloss Großenhain“: bei Kilometer 124,9 in Fahrtrichtung Süden und bei Kilometer 131,6 in Fahrtrichtung Norden. Von der Autobahn bis Großenhain sind es nach unserer Schätzung rund 18 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 18,
+    "abstecher_min": 19,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/GRH-Schloss-1.jpg/1920px-GRH-Schloss-1.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:GRH-Schloss-1.jpg",
+      "urheber": "SchiDD",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Schloss Großenhain (GRH Schloss 1)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Schloss Großenhain",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Gro%C3%9Fenhain"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1321",
+    "slug": "koenigsbruecker-heide",
+    "titel": "Königsbrücker Heide",
+    "schildtext": "Königsbrücker Heide",
+    "autobahn": "A13",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 129.3
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 137.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "natur",
+    "ort": "Königsbrück",
+    "koordinaten_schild": {
+      "lat": 51.36841,
+      "lng": 13.74481,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.3375,
+      "lng": 13.8722
+    },
+    "beschreibung": "Die Königsbrücker Heide liegt in der Westlausitz nördlich von Königsbrück. Mit fast 7000 Hektar ist sie eines der größten Naturschutzgebiete Deutschlands und das größte in Sachsen.\n\nÜber ein Jahrhundert lang war das Gebiet ein Truppenübungsplatz, zuerst der sächsischen Armee, später der Wehrmacht und schließlich der sowjetischen Streitkräfte. Nach deren Abzug 1992 wurde es unter Schutz gestellt. Seither darf sich die Natur in großen Teilen ungestört entwickeln: Heideflächen wachsen zu, Wälder entstehen, Moore und Gewässer bilden sich. Wölfe, Seeadler und viele seltene Arten leben hier.\n\nWeil das Gebiet stellenweise noch mit Munition belastet ist, darf man es nur auf ausgewiesenen Wegen betreten. Ein Besucherzentrum in Königsbrück und Aussichtstürme am Rand ermöglichen einen Einblick in die Wildnis. Für eine Wanderung auf den erlaubten Wegen sollte man einen halben Tag einplanen.\n\nAn der A13 gibt es laut unserer Quelle zwei Tafeln für „Königsbrücker Heide“: bei Kilometer 129,3 in Fahrtrichtung Süden und bei Kilometer 137,2 in Fahrtrichtung Norden. Von der Autobahn bis Königsbrück sind es nach unserer Schätzung rund 13 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 13,
+    "abstecher_min": 28,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/NSG_K%C3%B6nigsbr%C3%BCcker_Heide_03.JPG/1920px-NSG_K%C3%B6nigsbr%C3%BCcker_Heide_03.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:NSG_K%C3%B6nigsbr%C3%BCcker_Heide_03.JPG",
+      "urheber": "Dr. Bernd Gross",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Königsbrücker Heide (NSG Königsbrücker Heide 03)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Königsbrücker Heide",
+        "url": "https://de.wikipedia.org/wiki/K%C3%B6nigsbr%C3%BCcker_Heide"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1322",
+    "slug": "schloss-schoenfeld",
+    "titel": "Schloss Schönfeld",
+    "schildtext": "Schloss Schönfeld",
+    "autobahn": "A13",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 130.5
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 137.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "burg",
+    "ort": "Schönfeld (Landkreis Meißen)",
+    "koordinaten_schild": {
+      "lat": 51.30813,
+      "lng": 13.728,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.3039,
+      "lng": 13.7093
+    },
+    "beschreibung": "Schloss Schönfeld liegt in der Gemeinde Schönfeld im Landkreis Meißen, östlich von Großenhain. Es wurde als Wasserburg im 13. Jahrhundert erstmals erwähnt und im Lauf der Jahrhunderte zu einem Schloss ausgebaut. Seine heutige Gestalt mit Türmen und Giebeln erhielt es vor allem im 19. Jahrhundert im Stil der Neorenaissance.\n\nDas Schloss ist von einem Wassergraben und einem Park umgeben. Über die Jahrhunderte gehörte es verschiedenen Adelsfamilien. Nach dem Zweiten Weltkrieg wurde es anders genutzt und verfiel teilweise. Seit einigen Jahren wird es von einem Verein und der Gemeinde wiederbelebt und für Veranstaltungen, Führungen und Feste genutzt.\n\nRund um Schönfeld liegt eine ruhige ländliche Gegend mit Feldern und kleinen Dörfern. Für Reisende auf der A13 ist das Schloss ein kurzer Abstecher, der sich mit dem Barockgarten Zabeltitz verbinden lässt.\n\nAn der A13 gibt es laut unserer Quelle zwei Tafeln für „Schloss Schönfeld“: bei Kilometer 130,5 in Fahrtrichtung Süden und bei Kilometer 137,6 in Fahrtrichtung Norden. Von der Autobahn bis Schönfeld (Landkreis Meißen) sind es nach unserer Schätzung rund 4 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 4,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Schloss_Schoenfeld.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schloss_Schoenfeld.jpg",
+      "urheber": "Dubbelleser",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Schloss Schönfeld (Schönfeld) (Schloss Schoenfeld)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Schloss Schönfeld (Schönfeld)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Sch%C3%B6nfeld_(Sch%C3%B6nfeld)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1323",
+    "slug": "barockgarten-zabeltitz",
+    "titel": "Barockgarten Zabeltitz",
+    "schildtext": "Barockgarten Zabeltitz",
+    "autobahn": "A13",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 136.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "natur",
+    "ort": "Großenhain-Zabeltitz",
+    "koordinaten_schild": {
+      "lat": 51.34604,
+      "lng": 13.71654,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.3533,
+      "lng": 13.4992
+    },
+    "beschreibung": "Zabeltitz ist ein Straßendorf, das zur Stadt Großenhain im Norden des Landkreises Meißen gehört. Überregional bekannt ist es durch seine Schloss- und Parkanlage, besonders den Barockgarten, der zu den am besten erhaltenen Barockgärten in Sachsen zählt.\n\nDer Garten wurde im frühen 18. Jahrhundert unter August dem Starken angelegt, der Zabeltitz als Lustschloss nutzte. Er ist streng geometrisch gestaltet, mit langen Wasserbecken, Alleen, Hecken, Rasenflächen und Sandsteinfiguren. Am Ende der Hauptachse steht das Palais, ein barocker Bau, und daneben das Alte Schloss aus der Renaissance. Ein englischer Landschaftspark schließt an.\n\nDer Garten ist frei zugänglich und lädt zu einem ruhigen Spaziergang ein. Im Sommer finden hier Konzerte und Feste statt. Für einen Rundgang sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Barockgarten Zabeltitz“ steht laut unserer Quelle an der A13 bei Kilometer 136,8 in Fahrtrichtung Norden. Von der Autobahn bis Großenhain-Zabeltitz sind es nach unserer Schätzung rund 24 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 24,
+    "abstecher_min": 24,
+    "abstecher_index": 2,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Zabeltitz_Spiegelteich-1.jpg/1920px-Zabeltitz_Spiegelteich-1.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Zabeltitz_Spiegelteich-1.jpg",
+      "urheber": "Radler59",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Zabeltitz (Zabeltitz Spiegelteich 1)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Zabeltitz",
+        "url": "https://de.wikipedia.org/wiki/Zabeltitz"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1324",
+    "slug": "schloss-wackerbarth",
+    "titel": "Schloss Wackerbarth",
+    "schildtext": "Schloss Wackerbarth",
+    "autobahn": "A13",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 137.4
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 146.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "burg",
+    "ort": "Radebeul",
+    "koordinaten_schild": {
+      "lat": 51.14352,
+      "lng": 13.74712,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.1143,
+      "lng": 13.6183
+    },
+    "beschreibung": "Schloss Wackerbarth, ursprünglich Wackerbarths Ruh genannt, liegt im Radebeuler Stadtteil Niederlößnitz an den Hängen des Elbtals bei Dresden. Das Barockschloss wurde im 18. Jahrhundert für den sächsischen Minister August Christoph von Wackerbarth als Alterssitz gebaut und ist von Weinbergen umgeben.\n\nHeute ist Schloss Wackerbarth das Sächsische Staatsweingut und wird als Erlebnisweingut geführt. Bei Führungen erfährt man, wie Wein und Sekt hergestellt werden, und kann im Sektkeller die traditionelle Flaschengärung sehen. In der Vinothek kann man Weine aus Sachsen probieren und kaufen. Ein Barockgarten mit Belvedere gehört zum Ensemble.\n\nDie Lößnitz um Radebeul gehört zum kleinen, aber feinen Weinbaugebiet Sachsen, einem der nördlichsten in Europa. Für Schloss und Weinprobe sollte man etwa zwei Stunden einplanen; Fahrer bleiben bei Traubensaft.\n\nAn der A13 gibt es laut unserer Quelle zwei Tafeln für „Schloss Wackerbarth“: bei Kilometer 137,4 in Fahrtrichtung Süden und bei Kilometer 146,3 in Fahrtrichtung Norden. Von der Autobahn bis Radebeul sind es nach unserer Schätzung rund 14 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 14,
+    "abstecher_min": 17,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/WackerbarthParkseite.jpg/1920px-WackerbarthParkseite.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:WackerbarthParkseite.jpg",
+      "urheber": "Adornix",
+      "lizenz": "Public domain",
+      "alt": "Foto: Schloss Wackerbarth (WackerbarthParkseite)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Schloss Wackerbarth",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Wackerbarth"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1325",
+    "slug": "heinrich-zille-stadt-radeberg",
+    "titel": "Heinrich-Zille-Stadt Radeberg",
+    "schildtext": "Heinrich-Zille-Stadt Radeberg",
+    "autobahn": "A13",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 138.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "stadt",
+    "ort": "Radeberg",
+    "koordinaten_schild": {
+      "lat": 51.13949,
+      "lng": 13.74975,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.1167,
+      "lng": 13.9167
+    },
+    "beschreibung": "Radeberg ist eine Große Kreisstadt im Landkreis Bautzen am Rand der Dresdner Heide. Hier wurde 1858 Heinrich Zille geboren, der später in Berlin mit seinen Zeichnungen vom Leben der einfachen Leute in den Hinterhöfen berühmt wurde. Die Stadt nennt sich deshalb Heinrich-Zille-Stadt, und ein Denkmal und Erinnerungsorte sind ihm gewidmet.\n\nBekannt ist Radeberg auch für sein Bier. Die Radeberger Brauerei wurde im 19. Jahrhundert gegründet und braut ein Pilsner, das in ganz Deutschland getrunken wird. Bei Führungen kann man die Brauerei besichtigen.\n\nÜber der Stadt steht das Schloss Klippenstein, ein Renaissanceschloss mit einem Museum zur Stadtgeschichte. Die Altstadt hat einen Marktplatz mit Rathaus und Bürgerhäusern. Rund um Radeberg laden die Wälder der Dresdner Heide und das Seifersdorfer Tal zu Spaziergängen ein. Für einen Besuch sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Heinrich-Zille-Stadt Radeberg“ steht laut unserer Quelle an der A13 bei Kilometer 138,3 in Fahrtrichtung Süden. Von der Autobahn bis Radeberg sind es nach unserer Schätzung rund 21 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 21,
+    "abstecher_min": 20,
+    "abstecher_index": 2,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/38/Radeberg_Markt.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Radeberg_Markt.jpg",
+      "urheber": "Maddl79",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Radeberg (Radeberg Markt)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Radeberg",
+        "url": "https://de.wikipedia.org/wiki/Radeberg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1326",
+    "slug": "loessnitzgrundbahn",
+    "titel": "Lößnitzgrundbahn",
+    "schildtext": "Lößnitzgrundbahn",
+    "autobahn": "A13",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 146.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "industrie",
+    "ort": "Radebeul",
+    "koordinaten_schild": {
+      "lat": 51.14725,
+      "lng": 13.74632,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.1503,
+      "lng": 13.6743
+    },
+    "beschreibung": "Die Lößnitzgrundbahn ist eine Schmalspurbahn mit einer Spurweite von 750 Millimetern, die von Radebeul Ost über Moritzburg nach Radeburg fährt. Sie wurde in den 1880er-Jahren eröffnet und wird bis heute im regulären Fahrplan mit Dampflokomotiven betrieben.\n\nDie Strecke ist rund 16 Kilometer lang. Sie führt zunächst durch den Lößnitzgrund, ein enges, bewaldetes Tal mit Weinbergen am Rand, und dann über die Moritzburger Teichlandschaft. Unterwegs liegt Schloss Moritzburg, das prächtige Jagdschloss Augusts des Starken auf einer Insel in einem See. Die Bahn hält in der Nähe, sodass man die Fahrt gut mit einem Schlossbesuch verbinden kann.\n\nFür Familien und Eisenbahnfreunde ist eine Fahrt mit der Lößnitzgrundbahn ein Erlebnis. An bestimmten Tagen fahren auch historische Züge. Für Hin- und Rückfahrt mit Besuch in Moritzburg sollte man einen halben Tag einplanen.\n\nDie braune Tafel für „Lößnitzgrundbahn“ steht laut unserer Quelle an der A13 bei Kilometer 146,8 in Fahrtrichtung Norden. Von der Autobahn bis Radebeul sind es nach unserer Schätzung rund 10 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 10,
+    "abstecher_min": 11,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Radebeul_Loessnitzdackel.jpg/1920px-Radebeul_Loessnitzdackel.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Radebeul_Loessnitzdackel.jpg",
+      "urheber": "X-Weinzar",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Schmalspurbahn Radebeul Ost–Radeburg (Radebeul Loessnitzdackel)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Schmalspurbahn Radebeul Ost–Radeburg",
+        "url": "https://de.wikipedia.org/wiki/Schmalspurbahn_Radebeul_Ost%E2%80%93Radeburg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
   }
 ]
