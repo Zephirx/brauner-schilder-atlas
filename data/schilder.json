@@ -86740,5 +86740,442 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1558",
+    "slug": "schloss-evenburg",
+    "titel": "Schloss Evenburg",
+    "schildtext": "Schloss Evenburg",
+    "autobahn": "A28",
+    "richtung": null,
+    "tafeln": [],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "burg",
+    "ort": "Leer-Loga",
+    "koordinaten_schild": {
+      "lat": 53.2625,
+      "lng": 7.5473,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.2312,
+      "lng": 7.4947
+    },
+    "beschreibung": "Die Evenburg ist ein Wasserschloss im Ortsteil Loga der ostfriesischen Stadt Leer. Ihren heutigen neugotischen Charakter mit Türmen, Zinnen und Spitzbogenfenstern erhielt sie im 19. Jahrhundert. Der Vorgängerbau stammt aus dem 17. Jahrhundert und wurde nach Eva von Ehrentreuter benannt, der Frau des Erbauers.\n\nDas Schloss war lange im Besitz der Grafen von Wedel, einer ostfriesischen Adelsfamilie. Nach wechselnden Nutzungen im 20. Jahrhundert wurde es aufwendig restauriert. Heute ist es ein Ort für Kultur und Bildung, unter anderem mit Ausstellungen zur Geschichte der Gärten und des Schlosses sowie mit Veranstaltungen. Öffnungszeiten der Innenräume sollte man vorher prüfen.\n\nRund um das Schloss erstreckt sich ein großer Landschaftspark mit alten Bäumen, Wassergräben, Brücken und Teichen. Er ist frei zugänglich und lädt zu Spaziergängen ein. Im Frühjahr blühen hier Rhododendren. Die Altstadt von Leer ist nicht weit. Für Schloss und Park sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Schloss Evenburg“ steht laut unserer Quelle an der A28; Kilometer und Fahrtrichtung haben wir noch nicht erfasst. Von der Autobahn bis Leer-Loga sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Evenburg-Leer-msu-0381.jpg/1920px-Evenburg-Leer-msu-0381.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Evenburg-Leer-msu-0381.jpg",
+      "urheber": "User:Matthias Süßen",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Evenburg (Evenburg Leer msu 0381)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Evenburg",
+        "url": "https://de.wikipedia.org/wiki/Evenburg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1559",
+    "slug": "eisenhuette-augustfehn",
+    "titel": "Eisenhütte Augustfehn",
+    "schildtext": "Eisenhütte Augustfehn",
+    "autobahn": "A28",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 40.8
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 44.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "industrie",
+    "ort": "Apen-Augustfehn",
+    "koordinaten_schild": {
+      "lat": 53.25043,
+      "lng": 7.72639,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.2185,
+      "lng": 7.744
+    },
+    "beschreibung": "Augustfehn ist ein Ortsteil der Gemeinde Apen im Landkreis Ammerland, am Übergang zu Ostfriesland. Der Ort entstand im 19. Jahrhundert als Fehnsiedlung: Moore wurden durch Kanäle entwässert, der Torf abgebaut und auf Schiffen abtransportiert. Benannt wurde der Ort nach dem oldenburgischen Großherzog August.\n\n1856 wurde in Augustfehn eine Eisenhütte gegründet, die das Bild des Ortes über mehr als ein Jahrhundert prägte. Rohstoffe und Erzeugnisse wurden über den Fehnkanal transportiert, und die Hütte bot vielen Menschen in der dünn besiedelten Moorgegend Arbeit.\n\nAn die Industriegeschichte erinnern erhaltene Gebäude und eine Ausstellung im Ort, die vom Werk und vom Leben der Arbeiter erzählt. Öffnungszeiten sollte man vorher prüfen. Für den Besuch sollte man etwa eine Stunde einplanen.\n\nAn der A28 gibt es laut unserer Quelle zwei Tafeln für „Eisenhütte Augustfehn“: bei Kilometer 40,8 in Fahrtrichtung Osten und bei Kilometer 44,5 in Fahrtrichtung Westen. Von der Autobahn bis Apen-Augustfehn sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 11,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Augustfehn",
+        "url": "https://de.wikipedia.org/wiki/Augustfehn"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1560",
+    "slug": "parklandschaft-ammerland",
+    "titel": "Parklandschaft Ammerland",
+    "schildtext": "Parklandschaft Ammerland",
+    "autobahn": "A28",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 51.2
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 72.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "natur",
+    "ort": "Westerstede",
+    "koordinaten_schild": {
+      "lat": 53.21379,
+      "lng": 8.05202,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.23,
+      "lng": 8
+    },
+    "beschreibung": "Das Ammerland ist eine Landschaft auf der Oldenburger Geest unmittelbar nordwestlich der Stadt Oldenburg und Namensgeber des Landkreises Ammerland mit der Kreisstadt Westerstede. Die Region wird gern als Parklandschaft bezeichnet, weil Wiesen, Wälder, Wallhecken und Gärten wie ein großer Park ineinander übergehen.\n\nDas Ammerland ist bekannt für seine Baumschulen und vor allem für Rhododendren. Im Mai, wenn die Rhododendren blühen, leuchten Gärten und Parks in Rot, Rosa, Lila und Weiß. In Westerstede findet alle paar Jahre eine Rhododendronschau statt. Mittelpunkt ist das Zwischenahner Meer, ein See mit Uferpromenade und Ausflugsschiffen, an dem das Kurbad Bad Zwischenahn liegt.\n\nTypisch sind auch alte Bauernhäuser, Windmühlen und der Ammerländer Schinken, der traditionell geräuchert wird. Radwege durchziehen die flache Landschaft. Für einen Abstecher sollte man einen ganzen Tag einplanen.\n\nAn der A28 gibt es laut unserer Quelle zwei Tafeln für „Parklandschaft Ammerland“: bei Kilometer 51,2 in Fahrtrichtung Osten und bei Kilometer 72,7 in Fahrtrichtung Westen. Von der Autobahn bis Westerstede sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Ammerland",
+        "url": "https://de.wikipedia.org/wiki/Ammerland"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1561",
+    "slug": "park-der-gaerten-bad-zwischenahn",
+    "titel": "Park der Gärten Bad Zwischenahn",
+    "schildtext": "Park der Gärten · Bad Zwischenahn",
+    "autobahn": "A28",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 64
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 68.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "natur",
+    "ort": "Bad Zwischenahn",
+    "koordinaten_schild": {
+      "lat": 53.21379,
+      "lng": 8.05202,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.2006,
+      "lng": 7.9877
+    },
+    "beschreibung": "Der Park der Gärten liegt im Ortsteil Rostrup der Gemeinde Bad Zwischenahn im Ammerland. Er entstand auf dem Gelände der Landesgartenschau Niedersachsen von 2002 und ist eine rund 14 Hektar große Anlage mit über vierzig Mustergärten.\n\nDie Mustergärten zeigen, wie vielfältig Gärten sein können: Bauerngarten, Rosengarten, Steingarten, Wassergarten, japanischer Garten, Heidegarten, moderne Wohngärten und viele mehr. Sie sollen Besuchern Anregungen für den eigenen Garten geben. Tausende Pflanzensorten wachsen hier, darunter eine große Sammlung von Rhododendren, die für das Ammerland typisch sind. Im Frühjahr blühen sie besonders prächtig.\n\nDaneben gibt es einen Spielplatz, Teiche, Pavillons und ein Café. Im Sommer finden Konzerte und Märkte statt. Das Zwischenahner Meer mit Promenade und Freilichtmuseum liegt nicht weit entfernt. Für den Besuch sollte man zwei bis drei Stunden einplanen.\n\nAn der A28 gibt es laut unserer Quelle zwei Tafeln für „Park der Gärten Bad Zwischenahn“: bei Kilometer 64 in Fahrtrichtung Osten und bei Kilometer 68,1 in Fahrtrichtung Westen. Von der Autobahn bis Bad Zwischenahn sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/56/Park_der_G%C3%A4rten_Turm.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Park_der_G%C3%A4rten_Turm.JPG",
+      "urheber": "Corradox",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Park der Gärten (Park der Gärten Turm)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Park der Gärten",
+        "url": "https://de.wikipedia.org/wiki/Park_der_G%C3%A4rten"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1562",
+    "slug": "museen-in-oldenburg",
+    "titel": "Museen in Oldenburg",
+    "schildtext": "Museen in Oldenburg",
+    "autobahn": "A28",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 74.5
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 90.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "museum",
+    "ort": "Oldenburg (Oldb)",
+    "koordinaten_schild": {
+      "lat": 53.15135,
+      "lng": 8.20064,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.1439,
+      "lng": 8.2139
+    },
+    "beschreibung": "Oldenburg ist eine kreisfreie Großstadt im Nordwesten Niedersachsens und war bis 1918 Hauptstadt des Großherzogtums Oldenburg. Aus dieser Zeit stammen ein Schloss, Gärten und mehrere Museen, auf die die Tafel hinweist.\n\nIm Oldenburger Schloss, der früheren Residenz der Herzöge und Großherzöge, ist das Landesmuseum für Kunst und Kulturgeschichte untergebracht. Es zeigt prunkvolle Räume, Gemälde und die Geschichte des Oldenburger Landes. Zum Landesmuseum gehören auch das Prinzenpalais mit Malerei des 19. und 20. Jahrhunderts und das Augusteum. Das Landesmuseum Natur und Mensch erzählt von der Natur und frühen Besiedlung der Region, mit Moorleichen und Funden aus der Steinzeit. Das Horst-Janssen-Museum ist dem Zeichner Horst Janssen gewidmet, der in Oldenburg aufwuchs.\n\nDie Innenstadt war eine der ersten Fußgängerzonen Deutschlands. Der Schlossgarten lädt zum Spazieren ein. Für die Museen sollte man einen halben Tag einplanen.\n\nAn der A28 gibt es laut unserer Quelle zwei Tafeln für „Museen in Oldenburg“: bei Kilometer 74,5 in Fahrtrichtung Osten und bei Kilometer 90,4 in Fahrtrichtung Westen. Von der Autobahn bis Oldenburg (Oldb) sind es nach unserer Schätzung rund 1 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 1,
+    "abstecher_min": 4,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Schlosswache_mit_Lambertikirche.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schlosswache_mit_Lambertikirche.jpg",
+      "urheber": "Marvins21~commonswiki",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Oldenburg (Oldb) (Schlosswache mit Lambertikirche)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Oldenburg (Oldb)",
+        "url": "https://de.wikipedia.org/wiki/Oldenburg_(Oldb)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1563",
+    "slug": "wild-und-freizeitpark-ostrittrum",
+    "titel": "Wild- und Freizeitpark Ostrittrum",
+    "schildtext": "Wild- & Freizeitpark Ostrittrum",
+    "autobahn": "A28",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 92
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 97.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "natur",
+    "ort": "Dötlingen-Ostrittrum",
+    "koordinaten_schild": {
+      "lat": 53.0613,
+      "lng": 8.36403,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.9723,
+      "lng": 8.3448
+    },
+    "beschreibung": "Der Wild- und Freizeitpark Ostrittrum ist eine etwa 18 Hektar große Anlage in Ostrittrum, einem Ortsteil der Gemeinde Dötlingen im Naturpark Wildeshauser Geest. Er verbindet einen Wildpark mit einem Spielpark und richtet sich vor allem an Familien mit Kindern.\n\nIm Park leben einheimische und exotische Tiere, darunter Rot- und Damwild, Wildschweine, Ziegen, Esel und Vögel. Viele Tiere sind zahm und können gefüttert und gestreichelt werden. Dazu kommen Spielplätze, Rutschen, Trampoline, eine Sommerrodelbahn und kleine Fahrgeschäfte, die bei Kindern beliebt sind.\n\nDer Park liegt in einem Waldgebiet, sodass man auch an warmen Tagen Schatten findet. Er ist kleiner und ruhiger als große Freizeitparks. Öffnungszeiten und Saison sollte man vorher prüfen. In der Umgebung laden das Dorf Dötlingen mit seinen Bauernhäusern und die Hunte zum Spazieren ein. Für den Besuch sollte man einen halben Tag einplanen.\n\nAn der A28 gibt es laut unserer Quelle zwei Tafeln für „Wild- und Freizeitpark Ostrittrum“: bei Kilometer 92 in Fahrtrichtung Osten und bei Kilometer 97,4 in Fahrtrichtung Westen. Von der Autobahn bis Dötlingen-Ostrittrum sind es nach unserer Schätzung rund 17 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 17,
+    "abstecher_min": 16,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/WildUndFreizeitparkOstrittrum_EntranceArea.jpg/1920px-WildUndFreizeitparkOstrittrum_EntranceArea.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:WildUndFreizeitparkOstrittrum_EntranceArea.jpg",
+      "urheber": "Hendrik Finke",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Wild- und Freizeitpark Ostrittrum (WildUndFreizeitparkOstrittrum EntranceArea)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Wild- und Freizeitpark Ostrittrum",
+        "url": "https://de.wikipedia.org/wiki/Wild-_und_Freizeitpark_Ostrittrum"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1564",
+    "slug": "klosterruine-hude",
+    "titel": "Klosterruine Hude",
+    "schildtext": "Klosterruine Hude",
+    "autobahn": "A28",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 99.9
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 104.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "kirche",
+    "ort": "Hude (Oldb)",
+    "koordinaten_schild": {
+      "lat": 53.06012,
+      "lng": 8.4601,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.117,
+      "lng": 8.4491
+    },
+    "beschreibung": "Das Kloster Hude war eine Zisterzienserabtei in der Gemeinde Hude im Landkreis Oldenburg. Es wurde im 13. Jahrhundert gegründet und war im Mittelalter ein bedeutendes Kloster im Oldenburger Land. Nach der Reformation wurde es aufgehoben, und die Gebäude verfielen oder wurden als Baumaterial genutzt.\n\nErhalten ist die Ruine der Klosterkirche, eine eindrucksvolle Wand aus rotem Backstein mit hohen gotischen Spitzbogenfenstern, die heute frei im Grünen steht. Sie gehört zu den schönsten Zeugnissen der Backsteingotik in Norddeutschland. Erhalten ist auch die frühere Torkapelle, die heute als evangelische Kirche St. Elisabeth genutzt wird, sowie ein Gebäude, in dem lange die Familie von Witzleben wohnte.\n\nDie Ruine liegt in einem Park mit alten Bäumen und einer Wassermühle. Im Sommer finden hier Konzerte statt. Für einen Besuch sollte man etwa eine Stunde einplanen.\n\nAn der A28 gibt es laut unserer Quelle zwei Tafeln für „Klosterruine Hude“: bei Kilometer 99,9 in Fahrtrichtung Osten und bei Kilometer 104,9 in Fahrtrichtung Westen. Von der Autobahn bis Hude (Oldb) sind es nach unserer Schätzung rund 11 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 11,
+    "abstecher_min": 10,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Klosterruine_Hude_01.JPG/1920px-Klosterruine_Hude_01.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Klosterruine_Hude_01.JPG",
+      "urheber": "Heinz-Josef Lücking",
+      "lizenz": "CC BY-SA 3.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "alt": "Foto: Kloster Hude (Klosterruine Hude 01)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Kloster Hude",
+        "url": "https://de.wikipedia.org/wiki/Kloster_Hude"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1565",
+    "slug": "industriekultur-delmenhorst-nordwolle",
+    "titel": "Industriekultur Delmenhorst – Nordwolle",
+    "schildtext": "INDUSTRIEKULTUR-Delmenhorst",
+    "autobahn": "A28",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 113
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "industrie",
+    "ort": "Delmenhorst",
+    "koordinaten_schild": {
+      "lat": 53.04993,
+      "lng": 8.62514,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.0542,
+      "lng": 8.6381
+    },
+    "beschreibung": "Die Norddeutsche Wollkämmerei und Kammgarnspinnerei, kurz Nordwolle, war ein bedeutendes Unternehmen in Delmenhorst, das von 1884 bis 1981 bestand. Es verarbeitete Schafwolle aus aller Welt zu Garn und war einer der größten Arbeitgeber der Stadt und zeitweise eines der größten Textilunternehmen Europas.\n\nDas riesige Fabrikgelände mit Backsteinhallen, Schornsteinen, Wohnhäusern für Arbeiter und Villen für Direktoren gilt heute als bedeutendes Denkmal der Industriekultur. Nach der Schließung wurde es umgebaut: Es entstanden Wohnungen, Geschäfte, Behörden und Kultureinrichtungen. Im Nordwestdeutschen Museum für IndustrieKultur sieht man historische Maschinen, die zum Teil noch vorgeführt werden, und erfährt, wie aus Rohwolle feines Garn wurde.\n\nDas Museum erzählt auch vom Leben der Arbeiterinnen und Arbeiter, die oft aus Osteuropa kamen. Zum Ensemble gehört ein Fabrikmuseum mit Werkstätten. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Industriekultur Delmenhorst – Nordwolle“ steht laut unserer Quelle an der A28 bei Kilometer 113 in Fahrtrichtung Westen. Von der Autobahn bis Delmenhorst sind es nach unserer Schätzung rund 1 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 1,
+    "abstecher_min": 3,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Delmenhorst_Am_Wollelager_8_a_08_2023.jpg/1920px-Delmenhorst_Am_Wollelager_8_a_08_2023.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Delmenhorst_Am_Wollelager_8_a_08_2023.jpg",
+      "urheber": "ZornigeAmeise2017",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Norddeutsche Wollkämmerei & Kammgarnspinnerei (Delmenhorst Am Wollelager 8 a 08 2023)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Norddeutsche Wollkämmerei & Kammgarnspinnerei",
+        "url": "https://de.wikipedia.org/wiki/Norddeutsche_Wollk%C3%A4mmerei_%26_Kammgarnspinnerei"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
   }
 ]
