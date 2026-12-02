@@ -61771,5 +61771,786 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1107",
+    "slug": "berg-und-adam-ries-stadt-annaberg-buchholz",
+    "titel": "Berg- und Adam-Ries-Stadt Annaberg-Buchholz",
+    "schildtext": "Berg- und Adam-Ries-Stadt · Annaberg-Buchholz",
+    "autobahn": "A72",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 85.5
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 105.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "stadt",
+    "ort": "Annaberg-Buchholz",
+    "koordinaten_schild": {
+      "lat": 50.81295,
+      "lng": 12.85885,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.58,
+      "lng": 13.0022
+    },
+    "beschreibung": "Annaberg-Buchholz ist die Kreisstadt des Erzgebirgskreises. Annaberg wurde 1496 gegründet, nachdem man reiche Silbervorkommen gefunden hatte, und wurde rasch zu einer der größten Städte Sachsens. Die Montanregion Erzgebirge, zu der die Stadt gehört, ist seit 2019 UNESCO-Welterbe.\n\nWahrzeichen ist die St.-Annen-Kirche, die größte spätgotische Hallenkirche Sachsens. Ihr Inneres ist hell und reich ausgestattet; berühmt ist der Bergaltar, der die Arbeit der Bergleute zeigt. Im 16. Jahrhundert lebte hier der Rechenmeister Adam Ries, dessen Lehrbücher das Rechnen mit arabischen Ziffern in Deutschland verbreiteten. Die Redewendung nach Adam Ries erinnert bis heute an ihn; in seinem Wohnhaus ist ein Museum.\n\nIm Ortsteil Frohnau steht der Frohnauer Hammer, ein historisches Hammerwerk, und Besucherbergwerke führen unter Tage. In der Adventszeit ist der Weihnachtsmarkt berühmt. Für die Stadt sollte man einen halben Tag einplanen.\n\nAn der A72 gibt es laut unserer Quelle zwei Tafeln für „Berg- und Adam-Ries-Stadt Annaberg-Buchholz“: bei Kilometer 85,5 in Fahrtrichtung Norden und bei Kilometer 105,5 in Fahrtrichtung Süden. Von der Autobahn bis Annaberg-Buchholz sind es nach unserer Schätzung rund 45 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 45,
+    "abstecher_min": 44,
+    "abstecher_index": 1,
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Annaberg_Kaet_2010_2.jpg/1920px-Annaberg_Kaet_2010_2.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Annaberg_Kaet_2010_2.jpg",
+      "urheber": "Devilsanddust",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Annaberg-Buchholz (Annaberg Kaet 2010 2)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Annaberg-Buchholz",
+        "url": "https://de.wikipedia.org/wiki/Annaberg-Buchholz"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1108",
+    "slug": "tierpark-chemnitz",
+    "titel": "Tierpark Chemnitz",
+    "schildtext": "Tierpark Chemnitz",
+    "autobahn": "A72",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 92.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "natur",
+    "ort": "Chemnitz",
+    "koordinaten_schild": {
+      "lat": 50.82393,
+      "lng": 12.85308,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.8183,
+      "lng": 12.835
+    },
+    "beschreibung": "Der Tierpark Chemnitz wurde 1964 gegründet und liegt im Stadtteil Rabenstein am Rand der Stadt. Anfangs lag der Schwerpunkt auf der Tierwelt der damaligen Sowjetunion. Heute widmet sich der Tierpark vor allem dem Schutz bedrohter Arten.\n\nIm Tierpark leben Hunderte Tiere aus aller Welt, darunter Amurtiger, Schneeleoparden, Kängurus, Affen, Erdmännchen und zahlreiche Vögel und Reptilien. Viele Gehege sind naturnah gestaltet, und in einem Tropenhaus herrscht feuchtwarmes Klima. Ein Streichelgehege und Spielplätze machen den Park besonders für Familien attraktiv.\n\nZum Tierpark gehört das Wildgatter Oberrabenstein, ein Waldgehege mit heimischen Tieren wie Rotwild und Wildschweinen. Ganz in der Nähe liegt die kleine Burg Rabenstein. Chemnitz selbst ist Kulturhauptstadt Europas 2025. Für den Tierpark sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Tierpark Chemnitz“ steht laut unserer Quelle an der A72 bei Kilometer 92,7 in Fahrtrichtung Norden. Von der Autobahn bis Chemnitz sind es nach unserer Schätzung rund 4 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 4,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Unterrichtungstafel_A72_02082019_10.jpg/1920px-Unterrichtungstafel_A72_02082019_10.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Unterrichtungstafel_A72_02082019_10.jpg",
+      "urheber": "PantheraLeo1359531",
+      "lizenz": "Public domain",
+      "alt": "Foto: Tierpark Chemnitz (Unterrichtungstafel A72 02082019 10)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Tierpark Chemnitz",
+        "url": "https://de.wikipedia.org/wiki/Tierpark_Chemnitz"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1109",
+    "slug": "kohlewelt-oelsnitz",
+    "titel": "KohleWelt Oelsnitz",
+    "schildtext": "Bergbaumuseum Oelsnitz/Erzgebirge",
+    "autobahn": "A72",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 93
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "industrie",
+    "ort": "Oelsnitz/Erzgeb.",
+    "koordinaten_schild": {
+      "lat": 50.81295,
+      "lng": 12.85885,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.7254,
+      "lng": 12.7291
+    },
+    "beschreibung": "Die KohleWelt in Oelsnitz im Erzgebirge ist ein Museum zum Steinkohlenbergbau in Sachsen. Sie ist im früheren Steinkohlenwerk Karl Liebknecht untergebracht, dessen Förderturm weithin zu sehen ist. Rund um Oelsnitz und Lugau wurde über hundert Jahre lang Steinkohle abgebaut, bis der Bergbau 1971 endete.\n\nDas Museum zeigt die Arbeit der Bergleute und die Technik des Bergbaus. Höhepunkt ist eine große Dampffördermaschine, die einst die Förderkörbe im Schacht bewegte und eine der größten ihrer Art ist. In einem nachgebauten Grubenbereich bekommt man einen Eindruck davon, wie eng, dunkel und gefährlich die Arbeit unter Tage war. Interaktive Stationen machen den Besuch auch für Kinder interessant.\n\nVom Gelände sieht man die Halden, die vom Bergbau geblieben sind. Für das Museum sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „KohleWelt Oelsnitz“ steht laut unserer Quelle an der A72 bei Kilometer 93 in Fahrtrichtung Süden. Von der Autobahn bis Oelsnitz/Erzgeb. sind es nach unserer Schätzung rund 16 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 16,
+    "abstecher_min": 16,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Bergbaumuseum_Oelsnitz_07.jpg/1280px-Bergbaumuseum_Oelsnitz_07.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bergbaumuseum_Oelsnitz_07.jpg",
+      "urheber": "Derbrauni",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Kohlewelt – Museum Steinkohlenbergbau Sachsen (Bergbaumuseum Oelsnitz 07)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Kohlewelt – Museum Steinkohlenbergbau Sachsen",
+        "url": "https://de.wikipedia.org/wiki/Kohlewelt_%E2%80%93_Museum_Steinkohlenbergbau_Sachsen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1110",
+    "slug": "pressnitztalbahn",
+    "titel": "Preßnitztalbahn",
+    "schildtext": "Preßnitztalbahn Jöhstadt",
+    "autobahn": "A72",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 96.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "industrie",
+    "ort": "Jöhstadt",
+    "koordinaten_schild": {
+      "lat": 50.81295,
+      "lng": 12.85885,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.5302,
+      "lng": 13.1299
+    },
+    "beschreibung": "Die Preßnitztalbahn ist eine Schmalspurbahn mit einer Spurweite von 750 Millimetern im mittleren Erzgebirge. Sie führte ursprünglich von Wolkenstein bis nach Jöhstadt an der Grenze zu Böhmen und wurde 1986 stillgelegt. Eisenbahnfreunde bauten danach einen Teil der Strecke zwischen Jöhstadt und Steinbach wieder auf.\n\nHeute fahren an vielen Tagen im Jahr historische Dampfzüge auf der Museumsbahn. Die Fahrt geht gemächlich durch das Tal der Preßnitz, vorbei an Wiesen, Wäldern und kleinen Dörfern. Im Bahnhof Jöhstadt gibt es eine Fahrzeughalle mit Lokomotiven und Wagen, eine Werkstatt und eine Ausstellung zur Geschichte der Bahn.\n\nFür Eisenbahnfreunde und Familien ist eine Fahrt mit der Preßnitztalbahn ein Erlebnis, bei dem man den Rhythmus des Dampfzugs spürt. Den Fahrplan sollte man vorher prüfen. Für Hin- und Rückfahrt mit Besuch des Bahnhofs sollte man einen halben Tag einplanen.\n\nDie braune Tafel für „Preßnitztalbahn“ steht laut unserer Quelle an der A72 bei Kilometer 96,5 in Fahrtrichtung Süden. Von der Autobahn bis Jöhstadt sind es nach unserer Schätzung rund 60 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 60,
+    "abstecher_min": 56,
+    "abstecher_index": 1,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Streckenfernsprechleitung.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Streckenfernsprechleitung.jpg",
+      "urheber": "Jörg Müller",
+      "lizenz": "CC BY 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by/2.5",
+      "alt": "Foto: Schmalspurbahn Wolkenstein–Jöhstadt (Streckenfernsprechleitung)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Schmalspurbahn Wolkenstein–Jöhstadt",
+        "url": "https://de.wikipedia.org/wiki/Schmalspurbahn_Wolkenstein%E2%80%93J%C3%B6hstadt"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1111",
+    "slug": "wasserschloss-klaffenbach",
+    "titel": "Wasserschloss Klaffenbach",
+    "schildtext": "Wasserschloss Klaffenbach",
+    "autobahn": "A72",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 99.3
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 103.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "burg",
+    "ort": "Chemnitz-Klaffenbach",
+    "koordinaten_schild": {
+      "lat": 50.81295,
+      "lng": 12.85885,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.7691,
+      "lng": 12.8888
+    },
+    "beschreibung": "Das Wasserschloss Klaffenbach liegt im Chemnitzer Stadtteil Klaffenbach, unweit der Würschnitz. Es wurde Anfang des 16. Jahrhunderts gebaut und ist eines der wenigen erhaltenen Wasserschlösser der Renaissance in Sachsen. Historisch hieß es Schloss Neukirchen.\n\nDas Schloss ist von einem Wassergraben umgeben und hat einen markanten Treppenturm. Nach Jahren des Verfalls wurde es in den 1990er-Jahren aufwendig saniert. Heute gibt es darin ein Hotel, ein Restaurant, Ausstellungsräume und Werkstätten von Kunsthandwerkern, etwa einer Glasbläserei, in denen man zusehen und einkaufen kann. Im Sommer finden Konzerte, Märkte und Feste statt.\n\nRund um das Schloss liegen ein Park und ein Golfplatz. Für Reisende auf der A72 ist Klaffenbach ein angenehmer Halt nur wenige Minuten von der Autobahn. Für einen Rundgang sollte man ein bis zwei Stunden einplanen.\n\nAn der A72 gibt es laut unserer Quelle zwei Tafeln für „Wasserschloss Klaffenbach“: bei Kilometer 99,3 in Fahrtrichtung Norden und bei Kilometer 103,7 in Fahrtrichtung Süden. Von der Autobahn bis Chemnitz-Klaffenbach sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 13,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Wasserschloss-Klaffenbach2.jpg/1920px-Wasserschloss-Klaffenbach2.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Wasserschloss-Klaffenbach2.jpg",
+      "urheber": "Kolossos",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Wasserschloss Klaffenbach (Wasserschloss Klaffenbach2)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Wasserschloss Klaffenbach",
+        "url": "https://de.wikipedia.org/wiki/Wasserschloss_Klaffenbach"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1112",
+    "slug": "schloss-rochsburg",
+    "titel": "Schloss Rochsburg",
+    "schildtext": "Schloss Rochsburg",
+    "autobahn": "A72",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 112.6
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 125.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "burg",
+    "ort": "Lunzenau-Rochsburg",
+    "koordinaten_schild": {
+      "lat": 50.90582,
+      "lng": 12.7317,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.9435,
+      "lng": 12.7646
+    },
+    "beschreibung": "Schloss Rochsburg steht auf einem Felssporn über dem Dorf Rochsburg, einem Stadtteil von Lunzenau. Die Zwickauer Mulde umfließt den Felsen auf drei Seiten, was dem Schloss eine besonders malerische Lage gibt. Gegründet wurde es vermutlich im späten 12. Jahrhundert als Burg.\n\nÜber die Jahrhunderte wurde die Anlage mehrfach umgebaut, besonders im 15. und 16. Jahrhundert unter den Herren von Schönburg. Erhalten sind der Bergfried, Wehrmauern, Wohnbauten und eine Schlosskapelle. Heute ist im Schloss ein Museum untergebracht, das Räume aus verschiedenen Epochen zeigt und die Geschichte der Familie Schönburg erzählt.\n\nRochsburg gehört zum Sächsischen Burgenland, und in der Nähe liegen weitere Burgen und Schlösser an der Mulde, etwa Wechselburg und Rochlitz. Wanderwege führen durch das Muldental. Für den Besuch sollte man ein bis zwei Stunden einplanen.\n\nAn der A72 gibt es laut unserer Quelle zwei Tafeln für „Schloss Rochsburg“: bei Kilometer 112,6 in Fahrtrichtung Norden und bei Kilometer 125,5 in Fahrtrichtung Süden. Von der Autobahn bis Lunzenau-Rochsburg sind es nach unserer Schätzung rund 12 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 12,
+    "abstecher_min": 15,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Rochsburg01.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Rochsburg01.jpg",
+      "urheber": "Sir Gawain",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Schloss Rochsburg (Rochsburg01)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Schloss Rochsburg",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Rochsburg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1113",
+    "slug": "burgstaedt",
+    "titel": "Burgstädt",
+    "schildtext": "Burgstädt",
+    "autobahn": "A72",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 113
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 113.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "stadt",
+    "ort": "Burgstädt",
+    "koordinaten_schild": {
+      "lat": 50.88401,
+      "lng": 12.77846,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.9167,
+      "lng": 12.8167
+    },
+    "beschreibung": "Burgstädt ist eine Kleinstadt im Westen des Landkreises Mittelsachsen, nördlich von Chemnitz. Sie ist Sitz der Verwaltungsgemeinschaft Burgstädt und war lange von der Textilindustrie geprägt, an die einige Fabrikgebäude erinnern.\n\nWahrzeichen der Stadt ist der Taurasteinturm, ein Aussichtsturm auf dem Taurastein, einer Anhöhe am Stadtrand. Von oben hat man einen weiten Blick über das Chemnitzer Land, das Erzgebirge und bei klarer Sicht weit nach Norden. Rund um den Turm liegt ein kleiner Park. In der Stadt gibt es einen Marktplatz mit Rathaus und eine Kirche.\n\nBurgstädt ist ein ruhiger Ort, von dem aus man die Burgen und Schlösser im Muldental gut erreichen kann, etwa Rochsburg und Wechselburg. Für Reisende auf der A72 ist ein kurzer Halt mit Aufstieg zum Taurasteinturm eine angenehme Pause.\n\nAn der A72 gibt es laut unserer Quelle zwei Tafeln für „Burgstädt“: bei Kilometer 113 in Fahrtrichtung Norden und bei Kilometer 113,9 in Fahrtrichtung Süden. Von der Autobahn bis Burgstädt sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 9,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Burgstaedt-Rathaus.jpg/1920px-Burgstaedt-Rathaus.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Burgstaedt-Rathaus.jpg",
+      "urheber": "User:Kolossos",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Burgstädt (Burgstaedt Rathaus)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Burgstädt",
+        "url": "https://de.wikipedia.org/wiki/Burgst%C3%A4dt"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1114",
+    "slug": "schloss-waldenburg-sachsen",
+    "titel": "Schloss Waldenburg (Sachsen)",
+    "schildtext": "Schloss Waldenburg",
+    "autobahn": "A72",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 118
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 127.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "burg",
+    "ort": "Waldenburg (Sachsen)",
+    "koordinaten_schild": {
+      "lat": 50.91583,
+      "lng": 12.6986,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.8752,
+      "lng": 12.6056
+    },
+    "beschreibung": "Schloss Waldenburg steht in der Stadt Waldenburg im Südwesten Sachsens, über dem Tal der Zwickauer Mulde. Es gehörte den Fürsten von Schönburg-Waldenburg. Nach einem Brand im 19. Jahrhundert wurde es im Stil des Historismus neu errichtet, wobei mittelalterliche Bauteile einbezogen wurden.\n\nDas Schloss hat prächtige Säle und Wohnräume, die bei Führungen gezeigt werden, und Ausstellungen zur Geschichte der Fürstenfamilie. Zum Schloss gehört ein großer Landschaftspark, der Grünfelder Park, mit alten Bäumen, Teichen und kleinen Bauwerken, der zu Spaziergängen einlädt.\n\nDie kleine Stadt Waldenburg ist außerdem als Töpferstadt bekannt, und im Naturalienkabinett, einem der ältesten Museen Sachsens, sind naturkundliche und kulturgeschichtliche Sammlungen zu sehen. Für Schloss und Park sollte man ein bis zwei Stunden einplanen.\n\nAn der A72 gibt es laut unserer Quelle zwei Tafeln für „Schloss Waldenburg (Sachsen)“: bei Kilometer 118 in Fahrtrichtung Norden und bei Kilometer 127,4 in Fahrtrichtung Süden. Von der Autobahn bis Waldenburg (Sachsen) sind es nach unserer Schätzung rund 15 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 15,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Schloss_Waldenburg_%28Sachsen%29.jpg/1920px-Schloss_Waldenburg_%28Sachsen%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schloss_Waldenburg_(Sachsen).jpg",
+      "urheber": "Je-str",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Schloss Waldenburg (Sachsen) (Schloss Waldenburg (Sachsen))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Schloss Waldenburg (Sachsen)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Waldenburg_(Sachsen)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1115",
+    "slug": "romanische-basilika-wechselburg",
+    "titel": "Romanische Basilika Wechselburg",
+    "schildtext": "Wechselburg · Romanische Basilika",
+    "autobahn": "A72",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 124.6
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 135.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "kirche",
+    "ort": "Wechselburg",
+    "koordinaten_schild": {
+      "lat": 50.99771,
+      "lng": 12.69103,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.0031,
+      "lng": 12.7767
+    },
+    "beschreibung": "Wechselburg ist eine kleine Gemeinde im Landkreis Mittelsachsen an der Zwickauer Mulde. Ihr bedeutendstes Bauwerk ist die romanische Stiftskirche Heilig Kreuz, die im 12. Jahrhundert für ein Augustiner-Chorherrenstift errichtet wurde.\n\nDie Basilika gehört zu den wichtigsten romanischen Bauwerken in Sachsen. Berühmt ist ihre Ausstattung aus dem frühen 13. Jahrhundert: ein steinerner Lettner, eine Kanzel und ein großes Triumphkreuz, deren Skulpturen zu den Meisterwerken der Bildhauerei ihrer Zeit in Deutschland zählen. Seit 1993 leben in Wechselburg wieder Benediktinermönche, die die Kirche betreuen.\n\nNeben der Kirche steht das Schloss Wechselburg, das aus den Klostergebäuden hervorging. Rund um den Ort liegen das Muldental und weitere Burgen des Sächsischen Burgenlands, etwa Rochsburg und Rochlitz. Für den Besuch der Basilika sollte man etwa eine Stunde einplanen.\n\nAn der A72 gibt es laut unserer Quelle zwei Tafeln für „Romanische Basilika Wechselburg“: bei Kilometer 124,6 in Fahrtrichtung Norden und bei Kilometer 135,2 in Fahrtrichtung Süden. Von der Autobahn bis Wechselburg sind es nach unserer Schätzung rund 21 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 21,
+    "abstecher_min": 17,
+    "abstecher_index": 2,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Wechselburg",
+        "url": "https://de.wikipedia.org/wiki/Wechselburg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1116",
+    "slug": "schloss-rochlitz",
+    "titel": "Schloss Rochlitz",
+    "schildtext": "Schloss Rochlitz",
+    "autobahn": "A72",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 125
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 134.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "burg",
+    "ort": "Rochlitz",
+    "koordinaten_schild": {
+      "lat": 51.03273,
+      "lng": 12.68637,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.045,
+      "lng": 12.7914
+    },
+    "beschreibung": "Schloss Rochlitz liegt im Westen der Stadt Rochlitz über der Zwickauer Mulde. Es geht auf eine Burg aus dem 10. Jahrhundert zurück und war über Jahrhunderte ein Sitz der sächsischen Fürsten. Wahrzeichen sind die beiden mächtigen Türme, die Jupen, die weithin zu sehen sind.\n\nBei Führungen geht man durch Räume aus fast tausend Jahren, von der romanischen Kapelle über spätgotische Wohnräume bis zu Zimmern späterer Jahrhunderte. Man kann auf einen der Türme steigen und das Verlies sehen. Ausstellungen erzählen vom Leben am Fürstenhof und vom Wandel der Burg zum Schloss.\n\nDie Stadt Rochlitz ist für den Rochlitzer Porphyr bekannt, einen rötlichen Stein, der am nahen Rochlitzer Berg gebrochen wird und in vielen Bauwerken in Sachsen verwendet wurde. Ein Lehrpfad führt durch die Steinbrüche. Für das Schloss sollte man etwa zwei Stunden einplanen.\n\nAn der A72 gibt es laut unserer Quelle zwei Tafeln für „Schloss Rochlitz“: bei Kilometer 125 in Fahrtrichtung Norden und bei Kilometer 134,9 in Fahrtrichtung Süden. Von der Autobahn bis Rochlitz sind es nach unserer Schätzung rund 14 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 14,
+    "abstecher_min": 12,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1b/SchlossRochlitzW.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:SchlossRochlitzW.jpg",
+      "urheber": "Saxonyking",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Schloss Rochlitz (SchlossRochlitzW)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Schloss Rochlitz",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Rochlitz"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1117",
+    "slug": "irrgarten-der-sinne-kohren-sahlis",
+    "titel": "Irrgarten der Sinne Kohren-Sahlis",
+    "schildtext": "Irrgarten der Sinne · Kohren-Sahlis",
+    "autobahn": "A72",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 131
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 142.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "natur",
+    "ort": "Frohburg-Kohren-Sahlis",
+    "koordinaten_schild": {
+      "lat": 51.04972,
+      "lng": 12.634,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.0186,
+      "lng": 12.6044
+    },
+    "beschreibung": "Kohren-Sahlis ist seit 2018 ein Ortsteil der Stadt Frohburg im Süden des Landkreises Leipzig. Der kleine Ort ist für das Töpferhandwerk bekannt, und mehrere Werkstätten arbeiten noch heute. Die Tafel weist auf den Irrgarten der Sinne hin, ein Ausflugsziel für Familien.\n\nIm Irrgarten können Besucher durch ein Labyrinth aus Hecken laufen und den Weg zur Mitte suchen. Dazu kommen Stationen, die die Sinne ansprechen: Tasten, Hören, Riechen und Sehen werden auf spielerische Weise auf die Probe gestellt, etwa auf einem Barfußpfad oder mit optischen Täuschungen. Der Garten ist besonders bei Kindern beliebt.\n\nIn Kohren-Sahlis gibt es außerdem ein Töpfermuseum, die Ruine einer Burg und einen kleinen Marktplatz mit einem Töpferbrunnen. Die Burg Gnandstein liegt ganz in der Nähe. Für den Irrgarten sollte man ein bis zwei Stunden einplanen.\n\nAn der A72 gibt es laut unserer Quelle zwei Tafeln für „Irrgarten der Sinne Kohren-Sahlis“: bei Kilometer 131 in Fahrtrichtung Norden und bei Kilometer 142,1 in Fahrtrichtung Süden. Von der Autobahn bis Frohburg-Kohren-Sahlis sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 9,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/City_of_Kohren-Sahlis.JPG/1920px-City_of_Kohren-Sahlis.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:City_of_Kohren-Sahlis.JPG",
+      "urheber": "Lysippos",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Kohren-Sahlis (City of Kohren Sahlis)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Kohren-Sahlis",
+        "url": "https://de.wikipedia.org/wiki/Kohren-Sahlis"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1118",
+    "slug": "burg-gnandstein",
+    "titel": "Burg Gnandstein",
+    "schildtext": "Burg Gnandstein",
+    "autobahn": "A72",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 134.3
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 142.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "burg",
+    "ort": "Frohburg-Gnandstein",
+    "koordinaten_schild": {
+      "lat": 51.05232,
+      "lng": 12.62863,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.0183,
+      "lng": 12.5758
+    },
+    "beschreibung": "Die Burg Gnandstein steht oberhalb des Flusses Wyhra im Ortsteil Gnandstein der Stadt Frohburg im Landkreis Leipzig. Sie gilt als Sachsens besterhaltene romanische Wehranlage und entstand im frühen 13. Jahrhundert. Über Jahrhunderte gehörte sie der Familie von Einsiedel.\n\nDie Burg hat einen hohen Bergfried, eine Ringmauer mit Wehrgang und Wohnbauten aus verschiedenen Epochen. Im Museum sind Räume mit historischen Möbeln, eine spätgotische Burgkapelle mit drei geschnitzten Flügelaltären und Sammlungen zur Geschichte der Burg und ihrer Bewohner zu sehen. Vom Bergfried hat man einen weiten Blick über das Kohrener Land.\n\nDie Burg gehört zu den Staatlichen Schlössern, Burgen und Gärten Sachsens. Im Sommer finden hier Konzerte und Mittelalterfeste statt. Für den Besuch sollte man ein bis zwei Stunden einplanen.\n\nAn der A72 gibt es laut unserer Quelle zwei Tafeln für „Burg Gnandstein“: bei Kilometer 134,3 in Fahrtrichtung Norden und bei Kilometer 142,4 in Fahrtrichtung Süden. Von der Autobahn bis Frohburg-Gnandstein sind es nach unserer Schätzung rund 13 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 13,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/76/Burg_gnandstein-2.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Burg_gnandstein-2.jpg",
+      "urheber": "Tamas Szalai",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Burg Gnandstein (Burg gnandstein 2)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Burg Gnandstein",
+        "url": "https://de.wikipedia.org/wiki/Burg_Gnandstein"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1119",
+    "slug": "modellbahnland-erzgebirge",
+    "titel": "Modellbahnland Erzgebirge",
+    "schildtext": "Modellbahnland Schönfeld/Erzgebirge",
+    "autobahn": "A72",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 85.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "museum",
+    "ort": "Thermalbad Wiesenbad-Schönfeld",
+    "koordinaten_schild": {
+      "lat": 50.81295,
+      "lng": 12.85885,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.6197,
+      "lng": 12.9836
+    },
+    "beschreibung": "Das Modellbahnland Erzgebirge ist eine Modelleisenbahn-Schauanlage im Ortsteil Schönfeld der Gemeinde Thermalbad Wiesenbad. Es wurde 2001 eröffnet und zeigt das Erzgebirge im Kleinformat.\n\nAuf der großen Anlage fahren Züge durch eine detailgetreu nachgebaute Landschaft mit Bergen, Wäldern, Dörfern, Städten und Bahnhöfen der Region. Dazu gehören bekannte Bauwerke, Schmalspurbahnen, Bergwerke und typische erzgebirgische Häuser. Tag und Nacht wechseln sich ab, und in der Nachtphase leuchten die Fenster und Straßenlaternen. Viele kleine Szenen mit Figuren erzählen vom Alltag und von Traditionen wie dem Bergbau und dem Weihnachtsbrauchtum.\n\nDas Modellbahnland ist ein beliebtes Ziel für Familien und Eisenbahnfreunde, auch bei schlechtem Wetter. Thermalbad Wiesenbad hat außerdem eine Therme, in der man sich danach erholen kann. Für die Anlage sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Modellbahnland Erzgebirge“ steht laut unserer Quelle an der A72 bei Kilometer 85,8 in Fahrtrichtung Norden. Von der Autobahn bis Thermalbad Wiesenbad-Schönfeld sind es nach unserer Schätzung rund 40 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 40,
+    "abstecher_min": 36,
+    "abstecher_index": 1,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Modellbahn-Sch%C3%B6nfeld.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Modellbahn-Sch%C3%B6nfeld.jpg",
+      "urheber": "Tnemtsoni",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Modellbahnland Erzgebirge (Modellbahn Schönfeld)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Modellbahnland Erzgebirge",
+        "url": "https://de.wikipedia.org/wiki/Modellbahnland_Erzgebirge"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1120",
+    "slug": "kohrener-land",
+    "titel": "Kohrener Land",
+    "schildtext": "Kohrener Land",
+    "autobahn": "A72",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 133.6
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 141.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "natur",
+    "ort": "Frohburg",
+    "koordinaten_schild": {
+      "lat": 51.04955,
+      "lng": 12.63448,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.01,
+      "lng": 12.6
+    },
+    "beschreibung": "Das Kohrener Land ist die Landschaft und touristische Region rund um Kohren-Sahlis im Süden des Landkreises Leipzig. Dazu gehören vor allem die Stadt Frohburg und Geithain. Natur und Handwerk prägen die Gegend.\n\nDie Landschaft ist hügelig, mit Wäldern, Feldern, Bächen und kleinen Dörfern. Sie liegt am Übergang von der Leipziger Tieflandsbucht zum Mittelgebirgsvorland, und von vielen Höhen hat man weite Ausblicke. Kohren-Sahlis ist seit Jahrhunderten eine Töpferstadt, und in Werkstätten kann man den Töpfern zusehen. Die Burg Gnandstein, Sachsens besterhaltene romanische Burg, und das Schloss in Frohburg sind die bekanntesten Bauwerke.\n\nFür einen Abstecher eignen sich Wanderungen oder Radtouren durch die Hügel, ein Besuch einer Töpferei oder der Burg. Das Kohrener Land ist ruhig und nur wenige Kilometer von der A72 entfernt.\n\nAn der A72 gibt es laut unserer Quelle zwei Tafeln für „Kohrener Land“: bei Kilometer 133,6 in Fahrtrichtung Norden und bei Kilometer 141,8 in Fahrtrichtung Süden. Von der Autobahn bis Frohburg sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 11,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Kohrener Land",
+        "url": "https://de.wikipedia.org/wiki/Kohrener_Land"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
   }
 ]
