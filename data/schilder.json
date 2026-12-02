@@ -59537,5 +59537,1012 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1067",
+    "slug": "meeresaquarium-zella-mehlis",
+    "titel": "Meeresaquarium Zella-Mehlis",
+    "schildtext": "Erlebnispark Meeres-Aquarium · Zella-Mehlis",
+    "autobahn": "A71",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 135.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Thüringen",
+    "kategorie": "natur",
+    "ort": "Zella-Mehlis",
+    "koordinaten_schild": {
+      "lat": 50.65777,
+      "lng": 10.6897,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.6557,
+      "lng": 10.665
+    },
+    "beschreibung": "Zella-Mehlis ist eine Kleinstadt im Landkreis Schmalkalden-Meiningen am Südhang des Thüringer Waldes. Sie entstand 1919 aus zwei Gemeinden und ist traditionell eine Stadt der Waffen- und Metallverarbeitung. Mitten im Thüringer Wald, weit weg von jeder Küste, gibt es hier ein Meeresaquarium, auf das die Tafel hinweist.\n\nIm Erlebnispark Meeres-Aquarium leben Fische und andere Tiere aus Meeren und Flüssen der ganzen Welt. In großen Becken schwimmen Haie, Rochen und bunte Korallenfische, und es gibt Krokodile, Schildkröten, Schlangen und weitere Reptilien. Bei Fütterungen und Führungen erfahren Besucher mehr über die Tiere und ihre Lebensräume.\n\nDas Aquarium ist besonders für Familien mit Kindern ein lohnendes Ziel, auch bei schlechtem Wetter. Rund um Zella-Mehlis laden die Wälder und der Rennsteig zu Wanderungen ein. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Meeresaquarium Zella-Mehlis“ steht laut unserer Quelle an der A71 bei Kilometer 135,4 in Fahrtrichtung Norden. Von der Autobahn bis Zella-Mehlis sind es nach unserer Schätzung rund 4 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 4,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Thuringia_Zella-Mehlis_asv2020-07_img03_StBlaise_Church.jpg/1920px-Thuringia_Zella-Mehlis_asv2020-07_img03_StBlaise_Church.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Thuringia_Zella-Mehlis_asv2020-07_img03_StBlaise_Church.jpg",
+      "urheber": "A.Savin",
+      "lizenz": "FAL",
+      "lizenz_url": "https://artlibre.org/licence/lal/en",
+      "alt": "Foto: Zella-Mehlis (Thuringia Zella Mehlis asv2020 07 img03 StBlaise Church)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Zella-Mehlis",
+        "url": "https://de.wikipedia.org/wiki/Zella-Mehlis"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1068",
+    "slug": "theaterstadt-meiningen",
+    "titel": "Theaterstadt Meiningen",
+    "schildtext": "Theaterstadt Meiningen · Meiningen",
+    "autobahn": "A71",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 136.5
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 154.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Thüringen",
+    "kategorie": "stadt",
+    "ort": "Meiningen",
+    "koordinaten_schild": {
+      "lat": 50.57922,
+      "lng": 10.48296,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.5733,
+      "lng": 10.4161
+    },
+    "beschreibung": "Meiningen an der Werra war Residenz der Herzöge von Sachsen-Meiningen und ist bis heute eine Stadt der Kultur. Zwei Tafeln an der A71 nennen sie Theaterstadt. Herzog Georg II., der Theaterherzog, machte das Meininger Hoftheater im 19. Jahrhundert berühmt.\n\nSeine Truppe, die Meininger, ging auf Gastspielreisen durch Europa und Amerika und beeindruckte mit historisch genauen Kostümen, sorgfältigen Massenszenen und einem Zusammenspiel, bei dem nicht einzelne Stars, sondern das ganze Ensemble zählte. Das veränderte das Theater nachhaltig. Auch die Hofkapelle war berühmt; Dirigenten wie Hans von Bülow und Max Reger leiteten sie, und Johannes Brahms war oft zu Gast.\n\nDas Staatstheater im klassizistischen Bau bietet Oper, Schauspiel, Konzert und Puppentheater. Im Schloss Elisabethenburg zeigen die Meininger Museen Kunst und Musikgeschichte. Für Meiningen sollte man einen halben Tag einplanen.\n\nAn der A71 gibt es laut unserer Quelle zwei Tafeln für „Theaterstadt Meiningen“: bei Kilometer 136,5 in Fahrtrichtung Süden und bei Kilometer 154,2 in Fahrtrichtung Norden. Von der Autobahn bis Meiningen sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Das_Meininger_Theater_-_Fassade.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Das_Meininger_Theater_-_Fassade.jpg",
+      "urheber": "foto-ed",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Staatstheater Meiningen (Das Meininger Theater   Fassade)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Staatstheater Meiningen",
+        "url": "https://de.wikipedia.org/wiki/Staatstheater_Meiningen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1069",
+    "slug": "waffenstadt-suhl",
+    "titel": "Waffenstadt Suhl",
+    "schildtext": "Waffenstadt Suhl",
+    "autobahn": "A71",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 136.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Thüringen",
+    "kategorie": "museum",
+    "ort": "Suhl",
+    "koordinaten_schild": {
+      "lat": 50.61599,
+      "lng": 10.65706,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.6098,
+      "lng": 10.6923
+    },
+    "beschreibung": "Suhl liegt am Südhang des Thüringer Waldes im Tal von Lauter und Hasel. Seit dem 16. Jahrhundert werden hier Waffen hergestellt, vor allem Jagd- und Sportwaffen, und die Büchsenmacher aus Suhl waren weithin bekannt. Daher der Beiname Waffenstadt.\n\nIm Waffenmuseum, das in einem früheren Malzhaus untergebracht ist, wird die Geschichte der Waffenherstellung in Suhl gezeigt, mit kunstvoll verzierten Jagdgewehren, Werkzeugen und Werkstätten. Suhl war außerdem Standort der Simson-Werke, die zu DDR-Zeiten Mopeds und Motorräder bauten, die bis heute Kultstatus haben. Ein Fahrzeugmuseum erinnert an sie.\n\nDie Innenstadt hat Fachwerkhäuser und Bürgerhäuser aus der Barockzeit. Rund um Suhl liegen die Wälder des Thüringer Waldes mit dem Rennsteig und Aussichtspunkten wie dem Domberg. Für die Museen sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Waffenstadt Suhl“ steht laut unserer Quelle an der A71 bei Kilometer 136,7 in Fahrtrichtung Norden. Von der Autobahn bis Suhl sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 12,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Thuringia_Suhl_asv2020-07_img14_Cross_Church.jpg/1920px-Thuringia_Suhl_asv2020-07_img14_Cross_Church.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Thuringia_Suhl_asv2020-07_img14_Cross_Church.jpg",
+      "urheber": "A.Savin",
+      "lizenz": "FAL",
+      "lizenz_url": "https://artlibre.org/licence/lal/en",
+      "alt": "Foto: Suhl (Thuringia Suhl asv2020 07 img14 Cross Church)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Suhl",
+        "url": "https://de.wikipedia.org/wiki/Suhl"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1070",
+    "slug": "unesco-biosphaerenreservat-rhoen",
+    "titel": "UNESCO-Biosphärenreservat Rhön",
+    "schildtext": "Die Rhön · UNESCO-Biosphärenreservat",
+    "autobahn": "A71",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 141
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "natur",
+    "ort": "Rhön",
+    "koordinaten_schild": {
+      "lat": 50.40826,
+      "lng": 10.32742,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.507,
+      "lng": 10.07
+    },
+    "beschreibung": "Die Rhön ist ein Mittelgebirge im Grenzgebiet von Bayern, Hessen und Thüringen, rund 1500 Quadratkilometer groß. Seit 1991 ist sie von der UNESCO als Biosphärenreservat anerkannt. Das Ziel ist, Natur und Kulturlandschaft zu bewahren und zugleich nachhaltiges Wirtschaften zu fördern.\n\nDie Rhön wird das Land der offenen Fernen genannt, denn auf ihren Hochflächen gibt es weite Wiesen und Weiden mit kaum Bäumen, von denen man in alle Richtungen blickt. Entstanden ist sie durch Vulkanismus, und viele Kuppen bestehen aus Basalt. Bekannte Gipfel sind die Wasserkuppe, die Wiege des Segelflugs, und der Kreuzberg mit seinem Kloster. Auf den Weiden grasen Rhönschafe, eine alte Rasse mit schwarzem Kopf.\n\nFür einen Abstecher eignen sich eine Wanderung über die Hochrhön, ein Besuch der Moore wie des Schwarzen Moors oder eine Einkehr in einer Berghütte.\n\nDie braune Tafel für „UNESCO-Biosphärenreservat Rhön“ steht laut unserer Quelle an der A71 bei Kilometer 141 in Fahrtrichtung Süden. Von der Autobahn bis Rhön sind es nach unserer Schätzung rund 29 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 29,
+    "abstecher_min": 28,
+    "abstecher_index": 3,
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "unesco": true,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Rh%C3%B6n_von_Norden.jpg/1920px-Rh%C3%B6n_von_Norden.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Rh%C3%B6n_von_Norden.jpg",
+      "urheber": "Jörg Braukmann",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Rhön (Rhön von Norden)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Rhön",
+        "url": "https://de.wikipedia.org/wiki/Rh%C3%B6n"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1071",
+    "slug": "krypta-rohr-und-johanniterburg-kuehndorf",
+    "titel": "Krypta Rohr und Johanniterburg Kühndorf",
+    "schildtext": "Krypta Rohr · Johanniterburg Kühndorf",
+    "autobahn": "A71",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 141.8
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 146.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Thüringen",
+    "kategorie": "kirche",
+    "ort": "Rohr (Thüringen)",
+    "koordinaten_schild": {
+      "lat": 50.58363,
+      "lng": 10.48699,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.5783,
+      "lng": 10.4993
+    },
+    "beschreibung": "Die Tafel weist auf zwei Sehenswürdigkeiten im Landkreis Schmalkalden-Meiningen hin. Die Kirche St. Michael in Rohr gilt als älteste Kirche Thüringens. Sie wurde zwischen 815 und 824 als Klosterkirche eines Benediktinerklosters erbaut, das zum großen Reichskloster Fulda gehörte. Erhalten ist vor allem die Krypta aus dieser Zeit, ein niedriger, gewölbter Raum unter dem Chor, der einen seltenen Einblick in die Baukunst der Karolinger gibt.\n\nWenige Kilometer entfernt steht in Kühndorf die Johanniterburg. Sie gehört zu den wenigen erhaltenen Burgen des Johanniterordens in Deutschland. Die Ritter des Ordens, die sich der Pflege von Kranken und Pilgern widmeten, bauten sie im 14. Jahrhundert zu einer wehrhaften Anlage aus. Heute wird die Burg von einem Verein erhalten und für Führungen und Veranstaltungen geöffnet.\n\nFür beide Ziele sollte man ein bis zwei Stunden einplanen.\n\nAn der A71 gibt es laut unserer Quelle zwei Tafeln für „Krypta Rohr und Johanniterburg Kühndorf“: bei Kilometer 141,8 in Fahrtrichtung Süden und bei Kilometer 146,7 in Fahrtrichtung Norden. Von der Autobahn bis Rohr (Thüringen) sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 4,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Michaeliskirche_Rohr%2C_Th%C3%BCringen_1.jpg/1920px-Michaeliskirche_Rohr%2C_Th%C3%BCringen_1.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Michaeliskirche_Rohr,_Th%C3%BCringen_1.jpg",
+      "urheber": "Aschroet",
+      "lizenz": "CC0",
+      "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt": "Foto: Michaeliskirche (Rohr) (Michaeliskirche Rohr, Thüringen 1)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Michaeliskirche (Rohr)",
+        "url": "https://de.wikipedia.org/wiki/Michaeliskirche_(Rohr)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1072",
+    "slug": "oberelsbach-umweltbildung-in-der-rhoen",
+    "titel": "Oberelsbach – Umweltbildung in der Rhön",
+    "schildtext": "Oberelsbach · Umweltbildung",
+    "autobahn": "A71",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 165.2
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 183.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "natur",
+    "ort": "Oberelsbach",
+    "koordinaten_schild": {
+      "lat": 50.39481,
+      "lng": 10.31597,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.4403,
+      "lng": 10.1208
+    },
+    "beschreibung": "Oberelsbach ist ein Markt im Landkreis Rhön-Grabfeld und staatlich anerkannter Erholungsort am Fuß der Langen Rhön. Die Tafel weist auf die Umweltbildung hin, denn der Ort ist ein wichtiger Standort für das UNESCO-Biosphärenreservat Rhön auf bayerischer Seite.\n\nIm Haus der Langen Rhön informiert eine Ausstellung über die Natur der Hochrhön, über Moore, Bergwiesen, Basaltblockhalden und seltene Tiere wie das Birkhuhn. Außerdem gibt es eine Umweltbildungsstätte, in der Schulklassen und Gruppen die Natur der Rhön erleben. Von Oberelsbach aus führen Wanderwege auf die Lange Rhön, eine weite, fast baumlose Hochfläche, und zum Schwarzen Moor.\n\nDer Ort selbst ist ruhig, mit Fachwerkhäusern und einer Kirche. Für einen Abstecher eignen sich ein Besuch der Ausstellung und eine Wanderung in die Hochrhön. Für die Ausstellung sollte man ein bis zwei Stunden einplanen.\n\nAn der A71 gibt es laut unserer Quelle zwei Tafeln für „Oberelsbach – Umweltbildung in der Rhön“: bei Kilometer 165,2 in Fahrtrichtung Süden und bei Kilometer 183,5 in Fahrtrichtung Norden. Von der Autobahn bis Oberelsbach sind es nach unserer Schätzung rund 21 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 21,
+    "abstecher_min": 21,
+    "abstecher_index": 2,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Oberelsbach_01.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Oberelsbach_01.JPG",
+      "urheber": "Bbb",
+      "lizenz": "CC BY-SA 1.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/1.0",
+      "alt": "Foto: Oberelsbach (Oberelsbach 01)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Oberelsbach",
+        "url": "https://de.wikipedia.org/wiki/Oberelsbach"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1073",
+    "slug": "kirchenburg-ostheim",
+    "titel": "Kirchenburg Ostheim",
+    "schildtext": "Kirchenburg Ostheim",
+    "autobahn": "A71",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 165.6
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 171.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "kirche",
+    "ort": "Ostheim vor der Rhön",
+    "koordinaten_schild": {
+      "lat": 50.4128,
+      "lng": 10.33229,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.4595,
+      "lng": 10.2316
+    },
+    "beschreibung": "Die Kirchenburg in Ostheim vor der Rhön im Landkreis Rhön-Grabfeld gilt als größte und am besten erhaltene Kirchenburg in Deutschland. Sie entstand zwischen 1400 und 1450 rund um die Stadtkirche St. Michael.\n\nEine doppelte Ringmauer mit Türmen umschließt die Kirche. In den Mauern befinden sich die Gaden, kleine Lagerräume, in denen die Bürger in unruhigen Zeiten ihre Vorräte und Wertsachen aufbewahrten. Bei Gefahr zogen sie sich in die befestigte Anlage zurück. Die Kirche selbst ist reich ausgestattet, mit einer bemalten Holzdecke und Emporen.\n\nOstheim hat außerdem eine hübsche Altstadt mit Fachwerkhäusern, ein Orgelbaumuseum und das Schloss Hanstein. Die Rhön liegt direkt vor der Tür. Für einen Rundgang durch die Kirchenburg und die Altstadt sollte man etwa eine Stunde einplanen.\n\nAn der A71 gibt es laut unserer Quelle zwei Tafeln für „Kirchenburg Ostheim“: bei Kilometer 165,6 in Fahrtrichtung Süden und bei Kilometer 171,8 in Fahrtrichtung Norden. Von der Autobahn bis Ostheim vor der Rhön sind es nach unserer Schätzung rund 11 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 11,
+    "abstecher_min": 11,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Kirchenburg_Ostheim%2C_3.jpg/1920px-Kirchenburg_Ostheim%2C_3.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Kirchenburg_Ostheim,_3.jpg",
+      "urheber": "Rainer Lippert Diese Grafik wurde mit Hugin erstellt.",
+      "lizenz": "CC0",
+      "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt": "Foto: Kirchenburg Ostheim (Kirchenburg Ostheim, 3)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Kirchenburg Ostheim",
+        "url": "https://de.wikipedia.org/wiki/Kirchenburg_Ostheim"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1074",
+    "slug": "mellrichstadt",
+    "titel": "Mellrichstadt",
+    "schildtext": "Mellrichstadt",
+    "autobahn": "A71",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 167.5
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 172.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Mellrichstadt",
+    "koordinaten_schild": {
+      "lat": 50.4128,
+      "lng": 10.33229,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.4283,
+      "lng": 10.3022
+    },
+    "beschreibung": "Mellrichstadt ist eine Stadt im Landkreis Rhön-Grabfeld in Unterfranken, nicht weit von der Grenze zu Thüringen. Sie gilt als eine der ältesten Städte in der Region und war im Mittelalter ein Verwaltungsmittelpunkt des Hochstifts Würzburg.\n\nDie Altstadt ist zum Teil noch von der mittelalterlichen Stadtmauer umgeben, mit Türmen und einem Tor. Mittelpunkt ist der Marktplatz mit dem Rathaus und der katholischen Stadtpfarrkirche, deren Turm das Stadtbild prägt. In mehreren Gebäuden ist ein Museum zur Stadt- und Regionalgeschichte untergebracht.\n\nMellrichstadt liegt zwischen Rhön und Grabfeld. Von hier aus fährt an bestimmten Tagen das Rhön-Zügle, eine Museumsbahn, nach Fladungen mit seinem Freilandmuseum. Bis 1990 lag die Stadt direkt an der innerdeutschen Grenze. Für Reisende auf der A71 ist Mellrichstadt ein kurzer Halt.\n\nAn der A71 gibt es laut unserer Quelle zwei Tafeln für „Mellrichstadt“: bei Kilometer 167,5 in Fahrtrichtung Süden und bei Kilometer 172,9 in Fahrtrichtung Norden. Von der Autobahn bis Mellrichstadt sind es nach unserer Schätzung rund 4 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 4,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b3/MET_StKilianA.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:MET_StKilianA.jpg",
+      "urheber": "Bbb",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Mellrichstadt (MET StKilianA)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Mellrichstadt",
+        "url": "https://de.wikipedia.org/wiki/Mellrichstadt"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1075",
+    "slug": "fraenkisches-freilandmuseum-fladungen",
+    "titel": "Fränkisches Freilandmuseum Fladungen",
+    "schildtext": "Freilandmuseum Fladungen",
+    "autobahn": "A71",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 167.8
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 173.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "museum",
+    "ort": "Fladungen",
+    "koordinaten_schild": {
+      "lat": 50.41458,
+      "lng": 10.33467,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.5207,
+      "lng": 10.1497
+    },
+    "beschreibung": "Das Fränkische Freilandmuseum in Fladungen ist ein Freilichtmuseum für ländliche Baukultur im Norden Unterfrankens, am Rand der Rhön. Es zeigt, wie die Menschen in den Dörfern der Rhön und Unterfrankens früher wohnten und wirtschafteten.\n\nAuf dem Gelände stehen Bauernhöfe, Scheunen, eine Schule, eine Mühle, ein Wirtshaus und Werkstätten, die an ihren ursprünglichen Orten abgebaut und hier wieder errichtet wurden. Die Häuser sind eingerichtet, und man kann durch Küchen, Stuben und Ställe gehen. In Gärten und auf Feldern werden alte Pflanzen angebaut, und alte Haustierrassen leben auf den Weiden. An Aktionstagen werden Handwerk und Landarbeit vorgeführt.\n\nAn bestimmten Tagen fährt das Rhön-Zügle, eine Museumsbahn mit Dampflok, von Mellrichstadt nach Fladungen. Die kleine Stadt hat eine Stadtmauer und Fachwerkhäuser. Für das Museum sollte man einen halben Tag einplanen.\n\nAn der A71 gibt es laut unserer Quelle zwei Tafeln für „Fränkisches Freilandmuseum Fladungen“: bei Kilometer 167,8 in Fahrtrichtung Süden und bei Kilometer 173,7 in Fahrtrichtung Norden. Von der Autobahn bis Fladungen sind es nach unserer Schätzung rund 22 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 22,
+    "abstecher_min": 21,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Fr%C3%A4nkisches_Freilandmuseum_Fladungen.jpg/1920px-Fr%C3%A4nkisches_Freilandmuseum_Fladungen.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Fr%C3%A4nkisches_Freilandmuseum_Fladungen.jpg",
+      "urheber": "Fränkisches Freilandmuseum Fladungen",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Fränkisches Freilandmuseum Fladungen (Fränkisches Freilandmuseum Fladungen)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Fränkisches Freilandmuseum Fladungen",
+        "url": "https://de.wikipedia.org/wiki/Fr%C3%A4nkisches_Freilandmuseum_Fladungen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1076",
+    "slug": "bad-koenigshofen-im-grabfeld",
+    "titel": "Bad Königshofen im Grabfeld",
+    "schildtext": "Bad Königshofen",
+    "autobahn": "A71",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 176.7
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 182.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Bad Königshofen im Grabfeld",
+    "koordinaten_schild": {
+      "lat": 50.34619,
+      "lng": 10.3136,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.2992,
+      "lng": 10.4669
+    },
+    "beschreibung": "Bad Königshofen im Grabfeld ist eine Kleinstadt im Landkreis Rhön-Grabfeld an der Fränkischen Saale. 1974 wurde sie zum Bad erhoben; sie ist ein Kurort mit Heilschlamm, den man Peloid nennt, und mit Mineralquellen.\n\nMittelpunkt des Kurbetriebs ist die Frankentherme, ein Thermal- und Freizeitbad mit Becken innen und außen, Sauna und Anwendungen. Ein Kurpark lädt zu Spaziergängen ein. Die Altstadt hat einen schönen Marktplatz mit dem Rathaus, Fachwerkhäusern und der großen Stadtpfarrkirche Mariä Himmelfahrt.\n\nDas Grabfeld ist eine weite, hügelige Landschaft zwischen Rhön und Haßbergen. Im Archäologiemuseum der Stadt werden Funde aus dieser alten Siedlungslandschaft gezeigt. Für Reisende auf der A71 bietet sich ein Bad in der Therme oder ein Bummel über den Marktplatz an.\n\nAn der A71 gibt es laut unserer Quelle zwei Tafeln für „Bad Königshofen im Grabfeld“: bei Kilometer 176,7 in Fahrtrichtung Süden und bei Kilometer 182,7 in Fahrtrichtung Norden. Von der Autobahn bis Bad Königshofen im Grabfeld sind es nach unserer Schätzung rund 17 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 17,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Bad Königshofen im Grabfeld",
+        "url": "https://de.wikipedia.org/wiki/Bad_K%C3%B6nigshofen_im_Grabfeld"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1077",
+    "slug": "bad-neustadt-an-der-saale",
+    "titel": "Bad Neustadt an der Saale",
+    "schildtext": "Bad Neustadt a. d. Saale · Gesundheit und Geschichte",
+    "autobahn": "A71",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 176.9
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 182.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Bad Neustadt an der Saale",
+    "koordinaten_schild": {
+      "lat": 50.32983,
+      "lng": 10.29145,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.3219,
+      "lng": 10.2161
+    },
+    "beschreibung": "Bad Neustadt an der Saale ist die Kreisstadt des Landkreises Rhön-Grabfeld und liegt 32 Kilometer nördlich von Schweinfurt. Die Tafel fasst die Stadt mit zwei Worten zusammen: Gesundheit und Geschichte.\n\nGesundheit steht für den Kurbetrieb im Ortsteil Bad Neuhaus und für große Kliniken, die die Stadt zu einem wichtigen medizinischen Standort machen. Die Geschichte zeigt sich in der Altstadt, die von einer gut erhaltenen Stadtmauer mit Türmen umgeben ist. Am Marktplatz stehen das Rathaus und alte Bürgerhäuser, und die Stadtpfarrkirche sowie die Karmelitenkirche prägen das Stadtbild.\n\nÜber der Stadt liegt die Salzburg, eine der größten Burganlagen in Franken, mit mehreren Wohnbauten verschiedener Ritterfamilien innerhalb einer gemeinsamen Mauer. Sie ist teilweise bewohnt und kann besichtigt werden. Für Stadt und Burg sollte man ein bis zwei Stunden einplanen.\n\nAn der A71 gibt es laut unserer Quelle zwei Tafeln für „Bad Neustadt an der Saale“: bei Kilometer 176,9 in Fahrtrichtung Süden und bei Kilometer 182,1 in Fahrtrichtung Norden. Von der Autobahn bis Bad Neustadt an der Saale sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Bad_Neustadt-9465-Bearbeitet.jpg/1920px-Bad_Neustadt-9465-Bearbeitet.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bad_Neustadt-9465-Bearbeitet.jpg",
+      "urheber": "Dietrich Krieger",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Bad Neustadt an der Saale (Bad Neustadt 9465 Bearbeitet)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Bad Neustadt an der Saale",
+        "url": "https://de.wikipedia.org/wiki/Bad_Neustadt_an_der_Saale"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1078",
+    "slug": "muennerstadt-und-maria-bildhausen",
+    "titel": "Münnerstadt und Maria Bildhausen",
+    "schildtext": "Münnerstadt · Maria Bildhausen",
+    "autobahn": "A71",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 186.6
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 192.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Münnerstadt",
+    "koordinaten_schild": {
+      "lat": 50.25009,
+      "lng": 10.21481,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.2497,
+      "lng": 10.1947
+    },
+    "beschreibung": "Münnerstadt im Landkreis Bad Kissingen ist eine kleine Stadt mit gut erhaltener mittelalterlicher Altstadt. Sie ist noch weitgehend von ihrer Stadtmauer mit Türmen und Toren umgeben. In der Stadtpfarrkirche befinden sich Teile eines Altars von Tilman Riemenschneider, des bedeutendsten Bildschnitzers der Spätgotik in Franken, und Werke von Veit Stoß.\n\nMittelpunkt der Altstadt ist der Marktplatz mit Fachwerkhäusern. Das frühere Deutschordensschloss beherbergt ein Museum mit Kunst und Stadtgeschichte. Das Augustinerkloster mit Gymnasium prägt ebenfalls das Bild der Stadt.\n\nWenige Kilometer entfernt liegt Maria Bildhausen, eine frühere Zisterzienserabtei aus dem 12. Jahrhundert. Heute ist sie eine Einrichtung für Menschen mit Behinderung, mit Werkstätten, Landwirtschaft und einem Laden, in dem deren Erzeugnisse verkauft werden. Die Klosteranlage kann besichtigt werden. Für beide Ziele sollte man ein bis zwei Stunden einplanen.\n\nAn der A71 gibt es laut unserer Quelle zwei Tafeln für „Münnerstadt und Maria Bildhausen“: bei Kilometer 186,6 in Fahrtrichtung Süden und bei Kilometer 192,5 in Fahrtrichtung Norden. Von der Autobahn bis Münnerstadt sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Münnerstadt",
+        "url": "https://de.wikipedia.org/wiki/M%C3%BCnnerstadt"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1079",
+    "slug": "schloss-aschach",
+    "titel": "Schloss Aschach",
+    "schildtext": "Schloss Aschach · Museen · Bad Bocklet",
+    "autobahn": "A71",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 187.1
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 193.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "museum",
+    "ort": "Bad Bocklet-Aschach",
+    "koordinaten_schild": {
+      "lat": 50.25166,
+      "lng": 10.2148,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.2543,
+      "lng": 10.062
+    },
+    "beschreibung": "Schloss Aschach liegt im Ortsteil Aschach des Marktes Bad Bocklet im Landkreis Bad Kissingen, über dem Tal der Fränkischen Saale. Es geht auf eine mittelalterliche Burg zurück und gehörte später den Fürstbischöfen von Würzburg und zuletzt der Familie der Grafen von Luxburg, die es dem Bezirk Unterfranken schenkten.\n\nHeute beherbergt das Schloss drei Museen. Im Graf-Luxburg-Museum sind die Wohnräume der gräflichen Familie mit Möbeln, Gemälden und einer Sammlung ostasiatischer Kunst so erhalten, wie sie um 1900 aussahen. Das Volkskundemuseum zeigt das Leben der Menschen in der Rhön und im Grabfeld. Im Schulmuseum kann man ein Klassenzimmer aus früheren Zeiten erleben.\n\nZum Schloss gehört ein kleiner Park. Bad Bocklet ist ein ruhiger Kurort an der Saale. Für die Museen sollte man etwa zwei Stunden einplanen.\n\nAn der A71 gibt es laut unserer Quelle zwei Tafeln für „Schloss Aschach“: bei Kilometer 187,1 in Fahrtrichtung Süden und bei Kilometer 193,2 in Fahrtrichtung Norden. Von der Autobahn bis Bad Bocklet-Aschach sind es nach unserer Schätzung rund 20 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 20,
+    "abstecher_min": 21,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Schloss_Aschach_02.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schloss_Aschach_02.jpg",
+      "urheber": "Michael Fries",
+      "lizenz": "CC BY-SA 2.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "alt": "Foto: Schloss Aschach (Bad Bocklet) (Schloss Aschach 02)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Schloss Aschach (Bad Bocklet)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Aschach_(Bad_Bocklet)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1080",
+    "slug": "hassberge",
+    "titel": "Haßberge",
+    "schildtext": "Haßberge",
+    "autobahn": "A71",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 200.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "natur",
+    "ort": "Haßberge",
+    "koordinaten_schild": {
+      "lat": 50.20124,
+      "lng": 10.21724,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.0972,
+      "lng": 10.6611
+    },
+    "beschreibung": "Die Haßberge sind ein bewaldeter Höhenzug zwischen Schweinfurt und Bamberg, nördlich des Mains, der gut 500 Meter hoch ist. Sie liegen in Unterfranken und Oberfranken und bilden zum großen Teil den Naturpark Haßberge.\n\nDie Landschaft ist von Laubwäldern, Wiesen, Streuobst und kleinen Tälern geprägt. Bekannt sind die Haßberge für ihre vielen Burgen und Schlösser, weshalb ein Teil der Region auch Burgenwinkel genannt wird. Auf Bergspornen stehen Ruinen wie Altenstein und Lichtenstein, und Schlösser wie die Bettenburg sind von Parks umgeben. Kleine Städte wie Königsberg in Bayern mit seinen Fachwerkhäusern und Ebern liegen am Rand.\n\nFür einen Abstecher eignen sich Wanderungen auf dem Burgenweg, Radtouren durch die Täler oder ein Besuch einer der Burgruinen mit Aussicht. Die Gegend ist ruhig und wenig touristisch.\n\nDie braune Tafel für „Haßberge“ steht laut unserer Quelle an der A71 bei Kilometer 200,2 in Fahrtrichtung Norden. Von der Autobahn bis Haßberge sind es nach unserer Schätzung rund 42 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 42,
+    "abstecher_min": 42,
+    "abstecher_index": 1,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Nassacher_Hoehe.JPG/1920px-Nassacher_Hoehe.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Nassacher_Hoehe.JPG",
+      "urheber": "Jörg Braukmann",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Haßberge (Nassacher Hoehe)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Haßberge",
+        "url": "https://de.wikipedia.org/wiki/Ha%C3%9Fberge"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1081",
+    "slug": "frankens-saalestueck",
+    "titel": "Frankens Saalestück",
+    "schildtext": "Frankens Saalestück",
+    "autobahn": "A71",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 200.6
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 207.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "natur",
+    "ort": "Fränkische Saale",
+    "koordinaten_schild": {
+      "lat": 50.147,
+      "lng": 10.1596,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.2,
+      "lng": 10.07
+    },
+    "beschreibung": "Die Fränkische Saale ist ein Nebenfluss des Mains in Unterfranken. Sie entspringt im Grabfeld bei Bad Königshofen, fließt am Südrand der Rhön entlang und mündet nach rund 140 Kilometern in Gemünden in den Main. Unter dem Namen Frankens Saalestück wird ihr Tal touristisch vermarktet.\n\nAn der Saale liegen Kurorte wie Bad Neustadt, Bad Bocklet und Bad Kissingen, das zum UNESCO-Welterbe der bedeutenden Kurstädte Europas gehört. Weiter flussabwärts folgen Hammelburg, eine der ältesten Weinstädte Frankens, und Burgen wie die Trimburg. Das Tal ist grün, mit Wiesen, Wäldern, Weinbergen und kleinen Dörfern.\n\nFür einen Abstecher eignen sich eine Radtour auf dem Saaletal-Radweg, eine Kanufahrt auf dem ruhigen Fluss oder ein Besuch in einem der Kurorte mit Kurpark und Therme.\n\nAn der A71 gibt es laut unserer Quelle zwei Tafeln für „Frankens Saalestück“: bei Kilometer 200,6 in Fahrtrichtung Süden und bei Kilometer 207,9 in Fahrtrichtung Norden. Von der Autobahn bis Fränkische Saale sind es nach unserer Schätzung rund 13 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 13,
+    "abstecher_min": 17,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Fränkische Saale",
+        "url": "https://de.wikipedia.org/wiki/Fr%C3%A4nkische_Saale"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1082",
+    "slug": "gleichberge-und-steinsburgmuseum",
+    "titel": "Gleichberge und Steinsburgmuseum",
+    "schildtext": "Die Gleichberge · und das Steinsburgmuseum",
+    "autobahn": "A71",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 158.2
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 162.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Thüringen",
+    "kategorie": "natur",
+    "ort": "Römhild",
+    "koordinaten_schild": {
+      "lat": 50.44811,
+      "lng": 10.44499,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.4003,
+      "lng": 10.5917
+    },
+    "beschreibung": "Die Gleichberge sind ein kleines Mittelgebirge im fränkisch geprägten Süden Thüringens bei Römhild. Sie bestehen vor allem aus dem Großen und dem Kleinen Gleichberg, zwei bewaldeten Basaltkuppen, die wie Zwillinge aus der flachen Landschaft des Grabfelds ragen. Der höhere ist knapp 680 Meter hoch.\n\nAuf dem Kleinen Gleichberg lag in der Eisenzeit die Steinsburg, eine der größten keltischen Befestigungen in Mitteleuropa. Ringwälle aus Basaltsteinen umgaben eine Siedlung, in der Handwerker und Händler lebten. Reste der Wälle sind im Wald noch gut zu erkennen. Das Steinsburgmuseum am Fuß des Berges zeigt Funde aus der keltischen Siedlung, darunter Werkzeuge, Schmuck und Waffen, und erklärt das Leben der Kelten.\n\nWanderwege führen auf beide Gipfel mit Aussicht über das Grabfeld und die Rhön. Für Museum und Wanderung sollte man einen halben Tag einplanen.\n\nAn der A71 gibt es laut unserer Quelle zwei Tafeln für „Gleichberge und Steinsburgmuseum“: bei Kilometer 158,2 in Fahrtrichtung Süden und bei Kilometer 162,9 in Fahrtrichtung Norden. Von der Autobahn bis Römhild sind es nach unserer Schätzung rund 34 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 34,
+    "abstecher_min": 32,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Gleichberge.jpg/1920px-Gleichberge.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Gleichberge.jpg",
+      "urheber": "Elop",
+      "lizenz": "CC BY-SA 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt": "Foto: Gleichberge (Gleichberge)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Gleichberge",
+        "url": "https://de.wikipedia.org/wiki/Gleichberge"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1083",
+    "slug": "ellertshaeuser-see",
+    "titel": "Ellertshäuser See",
+    "schildtext": "Ellertshäuser See · Markt Stadtlauringen",
+    "autobahn": "A71",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 194.2
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 199.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "natur",
+    "ort": "Stadtlauringen",
+    "koordinaten_schild": {
+      "lat": 50.19918,
+      "lng": 10.21584,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.1481,
+      "lng": 10.3747
+    },
+    "beschreibung": "Der Ellertshäuser See ist ein Stausee in der Schweinfurter Rhön zwischen den Orten Ebertshausen und Fuchsstadt im Landkreis Schweinfurt. Er gilt als größter See in Unterfranken und ist ein beliebtes Ausflugsziel in einer sonst seenarmen Gegend.\n\nDer See ist von Wäldern und Wiesen umgeben. Im Sommer kann man an mehreren Badestellen schwimmen, Boot fahren oder segeln, und ein Campingplatz liegt am Ufer. Ein Rundweg führt um den See, auf dem man wandern oder Rad fahren kann. An einigen Stellen gibt es Kioske und Gasthäuser. Teile des Ufers sind geschützt und Lebensraum für Wasservögel.\n\nDer See gehört zum Gebiet des Marktes Stadtlauringen. Für Reisende auf der A71 ist der Ellertshäuser See im Sommer eine erfrischende Pause, und zu jeder Jahreszeit lädt er zu einem Spaziergang ein. Man sollte einen halben Tag einplanen, wenn man baden möchte.\n\nAn der A71 gibt es laut unserer Quelle zwei Tafeln für „Ellertshäuser See“: bei Kilometer 194,2 in Fahrtrichtung Süden und bei Kilometer 199,3 in Fahrtrichtung Norden. Von der Autobahn bis Stadtlauringen sind es nach unserer Schätzung rund 34 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 34,
+    "abstecher_min": 30,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Ellertsh%C3%A4user_See.jpg/1920px-Ellertsh%C3%A4user_See.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Ellertsh%C3%A4user_See.jpg",
+      "urheber": "Plozessor",
+      "lizenz": "CC0",
+      "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt": "Foto: Ellertshäuser See (Ellertshäuser See)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Ellertshäuser See",
+        "url": "https://de.wikipedia.org/wiki/Ellertsh%C3%A4user_See"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1084",
+    "slug": "passionsspiele-soemmersdorf",
+    "titel": "Passionsspiele Sömmersdorf",
+    "schildtext": "Passionsspielort Sömmersdorf",
+    "autobahn": "A71",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 211
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 216.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "kirche",
+    "ort": "Euerbach-Sömmersdorf",
+    "koordinaten_schild": {
+      "lat": 50.08343,
+      "lng": 10.15145,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.0945,
+      "lng": 10.115
+    },
+    "beschreibung": "Sömmersdorf ist ein kleines Dorf bei Euerbach im Landkreis Schweinfurt. Alle fünf Jahre werden hier die Fränkischen Passionsspiele aufgeführt, die unter den fränkischen Passionsspielorten die längste Tradition haben. Die Spiele begannen in den 1930er-Jahren.\n\nDie Passionsspiele erzählen das Leiden, Sterben und die Auferstehung Jesu. Mitwirkende sind fast ausschließlich Laien aus dem Dorf und der Umgebung, darunter viele Kinder und Jugendliche; bei jeder Spielzeit stehen Hunderte Menschen auf und hinter der Bühne. Gespielt wird in einem eigenen Passionsspielhaus mit großer Zuschauertribüne. Die Aufführungen dauern mehrere Stunden und ziehen Besucher aus ganz Deutschland an.\n\nIn den Jahren zwischen den Passionsspielen finden andere Aufführungen und Veranstaltungen statt. Wer die Passion sehen möchte, sollte rechtzeitig Karten buchen und das Spieljahr prüfen.\n\nAn der A71 gibt es laut unserer Quelle zwei Tafeln für „Passionsspiele Sömmersdorf“: bei Kilometer 211 in Fahrtrichtung Süden und bei Kilometer 216,4 in Fahrtrichtung Norden. Von der Autobahn bis Euerbach-Sömmersdorf sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/S%C3%B6mmersdorf_Passionsspiele_Buehne.jpg/1920px-S%C3%B6mmersdorf_Passionsspiele_Buehne.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:S%C3%B6mmersdorf_Passionsspiele_Buehne.jpg",
+      "urheber": "User:HAH",
+      "lizenz": "CC BY 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by/2.5",
+      "alt": "Foto: Fränkische Passionsspiele Sömmersdorf (Sömmersdorf Passionsspiele Buehne)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Fränkische Passionsspiele Sömmersdorf",
+        "url": "https://de.wikipedia.org/wiki/Fr%C3%A4nkische_Passionsspiele_S%C3%B6mmersdorf"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
   }
 ]
