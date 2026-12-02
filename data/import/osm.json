@@ -1,5 +1,5 @@
 {
-  "abgerufen": "2026-12-02T11:33:58.262Z",
+  "abgerufen": "2026-12-02T11:47:49.840Z",
   "endpoint": "https://overpass-api.de/api/interpreter",
   "lizenz": "© OpenStreetMap-Mitwirkende, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
   "tafeln": [],
@@ -17583,7 +17583,8 @@
       "name": "Dreieck Havelland",
       "nummer": "29",
       "autobahnen": [
-        "A10"
+        "A10",
+        "A24"
       ]
     },
     {
@@ -19353,7 +19354,8 @@
       "name": "Dreieck Wittstock/Dosse",
       "nummer": "20",
       "autobahnen": [
-        "A19"
+        "A19",
+        "A24"
       ]
     },
     {
@@ -23078,6 +23080,3828 @@
       ]
     },
     {
+      "osm": "node/164407",
+      "lat": 51.4433451,
+      "lng": 7.4929033,
+      "name": "Dortmund-Süd",
+      "nummer": "8",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/12456589",
+      "lat": 50.3327428,
+      "lng": 8.9248138,
+      "name": "Florstadt",
+      "nummer": "38",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/14790929",
+      "lat": 50.3443606,
+      "lng": 8.9270313,
+      "name": "Rastplatz Hohe Berg",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/14790947",
+      "lat": 50.2511589,
+      "lng": 8.992532,
+      "name": "Raststätte Langen-Bergheim West",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/14790965",
+      "lat": 50.1837053,
+      "lng": 9.0118548,
+      "name": "Langenselbold-West",
+      "nummer": "41",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/14790968",
+      "lat": 50.1685573,
+      "lng": 9.0173171,
+      "name": "Langenselbolder Dreieck",
+      "nummer": "42",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/20865590",
+      "lat": 50.2416125,
+      "lng": 9.0021429,
+      "name": "Hammersbach",
+      "nummer": "40",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/20865647",
+      "lat": 50.0979167,
+      "lng": 9.0294493,
+      "name": "Alzenau-Nord",
+      "nummer": "44",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/20865737",
+      "lat": 50.163473,
+      "lng": 9.0184812,
+      "name": "Langenselbolder Dreieck",
+      "nummer": "42;39",
+      "autobahnen": [
+        "A45",
+        "A66"
+      ]
+    },
+    {
+      "osm": "node/20865741",
+      "lat": 50.0470933,
+      "lng": 9.0532418,
+      "name": "Karlstein",
+      "nummer": "46",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/20865784",
+      "lat": 50.0216432,
+      "lng": 9.0484741,
+      "name": "Kleinostheim",
+      "nummer": "47",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/20865793",
+      "lat": 50.1785862,
+      "lng": 9.0139232,
+      "name": "Langenselbold-West",
+      "nummer": "41",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/20865797",
+      "lat": 50.0833815,
+      "lng": 9.0358753,
+      "name": "Alzenau-Mitte",
+      "nummer": "45",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/20870682",
+      "lat": 50.7422052,
+      "lng": 8.2646669,
+      "name": "Dillenburg",
+      "nummer": "25",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/20870691",
+      "lat": 50.6867996,
+      "lng": 8.2917996,
+      "name": "Raststätte Dollenberg",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/20870967",
+      "lat": 50.8331154,
+      "lng": 8.0394035,
+      "name": "Siegen-Süd",
+      "nummer": "22",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/20871030",
+      "lat": 50.9843333,
+      "lng": 7.8382222,
+      "name": "Kreuz Olpe-Süd",
+      "nummer": "19",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/20871046",
+      "lat": 50.909419,
+      "lng": 7.9130953,
+      "name": "Freudenberg",
+      "nummer": "20",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/20871165",
+      "lat": 51.1941611,
+      "lng": 7.6696221,
+      "name": "Lüdenscheid-Süd",
+      "nummer": "15",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/20871262",
+      "lat": 50.7866753,
+      "lng": 8.1073055,
+      "name": "Rastplatz Landeskroner Weiher",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/20871391",
+      "lat": 51.1212206,
+      "lng": 7.6674056,
+      "name": "Rastplatz Rothenstein",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/20871470",
+      "lat": 50.6623645,
+      "lng": 8.3121044,
+      "name": null,
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/20891144",
+      "lat": 51.0565786,
+      "lng": 7.7667545,
+      "name": "Drolshagen",
+      "nummer": "17",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/21097580",
+      "lat": 50.7069057,
+      "lng": 8.2879021,
+      "name": "Rastplatz Burger Hain",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/21507918",
+      "lat": 50.8757787,
+      "lng": 7.9508812,
+      "name": "Raststätte Siegerland",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/21555197",
+      "lat": 51.1514759,
+      "lng": 7.6706096,
+      "name": "Rastplatz Drögenpütt",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/25262720",
+      "lat": 51.4351899,
+      "lng": 7.5251713,
+      "name": "Westhofener Kreuz",
+      "nummer": "9",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/25262810",
+      "lat": 51.372673,
+      "lng": 7.5210131,
+      "name": "Kreuz Hagen",
+      "nummer": "11",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/25263004",
+      "lat": 51.2335076,
+      "lng": 7.6537081,
+      "name": "Lüdenscheid",
+      "nummer": "14",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/25263054",
+      "lat": 51.1945303,
+      "lng": 7.6700455,
+      "name": "Lüdenscheid-Süd",
+      "nummer": "15",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/25263063",
+      "lat": 51.1908554,
+      "lng": 7.6600918,
+      "name": "Rastplatz Brenscheid",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/25263107",
+      "lat": 51.1547172,
+      "lng": 7.6637193,
+      "name": "Rastplatz Baberg",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/25263148",
+      "lat": 51.1203167,
+      "lng": 7.6666217,
+      "name": "Rastplatz Duwelsiepen",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/25263197",
+      "lat": 51.0763667,
+      "lng": 7.6970167,
+      "name": "Rastplatz Brachtsiepen",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/25263247",
+      "lat": 51.0563812,
+      "lng": 7.7570122,
+      "name": "Drolshagen",
+      "nummer": "17",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/25263343",
+      "lat": 50.9922495,
+      "lng": 7.8343132,
+      "name": "Kreuz Olpe-Süd",
+      "nummer": "19",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/25263463",
+      "lat": 50.8925592,
+      "lng": 7.9262898,
+      "name": "Rastplatz Am Lindenberg",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/25263474",
+      "lat": 50.8836508,
+      "lng": 7.9327348,
+      "name": "Raststätte Siegerland",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/25263649",
+      "lat": 50.8001715,
+      "lng": 8.0970319,
+      "name": "Rastplatz Am Wildenberg",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/25263698",
+      "lat": 50.7746901,
+      "lng": 8.1507208,
+      "name": "Rastplatz Kalteiche",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/25263712",
+      "lat": 50.762903,
+      "lng": 8.1530769,
+      "name": "Haiger / Burbach",
+      "nummer": "24",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/25263722",
+      "lat": 50.7570004,
+      "lng": 8.1784711,
+      "name": "Rastplatz Scheidskopf",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/25263798",
+      "lat": 50.7263399,
+      "lng": 8.2802015,
+      "name": "Rastplatz Gaulskopf",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/25263854",
+      "lat": 50.6691,
+      "lng": 8.2878167,
+      "name": "Rastplatz Am Rehberg",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/25263871",
+      "lat": 50.6612864,
+      "lng": 8.3145374,
+      "name": null,
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/25263924",
+      "lat": 50.6225093,
+      "lng": 8.3593372,
+      "name": "Raststätte Katzenfurt",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/25264693",
+      "lat": 50.5989696,
+      "lng": 8.4787716,
+      "name": "Wetzlarer Kreuz",
+      "nummer": "29",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/25265113",
+      "lat": 50.1423938,
+      "lng": 8.9914521,
+      "name": "Hanauer Kreuz",
+      "nummer": "43;38",
+      "autobahnen": [
+        "A45",
+        "A66"
+      ]
+    },
+    {
+      "osm": "node/25265216",
+      "lat": 50.0485802,
+      "lng": 9.051677,
+      "name": "Karlstein",
+      "nummer": "46",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/25265243",
+      "lat": 50.0216309,
+      "lng": 9.0481549,
+      "name": "Kleinostheim",
+      "nummer": "47",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/25265261",
+      "lat": 50.0111436,
+      "lng": 9.0304258,
+      "name": "Mainhausen",
+      "nummer": "48",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/25266204",
+      "lat": 51.232224,
+      "lng": 7.6582592,
+      "name": "Lüdenscheid",
+      "nummer": "14",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/25266267",
+      "lat": 51.2611839,
+      "lng": 7.6044689,
+      "name": "Lüdenscheid-Nord",
+      "nummer": "13",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/25266307",
+      "lat": 51.2881835,
+      "lng": 7.5745758,
+      "name": "Raststätte Kaltenborn",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/25266400",
+      "lat": 51.3651481,
+      "lng": 7.5146535,
+      "name": "Kreuz Hagen",
+      "nummer": "11",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/25266476",
+      "lat": 51.4299655,
+      "lng": 7.5392444,
+      "name": "Westhofener Kreuz",
+      "nummer": "9",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/27494779",
+      "lat": 50.2004063,
+      "lng": 9.0034492,
+      "name": "Rastplatz Pfingstweide West",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/33778986",
+      "lat": 50.1245407,
+      "lng": 8.9809694,
+      "name": "Hanauer Kreuz",
+      "nummer": "43",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/35428410",
+      "lat": 50.2927601,
+      "lng": 8.9649328,
+      "name": "Altenstadt",
+      "nummer": "39",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/53181308",
+      "lat": 50.4715318,
+      "lng": 8.7629686,
+      "name": "Münzenberg",
+      "nummer": "36",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/54775228",
+      "lat": 50.618549,
+      "lng": 8.3862288,
+      "name": "Ehringshausen",
+      "nummer": "28",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/60901422",
+      "lat": 50.4387172,
+      "lng": 8.7978467,
+      "name": "Rastplatz Stauferburg-Ost",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/132105557",
+      "lat": 50.7441894,
+      "lng": 8.2557091,
+      "name": "Dillenburg",
+      "nummer": "25",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/149049097",
+      "lat": 51.4434591,
+      "lng": 7.4388945,
+      "name": "Rastplatz Johannes Erbstollen",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/149049259",
+      "lat": 51.4607412,
+      "lng": 7.4181802,
+      "name": "Kreuz Dortmund / Witten",
+      "nummer": "7",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/149362572",
+      "lat": 50.5904654,
+      "lng": 8.5230043,
+      "name": "Rastplatz Vogelsang",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/151285003",
+      "lat": 51.1025489,
+      "lng": 7.6753162,
+      "name": "Meinerzhagen",
+      "nummer": "16",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/151285059",
+      "lat": 51.1028575,
+      "lng": 7.6755277,
+      "name": "Meinerzhagen",
+      "nummer": "16",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/158734107",
+      "lat": 50.7099974,
+      "lng": 8.288271,
+      "name": "Rastplatz Hirschkopf",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/173151376",
+      "lat": 50.5281863,
+      "lng": 8.6038379,
+      "name": "Gießen-Lützellinden",
+      "nummer": "32",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/173153539",
+      "lat": 50.5286913,
+      "lng": 8.5943761,
+      "name": "Gießen-Lützellinden",
+      "nummer": "32",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/197373239",
+      "lat": 51.4082111,
+      "lng": 7.5488388,
+      "name": "Schwerte-Ergste",
+      "nummer": "10",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/203621636",
+      "lat": 50.4717453,
+      "lng": 8.7603,
+      "name": "Münzenberg",
+      "nummer": "36",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/208897538",
+      "lat": 50.5673258,
+      "lng": 8.5485391,
+      "name": "Wetzlar-Ost",
+      "nummer": "30",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/220485920",
+      "lat": 50.6182082,
+      "lng": 8.3821495,
+      "name": "Ehringshausen",
+      "nummer": "28",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/243866054",
+      "lat": 50.6455152,
+      "lng": 8.3244921,
+      "name": "Rastplatz Ebersbach",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/248462279",
+      "lat": 51.3513319,
+      "lng": 7.5247451,
+      "name": "Hagen-Süd",
+      "nummer": "12",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/248462326",
+      "lat": 51.3214622,
+      "lng": 7.5376946,
+      "name": "Rastplatz Brunsbecke",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/248462463",
+      "lat": 51.3446268,
+      "lng": 7.525365,
+      "name": "Hagen-Süd",
+      "nummer": "12",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/249086463",
+      "lat": 50.6464036,
+      "lng": 8.3244205,
+      "name": "Rastplatz Hohenrain",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/249546580",
+      "lat": 50.2886719,
+      "lng": 8.9679825,
+      "name": "Altenstadt",
+      "nummer": "39",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/249581353",
+      "lat": 50.6073893,
+      "lng": 8.4340523,
+      "name": "Abfalldeponie Aßlar",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/250863265",
+      "lat": 50.6624425,
+      "lng": 8.3113134,
+      "name": "Herborn-Süd",
+      "nummer": "27",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/254344934",
+      "lat": 50.7453023,
+      "lng": 8.2332365,
+      "name": "Rastplatz Schlierberg",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/254346360",
+      "lat": 50.7596745,
+      "lng": 8.1723791,
+      "name": "Rastplatz Am Borbelholz",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/254346413",
+      "lat": 50.8910513,
+      "lng": 7.9278692,
+      "name": "Rastplatz Krautseifen",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/254346435",
+      "lat": 50.9505204,
+      "lng": 7.8592172,
+      "name": "Rastplatz Großmicke",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/254346441",
+      "lat": 50.9617114,
+      "lng": 7.8454421,
+      "name": "Rastplatz Brüner Höhe",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/254346446",
+      "lat": 51.0014674,
+      "lng": 7.8345377,
+      "name": "Rastplatz Springe",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/254347207",
+      "lat": 51.0465564,
+      "lng": 7.7953675,
+      "name": "Rastplatz Kattenschoß",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/254347212",
+      "lat": 51.0425273,
+      "lng": 7.8004354,
+      "name": "Rastplatz Weidebruch",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/254347287",
+      "lat": 51.2886555,
+      "lng": 7.5669687,
+      "name": "Raststätte Rölveder Mühle",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/254347296",
+      "lat": 51.3386786,
+      "lng": 7.524862,
+      "name": "Rastplatz Waterhövel",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/264164980",
+      "lat": 50.4186555,
+      "lng": 8.850343,
+      "name": "Wölfersheim",
+      "nummer": "37",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/264377364",
+      "lat": 50.4184609,
+      "lng": 8.8511101,
+      "name": "Wölfersheim",
+      "nummer": "37",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/264536114",
+      "lat": 50.3278454,
+      "lng": 8.9264005,
+      "name": "Florstadt",
+      "nummer": "38",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/264561608",
+      "lat": 50.5925741,
+      "lng": 8.515361,
+      "name": "Rastplatz Kochsgrund",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/264721329",
+      "lat": 50.2428864,
+      "lng": 9.0005073,
+      "name": "Hammersbach",
+      "nummer": "40",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/266378093",
+      "lat": 50.4734604,
+      "lng": 8.7314115,
+      "name": "Gambacher Kreuz",
+      "nummer": "35",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/267028539",
+      "lat": 50.8153902,
+      "lng": 8.0949899,
+      "name": "Wilnsdorf",
+      "nummer": "23",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/268330557",
+      "lat": 51.4097923,
+      "lng": 7.5498598,
+      "name": "Schwerte-Ergste",
+      "nummer": "10",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/271879487",
+      "lat": 51.034527,
+      "lng": 7.8178916,
+      "name": "Olpe",
+      "nummer": "18",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/271883063",
+      "lat": 50.9096414,
+      "lng": 7.9126158,
+      "name": "Freudenberg",
+      "nummer": "20",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/271885621",
+      "lat": 50.8168289,
+      "lng": 8.0922923,
+      "name": "Wilnsdorf",
+      "nummer": "23",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/271902433",
+      "lat": 50.5249584,
+      "lng": 8.6322429,
+      "name": "Gießener Südkreuz",
+      "nummer": "33",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/271903331",
+      "lat": 50.5217904,
+      "lng": 8.6486049,
+      "name": "Gießener Südkreuz",
+      "nummer": "33",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/291918494",
+      "lat": 50.1966787,
+      "lng": 9.0064018,
+      "name": "Rastplatz Pfingstweide Ost",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/291928228",
+      "lat": 50.2477554,
+      "lng": 8.9960572,
+      "name": "Raststätte Langen-Bergheim Ost",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/299575922",
+      "lat": 50.5957642,
+      "lng": 8.4962149,
+      "name": "Wetzlarer Kreuz",
+      "nummer": "29",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/299825903",
+      "lat": 50.0849266,
+      "lng": 9.0355137,
+      "name": "Alzenau-Mitte",
+      "nummer": "45",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/354891944",
+      "lat": 50.8332017,
+      "lng": 8.0357374,
+      "name": "Siegen-Süd",
+      "nummer": "22",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/356265392",
+      "lat": 51.0763815,
+      "lng": 7.6972365,
+      "name": "Rastplatz Neuenschmiede",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/550163038",
+      "lat": 50.3450342,
+      "lng": 8.9275892,
+      "name": "Rastplatz Nachtweide",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/600873246",
+      "lat": 50.4818338,
+      "lng": 8.6993295,
+      "name": "Pfahlgraben",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/671153172",
+      "lat": 50.4422704,
+      "lng": 8.7958976,
+      "name": "Rastplatz Stauferburg-West",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/727476007",
+      "lat": 51.4429202,
+      "lng": 7.4751611,
+      "name": "Dortmund-Süd",
+      "nummer": "8",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/823756664",
+      "lat": 50.5543936,
+      "lng": 8.5643141,
+      "name": "Wetzlar-Süd",
+      "nummer": "31",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/1067348893",
+      "lat": 50.7728528,
+      "lng": 8.1510764,
+      "name": "Rastplatz Am Wildenstein",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/1521292942",
+      "lat": 50.0074245,
+      "lng": 9.024922,
+      "name": "Mainhausen",
+      "nummer": "48",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/1565131859",
+      "lat": 50.6245981,
+      "lng": 8.3523939,
+      "name": "Rastplatz Volkersbach",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/1595340166",
+      "lat": 50.9350456,
+      "lng": 7.8819863,
+      "name": "Rastplatz Löffelberg",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/1595340205",
+      "lat": 50.9429497,
+      "lng": 7.8772589,
+      "name": "Rastplatz Unterm Hipperich",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/1595340315",
+      "lat": 51.0324973,
+      "lng": 7.8217181,
+      "name": "Olpe",
+      "nummer": "18",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/1595340334",
+      "lat": 50.8576219,
+      "lng": 7.9857093,
+      "name": "Siegen",
+      "nummer": "21",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/1595340338",
+      "lat": 50.860261,
+      "lng": 7.9839475,
+      "name": "Siegen",
+      "nummer": "21",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/1647872669",
+      "lat": 50.6807139,
+      "lng": 8.2844016,
+      "name": "Herborn-West",
+      "nummer": "26",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/1647872676",
+      "lat": 50.5540272,
+      "lng": 8.5645826,
+      "name": "Wetzlar-Süd",
+      "nummer": "31",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/1883545697",
+      "lat": 50.7452058,
+      "lng": 8.2339512,
+      "name": "Rastplatz Auf dem Bon",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/1963993717",
+      "lat": 50.0973155,
+      "lng": 9.0297195,
+      "name": "Alzenau-Nord",
+      "nummer": "44",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/2157391225",
+      "lat": 50.7629665,
+      "lng": 8.1532545,
+      "name": "Haiger / Burbach",
+      "nummer": "24",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/2165276823",
+      "lat": 50.6115571,
+      "lng": 8.4165896,
+      "name": "Rastplatz Lemper Berg",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/2377100878",
+      "lat": 50.5267336,
+      "lng": 8.6207141,
+      "name": "Rastplatz Pfaffenpfad",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/2411071187",
+      "lat": 50.6729798,
+      "lng": 8.2844431,
+      "name": "Herborn-West",
+      "nummer": "26",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/2441945794",
+      "lat": 49.9964453,
+      "lng": 9.0157788,
+      "name": "Seligenstädter Dreieck",
+      "nummer": "49",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/3084979279",
+      "lat": 50.6608766,
+      "lng": 8.315808,
+      "name": "Herborn-Süd",
+      "nummer": "27",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/3305546189",
+      "lat": 50.1667147,
+      "lng": 9.0178789,
+      "name": "Langenselbolder Dreieck",
+      "nummer": "42",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/3307985566",
+      "lat": 50.5099161,
+      "lng": 8.6772228,
+      "name": "Rastplatz Hardt",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/3876354158",
+      "lat": 50.5760491,
+      "lng": 8.5437752,
+      "name": "Wetzlar-Ost",
+      "nummer": "30",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/3896517330",
+      "lat": 51.4426341,
+      "lng": 7.4438984,
+      "name": "Rastplatz Flöz Mausegatt",
+      "nummer": null,
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/9917638871",
+      "lat": 50.7420615,
+      "lng": 8.2646643,
+      "name": "Dillenburg",
+      "nummer": "25",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/10687614905",
+      "lat": 50.4802169,
+      "lng": 8.7050443,
+      "name": "Gambacher Kreuz",
+      "nummer": "35",
+      "autobahnen": [
+        "A45"
+      ]
+    },
+    {
+      "osm": "node/21369233",
+      "lat": 53.2301673,
+      "lng": 12.2125413,
+      "name": "Meyenburg",
+      "nummer": "18",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/21370486",
+      "lat": 53.3488686,
+      "lng": 11.8043831,
+      "name": "Parchim",
+      "nummer": "15",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/21370975",
+      "lat": 53.4297148,
+      "lng": 11.498738,
+      "name": "Wöbbelin",
+      "nummer": "12",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/21372199",
+      "lat": 53.5178033,
+      "lng": 10.816997,
+      "name": "Raststätte Gudow",
+      "nummer": null,
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/21375800",
+      "lat": 53.5671379,
+      "lng": 10.1262684,
+      "name": "Hamburg-Jenfeld",
+      "nummer": "2",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/21377822",
+      "lat": 53.5629131,
+      "lng": 10.1527725,
+      "name": "Kreuz Hamburg-Ost",
+      "nummer": "3",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/21377826",
+      "lat": 53.5611645,
+      "lng": 10.1668713,
+      "name": "Kreuz Hamburg-Ost",
+      "nummer": "3",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/21378012",
+      "lat": 53.5579878,
+      "lng": 10.2203718,
+      "name": "Reinbek",
+      "nummer": "4",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/21378079",
+      "lat": 53.5680996,
+      "lng": 10.2995336,
+      "name": "Rastplatz Hahnenkoppel",
+      "nummer": null,
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/21378240",
+      "lat": 53.5222978,
+      "lng": 10.798452,
+      "name": "Raststätte Gudow",
+      "nummer": null,
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/21379020",
+      "lat": 53.4858721,
+      "lng": 11.2714913,
+      "name": "Hagenow",
+      "nummer": "11",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/21379048",
+      "lat": 53.4642304,
+      "lng": 11.3397037,
+      "name": "Parkplatz Schremheide",
+      "nummer": null,
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/21379113",
+      "lat": 53.4312021,
+      "lng": 11.487152,
+      "name": "Wöbbelin",
+      "nummer": "12",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/21379119",
+      "lat": 53.4262728,
+      "lng": 11.5128802,
+      "name": "Kreuz Schwerin",
+      "nummer": "13",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/21379671",
+      "lat": 53.2790835,
+      "lng": 12.0855181,
+      "name": "Putlitz",
+      "nummer": "17",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/21379685",
+      "lat": 53.2351194,
+      "lng": 12.1986772,
+      "name": "Meyenburg",
+      "nummer": "18",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/26727151",
+      "lat": 53.5617394,
+      "lng": 10.1700887,
+      "name": "Kreuz Hamburg-Ost",
+      "nummer": "3",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/30204821",
+      "lat": 53.3816092,
+      "lng": 11.6190225,
+      "name": "Neustadt-Glewe",
+      "nummer": "14",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/30204823",
+      "lat": 53.3795577,
+      "lng": 11.6231527,
+      "name": "Neustadt-Glewe",
+      "nummer": "14",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/93136736",
+      "lat": 53.5667137,
+      "lng": 10.1226667,
+      "name": "Hamburg-Jenfeld",
+      "nummer": "2",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/95948211",
+      "lat": 53.560668,
+      "lng": 10.2382091,
+      "name": "Reinbek",
+      "nummer": "4",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/95948259",
+      "lat": 53.5682812,
+      "lng": 10.3049716,
+      "name": "Rastplatz Hahnenkoppel",
+      "nummer": null,
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/98105520",
+      "lat": 53.5519821,
+      "lng": 10.6517049,
+      "name": "Hornbek",
+      "nummer": "8",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/186901681",
+      "lat": 52.8506769,
+      "lng": 12.7762379,
+      "name": "Neuruppin-Süd",
+      "nummer": "23",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/243066228",
+      "lat": 53.152101,
+      "lng": 12.4021667,
+      "name": "Pritzwalk",
+      "nummer": "19",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/243067885",
+      "lat": 53.1493255,
+      "lng": 12.4063597,
+      "name": "Pritzwalk",
+      "nummer": "19",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/264067165",
+      "lat": 53.5111902,
+      "lng": 10.896204,
+      "name": "Zarrentin",
+      "nummer": "9b",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/264067169",
+      "lat": 53.5112718,
+      "lng": 10.8986831,
+      "name": "Zarrentin",
+      "nummer": "9b",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/280679741",
+      "lat": 53.277817,
+      "lng": 12.0889492,
+      "name": "Putlitz",
+      "nummer": "17",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/294564137",
+      "lat": 53.0677008,
+      "lng": 12.5297415,
+      "name": "Herzsprung",
+      "nummer": "21",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/308088238",
+      "lat": 53.5516376,
+      "lng": 10.6396005,
+      "name": "Hornbek",
+      "nummer": "8",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/315889393",
+      "lat": 53.2971032,
+      "lng": 11.9887827,
+      "name": "Suckow",
+      "nummer": "16",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/315891103",
+      "lat": 53.3679262,
+      "lng": 11.7228718,
+      "name": "Rasthof Stolpe",
+      "nummer": null,
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/336649629",
+      "lat": 53.370087,
+      "lng": 11.6547297,
+      "name": "Blievenstorf",
+      "nummer": null,
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/339984255",
+      "lat": 53.2970538,
+      "lng": 11.9764694,
+      "name": "Suckow",
+      "nummer": "16",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/339984493",
+      "lat": 53.3663308,
+      "lng": 11.7364883,
+      "name": "Rasthof Stolpe",
+      "nummer": null,
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/340011877",
+      "lat": 53.348947,
+      "lng": 11.8026946,
+      "name": "Parchim",
+      "nummer": "15",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/392559812",
+      "lat": 53.5137218,
+      "lng": 10.8345054,
+      "name": "Gallin",
+      "nummer": "9a",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/478891722",
+      "lat": 53.4615281,
+      "lng": 11.3456779,
+      "name": "Parkplatz Schremheide",
+      "nummer": null,
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/691119726",
+      "lat": 53.2843315,
+      "lng": 12.0749748,
+      "name": null,
+      "nummer": null,
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/691119780",
+      "lat": 53.2632034,
+      "lng": 12.1458726,
+      "name": null,
+      "nummer": null,
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/691120190",
+      "lat": 53.264458,
+      "lng": 12.1413812,
+      "name": null,
+      "nummer": null,
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/691124331",
+      "lat": 53.1963264,
+      "lng": 12.2763675,
+      "name": "Parkplatz Blesenberg",
+      "nummer": null,
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/847444712",
+      "lat": 53.5120474,
+      "lng": 10.8483592,
+      "name": "Raststätte Schaalsee",
+      "nummer": null,
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/1029745391",
+      "lat": 53.5602914,
+      "lng": 10.0712967,
+      "name": "Hamburg-Horn",
+      "nummer": "1",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/1141072771",
+      "lat": 53.2860002,
+      "lng": 12.0707448,
+      "name": null,
+      "nummer": null,
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/1202068416",
+      "lat": 53.3708741,
+      "lng": 11.6493936,
+      "name": "Blievenstorf",
+      "nummer": null,
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/1671611256",
+      "lat": 53.5619109,
+      "lng": 10.5589722,
+      "name": "Talkau",
+      "nummer": "7",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/1671611257",
+      "lat": 53.5620536,
+      "lng": 10.558581,
+      "name": "Talkau",
+      "nummer": "7",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/1671611258",
+      "lat": 53.4979644,
+      "lng": 11.0901898,
+      "name": "Wittenburg",
+      "nummer": "10",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/1671690373",
+      "lat": 53.5600032,
+      "lng": 10.414099,
+      "name": "Schwarzenbek/Grande",
+      "nummer": "6",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/1671690414",
+      "lat": 53.5607069,
+      "lng": 10.4046585,
+      "name": "Schwarzenbek/Grande",
+      "nummer": "6",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/1671690428",
+      "lat": 53.4976981,
+      "lng": 11.1000324,
+      "name": "Wittenburg",
+      "nummer": "10",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/1671690437",
+      "lat": 53.5656945,
+      "lng": 10.3257257,
+      "name": "Witzhave",
+      "nummer": "5",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/1673160421",
+      "lat": 53.5658089,
+      "lng": 10.3257537,
+      "name": "Witzhave",
+      "nummer": "5",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/1779370637",
+      "lat": 52.7141993,
+      "lng": 13.0035016,
+      "name": "Dreieck Havelland",
+      "nummer": "26",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/1779504014",
+      "lat": 52.7172758,
+      "lng": 12.9782768,
+      "name": "Kremmen",
+      "nummer": "25",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/1842974514",
+      "lat": 53.5376835,
+      "lng": 10.7302227,
+      "name": "Gudow",
+      "nummer": "8b",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/2210094585",
+      "lat": 52.9935395,
+      "lng": 12.6079441,
+      "name": null,
+      "nummer": null,
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/2468530035",
+      "lat": 52.9462129,
+      "lng": 12.6672089,
+      "name": "Rastplatz Walsleben",
+      "nummer": null,
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/2469785767",
+      "lat": 52.9544632,
+      "lng": 12.6561503,
+      "name": "Rastplatz Walsleben",
+      "nummer": null,
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/2610821546",
+      "lat": 53.5385925,
+      "lng": 10.7264026,
+      "name": "Gudow",
+      "nummer": "8b",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/2652433902",
+      "lat": 53.4949969,
+      "lng": 11.131453,
+      "name": "Parkplatz Wittenburger Land",
+      "nummer": null,
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/2711302100",
+      "lat": 53.1354215,
+      "lng": 12.449839,
+      "name": "Dreieck Wittstock/Dosse",
+      "nummer": "20",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/2711357098",
+      "lat": 53.1165711,
+      "lng": 12.4666141,
+      "name": "Raststätte Prignitz",
+      "nummer": null,
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/2721299977",
+      "lat": 52.8473788,
+      "lng": 12.779989,
+      "name": "Neuruppin-Süd",
+      "nummer": "23",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/2721340034",
+      "lat": 52.7177057,
+      "lng": 12.9752892,
+      "name": "Kremmen",
+      "nummer": "25",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/2721340091",
+      "lat": 52.8039227,
+      "lng": 12.7944607,
+      "name": "Fehrbellin",
+      "nummer": "24",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/2721340148",
+      "lat": 52.8067652,
+      "lng": 12.7941436,
+      "name": "Fehrbellin",
+      "nummer": "24",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/2895957864",
+      "lat": 53.0435279,
+      "lng": 12.5514408,
+      "name": null,
+      "nummer": null,
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/2895957868",
+      "lat": 53.0439021,
+      "lng": 12.5505781,
+      "name": null,
+      "nummer": null,
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/2898305766",
+      "lat": 53.1974209,
+      "lng": 12.2746527,
+      "name": "Parkplatz Kiebitzberg",
+      "nummer": null,
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/3426550061",
+      "lat": 53.1139071,
+      "lng": 12.4693537,
+      "name": "Raststätte Prignitz",
+      "nummer": null,
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/3426565652",
+      "lat": 53.0750949,
+      "lng": 12.5262213,
+      "name": "Herzsprung",
+      "nummer": "21",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/3426594597",
+      "lat": 53.0078317,
+      "lng": 12.5905866,
+      "name": "Rossower Heide",
+      "nummer": null,
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/3428239467",
+      "lat": 52.7658207,
+      "lng": 12.8221105,
+      "name": null,
+      "nummer": null,
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/3428246693",
+      "lat": 52.7546832,
+      "lng": 12.85044,
+      "name": "Linumer Bruch",
+      "nummer": null,
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/3428246696",
+      "lat": 52.753281,
+      "lng": 12.8573799,
+      "name": "Linumer Bruch",
+      "nummer": null,
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/3610485507",
+      "lat": 53.4860044,
+      "lng": 11.2713984,
+      "name": "Hagenow",
+      "nummer": "11",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/4753768738",
+      "lat": 53.495686,
+      "lng": 11.1228295,
+      "name": "Parkplatz Wittenburger Land",
+      "nummer": null,
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/6939170074",
+      "lat": 53.4206684,
+      "lng": 11.5294835,
+      "name": "Kreuz Schwerin",
+      "nummer": "13",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/7353238045",
+      "lat": 52.9082928,
+      "lng": 12.7342871,
+      "name": "Neuruppin",
+      "nummer": "22",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/8505191727",
+      "lat": 52.9036544,
+      "lng": 12.7413287,
+      "name": "Neuruppin",
+      "nummer": "22",
+      "autobahnen": [
+        "A24"
+      ]
+    },
+    {
+      "osm": "node/164721",
+      "lat": 51.278974,
+      "lng": 6.8100529,
+      "name": "Kreuz Düsseldorf-Nord",
+      "nummer": "32",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/164737",
+      "lat": 51.2909279,
+      "lng": 6.7950171,
+      "name": "Kreuz Düsseldorf-Nord",
+      "nummer": "32",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/164754",
+      "lat": 51.2880516,
+      "lng": 6.8028719,
+      "name": "Kreuz Düsseldorf-Nord",
+      "nummer": "32",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/164821",
+      "lat": 51.2715363,
+      "lng": 6.7597455,
+      "name": "Düsseldorf-Stockum",
+      "nummer": "30",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/717360",
+      "lat": 51.5534827,
+      "lng": 8.8027876,
+      "name": "Rastplatz Sintfeld-Nord",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/717506",
+      "lat": 51.5371003,
+      "lng": 8.8747903,
+      "name": "Blankenrode",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/718635",
+      "lat": 51.4836501,
+      "lng": 9.0338605,
+      "name": "Rastplatz Am Quast",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/719404",
+      "lat": 51.4142361,
+      "lng": 9.1620077,
+      "name": "Rastplatz Schoren",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/719552",
+      "lat": 51.381377,
+      "lng": 9.2524101,
+      "name": "Raststätte Bühleck",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/906159",
+      "lat": 51.5537931,
+      "lng": 8.165216,
+      "name": "Soest-Ost",
+      "nummer": "57",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/911872",
+      "lat": 51.5951035,
+      "lng": 8.4920313,
+      "name": "Tank- und Rastanlage Hellweg",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/911913",
+      "lat": 51.59708,
+      "lng": 8.5153172,
+      "name": "Geseke",
+      "nummer": "59",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/924074",
+      "lat": 51.3407165,
+      "lng": 9.2831682,
+      "name": "Rastplatz Rohrberg",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/925248",
+      "lat": 51.3213827,
+      "lng": 9.2840692,
+      "name": "Zierenberg",
+      "nummer": "67",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/933178",
+      "lat": 51.3108677,
+      "lng": 9.2963053,
+      "name": "Rastplatz Roterain",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/935755",
+      "lat": 51.2840532,
+      "lng": 9.3700298,
+      "name": "Rastplatz Hirzstein",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/936576",
+      "lat": 51.262283,
+      "lng": 9.4588148,
+      "name": "Kreuz Kassel-West",
+      "nummer": "69",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/12449832",
+      "lat": 51.2791875,
+      "lng": 9.3932095,
+      "name": "Kassel-Bad Wilhelmshöhe",
+      "nummer": "68",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/12450203",
+      "lat": 51.3210017,
+      "lng": 9.2841193,
+      "name": "Zierenberg",
+      "nummer": "67",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/12450287",
+      "lat": 51.3566645,
+      "lng": 9.2789814,
+      "name": "Rastplatz Bärenberg",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/12450401",
+      "lat": 51.3825464,
+      "lng": 9.2337083,
+      "name": "Raststätte Bühleck",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/12450843",
+      "lat": 51.417717,
+      "lng": 9.159513,
+      "name": "Rastplatz Am roten Ufer",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/12450890",
+      "lat": 51.489992,
+      "lng": 9.0188118,
+      "name": "Diemelstadt",
+      "nummer": "64",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/18640451",
+      "lat": 51.2607285,
+      "lng": 9.5138985,
+      "name": "Dreieck Kassel-Süd",
+      "nummer": "70",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/20984794",
+      "lat": 51.2943007,
+      "lng": 6.8863516,
+      "name": "Ratingen-Ost",
+      "nummer": "34",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/20984927",
+      "lat": 51.2830293,
+      "lng": 6.8062819,
+      "name": "Kreuz Düsseldorf-Nord",
+      "nummer": "32",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/20984940",
+      "lat": 51.2925629,
+      "lng": 6.6431677,
+      "name": "Kreuz Meerbusch",
+      "nummer": "27",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/21281301",
+      "lat": 50.8983127,
+      "lng": 6.2754874,
+      "name": "Aldenhoven",
+      "nummer": "6",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/21281324",
+      "lat": 50.8670119,
+      "lng": 6.221987,
+      "name": "Alsdorf",
+      "nummer": "5b",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/21287705",
+      "lat": 51.4911319,
+      "lng": 9.0078584,
+      "name": "Diemelstadt",
+      "nummer": "64",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/21293755",
+      "lat": 50.9111276,
+      "lng": 6.3183378,
+      "name": "Jülich-West",
+      "nummer": "7",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/21293773",
+      "lat": 50.8966512,
+      "lng": 6.2734027,
+      "name": "Aldenhoven",
+      "nummer": "6",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/24959637",
+      "lat": 51.554847,
+      "lng": 8.7961473,
+      "name": "Rastplatz Sintfeld-Süd",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/24959646",
+      "lat": 51.5411992,
+      "lng": 8.8356729,
+      "name": "Lichtenau",
+      "nummer": "62",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/25492087",
+      "lat": 51.5839989,
+      "lng": 8.713294,
+      "name": "Kreuz Wünnenberg-Haaren",
+      "nummer": "61",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/25494657",
+      "lat": 51.5833176,
+      "lng": 8.304563,
+      "name": "Erwitte / Anröchte",
+      "nummer": "58",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/25494691",
+      "lat": 51.5937236,
+      "lng": 8.4835382,
+      "name": "Tank- und Rastanlage Hellweg",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/25494805",
+      "lat": 51.5218187,
+      "lng": 7.7009873,
+      "name": "Unna-Ost",
+      "nummer": "53",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/25494843",
+      "lat": 51.5333087,
+      "lng": 7.8858839,
+      "name": "Kreuz Werl",
+      "nummer": "54",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/27294575",
+      "lat": 50.9655209,
+      "lng": 6.3642471,
+      "name": "Jülich-Ost",
+      "nummer": "8",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/28200250",
+      "lat": 50.9650334,
+      "lng": 6.3634401,
+      "name": "Jülich-Ost",
+      "nummer": "8",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/28344114",
+      "lat": 51.52172,
+      "lng": 7.665337,
+      "name": "Kreuz Dortmund/Unna",
+      "nummer": "52",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/32188208",
+      "lat": 51.5220544,
+      "lng": 7.6513663,
+      "name": "Kreuz Dortmund/Unna",
+      "nummer": "52",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/32532555",
+      "lat": 51.2871636,
+      "lng": 6.5590727,
+      "name": "Krefeld-Fichtenhain",
+      "nummer": "25",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/33711364",
+      "lat": 51.5887351,
+      "lng": 8.6511711,
+      "name": "Rastplatz Wewelsburg",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/34018014",
+      "lat": 51.2739711,
+      "lng": 6.7718714,
+      "name": "Düsseldorf-Flughafen",
+      "nummer": "31",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/35017272",
+      "lat": 51.2692222,
+      "lng": 6.740755,
+      "name": "Düsseldorf-Stockum",
+      "nummer": "30",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/36166990",
+      "lat": 51.5522685,
+      "lng": 8.1568395,
+      "name": "Soest-Ost",
+      "nummer": "57",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/36682368",
+      "lat": 51.2932781,
+      "lng": 6.6489116,
+      "name": "Lank-Latum",
+      "nummer": "28",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/36684224",
+      "lat": 51.2901756,
+      "lng": 6.6288483,
+      "name": "Kreuz Meerbusch",
+      "nummer": "27",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/36743853",
+      "lat": 50.8642135,
+      "lng": 6.2182504,
+      "name": "Alsdorf",
+      "nummer": "5b",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/36978656",
+      "lat": 51.2931165,
+      "lng": 6.6573092,
+      "name": "Lank-Latum",
+      "nummer": "28",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/48869823",
+      "lat": 51.0096625,
+      "lng": 6.4074593,
+      "name": "Titz",
+      "nummer": "9",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/53220602",
+      "lat": 51.2702643,
+      "lng": 6.7267146,
+      "name": "Düsseldorf-Messe/Arena",
+      "nummer": "29",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/53220627",
+      "lat": 51.2720292,
+      "lng": 6.7207234,
+      "name": "Düsseldorf-Messe/Arena",
+      "nummer": "29",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/60276298",
+      "lat": 51.2865685,
+      "lng": 6.5195299,
+      "name": "Krefeld-Forstwald",
+      "nummer": "24",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/68745485",
+      "lat": 51.4036731,
+      "lng": 7.0841966,
+      "name": "Essen-Überruhr",
+      "nummer": "40",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/68745499",
+      "lat": 51.3886071,
+      "lng": 7.0822516,
+      "name": "Essen-Kupferdreh",
+      "nummer": "39",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/68745503",
+      "lat": 51.3849339,
+      "lng": 7.0792732,
+      "name": "Essen-Dilldorf",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/68747283",
+      "lat": 51.3832643,
+      "lng": 7.0781137,
+      "name": "Essen-Kupferdreh",
+      "nummer": "39",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/68747311",
+      "lat": 51.4079428,
+      "lng": 7.0752965,
+      "name": "Essen-Heisingen",
+      "nummer": "41",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/68753218",
+      "lat": 51.3625969,
+      "lng": 7.0636987,
+      "name": "Langenberg",
+      "nummer": "38",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/69643296",
+      "lat": 51.4100635,
+      "lng": 7.072429,
+      "name": "Essen-Heisingen",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/69678842",
+      "lat": 51.3525248,
+      "lng": 7.0401086,
+      "name": "Velbert-Nord",
+      "nummer": "37",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/80348057",
+      "lat": 51.2726677,
+      "lng": 6.5070809,
+      "name": "Münchheide",
+      "nummer": "23",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/84853749",
+      "lat": 50.7197868,
+      "lng": 6.1233533,
+      "name": "Grenzübergang Lichtenbusch",
+      "nummer": "1",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/124485816",
+      "lat": 50.752298,
+      "lng": 6.1481436,
+      "name": "Aachen-Brand",
+      "nummer": "3",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/126309755",
+      "lat": 51.2696736,
+      "lng": 6.5061793,
+      "name": "Münchheide",
+      "nummer": "23",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/126323797",
+      "lat": 51.2206964,
+      "lng": 6.4917256,
+      "name": "Mönchengladbach-Ost",
+      "nummer": "21",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/158680130",
+      "lat": 51.28792,
+      "lng": 6.8749896,
+      "name": "Ratingen-Schwarzbach",
+      "nummer": "33",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/161790285",
+      "lat": 51.2383633,
+      "lng": 6.4863657,
+      "name": "Kreuz Neersen",
+      "nummer": "22",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/175761856",
+      "lat": 51.2861431,
+      "lng": 6.6019173,
+      "name": "Osterath",
+      "nummer": "26",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/233074964",
+      "lat": 51.113787,
+      "lng": 6.4750257,
+      "name": "Mönchengladbach-Odenkirchen",
+      "nummer": "12",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/245032709",
+      "lat": 51.2662404,
+      "lng": 9.4429862,
+      "name": "Kreuz Kassel-West",
+      "nummer": "69",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/247052275",
+      "lat": 51.4006093,
+      "lng": 9.1881345,
+      "name": "Breuna",
+      "nummer": "66",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/248566332",
+      "lat": 51.2849446,
+      "lng": 6.8673147,
+      "name": "Ratingen-Schwarzbach",
+      "nummer": "33",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/254447872",
+      "lat": 51.5347604,
+      "lng": 7.8995762,
+      "name": "Kreuz Werl",
+      "nummer": "54",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/257083300",
+      "lat": 51.5967727,
+      "lng": 8.5097687,
+      "name": "Geseke",
+      "nummer": "59",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/258081077",
+      "lat": 51.2251939,
+      "lng": 6.491321,
+      "name": "Mönchengladbach-Ost",
+      "nummer": "21",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/260049917",
+      "lat": 51.5057939,
+      "lng": 8.9539315,
+      "name": "Marsberg",
+      "nummer": "63",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/264354940",
+      "lat": 51.5005009,
+      "lng": 8.9819591,
+      "name": "Raststätte Am Biggekopf",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/264859684",
+      "lat": 51.5839715,
+      "lng": 8.321223,
+      "name": "Erwitte / Anröchte",
+      "nummer": "58",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/268146892",
+      "lat": 51.1931889,
+      "lng": 9.7869044,
+      "name": "Hessisch Lichtenau-Ost",
+      "nummer": "78",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/269311931",
+      "lat": 51.0059332,
+      "lng": 6.4011372,
+      "name": "Titz",
+      "nummer": "9",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/271375716",
+      "lat": 50.7548979,
+      "lng": 6.1507927,
+      "name": "Aachen-Brand",
+      "nummer": "3",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/271382882",
+      "lat": 50.7239751,
+      "lng": 6.1298951,
+      "name": "Aachen-Lichtenbusch",
+      "nummer": "2",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/274249577",
+      "lat": 51.4021072,
+      "lng": 9.1818297,
+      "name": "Breuna",
+      "nummer": "66",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/277303972",
+      "lat": 51.2709447,
+      "lng": 9.4184574,
+      "name": "Rastplatz Brasselsberg",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/278925979",
+      "lat": 51.5404047,
+      "lng": 8.8387947,
+      "name": "Lichtenau",
+      "nummer": "62",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/278927176",
+      "lat": 51.5049007,
+      "lng": 8.9571458,
+      "name": "Marsberg",
+      "nummer": "63",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/278928178",
+      "lat": 51.4686534,
+      "lng": 9.1104558,
+      "name": "Warburg",
+      "nummer": "65",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/278928192",
+      "lat": 51.4708973,
+      "lng": 9.1044605,
+      "name": "Warburg",
+      "nummer": "65",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/278978223",
+      "lat": 51.1928774,
+      "lng": 9.7880621,
+      "name": "Hessisch Lichtenau-Ost",
+      "nummer": "78",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/278978245",
+      "lat": 51.1991574,
+      "lng": 9.7501303,
+      "name": "Hessisch Lichtenau-Mitte",
+      "nummer": "77",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/278978275",
+      "lat": 51.2005441,
+      "lng": 9.7439147,
+      "name": "Hessisch Lichtenau-Mitte",
+      "nummer": "77",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/282771596",
+      "lat": 51.2876319,
+      "lng": 6.5500538,
+      "name": "Krefeld-Fichtenhain",
+      "nummer": "25",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/290798861",
+      "lat": 51.5970421,
+      "lng": 8.5682858,
+      "name": "Rastplatz Steinhausen",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/306277922",
+      "lat": 51.3126854,
+      "lng": 9.2930474,
+      "name": "Rastplatz Hundsberg",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/311256432",
+      "lat": 51.5359451,
+      "lng": 7.9289796,
+      "name": "Werl-Süd",
+      "nummer": "55",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/319283948",
+      "lat": 51.5359599,
+      "lng": 7.9360487,
+      "name": "Werl-Süd",
+      "nummer": "55",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/321012419",
+      "lat": 51.3475856,
+      "lng": 7.0267939,
+      "name": "Dreieck Velbert-Nord",
+      "nummer": "37",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/321040836",
+      "lat": 51.3450245,
+      "lng": 7.0248224,
+      "name": "Velbert-Nord",
+      "nummer": "37",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/323109076",
+      "lat": 51.4969074,
+      "lng": 8.9891837,
+      "name": "Raststätte Am Biggekopf",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/323153853",
+      "lat": 51.2968764,
+      "lng": 6.89267,
+      "name": "Kreuz Ratingen-Ost",
+      "nummer": "34",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/338894629",
+      "lat": 51.4026546,
+      "lng": 7.0851071,
+      "name": "Essen-Überruhr",
+      "nummer": "40",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/339409586",
+      "lat": 51.5677934,
+      "lng": 8.2015889,
+      "name": "Rastplatz Lohner Klei",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/339409592",
+      "lat": 51.5697764,
+      "lng": 8.2061089,
+      "name": "Rastplatz Am Flugplatz",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/339427166",
+      "lat": 51.5470753,
+      "lng": 8.1297553,
+      "name": "Raststätte Soester Börde",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/382283339",
+      "lat": 50.7822799,
+      "lng": 6.1767105,
+      "name": "Rastplatz Am Tunnel",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/391786367",
+      "lat": 50.7859282,
+      "lng": 6.1742332,
+      "name": "Rastplatz Am Tunnel",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/632560675",
+      "lat": 51.584902,
+      "lng": 8.3485443,
+      "name": "Rastplatz Berge",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/632560686",
+      "lat": 51.5885169,
+      "lng": 8.6445825,
+      "name": "Rastplatz Wewelsburg",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/746716105",
+      "lat": 51.3283609,
+      "lng": 7.0131478,
+      "name": "Hetterscheidt",
+      "nummer": "36",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/746716495",
+      "lat": 51.3313905,
+      "lng": 7.0133533,
+      "name": "Hetterscheidt",
+      "nummer": "36",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/767190587",
+      "lat": 51.5288564,
+      "lng": 7.7388357,
+      "name": "Rastplatz Lüner Grund",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/772432511",
+      "lat": 51.4417589,
+      "lng": 9.1453036,
+      "name": "Rastplatz Unter den Buchen",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/960404911",
+      "lat": 51.2729469,
+      "lng": 9.4148854,
+      "name": "Rastplatz Baunsberg",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/1078867524",
+      "lat": 51.5419526,
+      "lng": 8.0223189,
+      "name": "Rastplatz Ostönner Grund",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/1303581651",
+      "lat": 51.2101041,
+      "lng": 9.7224993,
+      "name": "Hessisch Lichtenau-West",
+      "nummer": "76",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/1303581663",
+      "lat": 51.2103179,
+      "lng": 9.7205683,
+      "name": "Hessisch Lichtenau-West",
+      "nummer": "76",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/1315331942",
+      "lat": 51.3151013,
+      "lng": 6.9592037,
+      "name": "Heiligenhaus",
+      "nummer": "35",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/1360912653",
+      "lat": 51.3648211,
+      "lng": 7.0711005,
+      "name": "Langenberg",
+      "nummer": "38",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/1393364692",
+      "lat": 51.5819014,
+      "lng": 8.2756793,
+      "name": "Rastplatz Klievermühle",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/1400878525",
+      "lat": 51.4599211,
+      "lng": 9.1229889,
+      "name": "Rastplatz Hoppenberg",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/1491277362",
+      "lat": 51.0976617,
+      "lng": 6.4776347,
+      "name": "Kreuz Holz",
+      "nummer": "12",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/1561496782",
+      "lat": 51.2810337,
+      "lng": 6.7791169,
+      "name": "Düsseldorf-Flughafen",
+      "nummer": "31",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/1613370600",
+      "lat": 51.2551216,
+      "lng": 6.4950326,
+      "name": "Neersen",
+      "nummer": "22",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/1633931995",
+      "lat": 51.5824476,
+      "lng": 8.2820496,
+      "name": "Rastplatz Völlinghauser Flur",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/1642148007",
+      "lat": 51.2783114,
+      "lng": 9.4026266,
+      "name": "Kassel-Bad Wilhelmshöhe",
+      "nummer": "68",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/1679929088",
+      "lat": 51.5404047,
+      "lng": 8.0149805,
+      "name": "Rastplatz Röllingsergraben",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/1743966639",
+      "lat": 51.5370952,
+      "lng": 8.8691891,
+      "name": "Blankenrode",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/1743967086",
+      "lat": 51.586745,
+      "lng": 8.3754644,
+      "name": "Rastplatz Berge",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/1753689661",
+      "lat": 51.5971651,
+      "lng": 8.5331068,
+      "name": "Rastplatz Steinhausen",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/1753699096",
+      "lat": 51.5286274,
+      "lng": 7.7350091,
+      "name": "Rastplatz Mühlhauser Tal",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/1753710604",
+      "lat": 51.5247262,
+      "lng": 7.7900407,
+      "name": "Rastplatz Buchenhain",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/1753710614",
+      "lat": 51.525304,
+      "lng": 7.7940594,
+      "name": "Rastplatz Grüntal",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/1815637617",
+      "lat": 51.0301416,
+      "lng": 6.4626443,
+      "name": "Dreieck Jackerath",
+      "nummer": "10",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/1961595669",
+      "lat": 51.3558767,
+      "lng": 7.0464401,
+      "name": "Dreieck Velbert-Nord",
+      "nummer": "37",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/2011990832",
+      "lat": 51.5445454,
+      "lng": 8.1009984,
+      "name": "Soest",
+      "nummer": "56",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/2011990843",
+      "lat": 51.5447048,
+      "lng": 8.099913,
+      "name": "Soest",
+      "nummer": "56",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/2282402795",
+      "lat": 51.5488995,
+      "lng": 8.1363982,
+      "name": "Raststätte Soester Börde",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/2283156094",
+      "lat": 51.5328312,
+      "lng": 7.8666555,
+      "name": "Raststätte Am Haarstrang",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/2283156101",
+      "lat": 51.5330901,
+      "lng": 7.8572365,
+      "name": "Raststätte Am Haarstrang",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/2303032851",
+      "lat": 51.2852982,
+      "lng": 9.3677166,
+      "name": "Rastplatz Firnsbachtal",
+      "nummer": null,
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/2628394851",
+      "lat": 50.8277664,
+      "lng": 6.1804808,
+      "name": "Broichweiden",
+      "nummer": "5a",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/2628394861",
+      "lat": 50.8279987,
+      "lng": 6.1804266,
+      "name": "Broichweiden",
+      "nummer": "5a",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/2928893244",
+      "lat": 51.2874512,
+      "lng": 6.6110681,
+      "name": "Osterath",
+      "nummer": "26",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/2937264222",
+      "lat": 51.5795623,
+      "lng": 8.7251217,
+      "name": "Kreuz Wünnenberg-Haaren",
+      "nummer": "61",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/2964963368",
+      "lat": 51.5256656,
+      "lng": 7.7152839,
+      "name": "Unna-Ost",
+      "nummer": "53",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/3226621994",
+      "lat": 51.034168,
+      "lng": 6.4791272,
+      "name": "Dreieck Jackerath",
+      "nummer": "10",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/3273074986",
+      "lat": 50.8104774,
+      "lng": 6.1716018,
+      "name": "Kreuz Aachen",
+      "nummer": "4",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/3363405278",
+      "lat": 50.9172748,
+      "lng": 6.3279128,
+      "name": "Jülich-West",
+      "nummer": "7",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/3421549643",
+      "lat": 50.798346,
+      "lng": 6.1695994,
+      "name": "Kreuz Aachen",
+      "nummer": "4",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/4490478170",
+      "lat": 51.2426109,
+      "lng": 9.6793021,
+      "name": "Helsa-Ost",
+      "nummer": "75",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/5742353440",
+      "lat": 51.0852065,
+      "lng": 6.4757681,
+      "name": "Kreuz Holz",
+      "nummer": "11",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/6593315481",
+      "lat": 50.7211425,
+      "lng": 6.1263543,
+      "name": "Aachen-Lichtenbusch",
+      "nummer": "2",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/7726299520",
+      "lat": 51.5970185,
+      "lng": 8.5846682,
+      "name": "Büren",
+      "nummer": "60",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
+      "osm": "node/7726299602",
+      "lat": 51.5971321,
+      "lng": 8.5849324,
+      "name": "Büren",
+      "nummer": "60",
+      "autobahnen": [
+        "A44"
+      ]
+    },
+    {
       "osm": "node/29630571",
       "lat": 52.2301326,
       "lng": 10.5305661,
@@ -25348,16 +29172,6 @@
       ]
     },
     {
-      "osm": "node/20865737",
-      "lat": 50.163473,
-      "lng": 9.0184812,
-      "name": "Langenselbolder Dreieck",
-      "nummer": "42;39",
-      "autobahnen": [
-        "A66"
-      ]
-    },
-    {
       "osm": "node/24498176",
       "lat": 50.1926299,
       "lng": 9.1097232,
@@ -25383,16 +29197,6 @@
       "lng": 9.2223202,
       "name": "Gelnhausen-Ost",
       "nummer": "44",
-      "autobahnen": [
-        "A66"
-      ]
-    },
-    {
-      "osm": "node/25265113",
-      "lat": 50.1423938,
-      "lng": 8.9914521,
-      "name": "Hanauer Kreuz",
-      "nummer": "43;38",
       "autobahnen": [
         "A66"
       ]
