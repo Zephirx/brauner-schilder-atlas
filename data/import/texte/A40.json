@@ -1,0 +1,64 @@
+[
+  {
+    "kandidaten": [
+      "grefrath-freilichtmuseum"
+    ],
+    "titel": "Niederrheinisches Freilichtmuseum Grefrath",
+    "kategorie": "museum",
+    "ort": "Grefrath",
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": true,
+    "koordinaten_ziel": {
+      "lat": 51.3365,
+      "lng": 6.349
+    },
+    "bundesland": "Nordrhein-Westfalen",
+    "artikel": {
+      "titel": "Niederrheinisches Freilichtmuseum",
+      "url": "https://de.wikipedia.org/wiki/Niederrheinisches_Freilichtmuseum"
+    },
+    "beschreibung": "Grefrath ist eine Gemeinde im Kreis Viersen am Niederrhein. Am Ortsrand liegt das Niederrheinische Freilichtmuseum, auf das die Tafel hinweist. Es zeigt, wie die Menschen am Niederrhein in früheren Jahrhunderten lebten und arbeiteten.\n\nMittelpunkt ist die Dorenburg, eine kleine Wasserburg, in der Ausstellungen zur Wohnkultur und zum Alltag untergebracht sind. Auf dem Gelände stehen historische Bauernhäuser, Scheunen, eine Bockwindmühle, eine Schmiede und weitere Gebäude aus der Region, die hierher versetzt wurden. Gärten und Felder mit alten Nutzpflanzen sowie Tiere alter Haustierrassen gehören dazu.\n\nEin Schwerpunkt des Museums ist die Spielzeugsammlung mit Puppen, Blechspielzeug und Spielen aus mehreren Generationen. An Aktionstagen werden alte Handwerke vorgeführt. Grefrath ist außerdem für sein Eisstadion bekannt. Für den Besuch sollte man zwei bis drei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "historischer-ortskern-wachtendonk"
+    ],
+    "titel": "Historischer Ortskern Wachtendonk",
+    "kategorie": "stadt",
+    "ort": "Wachtendonk",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Wachtendonk ist eine kleine Gemeinde im Kreis Kleve am Niederrhein, nicht weit von der niederländischen Grenze. Der Ort war im Mittelalter und in der frühen Neuzeit eine Festung und hat seinen historischen Ortskern weitgehend bewahrt. Er zählt zu den kleinsten Städten in Nordrhein-Westfalen.\n\nDer Ortskern ist kompakt und lässt sich gut zu Fuß erkunden. Backsteinhäuser mit Treppengiebeln, kleine Plätze, Gassen mit Kopfsteinpflaster und die katholische Pfarrkirche St. Michael prägen das Bild. Von der Burg Wachtendonk, die einst den Übergang über die Niers sicherte, sind Ruinen erhalten. Ein Rundweg mit Informationstafeln erzählt von der Geschichte des Ortes, der im Achtzigjährigen Krieg mehrfach belagert wurde.\n\nRund um Wachtendonk liegen die Niersauen mit Wiesen und Wäldern, die sich für Radtouren eignen. Der Naturpark Schwalm-Nette ist nicht weit. Für einen Spaziergang sollte man etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "historischer-stadtkern-kempen"
+    ],
+    "titel": "Historischer Stadtkern Kempen",
+    "kategorie": "stadt",
+    "ort": "Kempen",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Kempen ist eine Stadt im Kreis Viersen am Niederrhein. Sie hat eine gut erhaltene Altstadt, die von einem Ring aus Wallanlagen umgeben ist. Kempen ist die Geburtsstadt des Thomas von Kempen, eines Mystikers des 15. Jahrhunderts, dessen Buch Die Nachfolge Christi nach der Bibel zu den meistgelesenen christlichen Büchern gehört.\n\nAm Rand der Altstadt steht die Kurkölnische Burg, eine Backsteinburg aus dem 14. Jahrhundert mit drei mächtigen Türmen, die die Kölner Erzbischöfe errichten ließen. Das ehemalige Franziskanerkloster beherbergt das Kramer-Museum mit Kunst und Kunsthandwerk vom Niederrhein sowie das Museum für Niederrheinische Sakralkunst. Die Propsteikirche St. Mariae Geburt besitzt wertvolle Schnitzaltäre.\n\nIn den Gassen der Altstadt laden Cafés und Geschäfte zum Bummeln ein, und das Kuhtor ist ein erhaltenes Stadttor. Für einen Rundgang sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "industrieland-nrw-groesster-binnenhafen-europas"
+    ],
+    "titel": "Duisburger Hafen",
+    "kategorie": "industrie",
+    "ort": "Duisburg-Ruhrort",
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "koordinaten_ziel": {
+      "lat": 51.4545,
+      "lng": 6.73
+    },
+    "bundesland": "Nordrhein-Westfalen",
+    "artikel": {
+      "titel": "Duisburger Häfen",
+      "url": "https://de.wikipedia.org/wiki/Duisburger_H%C3%A4fen"
+    },
+    "beschreibung": "Die Tafel weist auf Duisburg hin, das den größten Binnenhafen Europas besitzt. An der Mündung der Ruhr in den Rhein liegen zahlreiche Hafenbecken, in denen Schiffe Kohle, Erz, Stahl, Container und andere Waren umschlagen. Duisburg ist ein wichtiger Knoten für den Güterverkehr zwischen Nordsee, Rhein und Ruhrgebiet.\n\nMittelpunkt des historischen Hafens ist Ruhrort, wo die Binnenschiffer früher zu Hause waren. Im Museum der Deutschen Binnenschifffahrt, untergebracht in einem früheren Hallenbad, erfährt man alles über die Schifffahrt auf Flüssen und Kanälen; im Hafen liegen Museumsschiffe, die man betreten kann. Der Innenhafen in der Innenstadt wurde zu einem modernen Viertel mit Museen, Restaurants und Speichern umgebaut.\n\nAm besten erlebt man den Hafen bei einer Hafenrundfahrt mit dem Schiff, die an Containerterminals, Kränen und Lagerhallen vorbeiführt. Für den Besuch sollte man etwa zwei Stunden einplanen."
+  }
+]

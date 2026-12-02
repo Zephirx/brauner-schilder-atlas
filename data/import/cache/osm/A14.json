@@ -1,0 +1,1843 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T10:00:27Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 5070727,
+      "lat": 53.8809293,
+      "lon": 11.5317602,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "37776",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "37777",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "37775",
+        "highway": "motorway_junction",
+        "name": "Kreuz Wismar",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10917158,
+      "lat": 51.4045029,
+      "lon": 12.3957525,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10354",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "20087",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10352",
+        "highway": "motorway_junction",
+        "name": "Leipzig-Mitte",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10929160,
+      "lat": 51.3193388,
+      "lon": 12.5206304,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10357",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "42723",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10356",
+        "highway": "motorway_junction",
+        "name": "Kleinpösna",
+        "ref": "27"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10929392,
+      "lat": 51.3110833,
+      "lon": 12.5498219,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "42723",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10358",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10357",
+        "highway": "motorway_junction",
+        "name": "Dreieck Parthenaue",
+        "ref": "28"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10934202,
+      "lat": 51.2576794,
+      "lon": 12.7391327,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10360",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10361",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "58399",
+        "highway": "motorway_junction",
+        "name": "Grimma",
+        "ref": "31"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10934972,
+      "lat": 51.2417311,
+      "lon": 12.8615029,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10361",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "42631",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10360",
+        "highway": "motorway_junction",
+        "name": "Mutzschen",
+        "ref": "32"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10935447,
+      "lat": 51.2004593,
+      "lon": 12.9673267,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Leisnig",
+        "ref": "33"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12369215,
+      "lat": 51.0900411,
+      "lon": 13.2393197,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "42626",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10366",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10365",
+        "highway": "motorway_junction",
+        "name": "Raststätte Hansens Holz"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12370006,
+      "lat": 51.3955651,
+      "lon": 12.4284844,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "20087",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10355",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10354",
+        "highway": "motorway_junction",
+        "name": "Leipzig-Messegelände",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 17084358,
+      "lat": 51.4073168,
+      "lon": 12.3810772,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10354",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "20087",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10352",
+        "highway": "motorway_junction",
+        "name": "Leipzig-Mitte",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 18345051,
+      "lat": 51.4142394,
+      "lon": 12.3366305,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10352",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10354",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10353",
+        "highway": "motorway_junction",
+        "name": "Parkplatz Birkenwald",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21539344,
+      "lat": 51.4108951,
+      "lon": 12.3619309,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10352",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10354",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10353",
+        "highway": "motorway_junction",
+        "name": "Parkplatz Birkenwald",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25532393,
+      "lat": 51.3681206,
+      "lon": 12.4715657,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10355",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10356",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "20087",
+        "hazmat": "designated",
+        "highway": "motorway_junction",
+        "name": "Leipzig-Nordost",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25533564,
+      "lat": 51.3990093,
+      "lon": 12.4152988,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "20087",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10355",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10354",
+        "highway": "motorway_junction",
+        "name": "Leipzig-Messegelände",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26684370,
+      "lat": 51.4151274,
+      "lon": 12.3070475,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10353",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10352",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10351",
+        "highway": "motorway_junction",
+        "name": "Leipzig-Nord",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26747347,
+      "lat": 51.3560228,
+      "lon": 12.4933484,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10356",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10357",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10355",
+        "highway": "motorway_junction",
+        "name": "Leipzig-Ost",
+        "ref": "26"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26911647,
+      "lat": 51.5558061,
+      "lon": 12.0057663,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43977",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43534",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "43532",
+        "highway": "motorway_junction",
+        "name": "Petersberg",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26912975,
+      "lat": 52.0856131,
+      "lon": 11.5378572,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43508",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43510",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "43506",
+        "highway": "motorway_junction",
+        "name": "Wanzleben",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26913104,
+      "lat": 52.0023888,
+      "lon": 11.6602085,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43514",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43975",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "43512",
+        "highway": "motorway_junction",
+        "name": "Schönebeck",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26913343,
+      "lat": 52.0037211,
+      "lon": 11.6596598,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43514",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43975",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "43512",
+        "highway": "motorway_junction",
+        "name": "Schönebeck",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26913366,
+      "lat": 52.0522091,
+      "lon": 11.6180099,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43512",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43514",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "43970",
+        "highway": "motorway_junction",
+        "name": "Magdeburg-Reform",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26913671,
+      "lat": 52.0686501,
+      "lon": 11.5614029,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43510",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43970",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "43508",
+        "highway": "motorway_junction",
+        "name": "Magdeburg-Sudenburg",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26913683,
+      "lat": 52.0835678,
+      "lon": 11.5399601,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43508",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43510",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "43506",
+        "highway": "motorway_junction",
+        "name": "Wanzleben",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26913721,
+      "lat": 52.1444523,
+      "lon": 11.5418966,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43506",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43508",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "43504",
+        "highway": "motorway_junction",
+        "name": "Magdeburg-Stadtfeld",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26949271,
+      "lat": 51.5739934,
+      "lon": 11.9004659,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43532",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43977",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "43530",
+        "highway": "motorway_junction",
+        "name": "Halle-Trotha",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26949802,
+      "lat": 51.6825755,
+      "lon": 11.77342,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43526",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43972",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "43522",
+        "highway": "motorway_junction",
+        "name": "Könnern",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26966951,
+      "lat": 51.6832744,
+      "lon": 11.7706374,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43526",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43972",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "43522",
+        "highway": "motorway_junction",
+        "name": "Könnern",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26967140,
+      "lat": 51.7351099,
+      "lon": 11.6677223,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43522",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43526",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "43520",
+        "highway": "motorway_junction",
+        "name": "Plötzkau",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27343222,
+      "lat": 51.242718,
+      "lon": 12.8584384,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10361",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "42631",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10360",
+        "highway": "motorway_junction",
+        "name": "Mutzschen",
+        "ref": "32"
+      }
+    },
+    {
+      "type": "node",
+      "id": 31356330,
+      "lat": 51.2572629,
+      "lon": 12.7250273,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10360",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10361",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "58399",
+        "highway": "motorway_junction",
+        "name": "Grimma",
+        "ref": "31"
+      }
+    },
+    {
+      "type": "node",
+      "id": 32035200,
+      "lat": 51.084188,
+      "lon": 13.2747283,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10366",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10367",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "42626",
+        "highway": "motorway_junction",
+        "name": "Nossen-Nord",
+        "ref": "36"
+      }
+    },
+    {
+      "type": "node",
+      "id": 33602859,
+      "lat": 51.2019081,
+      "lon": 12.9647462,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Leisnig",
+        "ref": "33"
+      }
+    },
+    {
+      "type": "node",
+      "id": 49426411,
+      "lat": 53.539667,
+      "lon": 11.4703632,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parkplatz Plater Berg",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 60211440,
+      "lat": 52.1990634,
+      "lon": 11.5499015,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43502",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43504",
+        "highway": "motorway_junction",
+        "name": "Dahlenwarsleben",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 89124705,
+      "lat": 51.4152314,
+      "lon": 12.3084015,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10353",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10352",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10351",
+        "hazmat": "designated",
+        "highway": "motorway_junction",
+        "name": "Leipzig-Nord",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 130101259,
+      "lat": 51.3693269,
+      "lon": 12.4690384,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10355",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10356",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "20087",
+        "hazmat": "designated",
+        "highway": "motorway_junction",
+        "name": "Leipzig-Nordost",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 165323796,
+      "lat": 51.4201566,
+      "lon": 12.2525982,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10351",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10353",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10350",
+        "hazmat": "designated",
+        "highway": "motorway_junction",
+        "name": "Schkeuditz",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 193965772,
+      "lat": 51.0833078,
+      "lon": 13.2789459,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10366",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10367",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "42626",
+        "highway": "motorway_junction",
+        "name": "Nossen-Nord",
+        "ref": "36"
+      }
+    },
+    {
+      "type": "node",
+      "id": 194021696,
+      "lat": 51.3180159,
+      "lon": 12.523029,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10357",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "42723",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10356",
+        "highway": "motorway_junction",
+        "name": "Kleinpösna",
+        "ref": "27"
+      }
+    },
+    {
+      "type": "node",
+      "id": 194513812,
+      "lat": 51.4190123,
+      "lon": 12.2622128,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10351",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10353",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10350",
+        "hazmat": "designated",
+        "highway": "motorway_junction",
+        "name": "Schkeuditz",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 194608334,
+      "lat": 51.5014976,
+      "lon": 12.0495611,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10347",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10348",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "43534",
+        "highway": "motorway_junction",
+        "name": "Halle/Peißen",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 194608345,
+      "lat": 51.5103148,
+      "lon": 12.0387552,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10347",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10348",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "43534",
+        "highway": "motorway_junction",
+        "name": "Halle/Peißen",
+        "ref": "17",
+        "wikidata": "Q4283280"
+      }
+    },
+    {
+      "type": "node",
+      "id": 194616419,
+      "lat": 51.5392636,
+      "lon": 12.0137995,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43534",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10347",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "43977",
+        "highway": "motorway_junction",
+        "name": "Halle-Tornau",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 194616487,
+      "lat": 51.5430423,
+      "lon": 12.0119819,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43534",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10347",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "43977",
+        "highway": "motorway_junction",
+        "name": "Halle-Tornau",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 194630155,
+      "lat": 51.7359728,
+      "lon": 11.6670457,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43522",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43526",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "43520",
+        "highway": "motorway_junction",
+        "name": "Plötzkau",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 194650580,
+      "lat": 51.8983334,
+      "lon": 11.6913239,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43516",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43518",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "43975",
+        "highway": "motorway_junction",
+        "name": "Calbe",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 194650849,
+      "lat": 51.8942,
+      "lon": 11.6888626,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43516",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43518",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "43975",
+        "highway": "motorway_junction",
+        "name": "Calbe",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 195397809,
+      "lat": 53.8762474,
+      "lon": 11.539373,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "37776",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "37777",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "37775",
+        "highway": "motorway_junction",
+        "name": "Kreuz Wismar",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 202003059,
+      "lat": 51.1081125,
+      "lon": 13.1837589,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Döbeln-Ost",
+        "ref": "35"
+      }
+    },
+    {
+      "type": "node",
+      "id": 202020508,
+      "lat": 51.114001,
+      "lon": 13.1751082,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Döbeln-Ost",
+        "ref": "35"
+      }
+    },
+    {
+      "type": "node",
+      "id": 202062355,
+      "lat": 51.286102,
+      "lon": 12.6402971,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10359",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "58399",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10358",
+        "highway": "motorway_junction",
+        "name": "Klinga",
+        "ref": "30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 202062420,
+      "lat": 51.2866356,
+      "lon": 12.6384477,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10359",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "58399",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10358",
+        "highway": "motorway_junction",
+        "name": "Klinga",
+        "ref": "30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 208734116,
+      "lat": 51.8486402,
+      "lon": 11.6833365,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43518",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43773",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "43516",
+        "highway": "motorway_junction",
+        "name": "Staßfurt",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 208734189,
+      "lat": 51.8500683,
+      "lon": 11.6847052,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43518",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43773",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "43516",
+        "highway": "motorway_junction",
+        "name": "Staßfurt",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 208765277,
+      "lat": 51.631504,
+      "lon": 11.8593501,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43528",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43530",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "43972",
+        "highway": "motorway_junction",
+        "name": "Löbejün",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 208765345,
+      "lat": 51.6330595,
+      "lon": 11.8571794,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43528",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43530",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "43972",
+        "highway": "motorway_junction",
+        "name": "Löbejün",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 208781417,
+      "lat": 51.5723004,
+      "lon": 11.9067945,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43532",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43977",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "43530",
+        "highway": "motorway_junction",
+        "name": "Halle-Trotha",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 249922270,
+      "lat": 53.5923141,
+      "lon": 11.5065467,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10673",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10674",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10672",
+        "highway": "motorway_junction",
+        "name": "Schwerin-Ost",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 256489802,
+      "lat": 53.6909437,
+      "lon": 11.5084278,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10674",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "37775",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10673",
+        "highway": "motorway_junction",
+        "name": "Schwerin-Nord",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 257413132,
+      "lat": 53.688331,
+      "lon": 11.5076436,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10674",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "37775",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10673",
+        "highway": "motorway_junction",
+        "name": "Schwerin-Nord",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 257414853,
+      "lat": 53.5933602,
+      "lon": 11.5070446,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10673",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10674",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10672",
+        "highway": "motorway_junction",
+        "name": "Schwerin-Ost",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 266385311,
+      "lat": 51.4404009,
+      "lon": 12.143616,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10349",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10350",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10348",
+        "highway": "motorway_junction",
+        "name": "Gröbers",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 267094799,
+      "lat": 51.0911555,
+      "lon": 13.2307244,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "42626",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10366",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10365",
+        "highway": "motorway_junction",
+        "name": "Raststätte Hansens Holz"
+      }
+    },
+    {
+      "type": "node",
+      "id": 293439438,
+      "lat": 52.0543729,
+      "lon": 11.6095211,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43512",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43514",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "43970",
+        "highway": "motorway_junction",
+        "name": "Magdeburg-Reform",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 297684545,
+      "lat": 51.3050791,
+      "lon": 12.598591,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10358",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10359",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "42723",
+        "highway": "motorway_junction",
+        "name": "Naunhof",
+        "ref": "29"
+      }
+    },
+    {
+      "type": "node",
+      "id": 305884766,
+      "lat": 51.3055773,
+      "lon": 12.5960028,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10358",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10359",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "42723",
+        "highway": "motorway_junction",
+        "name": "Naunhof",
+        "ref": "29"
+      }
+    },
+    {
+      "type": "node",
+      "id": 309438693,
+      "lat": 51.5592789,
+      "lon": 12.0021413,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43977",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43534",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "43532",
+        "highway": "motorway_junction",
+        "name": "Petersberg",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 309449504,
+      "lat": 52.0591962,
+      "lon": 11.5906213,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43970",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43512",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "43510",
+        "highway": "motorway_junction",
+        "name": "Sülzegrund",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 309449548,
+      "lat": 52.0606365,
+      "lon": 11.5843614,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43970",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43512",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "43510",
+        "highway": "motorway_junction",
+        "name": "Sülzegrund",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 311398640,
+      "lat": 51.2594924,
+      "lon": 12.7121161,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "58399",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10360",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10359",
+        "highway": "motorway_junction",
+        "name": "Raststätte Muldental"
+      }
+    },
+    {
+      "type": "node",
+      "id": 314426138,
+      "lat": 51.4400917,
+      "lon": 12.143982,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10349",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10350",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10348",
+        "highway": "motorway_junction",
+        "name": "Gröbers",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 317305787,
+      "lat": 51.2626139,
+      "lon": 12.701621,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "58399",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10360",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10359",
+        "highway": "motorway_junction",
+        "name": "Raststätte Muldental"
+      }
+    },
+    {
+      "type": "node",
+      "id": 321795545,
+      "lat": 51.4781493,
+      "lon": 12.0777986,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10348",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10349",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10347",
+        "highway": "motorway_junction",
+        "name": "Halle-Ost",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 321796208,
+      "lat": 51.4783421,
+      "lon": 12.0772961,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10348",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10349",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10347",
+        "highway": "motorway_junction",
+        "name": "Halle-Ost",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 663412728,
+      "lat": 51.1541784,
+      "lon": 13.1303887,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Döbeln-Nord",
+        "ref": "34"
+      }
+    },
+    {
+      "type": "node",
+      "id": 772976179,
+      "lat": 53.2280427,
+      "lon": 11.5862811,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parkplatz Meynbach"
+      }
+    },
+    {
+      "type": "node",
+      "id": 772976296,
+      "lat": 53.3472057,
+      "lon": 11.5178984,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Ludwigslust",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 772976398,
+      "lat": 52.5164369,
+      "lon": 11.7405323,
+      "tags": {
+        "construction": "motorway_junction",
+        "highway": "motorway_junction",
+        "name": "Lüderitz",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 800474424,
+      "lat": 51.0545365,
+      "lon": 13.3626488,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10368",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10367",
+        "highway": "motorway_junction",
+        "name": "Dreieck Nossen",
+        "ref": "38"
+      }
+    },
+    {
+      "type": "node",
+      "id": 800516118,
+      "lat": 51.0565368,
+      "lon": 13.3453308,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10367",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10368",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10366",
+        "highway": "motorway_junction",
+        "name": "Nossen-Ost",
+        "ref": "37"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1007657751,
+      "lat": 51.4269047,
+      "lon": 12.2060835,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10350",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10351",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10349",
+        "hazmat": "designated",
+        "highway": "motorway_junction",
+        "name": "Schkeuditzer Kreuz",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1052777015,
+      "lat": 52.1759629,
+      "lon": 11.5461867,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Magdeburg",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1086069804,
+      "lat": 52.2885284,
+      "lon": 11.6230655,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wolmirstedt",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1086083064,
+      "lat": 52.5176356,
+      "lon": 11.7419642,
+      "tags": {
+        "construction": "motorway_junction",
+        "highway": "motorway_junction",
+        "name": "Lüderitz",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1088135025,
+      "lat": 53.2969534,
+      "lon": 11.5273363,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Grabow",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1088135034,
+      "lat": 53.2234276,
+      "lon": 11.611999,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Groß Warnow",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1088135077,
+      "lat": 53.299344,
+      "lon": 11.5271792,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Grabow",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1088157516,
+      "lat": 53.3440918,
+      "lon": 11.5195683,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Ludwigslust",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1231084318,
+      "lat": 51.7996411,
+      "lon": 11.6826382,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43520",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43522",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "43773",
+        "highway": "motorway_junction",
+        "name": "Kreuz Bernburg",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1342724639,
+      "lat": 51.8096264,
+      "lon": 11.6846375,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43520",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43522",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "43773",
+        "highway": "motorway_junction",
+        "name": "Kreuz Bernburg",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1347139654,
+      "lat": 52.2031386,
+      "lon": 11.5469375,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "13.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43502",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43504",
+        "highway": "motorway_junction",
+        "name": "Dahlenwarsleben",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1347946345,
+      "lat": 52.1437251,
+      "lon": 11.5414308,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Magdeburg-Stadtfeld",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1348061539,
+      "lat": 52.0739585,
+      "lon": 11.551545,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Magdeburg-Sudenburg",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1359819288,
+      "lat": 51.4299034,
+      "lon": 12.1866178,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10350",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10351",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10349",
+        "hazmat": "designated",
+        "highway": "motorway_junction",
+        "name": "Schkeuditzer Kreuz",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1360259661,
+      "lat": 52.1595841,
+      "lon": 11.5445878,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43504",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43506",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "43502",
+        "highway": "motorway_junction",
+        "name": "Kreuz Magdeburg",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1490493884,
+      "lat": 53.5325141,
+      "lon": 11.4676429,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parkplatz Plater Berg",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1495407551,
+      "lat": 52.3316647,
+      "lon": 11.6165287,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Colbitz",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1667153867,
+      "lat": 53.8038514,
+      "lon": 11.6086344,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "37775",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "37776",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10674",
+        "highway": "motorway_junction",
+        "name": "Jesendorf",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1667153879,
+      "lat": 53.8080175,
+      "lon": 11.6052291,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "37775",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "37776",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10674",
+        "highway": "motorway_junction",
+        "name": "Jesendorf",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1725514435,
+      "lat": 51.0575267,
+      "lon": 13.3425361,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10367",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10368",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10366",
+        "highway": "motorway_junction",
+        "name": "Nossen-Ost",
+        "ref": "37"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1788019223,
+      "lat": 52.288738,
+      "lon": 11.6230609,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wolmirstedt",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1806270643,
+      "lat": 53.790348,
+      "lon": 11.6067395,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parkplatz Pröbbower See",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1806270742,
+      "lat": 53.7921652,
+      "lon": 11.6078535,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parkplatz Pröbbower See",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1845404619,
+      "lat": 51.3113802,
+      "lon": 12.5462613,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "42723",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10358",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10357",
+        "destination": "Leipzig;Göttingen",
+        "highway": "motorway_junction",
+        "name": "Dreieck Parthenaue",
+        "ref": "28"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2026252160,
+      "lat": 52.332305,
+      "lon": 11.6160147,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Colbitz",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2350704565,
+      "lat": 51.1879884,
+      "lon": 13.0120155,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Mühlenberg"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2350704748,
+      "lat": 51.1891582,
+      "lon": 13.0068131,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Mühlenberg"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2350934795,
+      "lat": 51.157148,
+      "lon": 13.1162335,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Döbeln-Nord",
+        "ref": "34"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2406696229,
+      "lat": 51.3551619,
+      "lon": 12.4946637,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10356",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10357",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10355",
+        "highway": "motorway_junction",
+        "name": "Leipzig-Ost",
+        "ref": "26"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2431888038,
+      "lat": 53.4175217,
+      "lon": 11.5221863,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Schwerin",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2431888039,
+      "lat": 53.4296611,
+      "lon": 11.5167609,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Schwerin",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3152539258,
+      "lat": 53.1574133,
+      "lon": 11.7300531,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Karstädt",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3152542448,
+      "lat": 53.1549725,
+      "lon": 11.7319636,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Karstädt",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3916174304,
+      "lat": 53.2233058,
+      "lon": 11.6151707,
+      "tags": {
+        "destination": "Groß Warnow;Grabow-Süd",
+        "highway": "motorway_junction",
+        "name": "Groß Warnow",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4066974806,
+      "lat": 52.4036054,
+      "lon": 11.6374619,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Tangerhütte",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4066974807,
+      "lat": 52.4044496,
+      "lon": 11.6383014,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Tangerhütte",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4070058783,
+      "lat": 52.5316057,
+      "lon": 11.7613355,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Buchholzer Rollberg"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4070058904,
+      "lat": 52.5351919,
+      "lon": 11.7645654,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Buchholzer Rollberg"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4070058962,
+      "lat": 52.5683929,
+      "lon": 11.7774909,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Stendal-Süd",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4330715890,
+      "lat": 53.38223,
+      "lon": 11.5250505,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parkplatz Ludwigsluster Kanal",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4330715891,
+      "lat": 53.3840325,
+      "lon": 11.5263253,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parkplatz Ludwigsluster Kanal",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4806662394,
+      "lat": 53.2262953,
+      "lon": 11.5925499,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parkplatz Meynbach"
+      }
+    }
+  ]
+}

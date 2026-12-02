@@ -1,0 +1,1141 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T11:24:09Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 370284,
+      "lat": 50.8893115,
+      "lon": 7.0927037,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11817",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11818",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11816",
+        "highway": "motorway_junction",
+        "name": "Flughafen",
+        "ref": "34"
+      }
+    },
+    {
+      "type": "node",
+      "id": 370454,
+      "lat": 50.9107031,
+      "lon": 7.066062,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11820",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11821",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11819",
+        "highway": "motorway_junction",
+        "name": "Rath",
+        "ref": "32"
+      }
+    },
+    {
+      "type": "node",
+      "id": 401796,
+      "lat": 50.8202074,
+      "lon": 7.1071505,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "20100",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11815",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11814",
+        "highway": "motorway_junction",
+        "name": "Spich",
+        "ref": "37"
+      }
+    },
+    {
+      "type": "node",
+      "id": 406516,
+      "lat": 50.8817615,
+      "lon": 7.0944805,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11817",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11818",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11816",
+        "highway": "motorway_junction",
+        "name": "Flughafen",
+        "ref": "34"
+      }
+    },
+    {
+      "type": "node",
+      "id": 406528,
+      "lat": 50.8557242,
+      "lon": 7.0973242,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11816",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11817",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11815",
+        "highway": "motorway_junction",
+        "name": "Wahn",
+        "ref": "35"
+      }
+    },
+    {
+      "type": "node",
+      "id": 447680,
+      "lat": 50.8167925,
+      "lon": 7.1142255,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "20100",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11815",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11814",
+        "highway": "motorway_junction",
+        "name": "Spich",
+        "ref": "37"
+      }
+    },
+    {
+      "type": "node",
+      "id": 447689,
+      "lat": 50.8102975,
+      "lon": 7.1294572,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11814",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "20100",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11813",
+        "highway": "motorway_junction",
+        "name": "Troisdorf",
+        "ref": "38"
+      }
+    },
+    {
+      "type": "node",
+      "id": 447704,
+      "lat": 50.8080028,
+      "lon": 7.1341928,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11814",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "20100",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11813",
+        "highway": "motorway_junction",
+        "name": "Troisdorf",
+        "ref": "38"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2702265,
+      "lat": 50.7905485,
+      "lon": 7.1490556,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11813",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11814",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11812",
+        "highway": "motorway_junction",
+        "name": "Dreieck Sankt Augustin-West",
+        "ref": "39"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11132640,
+      "lat": 50.7285642,
+      "lon": 7.1568007,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11809",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11811",
+        "highway": "motorway_junction",
+        "name": "Kreuz Bonn-Ost",
+        "ref": "43"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21185787,
+      "lat": 50.7893776,
+      "lon": 7.1499379,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11813",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11814",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11812",
+        "highway": "motorway_junction",
+        "name": "Dreieck Sankt Augustin-West",
+        "ref": "39",
+        "wikidata": "Q13574215",
+        "wikimedia_commons": "Category:Autobahndreieck Sankt Augustin-West",
+        "wikipedia": "de:Autobahndreieck Sankt Augustin-West"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21185842,
+      "lat": 50.7518812,
+      "lon": 7.1415572,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39506",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11812",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11811",
+        "highway": "motorway_junction",
+        "name": "Bonn-Vilich",
+        "ref": "41"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21185850,
+      "lat": 50.7490306,
+      "lon": 7.1422824,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39506",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11812",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11811",
+        "highway": "motorway_junction",
+        "name": "Bonn-Vilich",
+        "ref": "41"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25734116,
+      "lat": 51.3734614,
+      "lon": 6.7751039,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11831",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11832",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11830",
+        "highway": "motorway_junction",
+        "name": "Duisburg-Großenbaum",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25734148,
+      "lat": 51.3863963,
+      "lon": 6.7740971,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11832",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11833",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11831",
+        "highway": "motorway_junction",
+        "name": "Duisburg-Buchholz",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25734257,
+      "lat": 51.4032074,
+      "lon": 6.7723422,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11833",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11834",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11832",
+        "highway": "motorway_junction",
+        "name": "Duisburg-Wanheimerort",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25734448,
+      "lat": 51.433971,
+      "lon": 6.7761827,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11836",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11837",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11835",
+        "highway": "motorway_junction",
+        "name": "Duisburg Duissern",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 39039412,
+      "lat": 51.0429385,
+      "lon": 6.9551615,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11822",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11823",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39507",
+        "highway": "motorway_junction",
+        "name": "Kreuz Leverkusen-West",
+        "ref": "28"
+      }
+    },
+    {
+      "type": "node",
+      "id": 39039423,
+      "lat": 51.0862715,
+      "lon": 6.9296926,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Monheim-Süd",
+        "ref": "26"
+      }
+    },
+    {
+      "type": "node",
+      "id": 39081885,
+      "lat": 51.0946295,
+      "lon": 6.9275024,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11825",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40058",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11824",
+        "highway": "motorway_junction",
+        "name": "Monheim",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 39082482,
+      "lat": 51.0783568,
+      "lon": 6.9359202,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11824",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11825",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11823",
+        "highway": "motorway_junction",
+        "name": "Kreuz Monheim-Süd",
+        "ref": "26"
+      }
+    },
+    {
+      "type": "node",
+      "id": 40244405,
+      "lat": 51.1196631,
+      "lon": 6.9133132,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11826",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40059",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40058",
+        "highway": "motorway_junction",
+        "name": "Richrath",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 53293558,
+      "lat": 51.0573139,
+      "lon": 6.9392417,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11823",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11824",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11822",
+        "highway": "motorway_junction",
+        "name": "Leverkusen-Rheindorf",
+        "ref": "27"
+      }
+    },
+    {
+      "type": "node",
+      "id": 53293562,
+      "lat": 51.0580179,
+      "lon": 6.9402561,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11823",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11824",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11822",
+        "highway": "motorway_junction",
+        "name": "Leverkusen-Rheindorf",
+        "ref": "27"
+      }
+    },
+    {
+      "type": "node",
+      "id": 53318076,
+      "lat": 51.0368886,
+      "lon": 6.9633563,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11822",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11823",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39507",
+        "highway": "motorway_junction",
+        "name": "Kreuz Leverkusen-West",
+        "ref": "28"
+      }
+    },
+    {
+      "type": "node",
+      "id": 57899007,
+      "lat": 50.8611384,
+      "lon": 7.0964455,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11816",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11817",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11815",
+        "highway": "motorway_junction",
+        "name": "Wahn",
+        "ref": "35"
+      }
+    },
+    {
+      "type": "node",
+      "id": 61085607,
+      "lat": 51.0995907,
+      "lon": 6.9263791,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11825",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40058",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11824",
+        "highway": "motorway_junction",
+        "name": "Monheim",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 69291798,
+      "lat": 50.7476363,
+      "lon": 7.1422293,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11811",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39506",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11809",
+        "highway": "motorway_junction",
+        "name": "Bonn-Pützchen",
+        "ref": "42"
+      }
+    },
+    {
+      "type": "node",
+      "id": 76745589,
+      "lat": 51.3717258,
+      "lon": 6.7743892,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Duisburg-Großenbaum",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 79526924,
+      "lat": 51.4673224,
+      "lon": 6.7673703,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11839",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11840",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11838",
+        "highway": "motorway_junction",
+        "name": "Duisburg-Ruhrort",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 193246285,
+      "lat": 51.1535051,
+      "lon": 6.8909584,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11827",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11828",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40059",
+        "highway": "motorway_junction",
+        "name": "Düsseldorf-Garath",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 246449926,
+      "lat": 50.8437098,
+      "lon": 7.0966077,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11815",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11816",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "20100",
+        "highway": "motorway_junction",
+        "name": "Lind",
+        "ref": "36"
+      }
+    },
+    {
+      "type": "node",
+      "id": 246449929,
+      "lat": 50.8445298,
+      "lon": 7.096673,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11815",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11816",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "20100",
+        "highway": "motorway_junction",
+        "name": "Lind",
+        "ref": "36"
+      }
+    },
+    {
+      "type": "node",
+      "id": 251380322,
+      "lat": 51.4642219,
+      "lon": 6.7684355,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11838",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11839",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11837",
+        "highway": "motorway_junction",
+        "name": "Duisburg-Meiderich",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 253930884,
+      "lat": 51.4444228,
+      "lon": 6.7782869,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11837",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11838",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11836",
+        "highway": "motorway_junction",
+        "name": "Kreuz Duisburg",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 255108558,
+      "lat": 51.1765366,
+      "lon": 6.8847661,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11828",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11829",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11827",
+        "highway": "motorway_junction",
+        "name": "Düsseldorf-Benrath",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 262876702,
+      "lat": 51.5364067,
+      "lon": 6.7493364,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11845",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11846",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11844",
+        "highway": "motorway_junction",
+        "name": "Dinslaken-Hiesfeld",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 262881359,
+      "lat": 51.4885616,
+      "lon": 6.7675353,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11841",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39508",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11840",
+        "highway": "motorway_junction",
+        "name": "Duisburg-Alt-Hamborn",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 262887528,
+      "lat": 51.514324,
+      "lon": 6.7586212,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11843",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11844",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39508",
+        "highway": "motorway_junction",
+        "name": "Duisburg-Fahrn",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 262888107,
+      "lat": 51.530305,
+      "lon": 6.7581805,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11844",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11845",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11843",
+        "highway": "motorway_junction",
+        "name": "Duisburg-Walsum",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 270997333,
+      "lat": 51.4698664,
+      "lon": 6.7654142,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11839",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11840",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11838",
+        "highway": "motorway_junction",
+        "name": "Duisburg-Ruhrort",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 273717333,
+      "lat": 51.4199701,
+      "lon": 6.7705874,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11834",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11835",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11833",
+        "highway": "motorway_junction",
+        "name": "Duisburg-Hochfeld",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 275626356,
+      "lat": 51.5414004,
+      "lon": 6.7444892,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11845",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11846",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11844",
+        "highway": "motorway_junction",
+        "name": "Dinslaken-Hiesfeld",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 344297310,
+      "lat": 51.4806356,
+      "lon": 6.7706092,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11840",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11841",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11839",
+        "highway": "motorway_junction",
+        "name": "Kreuz Duisburg-Nord",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 385989482,
+      "lat": 50.8965155,
+      "lon": 7.086846,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11818",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11819",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11817",
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 446783407,
+      "lat": 50.8997333,
+      "lon": 7.0809549,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11818",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11819",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11817",
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 612580917,
+      "lat": 51.3543457,
+      "lon": 6.759455,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Duisburg-Süd",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1382975310,
+      "lat": 51.3522987,
+      "lon": 6.7573177,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Duisburg-Süd",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1382975319,
+      "lat": 51.3512099,
+      "lon": 6.7565787,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Duisburg-Süd",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1458612984,
+      "lat": 50.9044101,
+      "lon": 7.0725198,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11819",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11820",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11818",
+        "highway": "motorway_junction",
+        "name": "Dreieck Porz",
+        "ref": "33",
+        "wikidata": "Q785592",
+        "wikimedia_commons": "Category:Autobahndreieck Porz",
+        "wikipedia": "de:Autobahndreieck Porz"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1486059107,
+      "lat": 50.7594352,
+      "lon": 7.1385999,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11812",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11813",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39506",
+        "highway": "motorway_junction",
+        "name": "Dreieck Bonn-Nordost",
+        "ref": "40"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1545944974,
+      "lat": 51.1864464,
+      "lon": 6.8726325,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11829",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11828",
+        "highway": "motorway_junction",
+        "name": "Dreieck Düsseldorf-Süd",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1557326428,
+      "lat": 50.7670471,
+      "lon": 7.1402203,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11812",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11813",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39506",
+        "highway": "motorway_junction",
+        "name": "Dreieck Bonn-Nordost",
+        "ref": "40"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1578037392,
+      "lat": 51.4238937,
+      "lon": 6.7703773,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11835",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11836",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11834",
+        "highway": "motorway_junction",
+        "name": "Duisburg-Zentrum",
+        "note": "Gültigkeit TMC-Daten unklar, da Anschlussstelle verschoben (Dezember 2011); alte Daten übernommen --> bitte prüfen",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1629682552,
+      "lat": 51.5045913,
+      "lon": 6.7627661,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39508",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11843",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11841",
+        "highway": "motorway_junction",
+        "name": "Duisburg-Marxloh",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1629978280,
+      "lat": 51.4949122,
+      "lon": 6.7644877,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39508",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11843",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11841",
+        "highway": "motorway_junction",
+        "name": "Duisburg-Marxloh",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1633809777,
+      "lat": 51.5245661,
+      "lon": 6.759131,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11844",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11845",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11843",
+        "highway": "motorway_junction",
+        "name": "Duisburg-Walsum",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1644806921,
+      "lat": 51.1141847,
+      "lon": 6.9163022,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11826",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40059",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40058",
+        "highway": "motorway_junction",
+        "name": "Richrath",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1691740089,
+      "lat": 51.4486662,
+      "lon": 6.7786595,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11837",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11838",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11836",
+        "highway": "motorway_junction",
+        "name": "Kreuz Duisburg",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1773968411,
+      "lat": 51.1773245,
+      "lon": 6.8841921,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11828",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11829",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11827",
+        "highway": "motorway_junction",
+        "name": "Düsseldorf-Benrath",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1815917089,
+      "lat": 51.4838933,
+      "lon": 6.7706454,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Duisburg-Alt-Hamborn",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1860528764,
+      "lat": 51.4087108,
+      "lon": 6.7713654,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11833",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11834",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11832",
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Duisburg-Wanheimerort",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2027972284,
+      "lat": 51.4630236,
+      "lon": 6.7692613,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11838",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11839",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11837",
+        "highway": "motorway_junction",
+        "name": "Duisburg-Meiderich",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2059801075,
+      "lat": 51.3559312,
+      "lon": 6.7607741,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Duisburg-Süd",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2152963083,
+      "lat": 51.5077377,
+      "lon": 6.7600431,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11843",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11844",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39508",
+        "highway": "motorway_junction",
+        "name": "Duisburg-Fahrn",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2199409714,
+      "lat": 51.4410092,
+      "lon": 6.7761801,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11836",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11837",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11835",
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Duisburg Duissern",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2401163770,
+      "lat": 51.4270771,
+      "lon": 6.7708898,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11835",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11836",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11834",
+        "highway": "motorway_junction",
+        "name": "Duisburg-Zentrum",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2652346914,
+      "lat": 51.1518899,
+      "lon": 6.8916533,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11827",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11828",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40059",
+        "highway": "motorway_junction",
+        "name": "Düsseldorf-Garath",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8245479643,
+      "lat": 50.9290575,
+      "lon": 7.0547139,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10908",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10909",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10907",
+        "highway": "motorway_junction",
+        "name": "Dreieck Köln-Heumar",
+        "ref": "28"
+      }
+    }
+  ]
+}

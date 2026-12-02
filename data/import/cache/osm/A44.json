@@ -1,0 +1,2531 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T11:41:35Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 164721,
+      "lat": 51.278974,
+      "lon": 6.8100529,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11337",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39822",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39821",
+        "highway": "motorway_junction",
+        "name": "Kreuz Düsseldorf-Nord",
+        "ref": "32"
+      }
+    },
+    {
+      "type": "node",
+      "id": 164737,
+      "lat": 51.2909279,
+      "lon": 6.7950171,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11337",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39822",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39821",
+        "highway": "motorway_junction",
+        "name": "Kreuz Düsseldorf-Nord",
+        "ref": "32"
+      }
+    },
+    {
+      "type": "node",
+      "id": 164754,
+      "lat": 51.2880516,
+      "lon": 6.8028719,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Düsseldorf-Nord",
+        "ref": "32"
+      }
+    },
+    {
+      "type": "node",
+      "id": 164821,
+      "lat": 51.2715363,
+      "lon": 6.7597455,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11335",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39820",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11334",
+        "highway": "motorway_junction",
+        "name": "Düsseldorf-Stockum",
+        "ref": "30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 717360,
+      "lat": 51.5534827,
+      "lon": 8.8027876,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "40013",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11364",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11363",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Sintfeld-Nord",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 717506,
+      "lat": 51.5371003,
+      "lon": 8.8747903,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "40014",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "55769",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11364",
+        "highway": "motorway_junction",
+        "name": "Blankenrode",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 718635,
+      "lat": 51.4836501,
+      "lon": 9.0338605,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "59718",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11368",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11367",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Am Quast",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 719404,
+      "lat": 51.4142361,
+      "lon": 9.1620077,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "59721",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11369",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59720",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Schoren",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 719552,
+      "lat": 51.381377,
+      "lon": 9.2524101,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11370",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59722",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11369",
+        "highway": "motorway_junction",
+        "name": "Raststätte Bühleck",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 906159,
+      "lat": 51.5537931,
+      "lon": 8.165216,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11359",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40003",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11358",
+        "highway": "motorway_junction",
+        "name": "Soest-Ost",
+        "ref": "57"
+      }
+    },
+    {
+      "type": "node",
+      "id": 911872,
+      "lat": 51.5951035,
+      "lon": 8.4920313,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "40009",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11361",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40007",
+        "highway": "motorway_junction",
+        "name": "Tank- und Rastanlage Hellweg",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 911913,
+      "lat": 51.59708,
+      "lon": 8.5153172,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11361",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40010",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40009",
+        "highway": "motorway_junction",
+        "name": "Geseke",
+        "ref": "59"
+      }
+    },
+    {
+      "type": "node",
+      "id": 924074,
+      "lat": 51.3407165,
+      "lon": 9.2831682,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "59723",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11371",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59722",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Rohrberg",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 925248,
+      "lat": 51.3213827,
+      "lon": 9.2840692,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11371",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59724",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59723",
+        "highway": "motorway_junction",
+        "name": "Zierenberg",
+        "ref": "67"
+      }
+    },
+    {
+      "type": "node",
+      "id": 933178,
+      "lat": 51.3108677,
+      "lon": 9.2963053,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "59725",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59726",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59724",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Roterain",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 935755,
+      "lat": 51.2840532,
+      "lon": 9.3700298,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "59727",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11372",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59726",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Hirzstein",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 936576,
+      "lat": 51.262283,
+      "lon": 9.4588148,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11373",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11374",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59729",
+        "highway": "motorway_junction",
+        "name": "Kreuz Kassel-West",
+        "ref": "69"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12449832,
+      "lat": 51.2791875,
+      "lon": 9.3932095,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11372",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59728",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59727",
+        "highway": "motorway_junction",
+        "name": "Kassel-Bad Wilhelmshöhe",
+        "ref": "68"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12450203,
+      "lat": 51.3210017,
+      "lon": 9.2841193,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11371",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59724",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59723",
+        "highway": "motorway_junction",
+        "name": "Zierenberg",
+        "ref": "67"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12450287,
+      "lat": 51.3566645,
+      "lon": 9.2789814,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "59722",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59723",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11370",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Bärenberg",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12450401,
+      "lat": 51.3825464,
+      "lon": 9.2337083,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Raststätte Bühleck",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12450843,
+      "lat": 51.417717,
+      "lon": 9.159513,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "59720",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59721",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59719",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Am roten Ufer",
+        "noref": "yes",
+        "note:de": "Laut TMC-Daten liegt hier ein Parkplatz namens \"Am roten Ufer\"."
+      }
+    },
+    {
+      "type": "node",
+      "id": 12450890,
+      "lat": 51.489992,
+      "lon": 9.0188118,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11367",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59718",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11366",
+        "highway": "motorway_junction",
+        "name": "Diemelstadt",
+        "ref": "64"
+      }
+    },
+    {
+      "type": "node",
+      "id": 18640451,
+      "lat": 51.2607285,
+      "lon": 9.5138985,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11374",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11373",
+        "highway": "motorway_junction",
+        "name": "Dreieck Kassel-Süd",
+        "ref": "70"
+      }
+    },
+    {
+      "type": "node",
+      "id": 20984794,
+      "lat": 51.2943007,
+      "lon": 6.8863516,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11340",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11341",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11339",
+        "highway": "motorway_junction",
+        "name": "Ratingen-Ost",
+        "ref": "34"
+      }
+    },
+    {
+      "type": "node",
+      "id": 20984927,
+      "lat": 51.2830293,
+      "lon": 6.8062819,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Düsseldorf-Nord",
+        "ref": "32"
+      }
+    },
+    {
+      "type": "node",
+      "id": 20984940,
+      "lat": 51.2925629,
+      "lon": 6.6431677,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11332",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11333",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11331",
+        "highway": "motorway_junction",
+        "name": "Kreuz Meerbusch",
+        "ref": "27"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21281301,
+      "lat": 50.8983127,
+      "lon": 6.2754874,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11316",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11317",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11315",
+        "highway": "motorway_junction",
+        "name": "Aldenhoven",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21281324,
+      "lat": 50.8670119,
+      "lon": 6.221987,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11315",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11316",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39281",
+        "highway": "motorway_junction",
+        "name": "Alsdorf",
+        "ref": "5b"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21287705,
+      "lat": 51.4911319,
+      "lon": 9.0078584,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11367",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59718",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11366",
+        "highway": "motorway_junction",
+        "name": "Diemelstadt",
+        "ref": "64"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21293755,
+      "lat": 50.9111276,
+      "lon": 6.3183378,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11317",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11318",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11316",
+        "highway": "motorway_junction",
+        "name": "Jülich-West",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21293773,
+      "lat": 50.8966512,
+      "lon": 6.2734027,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11316",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11317",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11315",
+        "highway": "motorway_junction",
+        "name": "Aldenhoven",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 24959637,
+      "lat": 51.554847,
+      "lon": 8.7961473,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "40013",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11364",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11363",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Sintfeld-Süd",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 24959646,
+      "lat": 51.5411992,
+      "lon": 8.8356729,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11364",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40014",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40013",
+        "highway": "motorway_junction",
+        "name": "Lichtenau",
+        "ref": "62"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25492087,
+      "lat": 51.5839989,
+      "lon": 8.713294,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11363",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40013",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40012",
+        "highway": "motorway_junction",
+        "name": "Kreuz Wünnenberg-Haaren",
+        "ref": "61"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25494657,
+      "lat": 51.5833176,
+      "lon": 8.304563,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11360",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40007",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40006",
+        "highway": "motorway_junction",
+        "name": "Erwitte / Anröchte",
+        "ref": "58"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25494691,
+      "lat": 51.5937236,
+      "lon": 8.4835382,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "40009",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11361",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40007",
+        "highway": "motorway_junction",
+        "name": "Tank- und Rastanlage Hellweg",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25494805,
+      "lat": 51.5218187,
+      "lon": 7.7009873,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11353",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39494",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11352",
+        "highway": "motorway_junction",
+        "name": "Unna-Ost",
+        "ref": "53"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25494843,
+      "lat": 51.5333087,
+      "lon": 7.8858839,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11355",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "55875",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11354",
+        "highway": "motorway_junction",
+        "name": "Kreuz Werl",
+        "ref": "54"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27294575,
+      "lat": 50.9655209,
+      "lon": 6.3642471,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11319",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11320",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11318",
+        "highway": "motorway_junction",
+        "name": "Jülich-Ost",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 28200250,
+      "lat": 50.9650334,
+      "lon": 6.3634401,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11319",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11320",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11318",
+        "highway": "motorway_junction",
+        "name": "Jülich-Ost",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 28344114,
+      "lat": 51.52172,
+      "lon": 7.665337,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11352",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11353",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11351",
+        "highway": "motorway_junction",
+        "name": "Kreuz Dortmund/Unna",
+        "ref": "52"
+      }
+    },
+    {
+      "type": "node",
+      "id": 32188208,
+      "lat": 51.5220544,
+      "lon": 7.6513663,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11352",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11353",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11351",
+        "highway": "motorway_junction",
+        "name": "Kreuz Dortmund/Unna",
+        "note": "erst hier beginnt die A 44",
+        "ref": "52"
+      }
+    },
+    {
+      "type": "node",
+      "id": 32532555,
+      "lat": 51.2871636,
+      "lon": 6.5590727,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11330",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39955",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11329",
+        "highway": "motorway_junction",
+        "name": "Krefeld-Fichtenhain",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 33711364,
+      "lat": 51.5887351,
+      "lon": 8.6511711,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "40012",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11363",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11362",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Wewelsburg",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 34018014,
+      "lat": 51.2739711,
+      "lon": 6.7718714,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11336",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39821",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39820",
+        "highway": "motorway_junction",
+        "name": "Düsseldorf-Flughafen",
+        "ref": "31"
+      }
+    },
+    {
+      "type": "node",
+      "id": 35017272,
+      "lat": 51.2692222,
+      "lon": 6.740755,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11335",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39820",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11334",
+        "highway": "motorway_junction",
+        "name": "Düsseldorf-Stockum",
+        "ref": "30",
+        "source:name": "traffic_sign",
+        "source:ref": "traffic_sign"
+      }
+    },
+    {
+      "type": "node",
+      "id": 36166990,
+      "lat": 51.5522685,
+      "lon": 8.1568395,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11359",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40003",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11358",
+        "highway": "motorway_junction",
+        "name": "Soest-Ost",
+        "ref": "57"
+      }
+    },
+    {
+      "type": "node",
+      "id": 36682368,
+      "lat": 51.2932781,
+      "lon": 6.6489116,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11333",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39818",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11332",
+        "highway": "motorway_junction",
+        "name": "Lank-Latum",
+        "ref": "28"
+      }
+    },
+    {
+      "type": "node",
+      "id": 36684224,
+      "lat": 51.2901756,
+      "lon": 6.6288483,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11332",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11333",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11331",
+        "highway": "motorway_junction",
+        "name": "Kreuz Meerbusch",
+        "ref": "27"
+      }
+    },
+    {
+      "type": "node",
+      "id": 36743853,
+      "lat": 50.8642135,
+      "lon": 6.2182504,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11315",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11316",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39281",
+        "highway": "motorway_junction",
+        "name": "Alsdorf",
+        "ref": "5b"
+      }
+    },
+    {
+      "type": "node",
+      "id": 36978656,
+      "lat": 51.2931165,
+      "lon": 6.6573092,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11333",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39818",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11332",
+        "highway": "motorway_junction",
+        "name": "Lank-Latum",
+        "ref": "28"
+      }
+    },
+    {
+      "type": "node",
+      "id": 48869823,
+      "lat": 51.0096625,
+      "lon": 6.4074593,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11320",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39953",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11319",
+        "highway": "motorway_junction",
+        "name": "Titz",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 53220602,
+      "lat": 51.2702643,
+      "lon": 6.7267146,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11334",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11335",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39841",
+        "highway": "motorway_junction",
+        "name": "Düsseldorf-Messe/Arena",
+        "ref": "29"
+      }
+    },
+    {
+      "type": "node",
+      "id": 53220627,
+      "lat": 51.2720292,
+      "lon": 6.7207234,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11334",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11335",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39841",
+        "highway": "motorway_junction",
+        "name": "Düsseldorf-Messe/Arena",
+        "ref": "29"
+      }
+    },
+    {
+      "type": "node",
+      "id": 60276298,
+      "lat": 51.2865685,
+      "lon": 6.5195299,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11329",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11330",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11328",
+        "highway": "motorway_junction",
+        "name": "Krefeld-Forstwald",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 68745485,
+      "lat": 51.4036731,
+      "lon": 7.0841966,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "47832",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "47833",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "21890",
+        "highway": "motorway_junction",
+        "name": "Essen-Überruhr",
+        "ref": "40"
+      }
+    },
+    {
+      "type": "node",
+      "id": 68745499,
+      "lat": 51.3886071,
+      "lon": 7.0822516,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "21890",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "47832",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "47838",
+        "highway": "motorway_junction",
+        "name": "Essen-Kupferdreh",
+        "ref": "39"
+      }
+    },
+    {
+      "type": "node",
+      "id": 68745503,
+      "lat": 51.3849339,
+      "lon": 7.0792732,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "47838",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "21890",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "47837",
+        "highway": "motorway_junction",
+        "name": "Essen-Dilldorf",
+        "noref": "yes",
+        "note": "name laut Beschilderung",
+        "note:ref": "auf der Strasse keine ref-ausschilderung"
+      }
+    },
+    {
+      "type": "node",
+      "id": 68747283,
+      "lat": 51.3832643,
+      "lon": 7.0781137,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "21890",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "47832",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "47838",
+        "highway": "motorway_junction",
+        "name": "Essen-Kupferdreh",
+        "ref": "39"
+      }
+    },
+    {
+      "type": "node",
+      "id": 68747311,
+      "lat": 51.4079428,
+      "lon": 7.0752965,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Essen-Heisingen",
+        "ref": "41"
+      }
+    },
+    {
+      "type": "node",
+      "id": 68753218,
+      "lat": 51.3625969,
+      "lon": 7.0636987,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11344",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "55841",
+        "highway": "motorway_junction",
+        "name": "Langenberg",
+        "ref": "38"
+      }
+    },
+    {
+      "type": "node",
+      "id": 69643296,
+      "lat": 51.4100635,
+      "lon": 7.072429,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "47834",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "21891",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "47833",
+        "highway": "motorway_junction",
+        "name": "Essen-Heisingen",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 69678842,
+      "lat": 51.3525248,
+      "lon": 7.0401086,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Velbert-Nord",
+        "ref": "37"
+      }
+    },
+    {
+      "type": "node",
+      "id": 80348057,
+      "lat": 51.2726677,
+      "lon": 6.5070809,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11328",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11329",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11327",
+        "highway": "motorway_junction",
+        "name": "Münchheide",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 84853749,
+      "lat": 50.7197868,
+      "lon": 6.1233533,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11311",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11312",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11310",
+        "highway": "motorway_junction",
+        "name": "Grenzübergang Lichtenbusch",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 124485816,
+      "lat": 50.752298,
+      "lon": 6.1481436,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11313",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39950",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11312",
+        "highway": "motorway_junction",
+        "name": "Aachen-Brand",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 126309755,
+      "lat": 51.2696736,
+      "lon": 6.5061793,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11328",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11329",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11327",
+        "highway": "motorway_junction",
+        "name": "Münchheide",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 126323797,
+      "lat": 51.2206964,
+      "lon": 6.4917256,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Mönchengladbach-Ost",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 158680130,
+      "lat": 51.28792,
+      "lon": 6.8749896,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11339",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11340",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11338",
+        "highway": "motorway_junction",
+        "name": "Ratingen-Schwarzbach",
+        "ref": "33"
+      }
+    },
+    {
+      "type": "node",
+      "id": 161790285,
+      "lat": 51.2383633,
+      "lon": 6.4863657,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11326",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11327",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11325",
+        "highway": "motorway_junction",
+        "name": "Kreuz Neersen",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 175761856,
+      "lat": 51.2861431,
+      "lon": 6.6019173,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11331",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11332",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39955",
+        "highway": "motorway_junction",
+        "name": "Osterath",
+        "ref": "26"
+      }
+    },
+    {
+      "type": "node",
+      "id": 233074964,
+      "lat": 51.113787,
+      "lon": 6.4750257,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11324",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11323",
+        "highway": "motorway_junction",
+        "name": "Mönchengladbach-Odenkirchen",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 245032709,
+      "lat": 51.2662404,
+      "lon": 9.4429862,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11373",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11374",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59729",
+        "highway": "motorway_junction",
+        "name": "Kreuz Kassel-West",
+        "ref": "69"
+      }
+    },
+    {
+      "type": "node",
+      "id": 247052275,
+      "lat": 51.4006093,
+      "lon": 9.1881345,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11369",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11370",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59721",
+        "destination": "Breuna",
+        "highway": "motorway_junction",
+        "name": "Breuna",
+        "ref": "66"
+      }
+    },
+    {
+      "type": "node",
+      "id": 248566332,
+      "lat": 51.2849446,
+      "lon": 6.8673147,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11339",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11340",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11338",
+        "highway": "motorway_junction",
+        "name": "Ratingen-Schwarzbach",
+        "ref": "33"
+      }
+    },
+    {
+      "type": "node",
+      "id": 254447872,
+      "lat": 51.5347604,
+      "lon": 7.8995762,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11355",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "55875",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11354",
+        "highway": "motorway_junction",
+        "name": "Kreuz Werl",
+        "ref": "54"
+      }
+    },
+    {
+      "type": "node",
+      "id": 257083300,
+      "lat": 51.5967727,
+      "lon": 8.5097687,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11361",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40010",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40009",
+        "highway": "motorway_junction",
+        "name": "Geseke",
+        "ref": "59"
+      }
+    },
+    {
+      "type": "node",
+      "id": 258081077,
+      "lat": 51.2251939,
+      "lon": 6.491321,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11325",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11326",
+        "highway": "motorway_junction",
+        "name": "Mönchengladbach-Ost",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 260049917,
+      "lat": 51.5057939,
+      "lon": 8.9539315,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "55769",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11366",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40014",
+        "highway": "motorway_junction",
+        "name": "Marsberg",
+        "ref": "63"
+      }
+    },
+    {
+      "type": "node",
+      "id": 264354940,
+      "lat": 51.5005009,
+      "lon": 8.9819591,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11366",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11367",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "55769",
+        "highway": "motorway_junction",
+        "name": "Raststätte Am Biggekopf",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 264859684,
+      "lat": 51.5839715,
+      "lon": 8.321223,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11360",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40007",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40006",
+        "highway": "motorway_junction",
+        "name": "Erwitte / Anröchte",
+        "ref": "58"
+      }
+    },
+    {
+      "type": "node",
+      "id": 268146892,
+      "lat": 51.1931889,
+      "lon": 9.7869044,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Hessisch Lichtenau-Ost",
+        "ref": "78"
+      }
+    },
+    {
+      "type": "node",
+      "id": 269311931,
+      "lat": 51.0059332,
+      "lon": 6.4011372,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11320",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39953",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11319",
+        "highway": "motorway_junction",
+        "name": "Titz",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 271375716,
+      "lat": 50.7548979,
+      "lon": 6.1507927,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11313",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39950",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11312",
+        "highway": "motorway_junction",
+        "name": "Aachen-Brand",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 271382882,
+      "lat": 50.7239751,
+      "lon": 6.1298951,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11312",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11313",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11311",
+        "highway": "motorway_junction",
+        "name": "Aachen-Lichtenbusch",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 274249577,
+      "lat": 51.4021072,
+      "lon": 9.1818297,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11369",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11370",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59721",
+        "destination": "Breuna",
+        "highway": "motorway_junction",
+        "name": "Breuna",
+        "ref": "66"
+      }
+    },
+    {
+      "type": "node",
+      "id": 277303972,
+      "lat": 51.2709447,
+      "lon": 9.4184574,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "59729",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11373",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59728",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Brasselsberg",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 278925979,
+      "lat": 51.5404047,
+      "lon": 8.8387947,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11364",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40014",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40013",
+        "highway": "motorway_junction",
+        "name": "Lichtenau",
+        "ref": "62"
+      }
+    },
+    {
+      "type": "node",
+      "id": 278927176,
+      "lat": 51.5049007,
+      "lon": 8.9571458,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "55769",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11366",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40014",
+        "highway": "motorway_junction",
+        "name": "Marsberg",
+        "ref": "63"
+      }
+    },
+    {
+      "type": "node",
+      "id": 278928178,
+      "lat": 51.4686534,
+      "lon": 9.1104558,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11368",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39956",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59718",
+        "highway": "motorway_junction",
+        "name": "Warburg",
+        "ref": "65"
+      }
+    },
+    {
+      "type": "node",
+      "id": 278928192,
+      "lat": 51.4708973,
+      "lon": 9.1044605,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11368",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39956",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59718",
+        "highway": "motorway_junction",
+        "name": "Warburg",
+        "ref": "65"
+      }
+    },
+    {
+      "type": "node",
+      "id": 278978223,
+      "lat": 51.1928774,
+      "lon": 9.7880621,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Hessisch Lichtenau-Ost",
+        "ref": "78"
+      }
+    },
+    {
+      "type": "node",
+      "id": 278978245,
+      "lat": 51.1991574,
+      "lon": 9.7501303,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Hessisch Lichtenau-Mitte",
+        "ref": "77"
+      }
+    },
+    {
+      "type": "node",
+      "id": 278978275,
+      "lat": 51.2005441,
+      "lon": 9.7439147,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Hessisch Lichtenau-Mitte",
+        "ref": "77"
+      }
+    },
+    {
+      "type": "node",
+      "id": 282771596,
+      "lat": 51.2876319,
+      "lon": 6.5500538,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11330",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39955",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11329",
+        "highway": "motorway_junction",
+        "name": "Krefeld-Fichtenhain",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 290798861,
+      "lat": 51.5970421,
+      "lon": 8.5682858,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "40010",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11362",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11361",
+        "destination": "Rastplatz Steinhagen",
+        "destination:symbol": "rest_area",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Steinhausen",
+        "noref": "yes",
+        "toilets": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 306277922,
+      "lat": 51.3126854,
+      "lon": 9.2930474,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "59724",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59725",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11371",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Hundsberg",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 311256432,
+      "lat": 51.5359451,
+      "lon": 7.9289796,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "55875",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40001",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11355",
+        "highway": "motorway_junction",
+        "name": "Werl-Süd",
+        "ref": "55"
+      }
+    },
+    {
+      "type": "node",
+      "id": 319283948,
+      "lat": 51.5359599,
+      "lon": 7.9360487,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "55875",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40001",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11355",
+        "highway": "motorway_junction",
+        "name": "Werl-Süd",
+        "ref": "55"
+      }
+    },
+    {
+      "type": "node",
+      "id": 321012419,
+      "lat": 51.3475856,
+      "lon": 7.0267939,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Velbert-Nord",
+        "ref": "37"
+      }
+    },
+    {
+      "type": "node",
+      "id": 321040836,
+      "lat": 51.3450245,
+      "lon": 7.0248224,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11343",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "55841",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39823",
+        "highway": "motorway_junction",
+        "name": "Velbert-Nord",
+        "ref": "37"
+      }
+    },
+    {
+      "type": "node",
+      "id": 323109076,
+      "lat": 51.4969074,
+      "lon": 8.9891837,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11366",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11367",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "55769",
+        "highway": "motorway_junction",
+        "name": "Raststätte Am Biggekopf",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 323153853,
+      "lat": 51.2968764,
+      "lon": 6.89267,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11341",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11340",
+        "highway": "motorway_junction",
+        "name": "Kreuz Ratingen-Ost",
+        "ref": "34"
+      }
+    },
+    {
+      "type": "node",
+      "id": 338894629,
+      "lat": 51.4026546,
+      "lon": 7.0851071,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "47832",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "47833",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "21890",
+        "highway": "motorway_junction",
+        "name": "Essen-Überruhr",
+        "ref": "40"
+      }
+    },
+    {
+      "type": "node",
+      "id": 339409586,
+      "lat": 51.5677934,
+      "lon": 8.2015889,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "40004",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40005",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40003",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Lohner Klei",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 339409592,
+      "lat": 51.5697764,
+      "lon": 8.2061089,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "40003",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40004",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11359",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Am Flugplatz",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 339427166,
+      "lat": 51.5470753,
+      "lon": 8.1297553,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11358",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11359",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11357",
+        "highway": "motorway_junction",
+        "name": "Raststätte Soester Börde",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 382283339,
+      "lat": 50.7822799,
+      "lon": 6.1767105,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39951",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11314",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39950",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Am Tunnel",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 391786367,
+      "lat": 50.7859282,
+      "lon": 6.1742332,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39951",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11314",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39950",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Am Tunnel"
+      }
+    },
+    {
+      "type": "node",
+      "id": 632560675,
+      "lat": 51.584902,
+      "lon": 8.3485443,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "40007",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40009",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11360",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Berge",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 632560686,
+      "lat": 51.5885169,
+      "lon": 8.6445825,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "40012",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11363",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11362",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Wewelsburg",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 746716105,
+      "lat": 51.3283609,
+      "lon": 7.0131478,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Hetterscheidt",
+        "ref": "36"
+      }
+    },
+    {
+      "type": "node",
+      "id": 746716495,
+      "lat": 51.3313905,
+      "lon": 7.0133533,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11342",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39823",
+        "highway": "motorway_junction",
+        "name": "Hetterscheidt",
+        "ref": "36"
+      }
+    },
+    {
+      "type": "node",
+      "id": 767190587,
+      "lat": 51.5288564,
+      "lon": 7.7388357,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39494",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39495",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11353",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Lüner Grund",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 772432511,
+      "lat": 51.4417589,
+      "lon": 9.1453036,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "59719",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59720",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39956",
+        "destination:lanes": "||Rastplatz Unter den Buchen",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Unter den Buchen"
+      }
+    },
+    {
+      "type": "node",
+      "id": 960404911,
+      "lat": 51.2729469,
+      "lon": 9.4148854,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Baunsberg",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1078867524,
+      "lat": 51.5419526,
+      "lon": 8.0223189,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "40001",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40002",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "55875",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Ostönner Grund",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1303581651,
+      "lat": 51.2101041,
+      "lon": 9.7224993,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Hessisch Lichtenau-West",
+        "ref": "76"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1303581663,
+      "lat": 51.2103179,
+      "lon": 9.7205683,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Hessisch Lichtenau-West",
+        "ref": "76"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1315331942,
+      "lat": 51.3151013,
+      "lon": 6.9592037,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Heiligenhaus",
+        "ref": "35"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1360912653,
+      "lat": 51.3648211,
+      "lon": 7.0711005,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11344",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "55841",
+        "highway": "motorway_junction",
+        "name": "Langenberg",
+        "ref": "38"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1393364692,
+      "lat": 51.5819014,
+      "lon": 8.2756793,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "40006",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11360",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40005",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Klievermühle",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1400878525,
+      "lat": 51.4599211,
+      "lon": 9.1229889,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Hoppenberg",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1491277362,
+      "lat": 51.0976617,
+      "lon": 6.4776347,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Holz",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1561496782,
+      "lat": 51.2810337,
+      "lon": 6.7791169,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11336",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39821",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39820",
+        "highway": "motorway_junction",
+        "name": "Düsseldorf-Flughafen",
+        "ref": "31"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1613370600,
+      "lat": 51.2551216,
+      "lon": 6.4950326,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11327",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11328",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11326",
+        "highway": "motorway_junction",
+        "name": "Neersen",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1633931995,
+      "lat": 51.5824476,
+      "lon": 8.2820496,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "40005",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40006",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40004",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Völlinghauser Flur",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1642148007,
+      "lat": 51.2783114,
+      "lon": 9.4026266,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11372",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59728",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59727",
+        "highway": "motorway_junction",
+        "name": "Kassel-Bad Wilhelmshöhe",
+        "ref": "68"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1679929088,
+      "lat": 51.5404047,
+      "lon": 8.0149805,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "40002",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11357",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40001",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Röllingsergraben",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1743966639,
+      "lat": 51.5370952,
+      "lon": 8.8691891,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Blankenrode",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1743967086,
+      "lat": 51.586745,
+      "lon": 8.3754644,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "40007",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40009",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11360",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Berge",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1753689661,
+      "lat": 51.5971651,
+      "lon": 8.5331068,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "40010",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11362",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11361",
+        "destination": "Rastplatz Steinhagen",
+        "destination:symbol": "rest_area",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Steinhausen",
+        "noref": "yes",
+        "toilets": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1753699096,
+      "lat": 51.5286274,
+      "lon": 7.7350091,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39495",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39496",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39494",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Mühlhauser Tal",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1753710604,
+      "lat": 51.5247262,
+      "lon": 7.7900407,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Buchenhain",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1753710614,
+      "lat": 51.525304,
+      "lon": 7.7940594,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Grüntal",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1815637617,
+      "lat": 51.0301416,
+      "lon": 6.4626443,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Jackerath",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1961595669,
+      "lat": 51.3558767,
+      "lon": 7.0464401,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "55841",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11344",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11343",
+        "highway": "motorway_junction",
+        "name": "Dreieck Velbert-Nord",
+        "ref": "37"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2011990832,
+      "lat": 51.5445454,
+      "lon": 8.1009984,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11357",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11358",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40002",
+        "highway": "motorway_junction",
+        "name": "Soest",
+        "ref": "56"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2011990843,
+      "lat": 51.5447048,
+      "lon": 8.099913,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11357",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11358",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40002",
+        "highway": "motorway_junction",
+        "name": "Soest",
+        "ref": "56"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2282402795,
+      "lat": 51.5488995,
+      "lon": 8.1363982,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11358",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11359",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11357",
+        "highway": "motorway_junction",
+        "name": "Raststätte Soester Börde",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2283156094,
+      "lat": 51.5328312,
+      "lon": 7.8666555,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Raststätte Am Haarstrang",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2283156101,
+      "lat": 51.5330901,
+      "lon": 7.8572365,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Raststätte Am Haarstrang",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2303032851,
+      "lat": 51.2852982,
+      "lon": 9.3677166,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "59726",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59727",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59725",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Firnsbachtal",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2628394851,
+      "lat": 50.8277664,
+      "lon": 6.1804808,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39842",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39281",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11314",
+        "highway": "motorway_junction",
+        "name": "Broichweiden",
+        "ref": "5a"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2628394861,
+      "lat": 50.8279987,
+      "lon": 6.1804266,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39842",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39281",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11314",
+        "highway": "motorway_junction",
+        "name": "Broichweiden",
+        "ref": "5a"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2928893244,
+      "lat": 51.2874512,
+      "lon": 6.6110681,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11331",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11332",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39955",
+        "highway": "motorway_junction",
+        "name": "Osterath",
+        "ref": "26"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2937264222,
+      "lat": 51.5795623,
+      "lon": 8.7251217,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11363",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40013",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40012",
+        "highway": "motorway_junction",
+        "name": "Kreuz Wünnenberg-Haaren",
+        "ref": "61"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2964963368,
+      "lat": 51.5256656,
+      "lon": 7.7152839,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11353",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39494",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11352",
+        "highway": "motorway_junction",
+        "name": "Unna-Ost",
+        "ref": "53"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3226621994,
+      "lat": 51.034168,
+      "lon": 6.4791272,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Jackerath",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3273074986,
+      "lat": 50.8104774,
+      "lon": 6.1716018,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11314",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39842",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39951",
+        "highway": "motorway_junction",
+        "name": "Kreuz Aachen",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3363405278,
+      "lat": 50.9172748,
+      "lon": 6.3279128,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11317",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11318",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11316",
+        "highway": "motorway_junction",
+        "name": "Jülich-West",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3421549643,
+      "lat": 50.798346,
+      "lon": 6.1695994,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11314",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39842",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39951",
+        "highway": "motorway_junction",
+        "name": "Kreuz Aachen",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4490478170,
+      "lat": 51.2426109,
+      "lon": 9.6793021,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Helsa-Ost",
+        "ref": "75"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5742353440,
+      "lat": 51.0852065,
+      "lon": 6.4757681,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Holz",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6593315481,
+      "lat": 50.7211425,
+      "lon": 6.1263543,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11312",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11313",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11311",
+        "highway": "motorway_junction",
+        "name": "Aachen-Lichtenbusch",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7726299520,
+      "lat": 51.5970185,
+      "lon": 8.5846682,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11362",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40012",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40010",
+        "highway": "motorway_junction",
+        "name": "Büren",
+        "ref": "60"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7726299602,
+      "lat": 51.5971321,
+      "lon": 8.5849324,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11362",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40012",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40010",
+        "highway": "motorway_junction",
+        "name": "Büren",
+        "ref": "60"
+      }
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T11:00:37Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 9323941,
+      "lat": 47.6281068,
+      "lon": 7.6226363,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12965",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12966",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12964",
+        "check_date": "2024-03-24",
+        "highway": "motorway_junction",
+        "name": "Binzen",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9323945,
+      "lat": 47.6261195,
+      "lon": 7.6019412,
+      "tags": {
+        "check_date": "2024-03-24",
+        "highway": "motorway_junction",
+        "name": "Eimeldingen",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9323948,
+      "lat": 47.6200449,
+      "lon": 7.5847594,
+      "tags": {
+        "check_date": "2024-04-06",
+        "highway": "motorway_junction",
+        "name": "Dreieck Weil am Rhein",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13048413,
+      "lat": 47.803056,
+      "lon": 8.8523275,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Hegau",
+        "ref": "40"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26968409,
+      "lat": 47.6259214,
+      "lon": 7.6016812,
+      "tags": {
+        "check_date": "2024-03-24",
+        "highway": "motorway_junction",
+        "name": "Eimeldingen",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26969715,
+      "lat": 47.6317584,
+      "lon": 7.6488,
+      "tags": {
+        "check_date": "2024-03-24",
+        "highway": "motorway_junction",
+        "name": "Kandern",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27192769,
+      "lat": 47.6337263,
+      "lon": 7.666746,
+      "tags": {
+        "check_date": "2024-03-24",
+        "highway": "motorway_junction",
+        "name": "Lörrach-Mitte",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29145685,
+      "lat": 47.6306129,
+      "lon": 7.6421608,
+      "tags": {
+        "check_date": "2024-03-24",
+        "highway": "motorway_junction",
+        "name": "Kandern",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 48976461,
+      "lat": 47.8094703,
+      "lon": 8.8629932,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Hegau",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 50781426,
+      "lat": 47.8063798,
+      "lon": 8.8562794,
+      "tags": {
+        "highway": "motorway_junction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 74093462,
+      "lat": 47.6086906,
+      "lon": 7.6985111,
+      "tags": {
+        "check_date": "2024-03-24",
+        "highway": "motorway_junction",
+        "name": "Lörrach-Ost",
+        "old_name": "Lörrach/Inzlingen",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 132813893,
+      "lat": 47.8372457,
+      "lon": 8.9855551,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Stockach-West",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 221204206,
+      "lat": 47.8405012,
+      "lon": 9.0195699,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Stockach-Ost",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 241752775,
+      "lat": 47.5867766,
+      "lon": 7.7520147,
+      "tags": {
+        "check_date": "2024-03-24",
+        "highway": "motorway_junction",
+        "name": "Dreieck Hochrhein",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 274869710,
+      "lat": 47.8329182,
+      "lon": 8.9673344,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parkplatz Nellenburg Nord",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 295800986,
+      "lat": 47.5881485,
+      "lon": 7.7836219,
+      "tags": {
+        "check_date": "2024-03-24",
+        "highway": "motorway_junction",
+        "name": "Rheinfelden-Ost",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 298896045,
+      "lat": 47.632566,
+      "lon": 7.6716566,
+      "tags": {
+        "check_date": "2024-03-24",
+        "highway": "motorway_junction",
+        "name": "Lörrach-Mitte",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 298899691,
+      "lat": 47.6095519,
+      "lon": 7.6962893,
+      "tags": {
+        "check_date": "2024-03-24",
+        "highway": "motorway_junction",
+        "name": "Lörrach-Ost",
+        "old_name": "Lörrach/Inzlingen",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 301217517,
+      "lat": 47.836231,
+      "lon": 8.9816867,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Stockach-West",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 773250683,
+      "lat": 47.8295875,
+      "lon": 8.9539557,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parkplatz Nellenburg Süd",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1656231784,
+      "lat": 47.5866718,
+      "lon": 7.754158,
+      "tags": {
+        "check_date": "2024-03-24",
+        "highway": "motorway_junction",
+        "name": "Dreieck Hochrhein",
+        "ref": "7"
+      }
+    }
+  ]
+}

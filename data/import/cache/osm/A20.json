@@ -1,0 +1,1288 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T09:57:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 1219988,
+      "lat": 53.7843233,
+      "lon": 10.7050314,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Lübeck-Süd",
+        "ref": "2b",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1219993,
+      "lat": 53.7915694,
+      "lon": 10.753081,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Groß Sarau",
+        "ref": "3",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1220596,
+      "lat": 53.8101387,
+      "lon": 10.8301323,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Lüdersdorf",
+        "ref": "4",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1221959,
+      "lat": 53.8473355,
+      "lon": 10.6008894,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Lübeck",
+        "ref": "1",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5070802,
+      "lat": 53.8760949,
+      "lon": 11.5291492,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Wismar",
+        "ref": "9",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8667412,
+      "lat": 53.7929257,
+      "lon": 10.756966,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Groß Sarau",
+        "ref": "3",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9216684,
+      "lat": 54.0081094,
+      "lon": 12.0268558,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bad Doberan",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9582040,
+      "lat": 53.8798166,
+      "lon": 11.5417915,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Wismar",
+        "ref": "9",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9725783,
+      "lat": 54.0203298,
+      "lon": 12.092673,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rostock-Südstadt",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12149935,
+      "lat": 54.085798,
+      "lon": 13.1291211,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Stralsund",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27016072,
+      "lat": 54.0549809,
+      "lon": 12.6361687,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Raststätte Lindholz",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27016111,
+      "lat": 54.0260291,
+      "lon": 12.2277361,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dummerstorf",
+        "name:etymology:wikidata": "Q560191",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27138528,
+      "lat": 53.8293471,
+      "lon": 10.6482221,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10550",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "49331",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10549",
+        "highway": "motorway_junction",
+        "name": "Lübeck-Genin",
+        "ref": "2a",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 28404635,
+      "lat": 54.0723703,
+      "lon": 13.2090343,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Greifswald",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 28404820,
+      "lat": 53.5483689,
+      "lon": 13.5673042,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Friedland",
+        "ref": "33",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 28405180,
+      "lat": 53.6187381,
+      "lon": 13.3683821,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parkplatz Vier-Tore-Stadt",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 28405512,
+      "lat": 53.9101602,
+      "lon": 13.3532861,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Jarmen",
+        "ref": "28",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 28405722,
+      "lat": 53.9473121,
+      "lon": 13.3671485,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Gützkow",
+        "ref": "27",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 28405757,
+      "lat": 53.709536,
+      "lon": 13.3294639,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Altentreptow",
+        "ref": "30",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 28408126,
+      "lat": 53.6226482,
+      "lon": 13.366951,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parkplatz Vier-Tore-Stadt",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 28408516,
+      "lat": 53.5505668,
+      "lon": 13.6000868,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Raststätte Brohmer Berge",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 28408810,
+      "lat": 53.8592576,
+      "lon": 13.3376381,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Raststätte Demminer Land",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 37850497,
+      "lat": 54.085286,
+      "lon": 13.1311559,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Stralsund",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 60509479,
+      "lat": 53.5822596,
+      "lon": 13.4197631,
+      "tags": {
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Neubrandenburg-Ost",
+        "ref": "32",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 98103247,
+      "lat": 53.6630368,
+      "lon": 13.3535039,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Neubrandenburg-Nord",
+        "ref": "31",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 207153786,
+      "lat": 54.0213134,
+      "lon": 12.1707834,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Warnowtal"
+      }
+    },
+    {
+      "type": "node",
+      "id": 241971893,
+      "lat": 54.0207442,
+      "lon": 12.0992001,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rostock-Südstadt",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 248845729,
+      "lat": 53.4623352,
+      "lon": 13.9655229,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Pasewalk-Süd",
+        "ref": "36",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 248864566,
+      "lat": 53.9118179,
+      "lon": 13.3533276,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Jarmen",
+        "ref": "28",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 248888978,
+      "lat": 53.7916592,
+      "lon": 13.3236382,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Anklam",
+        "ref": "29",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 249790911,
+      "lat": 53.2480227,
+      "lon": 14.0098321,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Uckermark",
+        "ref": "39",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 250153545,
+      "lat": 53.9467676,
+      "lon": 13.3669738,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Gützkow",
+        "ref": "27",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 251206149,
+      "lat": 53.9628219,
+      "lon": 11.8778961,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kröpelin",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 267215745,
+      "lat": 54.0307986,
+      "lon": 12.4095294,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Sanitz",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 271941168,
+      "lat": 53.4959716,
+      "lon": 13.9122464,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Pasewalk-Nord",
+        "ref": "35",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 276855419,
+      "lat": 54.0717896,
+      "lon": 13.2105986,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Greifswald",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 277089768,
+      "lat": 54.0910613,
+      "lon": 13.0856391,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Grimmen-Ost",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 278561769,
+      "lat": 53.8633983,
+      "lon": 11.434836,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wismar-Mitte",
+        "ref": "8",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 278569283,
+      "lat": 53.8208037,
+      "lon": 11.3365969,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bobitz",
+        "ref": "7",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 278569295,
+      "lat": 53.8204257,
+      "lon": 11.3321948,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bobitz",
+        "ref": "7",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 278601925,
+      "lat": 53.8270953,
+      "lon": 10.9699512,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10553",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10554",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10558",
+        "highway": "motorway_junction",
+        "name": "Schönberg",
+        "ref": "5",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 278601933,
+      "lat": 53.8246729,
+      "lon": 10.962267,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10553",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10554",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10558",
+        "highway": "motorway_junction",
+        "name": "Schönberg",
+        "ref": "5",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 278603511,
+      "lat": 53.810436,
+      "lon": 10.8380877,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Lüdersdorf",
+        "ref": "4",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 278856113,
+      "lat": 53.9653668,
+      "lon": 11.8859762,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kröpelin",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 280585107,
+      "lat": 53.5486647,
+      "lon": 13.5649318,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Friedland",
+        "ref": "33",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 280585113,
+      "lat": 53.583639,
+      "lon": 13.4175014,
+      "tags": {
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Neubrandenburg-Ost",
+        "ref": "32",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 287704719,
+      "lat": 54.0596742,
+      "lon": 12.6712853,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bad Sülze",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 288335243,
+      "lat": 53.7111586,
+      "lon": 13.3300534,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Altentreptow",
+        "ref": "30",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 288523957,
+      "lat": 53.4654135,
+      "lon": 13.9626803,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Pasewalk-Süd",
+        "ref": "36",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 289116907,
+      "lat": 53.7955893,
+      "lon": 13.3223606,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Anklam",
+        "ref": "29",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 294279417,
+      "lat": 54.0380157,
+      "lon": 12.372752,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Speckmoor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 294279431,
+      "lat": 54.0392609,
+      "lon": 12.3646743,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Speckmoor",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 294677410,
+      "lat": 54.0259999,
+      "lon": 12.2365371,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dummerstorf",
+        "name:etymology:wikidata": "Q560191",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 300498391,
+      "lat": 53.902612,
+      "lon": 10.5676024,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Mönkhagen",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 300662904,
+      "lat": 53.8992436,
+      "lon": 10.5685772,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Mönkhagen",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 301591070,
+      "lat": 54.0102768,
+      "lon": 12.5421888,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Tessin",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 303339566,
+      "lat": 53.7850925,
+      "lon": 10.7092488,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Lübeck-Süd",
+        "ref": "2b",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 311148275,
+      "lat": 54.0596267,
+      "lon": 12.6715249,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bad Sülze",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 311166702,
+      "lat": 53.5844269,
+      "lon": 13.4159078,
+      "tags": {
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Neubrandenburg-Ost",
+        "ref": "32",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 311169405,
+      "lat": 53.58087,
+      "lon": 13.4229937,
+      "tags": {
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Neubrandenburg-Ost",
+        "ref": "32",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 318874664,
+      "lat": 53.4961643,
+      "lon": 13.9121801,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Pasewalk-Nord",
+        "ref": "35",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 321894930,
+      "lat": 53.8569403,
+      "lon": 13.3363026,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Raststätte Demminer Land",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 329578695,
+      "lat": 53.5496011,
+      "lon": 13.5962278,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Raststätte Brohmer Berge",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 331357557,
+      "lat": 54.0109769,
+      "lon": 12.5442193,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Tessin",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 342446343,
+      "lat": 53.3576933,
+      "lon": 13.974361,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Prenzlau-Ost",
+        "ref": "37",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 342446433,
+      "lat": 53.3551425,
+      "lon": 13.974182,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Prenzlau-Ost",
+        "ref": "37",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 370127115,
+      "lat": 53.307403,
+      "lon": 13.9919356,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Prenzlau-Süd",
+        "ref": "38",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 370501421,
+      "lat": 53.9089788,
+      "lon": 11.7532688,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Fuchsberg",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 393815278,
+      "lat": 53.3057431,
+      "lon": 13.9904459,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Prenzlau-Süd",
+        "ref": "38",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 393952627,
+      "lat": 53.5437692,
+      "lon": 13.7084962,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Strasburg (Uckermark)",
+        "ref": "34",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 393956844,
+      "lat": 53.5193386,
+      "lon": 13.7817588,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Ravensmühle",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 393956901,
+      "lat": 53.5453237,
+      "lon": 13.7023915,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Strasburg (Uckermark)",
+        "ref": "34",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 393969412,
+      "lat": 53.6606515,
+      "lon": 13.3570044,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Neubrandenburg Nord",
+        "ref": "31",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 414201373,
+      "lat": 53.9231377,
+      "lon": 10.4536618,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "57664",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "57699",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "57666",
+        "highway": "motorway_junction",
+        "name": "Geschendorf",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 414201381,
+      "lat": 53.9226841,
+      "lon": 10.4573048,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "57664",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "57699",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "57666",
+        "highway": "motorway_junction",
+        "name": "Geschendorf",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 417332570,
+      "lat": 53.2444086,
+      "lon": 14.0125389,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Uckermark",
+        "ref": "39",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 417332586,
+      "lat": 53.2427842,
+      "lon": 14.0133801,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Uckermark",
+        "ref": "39"
+      }
+    },
+    {
+      "type": "node",
+      "id": 581947145,
+      "lat": 53.2466513,
+      "lon": 14.0112595,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Uckermark",
+        "ref": "39",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 626626597,
+      "lat": 53.8530409,
+      "lon": 10.586181,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Lübeck",
+        "ref": "1",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 661404464,
+      "lat": 54.0910483,
+      "lon": 13.0883929,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Grimmen-Ost",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1538257998,
+      "lat": 54.0791105,
+      "lon": 12.8585358,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Trebeltal Süd",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1586771758,
+      "lat": 53.8627966,
+      "lon": 11.4392435,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wismar-Mitte",
+        "ref": "8",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1646703980,
+      "lat": 53.8304002,
+      "lon": 10.644613,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10550",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "49331",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10549",
+        "highway": "motorway_junction",
+        "name": "Lübeck-Genin",
+        "ref": "2a",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1667153865,
+      "lat": 53.8307834,
+      "lon": 11.205106,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Grevesmühlen",
+        "ref": "6",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1667153866,
+      "lat": 53.8312689,
+      "lon": 11.2089484,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Grevesmühlen",
+        "ref": "6",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1667154251,
+      "lat": 53.87085,
+      "lon": 11.6236467,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Zurow",
+        "ref": "10",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1667154252,
+      "lat": 53.8712737,
+      "lon": 11.6187482,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Zurow",
+        "ref": "10",
+        "zone:traffic": "DE:rural"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1700027820,
+      "lat": 54.0541142,
+      "lon": 12.6325135,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Raststätte Lindholz",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1774394419,
+      "lat": 53.5214549,
+      "lon": 13.7753109,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Ravensmühle",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2161490801,
+      "lat": 54.0881702,
+      "lon": 12.9819619,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Grimmen-West",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2161490813,
+      "lat": 54.0885098,
+      "lon": 12.9798223,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Grimmen-West",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2163898418,
+      "lat": 53.3923784,
+      "lon": 13.992641,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parkplatz Klockow-Ost",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2163898493,
+      "lat": 53.3963489,
+      "lon": 13.9937534,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parkplatz Klockow-West",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2822244554,
+      "lat": 54.0182153,
+      "lon": 12.0625381,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rostock-West",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2852948313,
+      "lat": 54.0303783,
+      "lon": 12.4110336,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Sanitz",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3022110600,
+      "lat": 54.0183277,
+      "lon": 12.0641037,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rostock-West",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3110667528,
+      "lat": 54.0192747,
+      "lon": 12.1586207,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Warnowtal"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3110674504,
+      "lat": 54.027115,
+      "lon": 12.1914241,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Rostock",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3114930014,
+      "lat": 54.0282036,
+      "lon": 12.2081245,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Rostock",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3294747514,
+      "lat": 54.0801556,
+      "lon": 12.752621,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Tribsees",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3294747515,
+      "lat": 54.0802909,
+      "lon": 12.7540439,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Tribsees",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3423223241,
+      "lat": 54.0073749,
+      "lon": 12.0252559,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bad Doberan",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3423234428,
+      "lat": 53.9954854,
+      "lon": 11.9476104,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Quellental",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3423234437,
+      "lat": 53.9925834,
+      "lon": 11.9403233,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Quellental",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3435692053,
+      "lat": 53.9107033,
+      "lon": 11.7621269,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Fuchsberg",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3435712298,
+      "lat": 53.9028156,
+      "lon": 11.7215836,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Neukloster",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3435712307,
+      "lat": 53.9016487,
+      "lon": 11.7177689,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Neukloster",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7093061775,
+      "lat": 54.076228,
+      "lon": 12.8778679,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Trebeltal Nord",
+        "noref": "yes"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1102 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T10:48:23Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 145886,
+      "lat": 52.2570036,
+      "lon": 7.7168836,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10950",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10951",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40253",
+        "highway": "motorway_junction",
+        "name": "Ibbenbüren",
+        "ref": "11b"
+      }
+    },
+    {
+      "type": "node",
+      "id": 145930,
+      "lat": 52.3210954,
+      "lon": 7.4341453,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10946",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10947",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59316",
+        "highway": "motorway_junction",
+        "name": "Rheine-Nord",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 20924032,
+      "lat": 52.1786945,
+      "lon": 8.6109308,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10968",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10969",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10967",
+        "highway": "motorway_junction",
+        "name": "Hiddenhausen",
+        "ref": "28"
+      }
+    },
+    {
+      "type": "node",
+      "id": 20924461,
+      "lat": 52.2078082,
+      "lon": 8.707806,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10970",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10971",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10969",
+        "highway": "motorway_junction",
+        "name": "Löhne",
+        "ref": "30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21282074,
+      "lat": 52.3226203,
+      "lon": 7.0631026,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Gildehaus",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21282181,
+      "lat": 52.2877587,
+      "lon": 7.6001591,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10949",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40253",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10948",
+        "highway": "motorway_junction",
+        "name": "Hörstel",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21282264,
+      "lat": 52.342378,
+      "lon": 7.2409696,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Schüttorf-Nord;Kreuz Schüttorf",
+        "ref": "4;5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21282268,
+      "lat": 52.2905166,
+      "lon": 7.5464692,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10948",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10949",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10947",
+        "highway": "motorway_junction",
+        "name": "Rheine-Kanalhafen",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21282275,
+      "lat": 52.3376883,
+      "lon": 7.1456091,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Nordhorn / Bad Bentheim",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21282344,
+      "lat": 52.3406352,
+      "lon": 7.2653466,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Schüttorf;Schüttorf-Nord",
+        "ref": "5;4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21282409,
+      "lat": 52.3237484,
+      "lon": 7.427669,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10946",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10947",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59316",
+        "highway": "motorway_junction",
+        "name": "Rheine-Nord",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21282444,
+      "lat": 52.2579949,
+      "lon": 7.7068022,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10950",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10951",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40253",
+        "highway": "motorway_junction",
+        "name": "Ibbenbüren",
+        "ref": "11b"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21282464,
+      "lat": 52.2907238,
+      "lon": 7.5406917,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10948",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10949",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10947",
+        "highway": "motorway_junction",
+        "name": "Rheine-Kanalhafen",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21282954,
+      "lat": 52.2557286,
+      "lon": 7.7780111,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10951",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39467",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10950",
+        "highway": "motorway_junction",
+        "name": "Laggenbeck",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21287432,
+      "lat": 52.2446178,
+      "lon": 8.0623545,
+      "tags": {
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Osnabrück-Nahne",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21287466,
+      "lat": 52.2449107,
+      "lon": 8.0323792,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Osnabrück-Sutthausen",
+        "name:etymology:wikidata": "Q2369954",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21287488,
+      "lat": 52.26267,
+      "lon": 8.0055603,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Osnabrück-Hellern",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21287523,
+      "lat": 52.2678488,
+      "lon": 7.9589185,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Hasbergen-Gaste",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21287539,
+      "lat": 52.2470108,
+      "lon": 8.0780935,
+      "tags": {
+        "TMC:cid_58:tabcd_1:LocationCode": "10958",
+        "highway": "motorway_junction",
+        "name": "Kreuz Osnabrück-Süd",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 28340263,
+      "lat": 52.1963061,
+      "lon": 8.3818234,
+      "tags": {
+        "destination": "Rasthof Grönegau",
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30009267,
+      "lat": 52.2682733,
+      "lon": 7.9653304,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Hasbergen-Gaste",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30009355,
+      "lat": 52.2154757,
+      "lon": 8.2741713,
+      "tags": {
+        "destination": "Gesmold;Bad Essen;Westerhausen",
+        "highway": "motorway_junction",
+        "name": "Gesmold",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30009368,
+      "lat": 52.1936696,
+      "lon": 8.3448559,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Melle-Ost",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30009374,
+      "lat": 52.1975179,
+      "lon": 8.4119558,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Riemsloh",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30009407,
+      "lat": 52.2434937,
+      "lon": 8.134052,
+      "tags": {
+        "destination": "Natbergen;Osnabrück",
+        "highway": "motorway_junction",
+        "name": "Natbergen",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30009441,
+      "lat": 52.2239561,
+      "lon": 8.2036993,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LocationCode": "13322",
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30009483,
+      "lat": 52.1970895,
+      "lon": 8.315113,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10962",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10963",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10961",
+        "destination": "Melle;Oldendorf;Wellingholzhausen",
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Melle-West",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30009496,
+      "lat": 52.1938321,
+      "lon": 8.3455798,
+      "tags": {
+        "destination": "Melle;Altenmelle;Borgholzhausen",
+        "highway": "motorway_junction",
+        "name": "Melle-Ost",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30009509,
+      "lat": 52.1969577,
+      "lon": 8.3906844,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rasthof Grönegau",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30009515,
+      "lat": 52.1975294,
+      "lon": 8.4101811,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Riemsloh",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30009531,
+      "lat": 52.1983013,
+      "lon": 8.4677211,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10966",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10967",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10965",
+        "destination": "Bruchmühlen",
+        "highway": "motorway_junction",
+        "name": "Bruchmühlen",
+        "ref": "26"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30009559,
+      "lat": 52.1943613,
+      "lon": 8.5516908,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10967",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10968",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10966",
+        "destination": "Bünde;Preußisch Oldendorf;Spenge",
+        "highway": "motorway_junction",
+        "name": "Bünde",
+        "ref": "27"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30009587,
+      "lat": 52.1790136,
+      "lon": 8.6114937,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10968",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10969",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10967",
+        "destination": "Hiddenhausen;Enger;Bünde-Ost",
+        "highway": "motorway_junction",
+        "name": "Hiddenhausen",
+        "ref": "28"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30009614,
+      "lat": 52.1894249,
+      "lon": 8.6656034,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10969",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10970",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10968",
+        "destination": "Kirchlengern;Herford;Lübbecke",
+        "highway": "motorway_junction",
+        "name": "Kirchlengern",
+        "ref": "29"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30009663,
+      "lat": 52.2656088,
+      "lon": 7.8900476,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10952",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10953",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39468",
+        "highway": "motorway_junction",
+        "name": "Lotte",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30025802,
+      "lat": 52.2085326,
+      "lon": 8.7128408,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10970",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10971",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10969",
+        "highway": "motorway_junction",
+        "name": "Löhne",
+        "ref": "30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30025958,
+      "lat": 52.2167766,
+      "lon": 8.8280167,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bad Oeynhausen-Ost",
+        "ref": "34"
+      }
+    },
+    {
+      "type": "node",
+      "id": 56396091,
+      "lat": 52.264177,
+      "lon": 8.0029505,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Osnabrück-Hellern",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 56396104,
+      "lat": 52.2442021,
+      "lon": 8.0401272,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Osnabrück-Sutthausen",
+        "name:etymology:wikidata": "Q2369954",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 56396107,
+      "lat": 52.2442781,
+      "lon": 8.0556789,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Osnabrück-Nahne",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 56396109,
+      "lat": 52.2446148,
+      "lon": 8.060895,
+      "tags": {
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Osnabrück-Nahne",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 56396117,
+      "lat": 52.2450671,
+      "lon": 8.0657628,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Osnabrück-Nahne",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 56396132,
+      "lat": 52.2438305,
+      "lon": 8.0965979,
+      "tags": {
+        "TMC:cid_58:tabcd_1:LocationCode": "10958",
+        "destination": "Bielefeld;Harderberg;Diepholz;Osnabrück-Fledder",
+        "highway": "motorway_junction",
+        "name": "Kreuz Osnabrück-Süd",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 75622743,
+      "lat": 52.2681324,
+      "lon": 7.934515,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10953",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10954",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10952",
+        "highway": "motorway_junction",
+        "name": "Kreuz Lotte / Osnabrück",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 92274362,
+      "lat": 52.2112251,
+      "lon": 8.8358859,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Bad Oeynhausen",
+        "ref": "35"
+      }
+    },
+    {
+      "type": "node",
+      "id": 183054737,
+      "lat": 52.2664411,
+      "lon": 7.8944014,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10952",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10953",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39468",
+        "highway": "motorway_junction",
+        "name": "Lotte",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 207559154,
+      "lat": 52.188645,
+      "lon": 8.6621804,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10969",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10970",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10968",
+        "highway": "motorway_junction",
+        "name": "Kirchlengern",
+        "ref": "29"
+      }
+    },
+    {
+      "type": "node",
+      "id": 244521679,
+      "lat": 52.1985163,
+      "lon": 8.4637322,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10966",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10967",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10965",
+        "destination": "Bruchmühlen",
+        "highway": "motorway_junction",
+        "name": "Bruchmühlen",
+        "ref": "26"
+      }
+    },
+    {
+      "type": "node",
+      "id": 248539649,
+      "lat": 52.2682561,
+      "lon": 7.9189714,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10953",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10954",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10952",
+        "highway": "motorway_junction",
+        "name": "Kreuz Lotte / Osnabrück",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 248726004,
+      "lat": 52.2328045,
+      "lon": 8.1637282,
+      "tags": {
+        "destination": "Bissendorf",
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Bissendorf",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 250202876,
+      "lat": 52.23451,
+      "lon": 8.1601313,
+      "tags": {
+        "destination": "Bissendorf",
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Bissendorf",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 251254511,
+      "lat": 52.2436051,
+      "lon": 8.1324699,
+      "tags": {
+        "destination": "Natbergen",
+        "highway": "motorway_junction",
+        "name": "Natbergen",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 255939405,
+      "lat": 52.2154029,
+      "lon": 8.2754827,
+      "tags": {
+        "destination": "Gesmold;Bad Essen;Westerhausen",
+        "highway": "motorway_junction",
+        "name": "Gesmold",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 255942093,
+      "lat": 52.1964284,
+      "lon": 8.3161091,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10962",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10963",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10961",
+        "highway": "motorway_junction",
+        "name": "Melle-West",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 268110148,
+      "lat": 52.2607244,
+      "lon": 7.8446188,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39468",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10952",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39467",
+        "highway": "motorway_junction",
+        "name": "Raststätte Brockbachtal Süd",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 268879735,
+      "lat": 52.1944096,
+      "lon": 8.5429195,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10967",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10968",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10966",
+        "highway": "motorway_junction",
+        "name": "Bünde",
+        "ref": "27"
+      }
+    },
+    {
+      "type": "node",
+      "id": 268889524,
+      "lat": 52.3266059,
+      "lon": 7.0699708,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Gildehaus",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 277932595,
+      "lat": 52.2328312,
+      "lon": 8.7940442,
+      "tags": {
+        "destination": "Bad Oeynhausen-Nord;Hille;Werste",
+        "highway": "motorway_junction",
+        "name": "Bad Oeynhausen-Nord",
+        "ref": "32"
+      }
+    },
+    {
+      "type": "node",
+      "id": 280201324,
+      "lat": 52.3425051,
+      "lon": 7.3405208,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Salzbergen",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 287106950,
+      "lat": 52.3363434,
+      "lon": 7.4111914,
+      "tags": {
+        "TMC:cid_58:tabcd_1:LocationCode": "59316",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Emstal-Nord",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 287106956,
+      "lat": 52.342837,
+      "lon": 7.3946384,
+      "tags": {
+        "TMC:cid_58:tabcd_1:LocationCode": "13354",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Emstal-Süd",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 287109543,
+      "lat": 52.3432836,
+      "lon": 7.3435686,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Salzbergen",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 288754636,
+      "lat": 52.338975,
+      "lon": 7.1545097,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Nordhorn/Bad Bentheim",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 295708362,
+      "lat": 52.3037267,
+      "lon": 7.4906869,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rheine",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 311879217,
+      "lat": 52.3045721,
+      "lon": 7.4892055,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rheine",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 321448432,
+      "lat": 52.287554,
+      "lon": 7.5958986,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10949",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40253",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10948",
+        "highway": "motorway_junction",
+        "name": "Hörstel",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 345830251,
+      "lat": 52.2581617,
+      "lon": 7.7682556,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10951",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39467",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10950",
+        "highway": "motorway_junction",
+        "name": "Laggenbeck",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 357414256,
+      "lat": 52.3158215,
+      "lon": 7.0499527,
+      "tags": {
+        "alt_name": "Grenzübergang Bad Bentheim",
+        "description": "Bundesgrenze (Niederlande)",
+        "highway": "motorway_junction",
+        "name": "Rasthof de Poppe",
+        "ref": "1",
+        "wikidata": "Q1948924"
+      }
+    },
+    {
+      "type": "node",
+      "id": 357434908,
+      "lat": 52.3362183,
+      "lon": 7.1097308,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Waldseite Nord",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 358437037,
+      "lat": 52.2707836,
+      "lon": 7.6573935,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "40253",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10950",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10949",
+        "highway": "motorway_junction",
+        "name": "Ibbenbüren-West",
+        "ref": "11a"
+      }
+    },
+    {
+      "type": "node",
+      "id": 366059840,
+      "lat": 52.2188826,
+      "lon": 8.824593,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bad Oeynhausen-Ost",
+        "ref": "34"
+      }
+    },
+    {
+      "type": "node",
+      "id": 366060171,
+      "lat": 52.2325878,
+      "lon": 8.8161285,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dehme",
+        "ref": "33"
+      }
+    },
+    {
+      "type": "node",
+      "id": 366060228,
+      "lat": 52.231907,
+      "lon": 8.8169777,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dehme",
+        "ref": "33"
+      }
+    },
+    {
+      "type": "node",
+      "id": 366060434,
+      "lat": 52.2321839,
+      "lon": 8.7914354,
+      "tags": {
+        "destination": "Bad Oeynhausen-Nord;Hille;Eidinghausen",
+        "highway": "motorway_junction",
+        "name": "Bad Oeynhausen-Nord",
+        "ref": "32"
+      }
+    },
+    {
+      "type": "node",
+      "id": 366060553,
+      "lat": 52.2027488,
+      "lon": 8.7384753,
+      "tags": {
+        "destination": "Gohfeld;Bad Oeynhausen;Werste",
+        "highway": "motorway_junction",
+        "name": "Gohfeld",
+        "ref": "31"
+      }
+    },
+    {
+      "type": "node",
+      "id": 473234535,
+      "lat": 52.2610594,
+      "lon": 7.8509598,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39467",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39468",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10951",
+        "highway": "motorway_junction",
+        "name": "Raststätte Brockbachtal Nord",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1137791182,
+      "lat": 52.3353677,
+      "lon": 7.1016132,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Waldseite Süd",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1745382411,
+      "lat": 52.2253735,
+      "lon": 8.1986199,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LocationCode": "13323",
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2077418656,
+      "lat": 52.2700686,
+      "lon": 7.6596996,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "40253",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10950",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10949",
+        "highway": "motorway_junction",
+        "name": "Ibbenbüren-West",
+        "ref": "11a"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4087989436,
+      "lat": 52.2047144,
+      "lon": 8.7501935,
+      "tags": {
+        "destination": "Gohfeld;Herford",
+        "highway": "motorway_junction",
+        "name": "Gohfeld",
+        "ref": "31"
+      }
+    }
+  ]
+}

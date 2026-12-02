@@ -1,0 +1,650 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T11:16:52Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 29630571,
+      "lat": 52.2301326,
+      "lon": 10.5305661,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Braunschweig-Heidberg",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29630688,
+      "lat": 52.1540981,
+      "lon": 10.4913595,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wolfenbüttel-West",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29630718,
+      "lat": 52.1386458,
+      "lon": 10.4926687,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wolfenbüttel-Süd",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29630819,
+      "lat": 52.0077577,
+      "lon": 10.5409565,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Schladen-Süd",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29630834,
+      "lat": 51.9894362,
+      "lon": 10.5550537,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Lengde",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29630863,
+      "lat": 51.9581754,
+      "lon": 10.5793002,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Vienenburg-Nord",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29630970,
+      "lat": 51.9474107,
+      "lon": 10.5846783,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Vienenburg-Ost",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29632845,
+      "lat": 51.9456794,
+      "lon": 10.5851918,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Vienenburg-Ost",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29632856,
+      "lat": 51.9576296,
+      "lon": 10.5798217,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Vienenburg-Nord",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29632880,
+      "lat": 51.9836226,
+      "lon": 10.5572484,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Lengde",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29632896,
+      "lat": 52.0043711,
+      "lon": 10.5449293,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Schladen-Süd",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29632909,
+      "lat": 52.0260832,
+      "lon": 10.5222856,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Schladen-Nord",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 33506177,
+      "lat": 51.9383333,
+      "lon": 10.5871986,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Nordharz",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 33506181,
+      "lat": 51.9328643,
+      "lon": 10.6415316,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Abbenrode",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 33506242,
+      "lat": 51.8105148,
+      "lon": 10.9449926,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Blankenburg-Mitte",
+        "old_name:2004-2018": "Blankenburg-Zentrum",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 33506321,
+      "lat": 51.8047316,
+      "lon": 10.9960581,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Blankenburg-Ost",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 73737782,
+      "lat": 52.0251005,
+      "lon": 10.5228697,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Schladen-Nord",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 86852679,
+      "lat": 52.2046598,
+      "lon": 10.5320218,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wolfenbüttel-Nord",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 90367660,
+      "lat": 51.7870462,
+      "lon": 11.5690211,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Güsten",
+        "ref": "30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 90367700,
+      "lat": 51.782649,
+      "lon": 11.4570946,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Aschersleben-Mitte",
+        "old_name:2003-2018": "Aschersleben-Zentrum",
+        "ref": "28"
+      }
+    },
+    {
+      "type": "node",
+      "id": 90648347,
+      "lat": 51.7828661,
+      "lon": 11.4590519,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Aschersleben-Mitte",
+        "old_name:2003-2018": "Aschersleben-Zentrum",
+        "ref": "28"
+      }
+    },
+    {
+      "type": "node",
+      "id": 91078857,
+      "lat": 51.8243021,
+      "lon": 10.9248827,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Halberstadt",
+        "name:pronunciation": "[ˈhalbɐˌʃtat]",
+        "old_name:2004-2018": "Heimburg",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 91092862,
+      "lat": 51.8503593,
+      "lon": 10.8186211,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wernigerode-Mitte",
+        "old_name:2002-2018": "Wernigerode-Zentrum",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 91092925,
+      "lat": 51.8498674,
+      "lon": 10.8197102,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wernigerode-Mitte",
+        "old_name:2002-2018": "Wernigerode-Zentrum",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 97972363,
+      "lat": 52.2130667,
+      "lon": 10.5345772,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Braunschweig-Stöckheim",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 97972372,
+      "lat": 52.2185511,
+      "lon": 10.5335101,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Braunschweig-Stöckheim",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 114394693,
+      "lat": 51.7928671,
+      "lon": 11.3311473,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Hoym",
+        "ref": "26"
+      }
+    },
+    {
+      "type": "node",
+      "id": 190647599,
+      "lat": 51.8239459,
+      "lon": 10.9250672,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Halberstadt",
+        "name:pronunciation": "[ˈhalbɐˌʃtat]",
+        "old_name:2004-2018": "Heimburg",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 190647734,
+      "lat": 51.8128499,
+      "lon": 10.9396006,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Blankenburg-Mitte",
+        "old_name:2004-2018": "Blankenburg-Zentrum",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 192350183,
+      "lat": 51.7721802,
+      "lon": 11.404133,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Aschersleben-West",
+        "ref": "27"
+      }
+    },
+    {
+      "type": "node",
+      "id": 247114376,
+      "lat": 51.8722397,
+      "lon": 10.7575619,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wernigerode-Nord",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 251196860,
+      "lat": 52.1369297,
+      "lon": 10.492229,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wolfenbüttel-Süd",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 251197347,
+      "lat": 52.152633,
+      "lon": 10.4917909,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wolfenbüttel-West",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 253998532,
+      "lat": 51.7720654,
+      "lon": 11.4059511,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Aschersleben-West",
+        "ref": "27"
+      }
+    },
+    {
+      "type": "node",
+      "id": 257506186,
+      "lat": 51.9037286,
+      "lon": 10.682641,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Stapelburg",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 259147830,
+      "lat": 51.9352519,
+      "lon": 10.6338809,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Abbenrode",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 259586573,
+      "lat": 51.9060057,
+      "lon": 10.6779353,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Stapelburg",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 259824549,
+      "lat": 52.1779549,
+      "lon": 10.5072262,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wolfenbüttel-Nordwest",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 259824652,
+      "lat": 52.1775116,
+      "lon": 10.5066327,
+      "tags": {
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Wolfenbüttel-Nordwest",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 262207030,
+      "lat": 51.8046606,
+      "lon": 10.9945631,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Blankenburg-Ost",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 282703764,
+      "lat": 51.8045806,
+      "lon": 11.199743,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Quedlinburg-Ost",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 292122955,
+      "lat": 51.8054154,
+      "lon": 11.1965448,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Quedlinburg-Ost",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 297339469,
+      "lat": 52.0781831,
+      "lon": 10.4988554,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Flöthe",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 297339855,
+      "lat": 52.0722297,
+      "lon": 10.5005087,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Flöthe",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 301580023,
+      "lat": 51.7878715,
+      "lon": 11.5720729,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Güsten",
+        "ref": "30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 304039766,
+      "lat": 51.8719501,
+      "lon": 10.7676472,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wernigerode-Nord",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 307951181,
+      "lat": 51.7765458,
+      "lon": 11.5094163,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Aschersleben-Ost",
+        "ref": "29"
+      }
+    },
+    {
+      "type": "node",
+      "id": 327355771,
+      "lat": 52.2257676,
+      "lon": 10.5325223,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Braunschweig-Heidberg",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 558577538,
+      "lat": 51.7936399,
+      "lon": 11.3285555,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Hoym",
+        "ref": "26"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1604948165,
+      "lat": 51.8867092,
+      "lon": 10.7158534,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Ilsenburg",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1702343983,
+      "lat": 51.9394609,
+      "lon": 10.5831745,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Nordharz",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1940324490,
+      "lat": 51.811813,
+      "lon": 11.1244441,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Quedlinburg-Mitte",
+        "old_name:2004-2018": "Quedlinburg-Zentrum",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1940409359,
+      "lat": 51.7757027,
+      "lon": 11.5177254,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Aschersleben-Ost",
+        "ref": "29"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1960103090,
+      "lat": 51.8880179,
+      "lon": 10.713979,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Ilsenburg",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2264537122,
+      "lat": 51.8086308,
+      "lon": 11.0258296,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Thale",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2264537123,
+      "lat": 51.8091474,
+      "lon": 11.0271565,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Thale",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2272356379,
+      "lat": 51.8128299,
+      "lon": 11.1316825,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Quedlinburg-Mitte",
+        "old_name:2004-2018": "Quedlinburg-Zentrum",
+        "ref": "24"
+      }
+    }
+  ]
+}

@@ -1,0 +1,360 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T11:55:55Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 326036,
+      "lat": 47.9058392,
+      "lon": 11.3960634,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12913",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12914",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12912",
+        "highway": "motorway_junction",
+        "name": "Wolfratshausen",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 326760,
+      "lat": 47.899175,
+      "lon": 11.3971056,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12913",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12914",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12912",
+        "highway": "motorway_junction",
+        "name": "Wolfratshausen",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 450400,
+      "lat": 47.7265418,
+      "lon": 11.3247809,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12910",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12911",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12909",
+        "highway": "motorway_junction",
+        "name": "Sindelsdorf",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 564881,
+      "lat": 48.1006491,
+      "lon": 11.4982601,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12918",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12919",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12917",
+        "highway": "motorway_junction",
+        "name": "München-Kreuzhof",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 620338,
+      "lat": 47.775002,
+      "lon": 11.3441458,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12911",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12912",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12910",
+        "highway": "motorway_junction",
+        "name": "Penzberg / Iffeldorf",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30422225,
+      "lat": 47.5908204,
+      "lon": 11.175963,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "both",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12907",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12908",
+        "highway": "motorway_junction",
+        "tmc": "DE:12907"
+      }
+    },
+    {
+      "type": "node",
+      "id": 31215344,
+      "lat": 47.604265,
+      "lon": 11.1764958,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12908",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12909",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12907",
+        "highway": "motorway_junction",
+        "name": "Eschenlohe",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1547861025,
+      "lat": 48.0900817,
+      "lon": 11.4877297,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12917",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12918",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "60809",
+        "highway": "motorway_junction",
+        "name": "München-Fürstenried",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1554741448,
+      "lat": 48.0806158,
+      "lon": 11.4880804,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12917",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12918",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "60809",
+        "highway": "motorway_junction",
+        "name": "München-Fürstenried",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1561837635,
+      "lat": 48.0177925,
+      "lon": 11.4180047,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12916",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "60809",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12915",
+        "highway": "motorway_junction",
+        "name": "Dreieck Starnberg",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1569599713,
+      "lat": 48.0207898,
+      "lon": 11.4191827,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12916",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "60809",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12915",
+        "highway": "motorway_junction",
+        "name": "Dreieck Starnberg",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1585077780,
+      "lat": 47.9922819,
+      "lon": 11.4294134,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12915",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12916",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12914",
+        "highway": "motorway_junction",
+        "name": "Schäftlarn",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1585077942,
+      "lat": 47.9984578,
+      "lon": 11.4270586,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12915",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12916",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12914",
+        "highway": "motorway_junction",
+        "name": "Schäftlarn",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1596656653,
+      "lat": 47.8198068,
+      "lon": 11.3606247,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12912",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12913",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12911",
+        "highway": "motorway_junction",
+        "name": "Seeshaupt",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1596656675,
+      "lat": 47.8263075,
+      "lon": 11.3626153,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12912",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12913",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12911",
+        "highway": "motorway_junction",
+        "name": "Seeshaupt",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1598270170,
+      "lat": 47.6708653,
+      "lon": 11.2746057,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12909",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12910",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12908",
+        "highway": "motorway_junction",
+        "name": "Kochel a. See",
+        "ref": "10a"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1598270175,
+      "lat": 47.6763184,
+      "lon": 11.2863894,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12909",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12910",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12908",
+        "highway": "motorway_junction",
+        "name": "Kochel a. See",
+        "ref": "10a"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1600138285,
+      "lat": 47.7707765,
+      "lon": 11.3383746,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12911",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12912",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12910",
+        "highway": "motorway_junction",
+        "name": "Penzberg / Iffeldorf",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1631842529,
+      "lat": 47.6057141,
+      "lon": 11.1772011,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12908",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12909",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12907",
+        "highway": "motorway_junction",
+        "name": "Eschenlohe",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1631842554,
+      "lat": 47.7278247,
+      "lon": 11.3250354,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12910",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12911",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12909",
+        "highway": "motorway_junction",
+        "name": "Sindelsdorf",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5236931673,
+      "lat": 47.6246862,
+      "lon": 11.1985479,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Ohlstadt",
+        "note": "Name laut Presseberichten; bitte nochmal vor Ort kontrollieren",
+        "ref": "10b"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1170 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T10:31:57Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 20973971,
+      "lat": 53.1395794,
+      "lon": 8.7429251,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10715",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "29672",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "43210",
+        "alt_name": "Bremen-Industriehäfen",
+        "highway": "motorway_junction",
+        "name": "Dreieck Bremen-Industriehäfen",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 20973973,
+      "lat": 53.1734561,
+      "lon": 8.7161366,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10716",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10717",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "29672",
+        "highway": "motorway_junction",
+        "name": "Bremen-Nord",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 20973998,
+      "lat": 53.3086921,
+      "lon": 8.6190926,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10719",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59495",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10718",
+        "highway": "motorway_junction",
+        "name": "Uthlede",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21105772,
+      "lat": 53.1069393,
+      "lon": 8.8748162,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10713",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10714",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "43212",
+        "check_date": "2024-03-22",
+        "highway": "motorway_junction",
+        "name": "Bremen-Horn/Lehe",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21112137,
+      "lat": 53.1134057,
+      "lon": 8.8592093,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10713",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10714",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "43212",
+        "check_date": "2024-03-22",
+        "highway": "motorway_junction",
+        "name": "Bremen-Horn/Lehe",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21112176,
+      "lat": 53.3090473,
+      "lon": 8.6189431,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10719",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59495",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10718",
+        "highway": "motorway_junction",
+        "name": "Uthlede",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21701583,
+      "lat": 53.0798507,
+      "lon": 8.9140771,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10712",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43211",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10711",
+        "highway": "motorway_junction",
+        "name": "Bremen-Vahr",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21720607,
+      "lat": 52.8813272,
+      "lon": 9.4765201,
+      "tags": {
+        "TMC:cid_58:tabcd_1:LocationCode": "59484",
+        "highway": "motorway_junction",
+        "name": "Hamwiede Nord",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21720614,
+      "lat": 52.8513916,
+      "lon": 9.5579612,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10704",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59483",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10703",
+        "highway": "motorway_junction",
+        "name": "Walsrode-West",
+        "ref": "27"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21730025,
+      "lat": 53.1173514,
+      "lon": 8.8060011,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10714",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43245",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10713",
+        "highway": "motorway_junction",
+        "name": "Bremen-Überseestadt",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25613031,
+      "lat": 53.8186874,
+      "lon": 8.7100662,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10730",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10731",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10729",
+        "highway": "motorway_junction",
+        "name": "Altenwalde",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25613096,
+      "lat": 53.7465851,
+      "lon": 8.6693942,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10729",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10730",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59490",
+        "highway": "motorway_junction",
+        "name": "Nordholz",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25632315,
+      "lat": 53.8406744,
+      "lon": 8.7339929,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10731",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10730",
+        "highway": "motorway_junction",
+        "name": "Cuxhaven",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26022298,
+      "lat": 53.2279589,
+      "lon": 8.6426396,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10718",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10719",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59497",
+        "highway": "motorway_junction",
+        "name": "Schwanewede",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26022299,
+      "lat": 53.2273156,
+      "lon": 8.6427941,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10718",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10719",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59497",
+        "highway": "motorway_junction",
+        "name": "Schwanewede",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26739241,
+      "lat": 53.0856157,
+      "lon": 8.901825,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10712",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43211",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10711",
+        "highway": "motorway_junction",
+        "name": "Bremen-Vahr",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26822665,
+      "lat": 52.7913136,
+      "lon": 9.6612881,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10702",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59481",
+        "highway": "motorway_junction",
+        "name": "Dreieck Walsrode",
+        "ref": "29"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27033221,
+      "lat": 52.8360861,
+      "lon": 9.5938461,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10703",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10704",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59482",
+        "highway": "motorway_junction",
+        "name": "Walsrode-Süd",
+        "ref": "28"
+      }
+    },
+    {
+      "type": "node",
+      "id": 28270650,
+      "lat": 53.3674663,
+      "lon": 8.5784435,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10720",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10721",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59496",
+        "highway": "motorway_junction",
+        "name": "Hagen",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29759645,
+      "lat": 53.3732746,
+      "lon": 8.5755067,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10720",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10721",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59496",
+        "highway": "motorway_junction",
+        "name": "Hagen",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 71841305,
+      "lat": 53.5227979,
+      "lon": 8.6253244,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10724",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10725",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10723",
+        "highway": "motorway_junction",
+        "name": "Bremerhaven-Geestemünde",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 96844614,
+      "lat": 53.6783032,
+      "lon": 8.657839,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10728",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59491",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10727",
+        "highway": "motorway_junction",
+        "name": "Neuenwalde",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 173540264,
+      "lat": 53.0894678,
+      "lon": 8.896176,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Achterkämpe",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 173540355,
+      "lat": 53.123333,
+      "lon": 8.781118,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Osterwiesen",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 173608597,
+      "lat": 53.0928054,
+      "lon": 8.890757,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Mittelkämpe",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 237795000,
+      "lat": 53.3403667,
+      "lon": 8.6080472,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Harmonie",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 237803727,
+      "lat": 53.1876345,
+      "lon": 8.7040297,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10717",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59497",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10716",
+        "highway": "motorway_junction",
+        "name": "Ihlpohl",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 259437173,
+      "lat": 53.2126598,
+      "lon": 8.6553849,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "59497",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10718",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10717",
+        "highway": "motorway_junction",
+        "name": "Bremer Schweiz",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 265750372,
+      "lat": 52.8372795,
+      "lon": 9.5914939,
+      "tags": {
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10703",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10704",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59482",
+        "highway": "motorway_junction",
+        "name": "Walsrode-Süd",
+        "ref": "28"
+      }
+    },
+    {
+      "type": "node",
+      "id": 265750385,
+      "lat": 52.8251863,
+      "lon": 9.6084958,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Düshorn",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 268410943,
+      "lat": 53.1906025,
+      "lon": 8.7012544,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10717",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59497",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10716",
+        "highway": "motorway_junction",
+        "name": "Ihlpohl",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 270151218,
+      "lat": 53.44433,
+      "lon": 8.5842141,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10721",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10722",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10720",
+        "highway": "motorway_junction",
+        "name": "Stotel",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 271991602,
+      "lat": 53.4391348,
+      "lon": 8.5824644,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10721",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10722",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10720",
+        "highway": "motorway_junction",
+        "name": "Stotel",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 291259144,
+      "lat": 52.7946884,
+      "lon": 9.6546968,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Krelinger Heide",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 292546220,
+      "lat": 53.3605239,
+      "lon": 8.5840238,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Binnermoor",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 293010615,
+      "lat": 53.1199044,
+      "lon": 8.794306,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Fahrwiesen",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 299303109,
+      "lat": 52.8873799,
+      "lon": 9.4512183,
+      "tags": {
+        "TMC:cid_58:tabcd_1:LocationCode": "59484",
+        "highway": "motorway_junction",
+        "name": "Hamwiede Süd",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 304291144,
+      "lat": 53.8183329,
+      "lon": 8.7096948,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10730",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10731",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10729",
+        "highway": "motorway_junction",
+        "name": "Altenwalde",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 304296313,
+      "lat": 53.7457043,
+      "lon": 8.6683998,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10729",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10730",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59490",
+        "highway": "motorway_junction",
+        "name": "Nordholz",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 304296939,
+      "lat": 53.6776742,
+      "lon": 8.6575953,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10728",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59491",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10727",
+        "highway": "motorway_junction",
+        "name": "Neuenwalde",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 917227939,
+      "lat": 53.2089482,
+      "lon": 8.6610931,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Habichthorst",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 967096339,
+      "lat": 52.9971868,
+      "lon": 9.1861563,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Langwedel",
+        "ref": "24b"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1194412202,
+      "lat": 53.7083878,
+      "lon": 8.6634975,
+      "tags": {
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1194595379,
+      "lat": 53.727935,
+      "lon": 8.6616904,
+      "tags": {
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1658965247,
+      "lat": 53.0378204,
+      "lon": 8.9902964,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10710",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10711",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10709",
+        "highway": "motorway_junction",
+        "name": "Bremer Kreuz",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1659040499,
+      "lat": 53.0575514,
+      "lon": 8.968572,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10711",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10712",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10710",
+        "highway": "motorway_junction",
+        "name": "Bremen-Sebaldsbrück",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1659040550,
+      "lat": 53.0454707,
+      "lon": 8.9777358,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10710",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10711",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10709",
+        "highway": "motorway_junction",
+        "name": "Bremer Kreuz",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1659154669,
+      "lat": 53.0234449,
+      "lon": 9.034768,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10709",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10710",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10708",
+        "highway": "motorway_junction",
+        "name": "Achim-Nord",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1659154696,
+      "lat": 53.0245038,
+      "lon": 9.0278591,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10709",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10710",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10708",
+        "highway": "motorway_junction",
+        "name": "Achim-Nord",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1659154706,
+      "lat": 53.0187495,
+      "lon": 9.0660967,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10708",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10709",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59489",
+        "highway": "motorway_junction",
+        "name": "Achim-Ost",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1659154732,
+      "lat": 53.0192306,
+      "lon": 9.0645285,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10708",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10709",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59489",
+        "highway": "motorway_junction",
+        "name": "Achim-Ost",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1659154763,
+      "lat": 53.0033326,
+      "lon": 9.1708204,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Langwedel",
+        "ref": "24b"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1659155463,
+      "lat": 52.9577001,
+      "lon": 9.2469066,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10706",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59488",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10705",
+        "highway": "motorway_junction",
+        "name": "Verden-Nord",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1659155471,
+      "lat": 52.9611295,
+      "lon": 9.2429979,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10706",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59488",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10705",
+        "highway": "motorway_junction",
+        "name": "Verden-Nord",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1659155489,
+      "lat": 52.9331953,
+      "lon": 9.2818723,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10705",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10706",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59487",
+        "highway": "motorway_junction",
+        "name": "Verden-Ost",
+        "ref": "26"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1659155490,
+      "lat": 52.9331811,
+      "lon": 9.2815106,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10705",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10706",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59487",
+        "highway": "motorway_junction",
+        "name": "Verden-Ost",
+        "ref": "26"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1659419989,
+      "lat": 53.5474569,
+      "lon": 8.6196585,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10725",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10726",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10724",
+        "highway": "motorway_junction",
+        "name": "Bremerhaven-Zentrum",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1659420009,
+      "lat": 53.4644986,
+      "lon": 8.6012788,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10722",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59498",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10721",
+        "highway": "motorway_junction",
+        "name": "Bremerhaven-Süd",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1659420042,
+      "lat": 53.1503185,
+      "lon": 8.7288361,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "29672",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10716",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10715",
+        "alt_name": "Bremen-Industriehäfen",
+        "highway": "motorway_junction",
+        "name": "Dreieck Bremen-Industriehäfen",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1659420162,
+      "lat": 53.4958622,
+      "lon": 8.62634,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10723",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10724",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59498",
+        "highway": "motorway_junction",
+        "name": "Bremerhaven-Wulsdorf",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1659420182,
+      "lat": 53.4969684,
+      "lon": 8.626983,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10723",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10724",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59498",
+        "highway": "motorway_junction",
+        "name": "Bremerhaven-Wulsdorf",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1659420590,
+      "lat": 53.5296413,
+      "lon": 8.6225095,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10724",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10725",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10723",
+        "highway": "motorway_junction",
+        "name": "Bremerhaven-Geestemünde",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1659476578,
+      "lat": 53.5805003,
+      "lon": 8.6221287,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10726",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59499",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10725",
+        "highway": "motorway_junction",
+        "name": "Bremerhaven-Überseehäfen",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1659476580,
+      "lat": 53.6185875,
+      "lon": 8.6640988,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10727",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10728",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59499",
+        "highway": "motorway_junction",
+        "name": "Geestland-Debstedt",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1659476587,
+      "lat": 53.6246775,
+      "lon": 8.6651009,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10727",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10728",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59499",
+        "highway": "motorway_junction",
+        "name": "Geestland-Debstedt",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1659476925,
+      "lat": 53.6054627,
+      "lon": 8.6563012,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "59499",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10727",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10726",
+        "highway": "motorway_junction",
+        "name": "Bütteler Holz",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1952138863,
+      "lat": 53.4645126,
+      "lon": 8.6009559,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bremerhaven-Süd",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2405916090,
+      "lat": 52.8517542,
+      "lon": 9.5575339,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10704",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59483",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10703",
+        "highway": "motorway_junction",
+        "name": "Walsrode-West",
+        "ref": "27"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2490944278,
+      "lat": 53.4764984,
+      "lon": 8.6156989,
+      "tags": {
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2490944343,
+      "lat": 53.4791893,
+      "lon": 8.6177659,
+      "tags": {
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2490944506,
+      "lat": 53.6110457,
+      "lon": 8.6603485,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bütteler Holz",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2491210325,
+      "lat": 53.0584252,
+      "lon": 8.9683949,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10711",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10712",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10710",
+        "highway": "motorway_junction",
+        "name": "Bremen-Sebaldsbrück",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2969606943,
+      "lat": 53.1164944,
+      "lon": 8.818849,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10714",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43245",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10713",
+        "check_date": "2024-03-22",
+        "highway": "motorway_junction",
+        "name": "Bremen-Überseestadt",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3161566385,
+      "lat": 53.5488296,
+      "lon": 8.6194579,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10725",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10726",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10724",
+        "highway": "motorway_junction",
+        "name": "Bremerhaven-Zentrum",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3161574570,
+      "lat": 53.5811469,
+      "lon": 8.6227999,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10726",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59499",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10725",
+        "highway": "motorway_junction",
+        "name": "Bremerhaven-Überseehäfen",
+        "ref": "6"
+      }
+    }
+  ]
+}

@@ -1,0 +1,900 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T11:21:01Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 11981282,
+      "lat": 53.3515413,
+      "lon": 10.1411995,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LocationCode": "10684",
+        "highway": "motorway_junction",
+        "name": "Winsen-West",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21424636,
+      "lat": 53.2542374,
+      "lon": 10.4435089,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "38956",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "38954",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "23230",
+        "highway": "motorway_junction",
+        "name": "Lüneburg-Stadtkoppel",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21424998,
+      "lat": 53.269283,
+      "lon": 10.425781,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Lüneburg-Lüne",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21425708,
+      "lat": 52.197032,
+      "lon": 10.4523647,
+      "tags": {
+        "highway": "motorway_junction",
+        "layer": "2",
+        "name": "Salzgitter-Thiede",
+        "ref": "38"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21425788,
+      "lat": 52.1735608,
+      "lon": 10.3697819,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Salzgitter-Lebenstedt-Nord",
+        "ref": "39"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21425805,
+      "lat": 52.1492392,
+      "lon": 10.3580303,
+      "tags": {
+        "alt_name": "Salzgitter-Lebenstedt-Ost",
+        "highway": "motorway_junction",
+        "name": "Salzgitter-Watenstedt",
+        "ref": "40"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21559563,
+      "lat": 52.1981005,
+      "lon": 10.4624721,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Salzgitter-Thiede",
+        "ref": "38"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21559760,
+      "lat": 53.3055692,
+      "lon": 10.3348398,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Handorf",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26305411,
+      "lat": 52.3638424,
+      "lon": 10.723535,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Flechtorf",
+        "ref": "27"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26604903,
+      "lat": 52.1079281,
+      "lon": 10.18612,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Baddeckenstedt",
+        "ref": "44"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26615702,
+      "lat": 52.2475017,
+      "lon": 10.5964178,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Sickte",
+        "ref": "31"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26615711,
+      "lat": 52.2498111,
+      "lon": 10.5668901,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Braunschweig-Rautheim",
+        "ref": "32"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27073442,
+      "lat": 53.390581,
+      "lon": 10.0270373,
+      "tags": {
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Maschener Kreuz",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27195484,
+      "lat": 52.3704855,
+      "lon": 10.7232098,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Flechtorf",
+        "ref": "27"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30230177,
+      "lat": 52.140229,
+      "lon": 10.3310137,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Salzgitter-Lebenstedt-Süd",
+        "ref": "41"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30270504,
+      "lat": 52.1514649,
+      "lon": 10.3603926,
+      "tags": {
+        "alt_name": "Salzgitter-Lebenstedt-Ost",
+        "highway": "motorway_junction",
+        "name": "Salzgitter-Watenstedt",
+        "ref": "40"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30325585,
+      "lat": 52.1790296,
+      "lon": 10.3758799,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Salzgitter-Lebenstedt-Nord",
+        "ref": "39"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30845029,
+      "lat": 53.278984,
+      "lon": 10.3976655,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Lüneburg-Nord",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 31172645,
+      "lat": 52.3857133,
+      "lon": 10.7329346,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11068",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "54506",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11067",
+        "description": "südliche Ausfahrt der AS Wolfsburg-Mörse",
+        "destination": "Wolfsburg-Mörse;Wolfsburg-Ehmen",
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Wolfsburg-Mörse-Süd",
+        "ref": "26"
+      }
+    },
+    {
+      "type": "node",
+      "id": 33850672,
+      "lat": 52.4329156,
+      "lon": 10.7375063,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wolfsburg-Sandkamp",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 34677105,
+      "lat": 52.4246535,
+      "lon": 10.7379836,
+      "tags": {
+        "destination": "Fallersleben;VW-Werk",
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Wolfsburg-West",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 34677118,
+      "lat": 52.4377904,
+      "lon": 10.7361272,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wolfsburg-Sandkamp",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 34677156,
+      "lat": 52.4606926,
+      "lon": 10.7374458,
+      "tags": {
+        "destination": "Wolfsburg-Nord",
+        "highway": "motorway_junction",
+        "name": "Weyhausen",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 60493127,
+      "lat": 52.2514503,
+      "lon": 10.5764666,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Braunschweig-Rautheim",
+        "ref": "32"
+      }
+    },
+    {
+      "type": "node",
+      "id": 60703976,
+      "lat": 52.2556095,
+      "lon": 10.6588084,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Cremlingen",
+        "ref": "30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 60703998,
+      "lat": 52.2408804,
+      "lon": 10.5444295,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Braunschweig-Südstadt",
+        "ref": "33"
+      }
+    },
+    {
+      "type": "node",
+      "id": 60704005,
+      "lat": 52.2376875,
+      "lon": 10.5381035,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Braunschweig-Süd",
+        "ref": "34"
+      }
+    },
+    {
+      "type": "node",
+      "id": 68843137,
+      "lat": 52.4620216,
+      "lon": 10.7380474,
+      "tags": {
+        "destination": "Weyhausen;Gifhorn",
+        "highway": "motorway_junction",
+        "name": "Weyhausen",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 81778914,
+      "lat": 52.4128207,
+      "lon": 10.7357764,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wolfsburg Fallersleben",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 94074560,
+      "lat": 53.3909454,
+      "lon": 10.0233622,
+      "tags": {
+        "highway": "motorway_junction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 94074641,
+      "lat": 53.3916847,
+      "lon": 10.0175714,
+      "tags": {
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Maschener Kreuz",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 95966209,
+      "lat": 53.3880079,
+      "lon": 10.0494463,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10683",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10684",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10682",
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Seevetal-Maschen",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 95966380,
+      "lat": 53.3514279,
+      "lon": 10.1434171,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LocationCode": "10684",
+        "highway": "motorway_junction",
+        "name": "Winsen-West",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 95966506,
+      "lat": 53.3376713,
+      "lon": 10.2189595,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Winsen-Ost",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 96564719,
+      "lat": 52.2467939,
+      "lon": 10.6048414,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Sickte",
+        "ref": "31"
+      }
+    },
+    {
+      "type": "node",
+      "id": 129959941,
+      "lat": 52.1357191,
+      "lon": 10.2966517,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Salzgitter-Lichtenberg",
+        "ref": "42"
+      }
+    },
+    {
+      "type": "node",
+      "id": 148263184,
+      "lat": 53.2584291,
+      "lon": 10.4425756,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "38954",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "23231",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "38956",
+        "highway": "motorway_junction",
+        "name": "Lüneburg-Ebensberg",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 148263440,
+      "lat": 53.2680943,
+      "lon": 10.4331508,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Lüneburg-Lüne",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 148263542,
+      "lat": 53.2509767,
+      "lon": 10.4454171,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "38956",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "38954",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "23230",
+        "highway": "motorway_junction",
+        "name": "Lüneburg-Stadtkoppel",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 249504276,
+      "lat": 52.1397457,
+      "lon": 10.3299539,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Salzgitter-Lebenstedt-Süd",
+        "ref": "41"
+      }
+    },
+    {
+      "type": "node",
+      "id": 249505559,
+      "lat": 52.1775443,
+      "lon": 10.3740469,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Salzgitter-Lebenstedt-Nord",
+        "ref": "39"
+      }
+    },
+    {
+      "type": "node",
+      "id": 249511659,
+      "lat": 52.2253967,
+      "lon": 10.5007568,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Braunschweig-Rüningen-Nord",
+        "ref": "36"
+      }
+    },
+    {
+      "type": "node",
+      "id": 253043400,
+      "lat": 53.3103622,
+      "lon": 10.3269391,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Handorf",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 253043428,
+      "lat": 53.3377804,
+      "lon": 10.2143657,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Winsen-Ost",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 261022038,
+      "lat": 52.2552745,
+      "lon": 10.6559782,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Cremlingen",
+        "ref": "30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 261039165,
+      "lat": 52.3134786,
+      "lon": 10.7294329,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Wolfsburg/Königslutter",
+        "ref": "28"
+      }
+    },
+    {
+      "type": "node",
+      "id": 261039246,
+      "lat": 52.3033834,
+      "lon": 10.7247146,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Wolfsburg/Königslutter",
+        "ref": "28"
+      }
+    },
+    {
+      "type": "node",
+      "id": 262168257,
+      "lat": 52.191947,
+      "lon": 10.4015026,
+      "tags": {
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 262184363,
+      "lat": 52.104582,
+      "lon": 10.1836941,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Baddeckenstedt",
+        "ref": "44"
+      }
+    },
+    {
+      "type": "node",
+      "id": 268273247,
+      "lat": 53.2604732,
+      "lon": 10.4422882,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "38954",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "23231",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "38956",
+        "highway": "motorway_junction",
+        "name": "Lüneburg-Ebensberg",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 272913542,
+      "lat": 52.4212999,
+      "lon": 10.7373762,
+      "tags": {
+        "destination": "Wolfsburg;Autostadt;VW-Werk",
+        "highway": "motorway_junction",
+        "name": "Wolfsburg-West",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 272913705,
+      "lat": 52.4202984,
+      "lon": 10.7373872,
+      "tags": {
+        "destination": "Wolfsburg;Autostadt;VW-Werk",
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Wolfsburg-West",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 273193602,
+      "lat": 52.4360911,
+      "lon": 10.7367077,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wolfsburg-Sandkamp",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 278315356,
+      "lat": 52.3907739,
+      "lon": 10.7377787,
+      "tags": {
+        "alt_name": "Wolfsburg-Mörse-Nord",
+        "highway": "motorway_junction",
+        "name": "Wolfsburg-Zentrum",
+        "note": "Offizieller Name ist Mörse-Nord, beschildert ist jedoch Wolfsburg-Zentrum, und man gelangt über diese Abfahrt auch nicht nach Mörse.",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 306258650,
+      "lat": 52.2290758,
+      "lon": 10.505092,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Braunschweig-Südwest",
+        "ref": "35"
+      }
+    },
+    {
+      "type": "node",
+      "id": 306258734,
+      "lat": 52.2319492,
+      "lon": 10.5094719,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Braunschweig-Rüningen-Nord",
+        "ref": "36"
+      }
+    },
+    {
+      "type": "node",
+      "id": 316815088,
+      "lat": 52.2984093,
+      "lon": 10.7216969,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Scheppau",
+        "ref": "29"
+      }
+    },
+    {
+      "type": "node",
+      "id": 317384372,
+      "lat": 52.2970241,
+      "lon": 10.7210477,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Scheppau",
+        "ref": "29"
+      }
+    },
+    {
+      "type": "node",
+      "id": 326891810,
+      "lat": 53.3912612,
+      "lon": 10.0216989,
+      "tags": {
+        "highway": "motorway_junction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 425733761,
+      "lat": 52.2104489,
+      "lon": 10.4907986,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Braunschweig-Rüningen-Süd",
+        "ref": "37"
+      }
+    },
+    {
+      "type": "node",
+      "id": 740063481,
+      "lat": 52.2369846,
+      "lon": 10.5233256,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Braunschweig-Süd/Braunschweig-Südstadt",
+        "ref": "34;33"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1167813950,
+      "lat": 52.1882142,
+      "lon": 10.3938858,
+      "tags": {
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1390860463,
+      "lat": 52.2356464,
+      "lon": 10.5170412,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Braunschweig-Südwest",
+        "ref": "35"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1406172021,
+      "lat": 52.0896274,
+      "lon": 10.1821656,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Salzgitter",
+        "ref": "45"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1406172235,
+      "lat": 52.135844,
+      "lon": 10.2803306,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Salzgitter-Lichtenberg",
+        "ref": "42"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1406172238,
+      "lat": 52.1198111,
+      "lon": 10.2218236,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Westerlinde",
+        "ref": "43"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1406172246,
+      "lat": 52.1230062,
+      "lon": 10.2314474,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Westerlinde",
+        "ref": "43"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1491470600,
+      "lat": 52.2502385,
+      "lon": 10.6279753,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Herzogsberge",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1491470674,
+      "lat": 52.2513206,
+      "lon": 10.6327676,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Herzogsberge",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1659223892,
+      "lat": 53.3888294,
+      "lon": 10.0402328,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10683",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10684",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10682",
+        "highway": "motorway_junction",
+        "name": "Seevetal-Maschen",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1659285507,
+      "lat": 53.2767916,
+      "lon": 10.4040021,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "38955",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "23231",
+        "highway": "motorway_junction",
+        "name": "Lüneburg-Nord",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1678015421,
+      "lat": 52.4233285,
+      "lon": 10.737978,
+      "tags": {
+        "destination": "Fallersleben",
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Wolfsburg-West",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1769254973,
+      "lat": 52.4138315,
+      "lon": 10.7361642,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wolfsburg Fallersleben",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2375028317,
+      "lat": 52.4337952,
+      "lon": 10.7371155,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wolfsburg-Sandkamp",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9741167118,
+      "lat": 52.2102889,
+      "lon": 10.490816,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Braunschweig-Rüningen-Süd",
+        "ref": "37"
+      }
+    }
+  ]
+}

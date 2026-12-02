@@ -1,0 +1,216 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T09:55:13Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 458356,
+      "lat": 52.4933485,
+      "lon": 13.2660206,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Funkturm",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 484243,
+      "lat": 52.4675231,
+      "lon": 13.23465,
+      "tags": {
+        "destination": "Hüttenweg",
+        "ele": "57.33",
+        "highway": "motorway_junction",
+        "name": "Hüttenweg",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 484282,
+      "lat": 52.4716649,
+      "lon": 13.239577,
+      "tags": {
+        "destination": "Hüttenweg",
+        "ele": "25.13",
+        "highway": "motorway_junction",
+        "name": "Hüttenweg",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 484310,
+      "lat": 52.4361576,
+      "lon": 13.1946947,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10298",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10297",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10296",
+        "ele": "12.63",
+        "highway": "motorway_junction",
+        "name": "Spanische Allee",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27088393,
+      "lat": 52.430941,
+      "lon": 13.1919871,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10298",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10297",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10296",
+        "highway": "motorway_junction",
+        "name": "Spanische Allee",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29905180,
+      "lat": 52.3549263,
+      "lon": 13.1405413,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Potsdam-Drewitz",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 31450590,
+      "lat": 52.3320458,
+      "lon": 13.1175759,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Saarmund",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 268017113,
+      "lat": 52.33134,
+      "lon": 13.1156364,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Saarmund",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 268018596,
+      "lat": 52.3501317,
+      "lon": 13.140917,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Potsdam-Drewitz",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 390039422,
+      "lat": 52.3071265,
+      "lon": 13.0880993,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Nuthetal",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1624946268,
+      "lat": 52.4007295,
+      "lon": 13.1856848,
+      "tags": {
+        "highway": "motorway_junction",
+        "layer": "2",
+        "name": "Kleinmachnow",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1657703139,
+      "lat": 52.4169651,
+      "lon": 13.1969026,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10296",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10298",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10295",
+        "highway": "motorway_junction",
+        "name": "Kreuz Zehlendorf",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1657703360,
+      "lat": 52.4235117,
+      "lon": 13.1949323,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10296",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10298",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10295",
+        "highway": "motorway_junction",
+        "name": "Kreuz Zehlendorf",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1940719410,
+      "lat": 52.3750283,
+      "lon": 13.1498321,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Potsdam-Babelsberg",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1940728489,
+      "lat": 52.3685181,
+      "lon": 13.1494169,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Potsdam-Babelsberg",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1940748551,
+      "lat": 52.4020169,
+      "lon": 13.1868249,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kleinmachnow",
+        "ref": "5"
+      }
+    }
+  ]
+}

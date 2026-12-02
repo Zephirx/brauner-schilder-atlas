@@ -1,0 +1,430 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T10:54:36Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 361553,
+      "lat": 49.2138427,
+      "lon": 8.1427764,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Landau-Nord",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 361567,
+      "lat": 49.1929161,
+      "lon": 8.1491995,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Landau-Zentrum",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 411573,
+      "lat": 49.156946,
+      "lon": 8.155146,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Insheim",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 411591,
+      "lat": 49.139654,
+      "lon": 8.1656754,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rohrbach",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 18236897,
+      "lat": 49.1557922,
+      "lon": 8.1548088,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Insheim",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25397548,
+      "lat": 49.4546183,
+      "lon": 8.3580632,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Ludwigshafen-Süd",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25454515,
+      "lat": 49.3777256,
+      "lon": 8.2205537,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Deidesheim",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29335273,
+      "lat": 49.219419,
+      "lon": 8.1422142,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Landau-Nord",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 35301158,
+      "lat": 49.3823672,
+      "lon": 8.2509652,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Haßloch",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 35330315,
+      "lat": 49.1932662,
+      "lon": 8.1490125,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Landau-Zentrum",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 60256532,
+      "lat": 49.3742631,
+      "lon": 8.2104881,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Deidesheim",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 66600436,
+      "lat": 49.4442814,
+      "lon": 8.3276529,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Mutterstadt",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 66615645,
+      "lat": 49.4413454,
+      "lon": 8.3204925,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Mutterstadt",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 68523280,
+      "lat": 49.324908,
+      "lon": 8.1766203,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Neustadt a. d. Weinstraße - Süd",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 84736863,
+      "lat": 49.0676834,
+      "lon": 8.2061267,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kandel-Süd",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 84736910,
+      "lat": 49.067394,
+      "lon": 8.2065932,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kandel-Süd",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 105761643,
+      "lat": 49.0495309,
+      "lon": 8.2395903,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wörth-Dorschberg",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 105761745,
+      "lat": 49.0485177,
+      "lon": 8.2420549,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wörth-Dorschberg",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 115977926,
+      "lat": 49.2237727,
+      "lon": 8.1462568,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Landau-Dammheim",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 117383621,
+      "lat": 49.1767966,
+      "lon": 8.1506906,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Landau-Süd",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 149722936,
+      "lat": 49.0841072,
+      "lon": 8.2138817,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kandel-Mitte",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 154464399,
+      "lat": 49.289529,
+      "lon": 8.1524796,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Edenkoben",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 161408833,
+      "lat": 49.3286367,
+      "lon": 8.180415,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Neustadt a. d. Weinstraße - Süd",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 161425186,
+      "lat": 49.4498801,
+      "lon": 8.3422882,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Mutterstadt Nord",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 176492089,
+      "lat": 49.2853334,
+      "lon": 8.1529899,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Edenkoben",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 176698689,
+      "lat": 49.175769,
+      "lon": 8.1509318,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Landau-Süd",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 197520444,
+      "lat": 49.1396801,
+      "lon": 8.1655118,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rohrbach",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 201476136,
+      "lat": 49.102536,
+      "lon": 8.1860622,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kandel-Nord",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 203343500,
+      "lat": 49.1034449,
+      "lon": 8.1838946,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kandel-Nord",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 217447095,
+      "lat": 49.4341801,
+      "lon": 8.3065806,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dannstadt-Schauernheim",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 242151707,
+      "lat": 49.4505178,
+      "lon": 8.3436027,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Mutterstadt Nord",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 245021921,
+      "lat": 49.4259882,
+      "lon": 8.2969616,
+      "tags": {
+        "TMC:cid_58:tabcd_1:LocationCode": "49211",
+        "highway": "motorway_junction",
+        "name": "Hochdorf-Assenheim",
+        "note": "Ausfahrtnummer ist nicht notiert, jedoch müsste das wohl die 9 sein",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 245872737,
+      "lat": 49.4328285,
+      "lon": 8.30485,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dannstadt-Schauernheim",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 300428211,
+      "lat": 49.0880927,
+      "lon": 8.2131893,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kandel-Mitte",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1645832697,
+      "lat": 49.3819647,
+      "lon": 8.2491687,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Haßloch",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1646818764,
+      "lat": 49.3596547,
+      "lon": 8.1966085,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Neustadt an der Weinstraße-Nord",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1646818765,
+      "lat": 49.3603298,
+      "lon": 8.1967178,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Neustadt an der Weinstraße-Nord",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5236048036,
+      "lat": 49.2294834,
+      "lon": 8.1485567,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Landau-Dammheim",
+        "ref": "15"
+      }
+    }
+  ]
+}

@@ -1,0 +1,367 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T11:19:59Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 502371,
+      "lat": 49.4617313,
+      "lon": 7.79511,
+      "tags": {
+        "ele": "301.51",
+        "highway": "motorway_junction",
+        "name": "Dreieck Kaiserslautern",
+        "ref": "16a"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8023957,
+      "lat": 49.9638752,
+      "lon": 8.2384172,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "11.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12094",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12093",
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Kreuz Mainz-Süd",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8024030,
+      "lat": 49.9127211,
+      "lon": 8.1928716,
+      "tags": {
+        "ele": "88.58",
+        "highway": "motorway_junction",
+        "name": "Nieder-Olm",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8024129,
+      "lat": 49.7953939,
+      "lon": 8.1411679,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Biebelnheim",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8024148,
+      "lat": 49.7798211,
+      "lon": 8.1199571,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Alzey",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8024540,
+      "lat": 49.4623287,
+      "lon": 7.8100405,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Kaiserslautern",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8033444,
+      "lat": 49.7156018,
+      "lon": 8.0734925,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Freimersheim",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8033505,
+      "lat": 49.771831,
+      "lon": 8.1038118,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Alzey",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8033684,
+      "lat": 49.962073,
+      "lon": 8.2364058,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "11.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12094",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12093",
+        "highway": "motorway_junction",
+        "name": "Kreuz Mainz-Süd",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 31358526,
+      "lat": 49.966639,
+      "lon": 8.2417506,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "23287",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40256",
+        "highway": "motorway_junction",
+        "name": "Kreuz Mainz-Süd",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 31404151,
+      "lat": 49.9648157,
+      "lon": 8.2397071,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "23287",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40256",
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Kreuz Mainz-Süd",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 52862894,
+      "lat": 49.8437179,
+      "lon": 8.1452047,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wörrstadt",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 52862921,
+      "lat": 49.8386992,
+      "lon": 8.1440743,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wörrstadt",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 108102493,
+      "lat": 49.8915951,
+      "lon": 8.1841328,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Saulheim",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 248493784,
+      "lat": 49.9152431,
+      "lon": 8.1936009,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Nieder-Olm",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 255403395,
+      "lat": 49.948939,
+      "lon": 8.221165,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Klein-Winternheim",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 269018245,
+      "lat": 49.7909297,
+      "lon": 8.1379013,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Biebelnheim",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 277824779,
+      "lat": 49.6075583,
+      "lon": 8.0034311,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Göllheim",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 279242547,
+      "lat": 49.6064838,
+      "lon": 8.0008919,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Göllheim",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 279243706,
+      "lat": 49.6664457,
+      "lon": 8.0245727,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kirchheimbolanden",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 279243791,
+      "lat": 49.6717212,
+      "lon": 8.0251915,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kirchheimbolanden",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 282941357,
+      "lat": 49.7487143,
+      "lon": 8.0860918,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Erbes - Büdesheim",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 310187262,
+      "lat": 49.7156184,
+      "lon": 8.0733323,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Freimersheim",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 311543388,
+      "lat": 49.7489355,
+      "lon": 8.0859908,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Erbes - Büdesheim",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 312660826,
+      "lat": 49.5547852,
+      "lon": 7.8729355,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Winnweiler",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 312660837,
+      "lat": 49.5544266,
+      "lon": 7.8718315,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Winnweiler",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 387620277,
+      "lat": 49.891456,
+      "lon": 8.1841972,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Saulheim",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1586094577,
+      "lat": 49.9473737,
+      "lon": 8.2172998,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Klein-Winternheim",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2492961690,
+      "lat": 49.5075702,
+      "lon": 7.8445957,
+      "tags": {
+        "destination": "Sembach",
+        "ele": "307.28",
+        "highway": "motorway_junction",
+        "name": "Sembach",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2493073116,
+      "lat": 49.5087823,
+      "lon": 7.8447096,
+      "tags": {
+        "destination": "Sembach",
+        "highway": "motorway_junction",
+        "name": "Sembach",
+        "ref": "14"
+      }
+    }
+  ]
+}

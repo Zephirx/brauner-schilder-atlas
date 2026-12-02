@@ -1,0 +1,480 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T10:16:38Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 342842,
+      "lat": 49.4329161,
+      "lon": 7.5150289,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Hütschenhausen",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 342851,
+      "lat": 49.4128081,
+      "lon": 7.531566,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Landstuhl-West"
+      }
+    },
+    {
+      "type": "node",
+      "id": 17183481,
+      "lat": 49.5155049,
+      "lon": 7.3827251,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kusel",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 22320025,
+      "lat": 49.4181379,
+      "lon": 7.5274757,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Landstuhl-West",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 22322125,
+      "lat": 49.4160879,
+      "lon": 7.5288657,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Landstuhl-West",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 31108670,
+      "lat": 49.5155938,
+      "lon": 7.3675619,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kusel",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 36160286,
+      "lat": 49.5515377,
+      "lon": 7.2573236,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12036",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12037",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "41592",
+        "highway": "motorway_junction",
+        "name": "Freisen",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 36160407,
+      "lat": 49.5849582,
+      "lon": 7.0856457,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12034",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12035",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "41591",
+        "highway": "motorway_junction",
+        "name": "Nohfelden-Türkismühle",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 36163171,
+      "lat": 49.5974897,
+      "lon": 6.9937544,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12033",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "41591",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12032",
+        "highway": "motorway_junction",
+        "name": "Otzenhausen",
+        "old_name": "Nonnweiler-Otzenhausen",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 36804990,
+      "lat": 49.4144534,
+      "lon": 7.5303147,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Landstuhl-West",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 36805017,
+      "lat": 49.4298955,
+      "lon": 7.5182692,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Ramstein-Miesenbach",
+        "ref": "9a"
+      }
+    },
+    {
+      "type": "node",
+      "id": 36806058,
+      "lat": 49.4324256,
+      "lon": 7.5154023,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Hütschenhausen",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 36811924,
+      "lat": 49.4615171,
+      "lon": 7.4543848,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Glan-Münchweiler",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 50595216,
+      "lat": 49.597983,
+      "lon": 6.9781301,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10015",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10016",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10014",
+        "highway": "motorway_junction",
+        "name": "Dreieck Nonnweiler",
+        "ref": "135"
+      }
+    },
+    {
+      "type": "node",
+      "id": 116778279,
+      "lat": 49.601618,
+      "lon": 7.1690901,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12035",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "41592",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12034",
+        "highway": "motorway_junction",
+        "name": "Birkenfeld",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 254776915,
+      "lat": 49.2296944,
+      "lon": 7.5563131,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12512",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "48689",
+        "TMC:cid_58:tabcd_1:TypeName": "motorway junction",
+        "TMC:cid_58:tabcd_1:TypeName:loc": "Autobahnanschlussstelle",
+        "highway": "motorway_junction",
+        "name": "Pirmasens",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 254777087,
+      "lat": 49.2348529,
+      "lon": 7.559444,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12512",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "48689",
+        "TMC:cid_58:tabcd_1:TypeName": "motorway junction",
+        "TMC:cid_58:tabcd_1:TypeName:loc": "Autobahnanschlussstelle",
+        "highway": "motorway_junction",
+        "name": "Pirmasens",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 260681308,
+      "lat": 49.6019117,
+      "lon": 7.1718117,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12035",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "41592",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12034",
+        "highway": "motorway_junction",
+        "name": "Birkenfeld",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 263018495,
+      "lat": 49.3300252,
+      "lon": 7.6065281,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Weselberg",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 263018519,
+      "lat": 49.3324921,
+      "lon": 7.6030264,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "both",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12044",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12045",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12043",
+        "highway": "motorway_junction",
+        "name": "Weselberg",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 281361507,
+      "lat": 49.3896997,
+      "lon": 7.6007366,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bann",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 295098557,
+      "lat": 49.5584307,
+      "lon": 7.2601248,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12036",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12037",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "41592",
+        "highway": "motorway_junction",
+        "name": "Freisen",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 295391064,
+      "lat": 49.5374651,
+      "lon": 7.2980644,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Reichweiler",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 342261223,
+      "lat": 49.4199612,
+      "lon": 7.5258821,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Landstuhl-West",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 360927571,
+      "lat": 49.3959624,
+      "lon": 7.5572593,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Landstuhl-Atzel",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 360927644,
+      "lat": 49.3973118,
+      "lon": 7.5554923,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Landstuhl-Atzel",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 413890054,
+      "lat": 49.5977562,
+      "lon": 6.9897175,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12033",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "41591",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12032",
+        "highway": "motorway_junction",
+        "name": "Otzenhausen",
+        "old_name": "Nonnweiler-Otzenhausen",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 766927079,
+      "lat": 49.4637916,
+      "lon": 7.4497003,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Glan-Münchweiler",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 767546682,
+      "lat": 49.5855272,
+      "lon": 7.0831789,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12034",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12035",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "41591",
+        "highway": "motorway_junction",
+        "name": "Nohfelden-Türkismühle",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 768192158,
+      "lat": 49.2607062,
+      "lon": 7.5951553,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Thaleischweiler-Fröschen",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 768221120,
+      "lat": 49.2557827,
+      "lon": 7.5928697,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Thaleischweiler-Fröschen",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1540690806,
+      "lat": 49.2329649,
+      "lon": 7.5591718,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Pirmasens",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1552611961,
+      "lat": 49.290716,
+      "lon": 7.6166391,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Höheinöd",
+        "old_name": "Parkplatz Sickingerhöhe"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1552718749,
+      "lat": 49.3893506,
+      "lon": 7.6012221,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bann",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2460910613,
+      "lat": 49.5376096,
+      "lon": 7.2937231,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Reichweiler",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8484765246,
+      "lat": 49.2912871,
+      "lon": 7.6172751,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Höheinöd"
+      }
+    }
+  ]
+}

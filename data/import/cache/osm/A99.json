@@ -1,0 +1,173 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T11:30:20Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 146607,
+      "lat": 48.2266956,
+      "lon": 11.5500575,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12977",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "60818",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12976",
+        "highway": "motorway_junction",
+        "name": "Dreieck München-Feldmoching",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 146622,
+      "lat": 48.2288244,
+      "lon": 11.5890406,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12978",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "35121",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "60818",
+        "highway": "motorway_junction",
+        "name": "München-Neuherberg",
+        "ref": "12a"
+      }
+    },
+    {
+      "type": "node",
+      "id": 375630,
+      "lat": 48.2247736,
+      "lon": 11.5312961,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12977",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "60818",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12976",
+        "highway": "motorway_junction",
+        "name": "Dreieck München-Feldmoching",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21493223,
+      "lat": 48.22822,
+      "lon": 11.5829038,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12978",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "35121",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "60818",
+        "highway": "motorway_junction",
+        "name": "München-Neuherberg",
+        "ref": "12a"
+      }
+    },
+    {
+      "type": "node",
+      "id": 224348417,
+      "lat": 48.2268274,
+      "lon": 11.6119804,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "35415",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "35416",
+        "highway": "motorway_junction",
+        "name": "München-Fröttmaning-Nord",
+        "ref": "12b",
+        "tmc": "DE:35415"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1029615259,
+      "lat": 48.2093577,
+      "lon": 11.4887653,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12976",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12977",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "31620",
+        "highway": "motorway_junction",
+        "name": "München-Ludwigsfeld",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1423221462,
+      "lat": 48.1916745,
+      "lon": 11.7006396,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12980",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "60819",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12979",
+        "highway": "motorway_junction",
+        "name": "Aschheim/Ismaning",
+        "ref": "14",
+        "smoothness": "good",
+        "wikidata": "Q27895238"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1423221465,
+      "lat": 48.1947311,
+      "lon": 11.6848652,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Aschheim/Ismaning",
+        "ref": "14",
+        "smoothness": "good"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4241706370,
+      "lat": 48.2167101,
+      "lon": 11.6375071,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12979",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12980",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "35121",
+        "distance": "25.0",
+        "highway": "motorway_junction",
+        "name": "Kreuz München-Nord",
+        "ref": "13",
+        "smoothness": "good"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138388907,
+      "lat": 48.2243844,
+      "lon": 11.6207635,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz München-Nord",
+        "ref": "13"
+      }
+    }
+  ]
+}

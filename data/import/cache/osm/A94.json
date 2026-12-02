@@ -1,0 +1,836 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T11:21:01Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 434430,
+      "lat": 48.1373644,
+      "lon": 11.674494,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "31510",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12900",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12899",
+        "highway": "motorway_junction",
+        "name": "München-Am Moosfeld",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 434442,
+      "lat": 48.1419942,
+      "lon": 11.7124129,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12901",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12902",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12900",
+        "highway": "motorway_junction",
+        "name": "Feldkirchen-West",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 434477,
+      "lat": 48.1425544,
+      "lon": 11.7655681,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12903",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12904",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12902",
+        "highway": "motorway_junction",
+        "name": "Kreuz München-Ost;Feldkirchen-Ost",
+        "ref": "8;7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 434607,
+      "lat": 48.1593688,
+      "lon": 11.8338997,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "10.1",
+        "TMC:cid_58:tabcd_1:LocationCode": "13450",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12905",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12904",
+        "highway": "motorway_junction",
+        "name": "Markt Schwaben",
+        "ref": "9b",
+        "wikidata": "Q13427812"
+      }
+    },
+    {
+      "type": "node",
+      "id": 436475,
+      "lat": 48.1616097,
+      "lon": 11.8559418,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "10.1",
+        "TMC:cid_58:tabcd_1:LocationCode": "12905",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12906",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "13450",
+        "highway": "motorway_junction",
+        "name": "Anzing",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 436934,
+      "lat": 48.2544695,
+      "lon": 12.6959226,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "31807",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "31808",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "31806",
+        "highway": "motorway_junction",
+        "name": "Neuötting",
+        "ref": "23",
+        "wikidata": "Q14585134"
+      }
+    },
+    {
+      "type": "node",
+      "id": 564183,
+      "lat": 48.1373946,
+      "lon": 11.6806193,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12900",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12901",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "31510",
+        "highway": "motorway_junction",
+        "name": "München-Riem",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1806766,
+      "lat": 48.1420991,
+      "lon": 11.7068811,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12901",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12902",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12900",
+        "highway": "motorway_junction",
+        "name": "Feldkirchen-West",
+        "ref": "6",
+        "wikidata": "Q15868487"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11586740,
+      "lat": 48.1429782,
+      "lon": 11.7391343,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12902",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12903",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12901",
+        "highway": "motorway_junction",
+        "name": "Feldkirchen-Ost",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25479180,
+      "lat": 48.2524645,
+      "lon": 12.6687633,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "31806",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "31807",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "42376",
+        "highway": "motorway_junction",
+        "name": "Altötting",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 32561062,
+      "lat": 48.2671522,
+      "lon": 12.6032971,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "42376",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "31806",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "42377",
+        "highway": "motorway_junction",
+        "name": "Töging (Inn)",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 32561092,
+      "lat": 48.2643663,
+      "lon": 12.6096727,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "42376",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "31806",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "42377",
+        "highway": "motorway_junction",
+        "name": "Töging (Inn)",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 32561160,
+      "lat": 48.2521191,
+      "lon": 12.4403775,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "12.0",
+        "TMC:cid_58:tabcd_1:LocationCode": "42378",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "42377",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "8106",
+        "highway": "motorway_junction",
+        "name": "Mühldorf-West",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 254984708,
+      "lat": 48.2744463,
+      "lon": 12.5560675,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "42377",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "42376",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "42378",
+        "highway": "motorway_junction",
+        "maxspeed": "none",
+        "name": "Mühldorf-Nord",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 270912782,
+      "lat": 48.2450725,
+      "lon": 12.8330773,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "31809",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "61260",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "31808",
+        "highway": "motorway_junction",
+        "name": "Burghausen",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 270966894,
+      "lat": 48.250187,
+      "lon": 12.4346865,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "12.0",
+        "TMC:cid_58:tabcd_1:LocationCode": "42378",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "42377",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "8106",
+        "highway": "motorway_junction",
+        "name": "Mühldorf-West",
+        "ref": "19",
+        "tmc": "DE:43082"
+      }
+    },
+    {
+      "type": "node",
+      "id": 297740605,
+      "lat": 48.2447901,
+      "lon": 12.8342295,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "31809",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "61260",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "31808",
+        "highway": "motorway_junction",
+        "name": "Burghausen",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 492829835,
+      "lat": 48.1599074,
+      "lon": 11.8362842,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "10.1",
+        "TMC:cid_58:tabcd_1:LocationCode": "13450",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12905",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12904",
+        "highway": "motorway_junction",
+        "name": "Markt Schwaben",
+        "ref": "9b"
+      }
+    },
+    {
+      "type": "node",
+      "id": 588461606,
+      "lat": 48.182145,
+      "lon": 11.9111123,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "11.0",
+        "TMC:cid_58:tabcd_1:LocationCode": "8051",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "7617",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12906",
+        "highway": "motorway_junction",
+        "name": "Hohenlinden",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1056470026,
+      "lat": 48.139171,
+      "lon": 11.6619784,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12899",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "31510",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12898",
+        "highway": "motorway_junction",
+        "name": "München-Daglfing",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1255726871,
+      "lat": 48.216252,
+      "lon": 11.9514354,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "11.0",
+        "TMC:cid_58:tabcd_1:LocationCode": "7619",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "7618",
+        "highway": "motorway_junction",
+        "name": "Pastetten",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1255726961,
+      "lat": 48.1946835,
+      "lon": 11.924648,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "14.0",
+        "TMC:cid_58:tabcd_1:LocationCode": "7617",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "7618",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "8051",
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1255727035,
+      "lat": 48.1826099,
+      "lon": 11.9115956,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "11.0",
+        "TMC:cid_58:tabcd_1:LocationCode": "8051",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "7617",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12906",
+        "highway": "motorway_junction",
+        "name": "Hohenlinden",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1255727252,
+      "lat": 48.1972273,
+      "lon": 11.9260458,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "14.0",
+        "TMC:cid_58:tabcd_1:LocationCode": "7618",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "7619",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "7617",
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1440417453,
+      "lat": 48.246437,
+      "lon": 12.4154708,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "12.0",
+        "TMC:cid_58:tabcd_1:LocationCode": "8106",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "42378",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "8105",
+        "highway": "motorway_junction",
+        "name": "Waldkraiburg/Ampfing",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1573155839,
+      "lat": 48.1385145,
+      "lon": 11.6274242,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "München-Steinhausen",
+        "ref": "1",
+        "traffic_sign": "city_limit"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1573667774,
+      "lat": 48.1390622,
+      "lon": 11.6452904,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12898",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12899",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12897",
+        "highway": "motorway_junction",
+        "name": "München-Zamdorf",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1573667775,
+      "lat": 48.1392702,
+      "lon": 11.6477521,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12898",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12899",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12897",
+        "highway": "motorway_junction",
+        "name": "München-Zamdorf",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1581230771,
+      "lat": 48.1380215,
+      "lon": 11.6697647,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "31510",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12900",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12899",
+        "highway": "motorway_junction",
+        "name": "München-Am Moosfeld",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1581762590,
+      "lat": 48.149268,
+      "lon": 11.7874126,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "10.1",
+        "TMC:cid_58:tabcd_1:LocationCode": "12904",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "13450",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12903",
+        "highway": "motorway_junction",
+        "name": "Parsdorf",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1607560628,
+      "lat": 48.1393135,
+      "lon": 11.6552305,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12899",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "31510",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12898",
+        "highway": "motorway_junction",
+        "name": "München-Daglfing",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1607560641,
+      "lat": 48.1411256,
+      "lon": 11.6918136,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12900",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12901",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "31510",
+        "highway": "motorway_junction",
+        "name": "München-Riem",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1607570480,
+      "lat": 48.1429423,
+      "lon": 11.7488266,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12903",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12904",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12902",
+        "highway": "motorway_junction",
+        "name": "Kreuz München-Ost",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1607575751,
+      "lat": 48.1500158,
+      "lon": 11.7903062,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "10.1",
+        "TMC:cid_58:tabcd_1:LocationCode": "12904",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "13450",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12903",
+        "highway": "motorway_junction",
+        "name": "Parsdorf",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1607586405,
+      "lat": 48.161988,
+      "lon": 11.8596455,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "10.1",
+        "TMC:cid_58:tabcd_1:LocationCode": "12905",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12906",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "13450",
+        "highway": "motorway_junction",
+        "name": "Anzing",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1607586406,
+      "lat": 48.1684669,
+      "lon": 11.8877101,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "11.0",
+        "TMC:cid_58:tabcd_1:LocationCode": "12906",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "8051",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12905",
+        "highway": "motorway_junction",
+        "name": "Forstinning",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1613590657,
+      "lat": 48.1714465,
+      "lon": 11.8934234,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "11.0",
+        "TMC:cid_58:tabcd_1:LocationCode": "12906",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "8051",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12905",
+        "highway": "motorway_junction",
+        "name": "Forstinning",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1642884987,
+      "lat": 48.2531992,
+      "lon": 12.6910063,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "31807",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "31808",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "31806",
+        "highway": "motorway_junction",
+        "name": "Neuötting",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1642890233,
+      "lat": 48.2485922,
+      "lon": 12.7556839,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "31808",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "31809",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "31807",
+        "highway": "motorway_junction",
+        "name": "Neuötting-Ost",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1642907571,
+      "lat": 48.2524103,
+      "lon": 12.6598368,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "31806",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "31807",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "42376",
+        "highway": "motorway_junction",
+        "name": "Altötting",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1646296507,
+      "lat": 48.2748604,
+      "lon": 12.5491873,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Mühldorf-Nord",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1716860958,
+      "lat": 48.2468306,
+      "lon": 12.0417801,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Lengdorf",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1780759866,
+      "lat": 48.2575813,
+      "lon": 12.1581268,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dorfen",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1780759882,
+      "lat": 48.2593419,
+      "lon": 12.1633164,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dorfen",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1786816253,
+      "lat": 48.2473434,
+      "lon": 12.0453925,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Lengdorf",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1829073532,
+      "lat": 48.2579066,
+      "lon": 12.1904622,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Fürthholz-Nord",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1829099842,
+      "lat": 48.248035,
+      "lon": 12.3555016,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Heldenstein",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1829127324,
+      "lat": 48.2496444,
+      "lon": 12.2791758,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Schwindegg",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1829127342,
+      "lat": 48.2499984,
+      "lon": 12.285631,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Schwindegg",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1829167021,
+      "lat": 48.2594019,
+      "lon": 12.1841559,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Fürthholz-Süd",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2059853300,
+      "lat": 48.2468046,
+      "lon": 12.4093248,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "12.0",
+        "TMC:cid_58:tabcd_1:LocationCode": "8106",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "42378",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "8105",
+        "highway": "motorway_junction",
+        "name": "Waldkraiburg/Ampfing",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3909353631,
+      "lat": 48.2152118,
+      "lon": 11.9497655,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Pastetten",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6032199298,
+      "lat": 48.2478471,
+      "lon": 12.3566751,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Heldenstein",
+        "ref": "17"
+      }
+    }
+  ]
+}

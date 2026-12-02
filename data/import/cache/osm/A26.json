@@ -1,0 +1,139 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T11:27:17Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 286810147,
+      "lat": 53.5137879,
+      "lon": 9.59821,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Horneburg",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 402541260,
+      "lat": 53.5000143,
+      "lon": 9.6643058,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Jork",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1083488327,
+      "lat": 53.4860827,
+      "lon": 9.7187488,
+      "tags": {
+        "disused:highway": "motorway_junction",
+        "disused:name": "Buxtehude",
+        "disused:ref": "9",
+        "highway": "motorway_junction",
+        "note": "Correct upon opening of exit ramp."
+      }
+    },
+    {
+      "type": "node",
+      "id": 1083488387,
+      "lat": 53.5016102,
+      "lon": 9.6567753,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Jork",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1659305354,
+      "lat": 53.5447293,
+      "lon": 9.5702368,
+      "tags": {
+        "destination": "Dollern;Steinkirchen",
+        "highway": "motorway_junction",
+        "name": "Dollern",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1659305361,
+      "lat": 53.5449783,
+      "lon": 9.5701587,
+      "tags": {
+        "destination": "Dollern;Steinkirchen",
+        "highway": "motorway_junction",
+        "name": "Dollern",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1659305365,
+      "lat": 53.5145988,
+      "lon": 9.5947232,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Horneburg",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1659305565,
+      "lat": 53.581398,
+      "lon": 9.5052257,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Stade-Süd",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1659305567,
+      "lat": 53.5791093,
+      "lon": 9.5225841,
+      "tags": {
+        "destination": "Stade;Wischhafen;Drochtersen",
+        "highway": "motorway_junction",
+        "name": "Stade-Ost",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1659305568,
+      "lat": 53.580374,
+      "lon": 9.5144836,
+      "tags": {
+        "destination": "Stade;Wischhafen;Drochtersen",
+        "highway": "motorway_junction",
+        "name": "Stade-Ost",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1912285749,
+      "lat": 53.4862827,
+      "lon": 9.7206784,
+      "tags": {
+        "disused:highway": "motorway_junction",
+        "disused:name": "Buxtehude",
+        "disused:ref": "9",
+        "highway": "motorway_junction",
+        "note": "Correct upon opening of exit ramp."
+      }
+    }
+  ]
+}

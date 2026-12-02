@@ -1,0 +1,746 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T10:54:36Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 160719,
+      "lat": 51.4381812,
+      "lon": 7.0334515,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11685",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39829",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11684",
+        "highway": "motorway_junction",
+        "name": "Essen-Bergerhausen",
+        "ref": "30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 160725,
+      "lat": 51.4513857,
+      "lon": 7.0395758,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "AD Essen-Ost",
+        "ref": "31"
+      }
+    },
+    {
+      "type": "node",
+      "id": 164773,
+      "lat": 51.3232688,
+      "lon": 6.8302551,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11677",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11678",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40043",
+        "highway": "motorway_junction",
+        "name": "Tiefenbroich",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 164790,
+      "lat": 51.4137358,
+      "lon": 6.9724683,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11682",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11683",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11681",
+        "highway": "motorway_junction",
+        "name": "Essen-Haarzopf",
+        "ref": "27"
+      }
+    },
+    {
+      "type": "node",
+      "id": 20984845,
+      "lat": 51.3259657,
+      "lon": 6.8351142,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11677",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11678",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40043",
+        "highway": "motorway_junction",
+        "name": "Tiefenbroich",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25974529,
+      "lat": 51.423374,
+      "lon": 6.9976321,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11682",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11683",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11681",
+        "highway": "motorway_junction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25974545,
+      "lat": 51.4441566,
+      "lon": 7.037018,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11685",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39829",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11684",
+        "highway": "motorway_junction",
+        "name": "Essen-Bergerhausen",
+        "ref": "30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26891481,
+      "lat": 51.4003463,
+      "lon": 6.95201,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11681",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11682",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40046",
+        "highway": "motorway_junction",
+        "name": "Essen-Kettwig",
+        "ref": "26"
+      }
+    },
+    {
+      "type": "node",
+      "id": 33043128,
+      "lat": 51.2350819,
+      "lon": 6.6299971,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11668",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11669",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11667",
+        "highway": "motorway_junction",
+        "name": "Kreuz Kaarst",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 47889106,
+      "lat": 51.2746512,
+      "lon": 6.7968043,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11673",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11675",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11672",
+        "destination": "Düsseldorf-Rath;Kreuz Düsseldorf-Nord",
+        "highway": "motorway_junction",
+        "ref": "21;22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 57602761,
+      "lat": 51.2314567,
+      "lon": 6.6466155,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11668",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11669",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11667",
+        "highway": "motorway_junction",
+        "name": "Kreuz Kaarst",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 60275248,
+      "lat": 51.2423773,
+      "lon": 6.4791125,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11664",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11665",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11663",
+        "highway": "motorway_junction",
+        "name": "Kreuz Neersen",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 60569249,
+      "lat": 51.2115905,
+      "lon": 6.3844307,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11661",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40041",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11660",
+        "highway": "motorway_junction",
+        "name": "Kreuz Mönchengladbach",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 71752460,
+      "lat": 51.2064953,
+      "lon": 6.254973,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11658",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11659",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11657",
+        "highway": "motorway_junction",
+        "name": "Schwalmtal",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 124553475,
+      "lat": 51.2374065,
+      "lon": 6.6190672,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11667",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11668",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11666",
+        "highway": "motorway_junction",
+        "name": "Kaarst-Nord",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 129953242,
+      "lat": 51.2354845,
+      "lon": 6.6975124,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11669",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39383",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11668",
+        "highway": "motorway_junction",
+        "name": "Büderich",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 248561604,
+      "lat": 51.4010204,
+      "lon": 6.9537082,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11681",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11682",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40046",
+        "highway": "motorway_junction",
+        "name": "Essen-Kettwig",
+        "ref": "26"
+      }
+    },
+    {
+      "type": "node",
+      "id": 248581987,
+      "lat": 51.2938509,
+      "lon": 6.8049727,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11676",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40043",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11675",
+        "highway": "motorway_junction",
+        "name": "Ratingen",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 248583342,
+      "lat": 51.2999021,
+      "lon": 6.8073859,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11675",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11676",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11673",
+        "highway": "motorway_junction",
+        "name": "Kreuz Düsseldorf-Nord",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 269348453,
+      "lat": 51.2377237,
+      "lon": 6.6141143,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11667",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11668",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11666",
+        "highway": "motorway_junction",
+        "name": "Kaarst-Nord",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 277464459,
+      "lat": 51.4206088,
+      "lon": 6.9821569,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Essen-Rüttenscheid",
+        "ref": "28"
+      }
+    },
+    {
+      "type": "node",
+      "id": 279374073,
+      "lat": 51.430123,
+      "lon": 7.0187445,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11684",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11685",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11683",
+        "highway": "motorway_junction",
+        "name": "Essen-Süd",
+        "ref": "29"
+      }
+    },
+    {
+      "type": "node",
+      "id": 280089459,
+      "lat": 51.2351713,
+      "lon": 6.5385159,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11666",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11667",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11665",
+        "highway": "motorway_junction",
+        "name": "Schiefbahn",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 280813177,
+      "lat": 51.4228393,
+      "lon": 7.0038267,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11683",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11684",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11682",
+        "highway": "motorway_junction",
+        "name": "Essen-Rüttenscheid",
+        "ref": "28"
+      }
+    },
+    {
+      "type": "node",
+      "id": 290229494,
+      "lat": 51.2804922,
+      "lon": 6.8036304,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Düsseldorf-Rath",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 303715418,
+      "lat": 51.4227371,
+      "lon": 7.0045472,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Essen-Rüttenscheid",
+        "ref": "28"
+      }
+    },
+    {
+      "type": "node",
+      "id": 311298751,
+      "lat": 51.235282,
+      "lon": 6.5383533,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11666",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11667",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11665",
+        "highway": "motorway_junction",
+        "name": "Schiefbahn",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 321431359,
+      "lat": 51.3429272,
+      "lon": 6.8500393,
+      "tags": {
+        "destination": "Dreieck Breitscheid;Kreuz Breitscheid",
+        "highway": "motorway_junction",
+        "name": "Breitscheid;Kreuz Breitscheid",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 366164356,
+      "lat": 51.2107854,
+      "lon": 6.1337187,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "55927",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11657",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "55926",
+        "highway": "motorway_junction",
+        "name": "Elmpt",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 393265898,
+      "lat": 51.3074402,
+      "lon": 6.8128875,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "40043",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11677",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11676",
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 734778196,
+      "lat": 51.3838871,
+      "lon": 6.920072,
+      "tags": {
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1018810572,
+      "lat": 51.3721029,
+      "lon": 6.8898508,
+      "tags": {
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1551035629,
+      "lat": 51.2064991,
+      "lon": 6.209589,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11657",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11658",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "55927",
+        "highway": "motorway_junction",
+        "name": "Niederkrüchten",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1584613637,
+      "lat": 51.2335481,
+      "lon": 6.4538549,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11663",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11664",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11662",
+        "highway": "motorway_junction",
+        "name": "Mönchengladbach-Neuwerk",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1584613645,
+      "lat": 51.2241529,
+      "lon": 6.4323566,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11662",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11663",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40042",
+        "highway": "motorway_junction",
+        "name": "Mönchengladbach-Nord",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1585507905,
+      "lat": 51.2086459,
+      "lon": 6.3165656,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11659",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11660",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11658",
+        "highway": "motorway_junction",
+        "name": "Hostert",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1585507926,
+      "lat": 51.2112108,
+      "lon": 6.3452653,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11660",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11661",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11659",
+        "highway": "motorway_junction",
+        "name": "Mönchengladbach-Hardt",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1585528835,
+      "lat": 51.2101671,
+      "lon": 6.3722475,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11661",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40041",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11660",
+        "highway": "motorway_junction",
+        "name": "Kreuz Mönchengladbach",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1585528836,
+      "lat": 51.2110522,
+      "lon": 6.3468128,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11660",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11661",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11659",
+        "highway": "motorway_junction",
+        "name": "Mönchengladbach-Hardt",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1585581407,
+      "lat": 51.2075657,
+      "lon": 6.2137674,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11657",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11658",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "55927",
+        "highway": "motorway_junction",
+        "name": "Niederkrüchten",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1585581777,
+      "lat": 51.2044648,
+      "lon": 6.2613615,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11658",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11659",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11657",
+        "highway": "motorway_junction",
+        "name": "Schwalmtal",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1585601474,
+      "lat": 51.2313061,
+      "lon": 6.4486803,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11663",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11664",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11662",
+        "highway": "motorway_junction",
+        "name": "Mönchengladbach-Neuwerk",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1585601475,
+      "lat": 51.2245711,
+      "lon": 6.4343375,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11662",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11663",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40042",
+        "highway": "motorway_junction",
+        "name": "Mönchengladbach-Nord",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1604129763,
+      "lat": 51.3580134,
+      "lon": 6.8693869,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11680",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40045",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11679",
+        "highway": "motorway_junction",
+        "name": "Breitscheid;Kreuz Breitscheid",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1756609854,
+      "lat": 51.241879,
+      "lon": 6.4937547,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11664",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11665",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11663",
+        "highway": "motorway_junction",
+        "name": "Kreuz Neersen",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5629580050,
+      "lat": 51.2108334,
+      "lon": 6.1284593,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "55927",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11657",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "55926",
+        "highway": "motorway_junction",
+        "name": "Elmpt",
+        "ref": "2"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1054 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T11:57:58Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 164896,
+      "lat": 51.2636812,
+      "lon": 6.6439663,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11784",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11785",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11783",
+        "highway": "motorway_junction",
+        "name": "Bovert",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 164919,
+      "lat": 51.4315717,
+      "lon": 6.6050685,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11791",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11792",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11790",
+        "highway": "motorway_junction",
+        "name": "Kreuz Moers",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 164922,
+      "lat": 51.3979114,
+      "lon": 6.6039504,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11790",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11791",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11789",
+        "highway": "motorway_junction",
+        "name": "Moers-Kapellen",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 165534,
+      "lat": 51.0055637,
+      "lon": 6.8801371,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11772",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40051",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11771",
+        "highway": "motorway_junction",
+        "name": "Köln-Chorweiler",
+        "ref": "27"
+      }
+    },
+    {
+      "type": "node",
+      "id": 165636,
+      "lat": 51.1769578,
+      "lon": 6.711069,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11778",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11779",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11777",
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Neuss-Hafen",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 165645,
+      "lat": 51.1788713,
+      "lon": 6.6768301,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11780",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11781",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11779",
+        "highway": "motorway_junction",
+        "name": "Kreuz Neuss-West",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 165656,
+      "lat": 51.3408195,
+      "lon": 6.6245131,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11788",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11789",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11787",
+        "highway": "motorway_junction",
+        "name": "Krefeld-Zentrum",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 165877,
+      "lat": 51.3656451,
+      "lon": 6.6265251,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11789",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11790",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11788",
+        "highway": "motorway_junction",
+        "name": "Krefeld-Gartenstadt",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 165890,
+      "lat": 51.2857685,
+      "lon": 6.6357467,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11785",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11786",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11784",
+        "highway": "motorway_junction",
+        "name": "Kreuz Meerbusch",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 457912,
+      "lat": 50.971447,
+      "lon": 6.9185639,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11769",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11770",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11768",
+        "highway": "motorway_junction",
+        "name": "Bickendorf",
+        "ref": "29"
+      }
+    },
+    {
+      "type": "node",
+      "id": 457916,
+      "lat": 50.9678641,
+      "lon": 6.9205104,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bickendorf",
+        "ref": "29"
+      }
+    },
+    {
+      "type": "node",
+      "id": 457921,
+      "lat": 50.9618616,
+      "lon": 6.9259065,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11768",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11769",
+        "highway": "motorway_junction",
+        "name": "Ehrenfeld",
+        "ref": "30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 458088,
+      "lat": 51.0006432,
+      "lon": 6.8861986,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11771",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11772",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11770",
+        "highway": "motorway_junction",
+        "name": "Kreuz Köln-Nord",
+        "ref": "28"
+      }
+    },
+    {
+      "type": "node",
+      "id": 642114,
+      "lat": 51.4404804,
+      "lon": 6.6026162,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11791",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11792",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11790",
+        "highway": "motorway_junction",
+        "name": "Kreuz Moers",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5269249,
+      "lat": 51.1706106,
+      "lon": 6.7308047,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11777",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11778",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11776",
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Neuss-Norf",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25707167,
+      "lat": 51.3751256,
+      "lon": 6.6227464,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11789",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11790",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11788",
+        "highway": "motorway_junction",
+        "name": "Krefeld-Gartenstadt",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25707173,
+      "lat": 51.3449924,
+      "lon": 6.6245092,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11788",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11789",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11787",
+        "highway": "motorway_junction",
+        "name": "Krefeld-Zentrum",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26856732,
+      "lat": 51.1780173,
+      "lon": 6.6819084,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11779",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11780",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11778",
+        "highway": "motorway_junction",
+        "name": "Neuss - Reuschenberg",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27391633,
+      "lat": 51.2964919,
+      "lon": 6.6370476,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11785",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11786",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11784",
+        "highway": "motorway_junction",
+        "name": "Kreuz Meerbusch",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29547001,
+      "lat": 51.1777462,
+      "lon": 6.6848286,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11779",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11780",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11778",
+        "highway": "motorway_junction",
+        "name": "Neuss - Reuschenberg",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29547061,
+      "lat": 51.176465,
+      "lon": 6.702131,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11778",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11779",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11777",
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Neuss-Hafen",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29649810,
+      "lat": 51.1695383,
+      "lon": 6.7343267,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11777",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11778",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11776",
+        "highway": "motorway_junction",
+        "name": "Neuss - Norf",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29711568,
+      "lat": 51.6387164,
+      "lon": 6.2867215,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11798",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40057",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11797",
+        "highway": "motorway_junction",
+        "name": "Uedem",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29711615,
+      "lat": 51.6345699,
+      "lon": 6.294968,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11798",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40057",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11797",
+        "highway": "motorway_junction",
+        "name": "Uedem",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29712465,
+      "lat": 51.6041286,
+      "lon": 6.3515002,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11797",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11798",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40056",
+        "highway": "motorway_junction",
+        "name": "Sonsbeck",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30497707,
+      "lat": 51.6549818,
+      "lon": 6.1852451,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11799",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11800",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40057",
+        "highway": "motorway_junction",
+        "name": "Goch",
+        "note": "Quellen: A) http://de.wikipedia.org/wiki/Bundesautobahn_57 B) http://www.autobahnatlas-online.de/A57.htm",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30899135,
+      "lat": 51.5023491,
+      "lon": 6.5776639,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kamp-Lintfort;Kreuz Kamp-Lintfort",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30901488,
+      "lat": 51.5647239,
+      "lon": 6.4897051,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11796",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40055",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40054",
+        "highway": "motorway_junction",
+        "name": "Alpen",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 31109018,
+      "lat": 51.670202,
+      "lon": 6.1223974,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11800",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11801",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11799",
+        "highway": "motorway_junction",
+        "name": "Kleve",
+        "note": "Quellen: A) http://de.wikipedia.org/wiki/Bundesautobahn_57 B) http://www.autobahnatlas-online.de/A57.htm",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 34088558,
+      "lat": 51.2166955,
+      "lon": 6.6433698,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11782",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11783",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11781",
+        "highway": "motorway_junction",
+        "name": "Holzbüttgen",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 57529802,
+      "lat": 51.4585353,
+      "lon": 6.5915414,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11792",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40053",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11791",
+        "highway": "motorway_junction",
+        "name": "Moers-Hülsdonk",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 57567302,
+      "lat": 51.3963183,
+      "lon": 6.6038143,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11790",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11791",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11789",
+        "highway": "motorway_junction",
+        "name": "Moers-Kapellen",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 117994725,
+      "lat": 51.328262,
+      "lon": 6.6292357,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11787",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11788",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11786",
+        "highway": "motorway_junction",
+        "name": "Krefeld-Oppum",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 122296116,
+      "lat": 51.4586618,
+      "lon": 6.5917249,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11792",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40053",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11791",
+        "highway": "motorway_junction",
+        "name": "Moers-Hülsdonk",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 200942312,
+      "lat": 51.5112094,
+      "lon": 6.5839585,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39500",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11795",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11794",
+        "highway": "motorway_junction",
+        "name": "Asdonkshof",
+        "ref": "7a"
+      }
+    },
+    {
+      "type": "node",
+      "id": 243694576,
+      "lat": 51.1215882,
+      "lon": 6.7979878,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11775",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11776",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11774",
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 244019750,
+      "lat": 51.5293624,
+      "lon": 6.5813545,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11795",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40054",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39500",
+        "highway": "motorway_junction",
+        "name": "Rheinberg",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 252927369,
+      "lat": 51.1963111,
+      "lon": 6.6550288,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11781",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11782",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11780",
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Büttgen-Neuss",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 253181653,
+      "lat": 51.5126852,
+      "lon": 6.5844906,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39500",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11795",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11794",
+        "highway": "motorway_junction",
+        "name": "Asdonkshof",
+        "ref": "7a"
+      }
+    },
+    {
+      "type": "node",
+      "id": 253283583,
+      "lat": 51.1497072,
+      "lon": 6.7582662,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11776",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11777",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11775",
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Dreieck Neuss-Süd",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 254019051,
+      "lat": 51.0363573,
+      "lon": 6.8393216,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11773",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11774",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40052",
+        "highway": "motorway_junction",
+        "name": "Köln-Worringen",
+        "ref": "26"
+      }
+    },
+    {
+      "type": "node",
+      "id": 254090693,
+      "lat": 51.5645323,
+      "lon": 6.4906232,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11796",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40055",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40054",
+        "highway": "motorway_junction",
+        "name": "Alpen",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 255079702,
+      "lat": 51.0477563,
+      "lon": 6.8347893,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11773",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11774",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40052",
+        "highway": "motorway_junction",
+        "name": "Köln-Worringen",
+        "ref": "26"
+      }
+    },
+    {
+      "type": "node",
+      "id": 269330338,
+      "lat": 51.0848094,
+      "lon": 6.8137022,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dormagen",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 280186324,
+      "lat": 51.6563744,
+      "lon": 6.176495,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11799",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11800",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40057",
+        "highway": "motorway_junction",
+        "name": "Goch",
+        "note": "Quellen: A) http://de.wikipedia.org/wiki/Bundesautobahn_57 B) http://www.autobahnatlas-online.de/A57.htm",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 286078010,
+      "lat": 51.18481,
+      "lon": 6.6645102,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11780",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11781",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11779",
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Kreuz Neuss-West",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1032442786,
+      "lat": 51.6747679,
+      "lon": 6.036734,
+      "tags": {
+        "description": "Bundesgrenze (Niederlande)",
+        "highway": "motorway_junction",
+        "name": "Grenzübergang Goch-Autobahn",
+        "ref": "1",
+        "wikidata": "Q124636223"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1080867636,
+      "lat": 51.155625,
+      "lon": 6.750909,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Neuss-Süd",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1509677262,
+      "lat": 51.0950275,
+      "lon": 6.8039327,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dormagen",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1678411666,
+      "lat": 50.9902881,
+      "lon": 6.899822,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11770",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11771",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11769",
+        "highway": "motorway_junction",
+        "name": "Kreuz Köln-Nord",
+        "ref": "28"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1692037990,
+      "lat": 51.1968355,
+      "lon": 6.6549488,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11781",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11782",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11780",
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Büttgen-Neuss",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1692038530,
+      "lat": 51.2207757,
+      "lon": 6.6404527,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11782",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11783",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11781",
+        "highway": "motorway_junction",
+        "name": "Holzbüttgen",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1692397195,
+      "lat": 51.226662,
+      "lon": 6.638804,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11783",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11784",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11782",
+        "highway": "motorway_junction",
+        "name": "Kreuz Kaarst",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2144355617,
+      "lat": 51.6035929,
+      "lon": 6.3520551,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11797",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11798",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40056",
+        "highway": "motorway_junction",
+        "name": "Sonsbeck",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2271992067,
+      "lat": 51.6723722,
+      "lon": 6.1154867,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11800",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11801",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11799",
+        "highway": "motorway_junction",
+        "name": "Kleve",
+        "note": "Quellen: A) http://de.wikipedia.org/wiki/Bundesautobahn_57 B) http://www.autobahnatlas-online.de/A57.htm",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2352547874,
+      "lat": 51.2082376,
+      "lon": 6.6483565,
+      "tags": {
+        "highway": "motorway_junction",
+        "loc_name": "Neuss Morgensternsheide West",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2923953284,
+      "lat": 51.4823091,
+      "lon": 6.5805127,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11793",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11794",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40053",
+        "highway": "motorway_junction",
+        "name": "Kreuz Kamp-Lintfort",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2927826099,
+      "lat": 51.5309679,
+      "lon": 6.5795322,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11795",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40054",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39500",
+        "highway": "motorway_junction",
+        "name": "Rheinberg",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2930841912,
+      "lat": 51.2661719,
+      "lon": 6.643611,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11784",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11785",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11783",
+        "highway": "motorway_junction",
+        "name": "Bovert",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2940289109,
+      "lat": 51.3219697,
+      "lon": 6.6310678,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11787",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11788",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11786",
+        "highway": "motorway_junction",
+        "name": "Krefeld-Oppum",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3341779861,
+      "lat": 51.472331,
+      "lon": 6.5873456,
+      "tags": {
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3341779862,
+      "lat": 51.4732825,
+      "lon": 6.5870292,
+      "tags": {
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4442925504,
+      "lat": 51.2392263,
+      "lon": 6.6376896,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11783",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11784",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11782",
+        "highway": "motorway_junction",
+        "name": "Kreuz Kaarst",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7458772078,
+      "lat": 51.2063328,
+      "lon": 6.6495718,
+      "tags": {
+        "highway": "motorway_junction",
+        "loc_name": "Neuss Morgensternsheide Ost",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14107998265,
+      "lat": 51.6529881,
+      "lon": 6.1960842,
+      "tags": {
+        "highway": "motorway_junction"
+      }
+    }
+  ]
+}

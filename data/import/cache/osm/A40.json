@@ -1,0 +1,1403 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T11:23:06Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 164304,
+      "lat": 51.4955206,
+      "lon": 7.4031921,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "20159",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "55973",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "20158",
+        "highway": "motorway_junction",
+        "name": "Dortmund-Dorstfeld",
+        "ref": "43"
+      }
+    },
+    {
+      "type": "node",
+      "id": 164913,
+      "lat": 51.4355561,
+      "lon": 6.5977786,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11215",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11216",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11214",
+        "highway": "motorway_junction",
+        "name": "Kreuz Moers",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 165821,
+      "lat": 51.380036,
+      "lon": 6.2404474,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Niederdorf",
+        "ref": "1b"
+      }
+    },
+    {
+      "type": "node",
+      "id": 165828,
+      "lat": 51.3878411,
+      "lon": 6.2677688,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11208",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11209",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11207",
+        "highway": "motorway_junction",
+        "name": "Straelen",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 165864,
+      "lat": 51.4278625,
+      "lon": 6.541234,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11214",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11215",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11213",
+        "highway": "motorway_junction",
+        "name": "Neukirchen-Vluyn",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 165971,
+      "lat": 51.4635624,
+      "lon": 7.0640874,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Essen-Frillendorf",
+        "ref": "26"
+      }
+    },
+    {
+      "type": "node",
+      "id": 165982,
+      "lat": 51.4715895,
+      "lon": 7.1121913,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11237",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11238",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11236",
+        "highway": "motorway_junction",
+        "name": "Gelsenkirchen-Süd",
+        "ref": "28"
+      }
+    },
+    {
+      "type": "node",
+      "id": 477837,
+      "lat": 51.4970514,
+      "lon": 7.2773348,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11250",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11251",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11249",
+        "highway": "motorway_junction",
+        "name": "Kreuz Bochum",
+        "ref": "38"
+      }
+    },
+    {
+      "type": "node",
+      "id": 642061,
+      "lat": 51.3890465,
+      "lon": 6.2717561,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11208",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11209",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11207",
+        "highway": "motorway_junction",
+        "name": "Straelen",
+        "note": "Bedarfsumleitung U96",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 642090,
+      "lat": 51.4150313,
+      "lon": 6.4821937,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11213",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11214",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11212",
+        "highway": "motorway_junction",
+        "name": "Kerken",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 642172,
+      "lat": 51.4349804,
+      "lon": 6.7474633,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11220",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11221",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40197",
+        "highway": "motorway_junction",
+        "name": "Duisburg-Häfen",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 642234,
+      "lat": 51.4417252,
+      "lon": 6.8152812,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Duisburg-Kaiserberg",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 642323,
+      "lat": 51.4605929,
+      "lon": 6.8845708,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Mülheim-Dümpten",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 642353,
+      "lat": 51.4501819,
+      "lon": 7.0190936,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Essen-Zentrum",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25270302,
+      "lat": 51.4962058,
+      "lon": 7.2297476,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11248",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39817",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11247",
+        "highway": "motorway_junction",
+        "name": "Bochum-Ruhrstadion",
+        "ref": "36"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25270325,
+      "lat": 51.4957361,
+      "lon": 7.2641584,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11250",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11251",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11249",
+        "highway": "motorway_junction",
+        "name": "Kreuz Bochum",
+        "ref": "38"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25435729,
+      "lat": 51.4979868,
+      "lon": 7.4291956,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "55973",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "20160",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "20159",
+        "highway": "motorway_junction",
+        "name": "Dortmund-Barop",
+        "ref": "44"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25435750,
+      "lat": 51.4955787,
+      "lon": 7.4050197,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Dortmund-West",
+        "ref": "42"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25634591,
+      "lat": 51.4978316,
+      "lon": 7.209304,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bochum-Riemke"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25706700,
+      "lat": 51.4363395,
+      "lon": 6.61015,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Moers",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25734535,
+      "lat": 51.4375559,
+      "lon": 6.6803468,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11218",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11219",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11217",
+        "highway": "motorway_junction",
+        "name": "Duisburg-Rheinhausen",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25871773,
+      "lat": 51.4365546,
+      "lon": 6.6459725,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11217",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11218",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11216",
+        "highway": "motorway_junction",
+        "name": "Moers-Zentrum",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26855374,
+      "lat": 51.4946273,
+      "lon": 7.2559012,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bochum-Harpen",
+        "ref": "37"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26855402,
+      "lat": 51.4984978,
+      "lon": 7.2172094,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11247",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11248",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11246",
+        "highway": "motorway_junction",
+        "name": "Bochum-Zentrum",
+        "ref": "35"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26856109,
+      "lat": 51.4964637,
+      "lon": 7.3243319,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dortmund-Lütgendortmund",
+        "ref": "40"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26856149,
+      "lat": 51.4967993,
+      "lon": 7.2851037,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11251",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11252",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11250",
+        "highway": "motorway_junction",
+        "name": "Bochum-Werne",
+        "ref": "39"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30103157,
+      "lat": 51.4537906,
+      "lon": 7.0361538,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Essen-Huttrop",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30103174,
+      "lat": 51.4963646,
+      "lon": 7.1940602,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11245",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11246",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11244",
+        "highway": "motorway_junction",
+        "name": "Bochum-Hamme",
+        "ref": "33"
+      }
+    },
+    {
+      "type": "node",
+      "id": 32623214,
+      "lat": 51.3965799,
+      "lon": 6.3664608,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11211",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11212",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11210",
+        "highway": "motorway_junction",
+        "name": "Wachtendonk",
+        "note": "Bedarfsumleitung U92",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 32623218,
+      "lat": 51.3946509,
+      "lon": 6.3611704,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11211",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11212",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11210",
+        "highway": "motorway_junction",
+        "name": "Wachtendonk",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 34495991,
+      "lat": 51.4396146,
+      "lon": 6.9516957,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11229",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11230",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11228",
+        "highway": "motorway_junction",
+        "name": "Mülheim-Heimaterde",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 34496015,
+      "lat": 51.439475,
+      "lon": 6.9518459,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11229",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11230",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11228",
+        "highway": "motorway_junction",
+        "name": "Mülheim-Heimaterde",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 34496022,
+      "lat": 51.4415862,
+      "lon": 6.9644007,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11230",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11231",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11229",
+        "highway": "motorway_junction",
+        "name": "Essen-Frohnhausen",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 34496030,
+      "lat": 51.4469981,
+      "lon": 6.9178932,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11227",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11228",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11226",
+        "highway": "motorway_junction",
+        "name": "Mülheim-Winkhausen",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 34496032,
+      "lat": 51.4463266,
+      "lon": 6.9967981,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Essen-Zentrum",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 34872424,
+      "lat": 51.4437486,
+      "lon": 6.977728,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11230",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11231",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11229",
+        "highway": "motorway_junction",
+        "name": "Essen-Frohnhausen",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 35828439,
+      "lat": 51.449899,
+      "lon": 7.0151165,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Essen-Zentrum",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 35961871,
+      "lat": 51.4362374,
+      "lon": 6.6167592,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Moers;Kreuz Moers",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 50906850,
+      "lat": 51.4644214,
+      "lon": 7.076099,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11236",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11237",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11235",
+        "highway": "motorway_junction",
+        "name": "Essen-Kray",
+        "ref": "27"
+      }
+    },
+    {
+      "type": "node",
+      "id": 60603181,
+      "lat": 51.3898034,
+      "lon": 6.300014,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11209",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11210",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11208",
+        "highway": "motorway_junction",
+        "name": "Wankum",
+        "note": "Bedarfsumleitung U15",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 108205707,
+      "lat": 51.4961555,
+      "lon": 7.3212065,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11252",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11253",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11251",
+        "highway": "motorway_junction",
+        "name": "Dortmund-Lütgendortmund",
+        "ref": "40"
+      }
+    },
+    {
+      "type": "node",
+      "id": 110276678,
+      "lat": 51.4354157,
+      "lon": 6.7042383,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11219",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40197",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11218",
+        "highway": "motorway_junction",
+        "name": "Duisburg-Homberg",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 126413744,
+      "lat": 51.4084815,
+      "lon": 6.4205665,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11212",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11213",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11211",
+        "highway": "motorway_junction",
+        "name": "Kempen",
+        "note": "Bedarfsumleitung U19",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 201043758,
+      "lat": 51.4605257,
+      "lon": 6.8835083,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Mülheim-Dümpten",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 201597624,
+      "lat": 51.4121093,
+      "lon": 6.4746071,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11213",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11214",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11212",
+        "highway": "motorway_junction",
+        "name": "Kerken",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 212727468,
+      "lat": 51.4289423,
+      "lon": 6.5548958,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11214",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11215",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11213",
+        "highway": "motorway_junction",
+        "name": "Neukirchen-Vluyn",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 248712559,
+      "lat": 51.4508871,
+      "lon": 6.9099362,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11227",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11228",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11226",
+        "highway": "motorway_junction",
+        "name": "Mülheim-Winkhausen",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 248798813,
+      "lat": 51.4378207,
+      "lon": 6.7572902,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11220",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11221",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40197",
+        "highway": "motorway_junction",
+        "name": "Duisburg-Häfen",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 251739147,
+      "lat": 51.4435076,
+      "lon": 6.8039652,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11222",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11223",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11221",
+        "highway": "motorway_junction",
+        "name": "Kreuz Kaiserberg",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 251739149,
+      "lat": 51.4427117,
+      "lon": 6.8061145,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Duisburg-Kaiserberg",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 251740591,
+      "lat": 51.4365766,
+      "lon": 6.9438683,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Mülheim-Heißen",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 252058443,
+      "lat": 51.4545206,
+      "lon": 6.85416,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "21838",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "21839",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "21837",
+        "highway": "motorway_junction",
+        "name": "Mülheim-Styrum",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 252059107,
+      "lat": 51.4469301,
+      "lon": 6.841802,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Mülheim an der Ruhr",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 255774681,
+      "lat": 51.4351124,
+      "lon": 6.6998888,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11219",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40197",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11218",
+        "highway": "motorway_junction",
+        "name": "Duisburg-Homberg",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 258954580,
+      "lat": 51.4227667,
+      "lon": 6.4976099,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Neufelder Heide (Süd)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 260995261,
+      "lat": 51.3898408,
+      "lon": 6.2967213,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11209",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11210",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11208",
+        "highway": "motorway_junction",
+        "name": "Wankum",
+        "note": "Bedarfsumleitung U15",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 261001135,
+      "lat": 51.4087762,
+      "lon": 6.4228275,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11212",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11213",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11211",
+        "highway": "motorway_junction",
+        "name": "Kempen",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 268280315,
+      "lat": 51.4456829,
+      "lon": 6.9916551,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11231",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39816",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11230",
+        "highway": "motorway_junction",
+        "name": "Essen-Holsterhausen",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 268596147,
+      "lat": 51.4511337,
+      "lon": 7.0239512,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Essen-Huttrop",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 274982547,
+      "lat": 51.4654265,
+      "lon": 7.0850567,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11236",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11237",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11235",
+        "highway": "motorway_junction",
+        "name": "Essen-Kray",
+        "ref": "27"
+      }
+    },
+    {
+      "type": "node",
+      "id": 277296454,
+      "lat": 51.4967532,
+      "lon": 7.293396,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11251",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11252",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11250",
+        "highway": "motorway_junction",
+        "name": "Bochum-Werne",
+        "ref": "39"
+      }
+    },
+    {
+      "type": "node",
+      "id": 278084119,
+      "lat": 51.4561844,
+      "lon": 7.0453355,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11686",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39829",
+        "highway": "motorway_junction",
+        "name": "Dreieck Essen-Ost",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 278688629,
+      "lat": 51.4441878,
+      "lon": 6.9818462,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11231",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39816",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11230",
+        "highway": "motorway_junction",
+        "name": "Essen-Holsterhausen",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 279250846,
+      "lat": 51.383528,
+      "lon": 6.2182986,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11207",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11208",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11206",
+        "alt_name": "Grenzübergang Straelen",
+        "description": "Bundesgrenze (Niederlande)",
+        "highway": "motorway_junction",
+        "name": "Venlose Heide",
+        "ref": "1a",
+        "wikidata": "Q124636225"
+      }
+    },
+    {
+      "type": "node",
+      "id": 369811215,
+      "lat": 51.4243414,
+      "lon": 6.5018226,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Neufelder Heide (Nord)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 553381207,
+      "lat": 51.4975743,
+      "lon": 7.4230426,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "55973",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "20160",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "20159",
+        "highway": "motorway_junction",
+        "name": "Dortmund-Barop",
+        "ref": "44"
+      }
+    },
+    {
+      "type": "node",
+      "id": 673477562,
+      "lat": 51.4958396,
+      "lon": 7.367131,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dortmund-Kley",
+        "ref": "41"
+      }
+    },
+    {
+      "type": "node",
+      "id": 673483962,
+      "lat": 51.4949393,
+      "lon": 7.3645327,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dortmund-Kley",
+        "ref": "41"
+      }
+    },
+    {
+      "type": "node",
+      "id": 715153535,
+      "lat": 51.497821,
+      "lon": 7.3788983,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11255",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39800",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11254",
+        "highway": "motorway_junction",
+        "name": "Kreuz Dortmund-West",
+        "ref": "42"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1046400181,
+      "lat": 51.4951449,
+      "lon": 7.2321077,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11248",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39817",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11247",
+        "highway": "motorway_junction",
+        "name": "Bochum-Ruhrstadion",
+        "ref": "36"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1046400362,
+      "lat": 51.4938778,
+      "lon": 7.1854422,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11245",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11246",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11244",
+        "highway": "motorway_junction",
+        "name": "Bochum-Hamme",
+        "ref": "33"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1076909087,
+      "lat": 51.3810511,
+      "lon": 6.2483301,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Niederdorf",
+        "ref": "1b"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1323838192,
+      "lat": 51.3891102,
+      "lon": 6.3135488,
+      "tags": {
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1378642973,
+      "lat": 51.4721637,
+      "lon": 7.1044582,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Gelsenkirchen-Süd",
+        "ref": "28"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1578171196,
+      "lat": 51.4554305,
+      "lon": 6.8640422,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "21838",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "21839",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "21837",
+        "highway": "motorway_junction",
+        "name": "Mülheim-Styrum",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1585792743,
+      "lat": 51.4746983,
+      "lon": 7.1470734,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11240",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11241",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11239",
+        "highway": "motorway_junction",
+        "name": "Bochum-Dückerweg",
+        "ref": "31"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1691740087,
+      "lat": 51.4449131,
+      "lon": 6.7711526,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11221",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11222",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11220",
+        "highway": "motorway_junction",
+        "name": "Kreuz Duisburg",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1691740088,
+      "lat": 51.4475835,
+      "lon": 6.7857089,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11221",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11222",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11220",
+        "highway": "motorway_junction",
+        "name": "Kreuz Duisburg",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1735125960,
+      "lat": 51.388805,
+      "lon": 6.3232425,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11210",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11211",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11209",
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1874211466,
+      "lat": 51.4371681,
+      "lon": 6.9267278,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Mülheim-Heißen",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2111247389,
+      "lat": 51.4612029,
+      "lon": 7.0571583,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Essen-Frillendorf",
+        "ref": "26"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2330778045,
+      "lat": 51.4743761,
+      "lon": 7.136648,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11239",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11240",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11238",
+        "highway": "motorway_junction",
+        "name": "Bochum-Wattenscheid",
+        "ref": "30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2330778053,
+      "lat": 51.4744391,
+      "lon": 7.1394705,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11239",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11240",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11238",
+        "highway": "motorway_junction",
+        "name": "Bochum-Wattenscheid",
+        "ref": "30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2330778060,
+      "lat": 51.4737723,
+      "lon": 7.1243094,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11238",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11239",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11237",
+        "highway": "motorway_junction",
+        "name": "Bochum-Wattenscheid-West",
+        "ref": "29"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2330778067,
+      "lat": 51.4741411,
+      "lon": 7.1259184,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11238",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11239",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11237",
+        "highway": "motorway_junction",
+        "name": "Bochum-Wattenscheid-West",
+        "ref": "29"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2330785780,
+      "lat": 51.4968513,
+      "lon": 7.1998101,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11246",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11247",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11245",
+        "highway": "motorway_junction",
+        "name": "Bochum Freudenbergstraße",
+        "ref": "34"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2330810727,
+      "lat": 51.4945659,
+      "lon": 7.2565658,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11249",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11250",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39817",
+        "highway": "motorway_junction",
+        "name": "Bochum-Harpen",
+        "ref": "37"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2863164768,
+      "lat": 51.479494,
+      "lon": 7.1704254,
+      "tags": {
+        "destination": "Witten;Bochum-Süd;Bochum-Innenstadt-West",
+        "highway": "motorway_junction",
+        "name": "Dreieck Bochum-West",
+        "ref": "32"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2913250216,
+      "lat": 51.4370952,
+      "lon": 6.6654474,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11218",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11219",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11217",
+        "highway": "motorway_junction",
+        "name": "Duisburg-Rheinhausen",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3563701693,
+      "lat": 51.4853102,
+      "lon": 7.1829455,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Bochum-West",
+        "ref": "32"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6855694384,
+      "lat": 51.4416909,
+      "lon": 6.8148085,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Kaiserberg",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9444970930,
+      "lat": 51.436103,
+      "lon": 6.7345488,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "55952",
+        "highway": "motorway_junction",
+        "name": "Duisburg-Häfen",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14175267239,
+      "lat": 51.4975351,
+      "lon": 7.2063303,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11247",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11248",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11246",
+        "highway": "motorway_junction",
+        "name": "Bochum-Zentrum",
+        "ref": "35"
+      }
+    }
+  ]
+}

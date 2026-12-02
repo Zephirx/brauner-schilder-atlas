@@ -1,0 +1,33 @@
+[
+  {
+    "kandidaten": [
+      "beethoven-haus-bonn"
+    ],
+    "titel": "Beethoven-Haus Bonn",
+    "kategorie": "museum",
+    "ort": "Bonn",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Das Beethoven-Haus in der Bonner Altstadt ist das Geburtshaus des Komponisten Ludwig van Beethoven, der hier 1770 zur Welt kam. Heute ist es zugleich Gedenkstätte, Museum und Kulturinstitut mit der weltweit größten Beethoven-Sammlung.\n\nDas Haus in der Bonngasse ist ein bürgerliches Wohnhaus aus dem 18. Jahrhundert. Im Museum sind Handschriften, Noten, Briefe, Bilder und persönliche Gegenstände Beethovens zu sehen, darunter Instrumente, auf denen er spielte, und die Hörrohre, mit denen er seine zunehmende Taubheit auszugleichen versuchte. Man erfährt, wie er als junger Musiker am kurfürstlichen Hof in Bonn begann, bevor er nach Wien ging.\n\nZum Beethoven-Haus gehören ein Kammermusiksaal, in dem Konzerte stattfinden, und ein Forschungsarchiv. In der Bonner Altstadt erinnert auch das Beethoven-Denkmal auf dem Münsterplatz an ihn. Für den Besuch sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "museumsmeile-bonn"
+    ],
+    "titel": "Museumsmeile Bonn",
+    "kategorie": "museum",
+    "ort": "Bonn",
+    "besuchsdauer": "ein Tag",
+    "eintritt": true,
+    "koordinaten_ziel": {
+      "lat": 50.716,
+      "lng": 7.1225
+    },
+    "bundesland": "Nordrhein-Westfalen",
+    "artikel": {
+      "titel": "Museumsmeile Bonn",
+      "url": "https://de.wikipedia.org/wiki/Museumsmeile_Bonn"
+    },
+    "beschreibung": "Die Museumsmeile in Bonn liegt an der Bundesstraße 9 im früheren Regierungsviertel und ist eine Reihe bedeutender Museen. Als Bonn Hauptstadt der Bundesrepublik war, wurden hier große Museen gebaut, die bis heute viele Besucher anziehen.\n\nDas Haus der Geschichte der Bundesrepublik Deutschland erzählt die deutsche Zeitgeschichte von 1945 bis heute mit Originalstücken, vom Dienstwagen Konrad Adenauers bis zu Gegenständen aus dem Alltag in Ost und West. Die Bundeskunsthalle zeigt große Wechselausstellungen zu Kunst, Kultur und Wissenschaft. Das Kunstmuseum Bonn ist für seine Sammlung des rheinischen Expressionismus und zeitgenössischer Kunst bekannt. Dazu kommen das Museum Koenig für Naturkunde und das Deutsche Museum Bonn für Technik.\n\nGanz in der Nähe liegen der frühere Bundestag, der Lange Eugen und das Kanzleramt. Für mehrere Museen sollte man einen ganzen Tag einplanen."
+  }
+]

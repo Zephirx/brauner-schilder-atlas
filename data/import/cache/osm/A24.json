@@ -1,0 +1,983 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T11:40:35Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 21369233,
+      "lat": 53.2301673,
+      "lon": 12.2125413,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Meyenburg",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21370486,
+      "lat": 53.3488686,
+      "lon": 11.8043831,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parchim",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21370975,
+      "lat": 53.4297148,
+      "lon": 11.498738,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wöbbelin",
+        "old_name": "Ludwigslust",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21372199,
+      "lat": 53.5178033,
+      "lon": 10.816997,
+      "tags": {
+        "TMC:cid_58:tabcd_1:LocationCode": "10648",
+        "highway": "motorway_junction",
+        "name": "Raststätte Gudow",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21375800,
+      "lat": 53.5671379,
+      "lon": 10.1262684,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10641",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10642",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10640",
+        "highway": "motorway_junction",
+        "name": "Hamburg-Jenfeld",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21377822,
+      "lat": 53.5629131,
+      "lon": 10.1527725,
+      "tags": {
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Kreuz Hamburg-Ost",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21377826,
+      "lat": 53.5611645,
+      "lon": 10.1668713,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10642",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10643",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10641",
+        "highway": "motorway_junction",
+        "name": "Kreuz Hamburg-Ost",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21378012,
+      "lat": 53.5579878,
+      "lon": 10.2203718,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Reinbek",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21378079,
+      "lat": 53.5680996,
+      "lon": 10.2995336,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Hahnenkoppel",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21378240,
+      "lat": 53.5222978,
+      "lon": 10.798452,
+      "tags": {
+        "TMC:cid_58:tabcd_1:LocationCode": "10648",
+        "highway": "motorway_junction",
+        "name": "Raststätte Gudow",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21379020,
+      "lat": 53.4858721,
+      "lon": 11.2714913,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Hagenow",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21379048,
+      "lat": 53.4642304,
+      "lon": 11.3397037,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parkplatz Schremheide",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21379113,
+      "lat": 53.4312021,
+      "lon": 11.487152,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wöbbelin",
+        "old_name": "Ludwigslust",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21379119,
+      "lat": 53.4262728,
+      "lon": 11.5128802,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Schwerin",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21379671,
+      "lat": 53.2790835,
+      "lon": 12.0855181,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Putlitz",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21379685,
+      "lat": 53.2351194,
+      "lon": 12.1986772,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Meyenburg",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26727151,
+      "lat": 53.5617394,
+      "lon": 10.1700887,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10642",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10643",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10641",
+        "highway": "motorway_junction",
+        "name": "Kreuz Hamburg-Ost",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30204821,
+      "lat": 53.3816092,
+      "lon": 11.6190225,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Neustadt-Glewe",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30204823,
+      "lat": 53.3795577,
+      "lon": 11.6231527,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Neustadt-Glewe",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 93136736,
+      "lat": 53.5667137,
+      "lon": 10.1226667,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10641",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10642",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10640",
+        "highway": "motorway_junction",
+        "name": "Hamburg-Jenfeld",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 95948211,
+      "lat": 53.560668,
+      "lon": 10.2382091,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Reinbek",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 95948259,
+      "lat": 53.5682812,
+      "lon": 10.3049716,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Hahnenkoppel",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 98105520,
+      "lat": 53.5519821,
+      "lon": 10.6517049,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Hornbek",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 186901681,
+      "lat": 52.8506769,
+      "lon": 12.7762379,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Neuruppin-Süd",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 243066228,
+      "lat": 53.152101,
+      "lon": 12.4021667,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Pritzwalk",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 243067885,
+      "lat": 53.1493255,
+      "lon": 12.4063597,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Pritzwalk",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 264067165,
+      "lat": 53.5111902,
+      "lon": 10.896204,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Zarrentin",
+        "ref": "9b"
+      }
+    },
+    {
+      "type": "node",
+      "id": 264067169,
+      "lat": 53.5112718,
+      "lon": 10.8986831,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Zarrentin",
+        "ref": "9b"
+      }
+    },
+    {
+      "type": "node",
+      "id": 280679741,
+      "lat": 53.277817,
+      "lon": 12.0889492,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Putlitz",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 294564137,
+      "lat": 53.0677008,
+      "lon": 12.5297415,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Herzsprung",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 308088238,
+      "lat": 53.5516376,
+      "lon": 10.6396005,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Hornbek",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 315889393,
+      "lat": 53.2971032,
+      "lon": 11.9887827,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Suckow",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 315891103,
+      "lat": 53.3679262,
+      "lon": 11.7228718,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rasthof Stolpe",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 336649629,
+      "lat": 53.370087,
+      "lon": 11.6547297,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Blievenstorf",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 339984255,
+      "lat": 53.2970538,
+      "lon": 11.9764694,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Suckow",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 339984493,
+      "lat": 53.3663308,
+      "lon": 11.7364883,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rasthof Stolpe",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 340011877,
+      "lat": 53.348947,
+      "lon": 11.8026946,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parchim",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 392559812,
+      "lat": 53.5137218,
+      "lon": 10.8345054,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Gallin",
+        "ref": "9a"
+      }
+    },
+    {
+      "type": "node",
+      "id": 478891722,
+      "lat": 53.4615281,
+      "lon": 11.3456779,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parkplatz Schremheide",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 691119726,
+      "lat": 53.2843315,
+      "lon": 12.0749748,
+      "tags": {
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 691119780,
+      "lat": 53.2632034,
+      "lon": 12.1458726,
+      "tags": {
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 691120190,
+      "lat": 53.264458,
+      "lon": 12.1413812,
+      "tags": {
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 691124331,
+      "lat": 53.1963264,
+      "lon": 12.2763675,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parkplatz Blesenberg",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 847444712,
+      "lat": 53.5120474,
+      "lon": 10.8483592,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Raststätte Schaalsee",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1029745391,
+      "lat": 53.5602914,
+      "lon": 10.0712967,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10640",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10641",
+        "highway": "motorway_junction",
+        "name": "Hamburg-Horn",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1141072771,
+      "lat": 53.2860002,
+      "lon": 12.0707448,
+      "tags": {
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1202068416,
+      "lat": 53.3708741,
+      "lon": 11.6493936,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Blievenstorf",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1654644694,
+      "lat": 52.7101024,
+      "lon": 13.0293158,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Havelland",
+        "ref": "29"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1671611256,
+      "lat": 53.5619109,
+      "lon": 10.5589722,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Talkau",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1671611257,
+      "lat": 53.5620536,
+      "lon": 10.558581,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Talkau",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1671611258,
+      "lat": 53.4979644,
+      "lon": 11.0901898,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wittenburg",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1671690373,
+      "lat": 53.5600032,
+      "lon": 10.414099,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10645",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10646",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10644",
+        "highway": "motorway_junction",
+        "name": "Schwarzenbek/Grande",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1671690414,
+      "lat": 53.5607069,
+      "lon": 10.4046585,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10645",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10646",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10644",
+        "highway": "motorway_junction",
+        "name": "Schwarzenbek/Grande",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1671690428,
+      "lat": 53.4976981,
+      "lon": 11.1000324,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wittenburg",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1671690437,
+      "lat": 53.5656945,
+      "lon": 10.3257257,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Witzhave",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1673160421,
+      "lat": 53.5658089,
+      "lon": 10.3257537,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Witzhave",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1779370637,
+      "lat": 52.7141993,
+      "lon": 13.0035016,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Havelland",
+        "ref": "26",
+        "wikidata": "Q785538",
+        "wikipedia": "de:Autobahndreieck Havelland"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1779504014,
+      "lat": 52.7172758,
+      "lon": 12.9782768,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kremmen",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1842974514,
+      "lat": 53.5376835,
+      "lon": 10.7302227,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Gudow",
+        "ref": "8b"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2210094585,
+      "lat": 52.9935395,
+      "lon": 12.6079441,
+      "tags": {
+        "highway": "motorway_junction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2468530035,
+      "lat": 52.9462129,
+      "lon": 12.6672089,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Walsleben",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2469785767,
+      "lat": 52.9544632,
+      "lon": 12.6561503,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Walsleben",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2610821546,
+      "lat": 53.5385925,
+      "lon": 10.7264026,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Gudow",
+        "ref": "8b"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2652433902,
+      "lat": 53.4949969,
+      "lon": 11.131453,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parkplatz Wittenburger Land",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2711302100,
+      "lat": 53.1354215,
+      "lon": 12.449839,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Wittstock/Dosse",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2711347152,
+      "lat": 53.1232044,
+      "lon": 12.4624524,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Wittstock/Dosse",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2711357098,
+      "lat": 53.1165711,
+      "lon": 12.4666141,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Raststätte Prignitz",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2721299977,
+      "lat": 52.8473788,
+      "lon": 12.779989,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Neuruppin-Süd",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2721340034,
+      "lat": 52.7177057,
+      "lon": 12.9752892,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kremmen",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2721340091,
+      "lat": 52.8039227,
+      "lon": 12.7944607,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Fehrbellin",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2721340148,
+      "lat": 52.8067652,
+      "lon": 12.7941436,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Fehrbellin",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2895957864,
+      "lat": 53.0435279,
+      "lon": 12.5514408,
+      "tags": {
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2895957868,
+      "lat": 53.0439021,
+      "lon": 12.5505781,
+      "tags": {
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2898305766,
+      "lat": 53.1974209,
+      "lon": 12.2746527,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parkplatz Kiebitzberg",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3426550061,
+      "lat": 53.1139071,
+      "lon": 12.4693537,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Raststätte Prignitz",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3426565652,
+      "lat": 53.0750949,
+      "lon": 12.5262213,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Herzsprung",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3426594597,
+      "lat": 53.0078317,
+      "lon": 12.5905866,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rossower Heide"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3428239467,
+      "lat": 52.7658207,
+      "lon": 12.8221105,
+      "tags": {
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3428246693,
+      "lat": 52.7546832,
+      "lon": 12.85044,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Linumer Bruch",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3428246696,
+      "lat": 52.753281,
+      "lon": 12.8573799,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Linumer Bruch",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3610485507,
+      "lat": 53.4860044,
+      "lon": 11.2713984,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Hagenow",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4753768738,
+      "lat": 53.495686,
+      "lon": 11.1228295,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parkplatz Wittenburger Land",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6939170074,
+      "lat": 53.4206684,
+      "lon": 11.5294835,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Schwerin",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7353238045,
+      "lat": 52.9082928,
+      "lon": 12.7342871,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Neuruppin",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8505191727,
+      "lat": 52.9036544,
+      "lon": 12.7413287,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Neuruppin",
+        "ref": "22"
+      }
+    }
+  ]
+}

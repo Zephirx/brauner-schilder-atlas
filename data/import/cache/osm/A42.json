@@ -1,0 +1,904 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T10:55:36Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 477293,
+      "lat": 51.5415062,
+      "lon": 7.1495164,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11274",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11275",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11273",
+        "highway": "motorway_junction",
+        "name": "Herne-Wanne",
+        "ref": "19",
+        "traffic_sign": "DE:406:19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 642186,
+      "lat": 51.4941239,
+      "lon": 6.6303389,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11257",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11258",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11256",
+        "highway": "motorway_junction",
+        "name": "Moers-Nord",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 642222,
+      "lat": 51.4867201,
+      "lon": 6.819778,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11263",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11264",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11262",
+        "highway": "motorway_junction",
+        "name": "Kreuz Oberhausen-West",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 642255,
+      "lat": 51.4972133,
+      "lon": 6.8941476,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11266",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11267",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11265",
+        "highway": "motorway_junction",
+        "name": "Oberhausen-Neue Mitte",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 642263,
+      "lat": 51.5066148,
+      "lon": 6.9418279,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11267",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11268",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11266",
+        "highway": "motorway_junction",
+        "name": "Bottrop-Süd",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 20254141,
+      "lat": 51.4965403,
+      "lon": 6.8585072,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11265",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11266",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11264",
+        "highway": "motorway_junction",
+        "name": "Oberhausen-Zentrum",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 22372071,
+      "lat": 51.5608112,
+      "lon": 7.3620426,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11283",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11282",
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Kreuz Castrop-Rauxel-Ost",
+        "ref": "27"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25334549,
+      "lat": 51.5430612,
+      "lon": 7.1769327,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11275",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11276",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11274",
+        "highway": "motorway_junction",
+        "name": "Herne-Crange",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25334581,
+      "lat": 51.5438367,
+      "lon": 7.1941123,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11276",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11277",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11275",
+        "highway": "motorway_junction",
+        "name": "Kreuz Herne",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25334746,
+      "lat": 51.5620256,
+      "lon": 7.3528928,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11282",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11283",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11281",
+        "highway": "motorway_junction",
+        "name": "Kreuz Castrop-Rauxel-Ost",
+        "ref": "27"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25372183,
+      "lat": 51.5035244,
+      "lon": 6.9899482,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11268",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11269",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11267",
+        "highway": "motorway_junction",
+        "name": "Essen-Nord",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25372300,
+      "lat": 51.5076897,
+      "lon": 7.0070115,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11268",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11269",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11267",
+        "highway": "motorway_junction",
+        "name": "Essen-Nord",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25634666,
+      "lat": 51.5570974,
+      "lon": 7.2578867,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11279",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39487",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11278",
+        "highway": "motorway_junction",
+        "name": "Herne-Börnig",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25634689,
+      "lat": 51.5582053,
+      "lon": 7.2879818,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11280",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11281",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39488",
+        "highway": "motorway_junction",
+        "name": "Castrop-Rauxel-Bladenhorst",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25634783,
+      "lat": 51.5593142,
+      "lon": 7.2967367,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11280",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11281",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39488",
+        "highway": "motorway_junction",
+        "name": "Castrop-Rauxel-Bladenhorst",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25634857,
+      "lat": 51.5499029,
+      "lon": 7.2161825,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11277",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11278",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11276",
+        "highway": "motorway_junction",
+        "name": "Herne-Baukau",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27194246,
+      "lat": 51.4905682,
+      "lon": 6.8381996,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11264",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11265",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11263",
+        "highway": "motorway_junction",
+        "name": "Oberhausen-Buschhausen",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27410961,
+      "lat": 51.494203,
+      "lon": 6.6270934,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11257",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11258",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11256",
+        "highway": "motorway_junction",
+        "name": "Moers-Nord",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30065898,
+      "lat": 51.4964312,
+      "lon": 6.8850405,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11266",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11267",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11265",
+        "highway": "motorway_junction",
+        "name": "Oberhausen-Neue Mitte",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30065903,
+      "lat": 51.5004005,
+      "lon": 6.9259617,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11267",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11268",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11266",
+        "highway": "motorway_junction",
+        "name": "Bottrop-Süd",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30898221,
+      "lat": 51.4907322,
+      "lon": 6.5815741,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "highway": "motorway_junction",
+        "name": "Kreuz Kamp-Lintfort",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 43562730,
+      "lat": 51.4963087,
+      "lon": 6.8687737,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11265",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11266",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11264",
+        "highway": "motorway_junction",
+        "name": "Oberhausen-Zentrum",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 175639936,
+      "lat": 51.4828981,
+      "lon": 6.7364668,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11260",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11261",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11259",
+        "highway": "motorway_junction",
+        "name": "Duisburg-Beeck-Bruckhausen",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 192302245,
+      "lat": 51.4812311,
+      "lon": 6.6733766,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11258",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40196",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11257",
+        "highway": "motorway_junction",
+        "name": "Duisburg-Baerl",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 200875282,
+      "lat": 51.4870713,
+      "lon": 6.8071691,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11263",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11264",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11262",
+        "highway": "motorway_junction",
+        "name": "Kreuz Oberhausen-West",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 212710918,
+      "lat": 51.4817425,
+      "lon": 6.6699695,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11258",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40196",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11257",
+        "highway": "motorway_junction",
+        "name": "Duisburg-Baerl",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 254231749,
+      "lat": 51.4798581,
+      "lon": 6.6991157,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11259",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11260",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40196",
+        "highway": "motorway_junction",
+        "name": "Duisburg - Beeckerwerth",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 270604434,
+      "lat": 51.557341,
+      "lon": 7.2341665,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11278",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11279",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11277",
+        "highway": "motorway_junction",
+        "name": "Herne-Horsthausen",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 270604435,
+      "lat": 51.5559143,
+      "lon": 7.2310545,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11278",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11279",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11277",
+        "highway": "motorway_junction",
+        "name": "Herne-Horsthausen",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 276346180,
+      "lat": 51.5461232,
+      "lon": 7.2057706,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11276",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11277",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11275",
+        "highway": "motorway_junction",
+        "name": "Kreuz Herne",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 280091722,
+      "lat": 51.5422796,
+      "lon": 7.1687924,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11275",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11276",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11274",
+        "highway": "motorway_junction",
+        "name": "Herne-Crange",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 281727445,
+      "lat": 51.478303,
+      "lon": 6.719164,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11260",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11261",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11259",
+        "highway": "motorway_junction",
+        "name": "Duisburg-Beeck-Bruckhausen",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 305600719,
+      "lat": 51.4887059,
+      "lon": 6.8354909,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11264",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11265",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11263",
+        "highway": "motorway_junction",
+        "name": "Oberhausen-Buschhausen",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 373955162,
+      "lat": 51.5616358,
+      "lon": 7.3191954,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11281",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11282",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11280",
+        "highway": "motorway_junction",
+        "name": "Castrop-Rauxel",
+        "ref": "26"
+      }
+    },
+    {
+      "type": "node",
+      "id": 373999948,
+      "lat": 51.5607748,
+      "lon": 7.3100547,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11281",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11282",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11280",
+        "highway": "motorway_junction",
+        "name": "Castrop-Rauxel",
+        "ref": "26"
+      }
+    },
+    {
+      "type": "node",
+      "id": 378224740,
+      "lat": 51.5405092,
+      "lon": 7.14658,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11274",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11275",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11273",
+        "highway": "motorway_junction",
+        "name": "Herne-Wanne",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 775805855,
+      "lat": 51.560454,
+      "lon": 7.3618977,
+      "tags": {
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Dortmund-Bodelschwingh",
+        "ref": "27"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1584670318,
+      "lat": 51.5377068,
+      "lon": 7.1258309,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11273",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11274",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40000",
+        "highway": "motorway_junction",
+        "layer": "2",
+        "name": "Gelsenkirchen-Bismarck",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1584670334,
+      "lat": 51.5377913,
+      "lon": 7.1266138,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11273",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11274",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "40000",
+        "highway": "motorway_junction",
+        "layer": "2",
+        "name": "Gelsenkirchen-Bismarck",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1584670349,
+      "lat": 51.5343649,
+      "lon": 7.0955911,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "40000",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11273",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11271",
+        "highway": "motorway_junction",
+        "name": "Gelsenkirchen-Schalke",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1584670367,
+      "lat": 51.5359163,
+      "lon": 7.0996862,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "40000",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11273",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11271",
+        "highway": "motorway_junction",
+        "name": "Gelsenkirchen-Schalke",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1584790594,
+      "lat": 51.5076421,
+      "lon": 7.0089069,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11269",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11270",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11268",
+        "highway": "motorway_junction",
+        "name": "Essen-Altenessen",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1584790603,
+      "lat": 51.5145397,
+      "lon": 7.0454285,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11270",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11271",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11269",
+        "highway": "motorway_junction",
+        "name": "Gelsenkirchen-Heßler",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1584790607,
+      "lat": 51.5145946,
+      "lon": 7.0419811,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11270",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11271",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11269",
+        "highway": "motorway_junction",
+        "name": "Gelsenkirchen-Heßler",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1584790616,
+      "lat": 51.5202361,
+      "lon": 7.0678384,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11271",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40000",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11270",
+        "highway": "motorway_junction",
+        "name": "Gelsenkirchen-Zentrum",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1584790621,
+      "lat": 51.5216283,
+      "lon": 7.070291,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11271",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40000",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11270",
+        "highway": "motorway_junction",
+        "name": "Gelsenkirchen-Zentrum",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1585521820,
+      "lat": 51.5095561,
+      "lon": 7.0190513,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11269",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11270",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11268",
+        "highway": "motorway_junction",
+        "name": "Essen-Altenessen",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1610402226,
+      "lat": 51.4833641,
+      "lon": 6.7757457,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11261",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11262",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11260",
+        "highway": "motorway_junction",
+        "name": "Kreuz Duisburg-Nord",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1629557588,
+      "lat": 51.4855419,
+      "lon": 6.7902602,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11262",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11263",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11261",
+        "highway": "motorway_junction",
+        "name": "Duisburg-Neumühl",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1629557609,
+      "lat": 51.4844539,
+      "lon": 6.7672517,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11261",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11262",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11260",
+        "highway": "motorway_junction",
+        "name": "Kreuz Duisburg-Nord",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1629557784,
+      "lat": 51.4849956,
+      "lon": 6.7930706,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11262",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11263",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11261",
+        "highway": "motorway_junction",
+        "name": "Duisburg-Neumühl",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1677661552,
+      "lat": 51.5577944,
+      "lon": 7.267216,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11279",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39487",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11278",
+        "highway": "motorway_junction",
+        "name": "Herne-Börnig",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3664184088,
+      "lat": 51.5469579,
+      "lon": 7.2084147,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11277",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11278",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11276",
+        "highway": "motorway_junction",
+        "name": "Herne-Baukau",
+        "ref": "22"
+      }
+    }
+  ]
+}

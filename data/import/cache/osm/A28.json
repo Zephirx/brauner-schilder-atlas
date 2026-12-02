@@ -1,0 +1,741 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T10:48:23Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 122493,
+      "lat": 53.1296146,
+      "lon": 8.1970173,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10744",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10745",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10743",
+        "highway": "motorway_junction",
+        "name": "Oldenburg-Eversten",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 140486,
+      "lat": 53.0473975,
+      "lon": 8.5643138,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Ganderkesee-Ost",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 140512,
+      "lat": 53.0601302,
+      "lon": 8.4702153,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10750",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10751",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10749",
+        "highway": "motorway_junction",
+        "name": "Hude",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21638974,
+      "lat": 53.0313239,
+      "lon": 8.6659976,
+      "tags": {
+        "TMC:cid_58:tabcd_1:LocationCode": "38873",
+        "highway": "motorway_junction",
+        "name": "Dreieck Delmenhorst",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25637450,
+      "lat": 53.0113457,
+      "lon": 8.6985992,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Groß Mackenstedt",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25637555,
+      "lat": 53.0289084,
+      "lon": 8.6770662,
+      "tags": {
+        "TMC:cid_58:tabcd_1:LocationCode": "38873",
+        "highway": "motorway_junction",
+        "name": "Dreieck Delmenhorst;Delmenhorst-Hasport",
+        "ref": "24;23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25737669,
+      "lat": 53.0070034,
+      "lon": 8.7011528,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Stuhr",
+        "ref": "26"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25739366,
+      "lat": 53.0098653,
+      "lon": 8.6996909,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Groß Mackenstedt",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25740954,
+      "lat": 53.0310873,
+      "lon": 8.6557264,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "10.1",
+        "TMC:cid_58:tabcd_1:LocationCode": "20093",
+        "highway": "motorway_junction",
+        "name": "Delmenhorst-Hasport",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27315238,
+      "lat": 53.0338568,
+      "lon": 8.6284435,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Delmenhorst-Adelheide",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27315810,
+      "lat": 53.0635469,
+      "lon": 8.3495657,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10749",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10750",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10748",
+        "highway": "motorway_junction",
+        "name": "Hatten",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27315980,
+      "lat": 53.1532257,
+      "lon": 8.1913687,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10742",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10743",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10741",
+        "highway": "motorway_junction",
+        "name": "Dreieck Oldenburg-West",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27316048,
+      "lat": 53.1611017,
+      "lon": 8.1341865,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "59480",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10741",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10740",
+        "highway": "motorway_junction",
+        "name": "Wechloy",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27316137,
+      "lat": 53.2080535,
+      "lon": 8.0721921,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Haltsteder Bäke",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 28307532,
+      "lat": 53.1076534,
+      "lon": 8.279374,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10748",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10749",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10747",
+        "highway": "motorway_junction",
+        "name": "Kreuz Oldenburg-Ost;Oldenburg-Osternburg",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 60840103,
+      "lat": 53.1693324,
+      "lon": 8.1204736,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "59480",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10741",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10740",
+        "highway": "motorway_junction",
+        "name": "Wechloy",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 67207335,
+      "lat": 53.0488165,
+      "lon": 8.5520847,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Ganderkesee-Ost",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 72584623,
+      "lat": 53.157998,
+      "lon": 8.1642452,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10741",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10742",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59480",
+        "highway": "motorway_junction",
+        "name": "Oldenburg-Wechloy",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 75151226,
+      "lat": 53.0564397,
+      "lon": 8.5361144,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Ganderkesee-West",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 75160950,
+      "lat": 53.0576803,
+      "lon": 8.5257047,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Ganderkesee-West",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 79418786,
+      "lat": 53.1898368,
+      "lon": 8.1029111,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10740",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59480",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10739",
+        "highway": "motorway_junction",
+        "name": "Neuenkruge",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 79420783,
+      "lat": 53.1888897,
+      "lon": 8.103542,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10740",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59480",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10739",
+        "highway": "motorway_junction",
+        "name": "Neuenkruge",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 79447706,
+      "lat": 53.1263441,
+      "lon": 8.2150615,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10746",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10747",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10745",
+        "highway": "motorway_junction",
+        "name": "Oldenburg-Kreyenbrück",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 99214846,
+      "lat": 53.1282062,
+      "lon": 8.2090041,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10745",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10746",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10744",
+        "highway": "motorway_junction",
+        "name": "Oldenburg-Marschweg",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 145884210,
+      "lat": 53.038134,
+      "lon": 8.5888704,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Delmenhorst-Deichhorst",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 199286708,
+      "lat": 53.1507286,
+      "lon": 8.1936859,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Oldenburg-West",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 240912560,
+      "lat": 53.0597857,
+      "lon": 8.4563288,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10750",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10751",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10749",
+        "highway": "motorway_junction",
+        "name": "Hude",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 251455051,
+      "lat": 53.0368983,
+      "lon": 8.5921063,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Delmenhorst-Deichhorst",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 251455074,
+      "lat": 53.0378751,
+      "lon": 8.5891186,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Delmenhorst-Deichhorst",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 269021013,
+      "lat": 53.2496612,
+      "lon": 7.6376203,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Filsum",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 282346432,
+      "lat": 53.2612752,
+      "lon": 7.761071,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Apen / Remels",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 282347687,
+      "lat": 53.25869,
+      "lon": 7.7549027,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Apen / Remels",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 313513689,
+      "lat": 53.2579223,
+      "lon": 7.5897739,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Brinkum",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 313515238,
+      "lat": 53.144133,
+      "lon": 8.1915684,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Oldenburg-Haarentor",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 314074045,
+      "lat": 53.2100769,
+      "lon": 8.0653861,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Haltsteder Bäke",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 321374622,
+      "lat": 53.0620014,
+      "lon": 8.3585735,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10749",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10750",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10748",
+        "highway": "motorway_junction",
+        "name": "Hatten",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 388324084,
+      "lat": 53.121663,
+      "lon": 8.2557454,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Oldenburg-Osternburg;Kreuz Oldenburg-Ost",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1206969041,
+      "lat": 53.2799649,
+      "lon": 7.9027594,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Westerstede-West",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1251740225,
+      "lat": 53.2606886,
+      "lon": 7.9403458,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Westerstede",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1430997516,
+      "lat": 53.2158512,
+      "lon": 8.0523599,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10739",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10740",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59358",
+        "highway": "motorway_junction",
+        "name": "Zwischenahner Meer",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1430997640,
+      "lat": 53.2143508,
+      "lon": 8.0549474,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10739",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10740",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59358",
+        "highway": "motorway_junction",
+        "name": "Zwischenahner Meer",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1507755568,
+      "lat": 53.2528709,
+      "lon": 7.964271,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bad Zwischenahn-West",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1782781358,
+      "lat": 53.1461749,
+      "lon": 8.192572,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10743",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10744",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10742",
+        "highway": "motorway_junction",
+        "name": "Oldenburg-Haarentor",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1782782948,
+      "lat": 53.2666012,
+      "lon": 7.5007271,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Leer",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1876697588,
+      "lat": 53.2593343,
+      "lon": 7.9420992,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Westerstede",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1951247156,
+      "lat": 53.2505593,
+      "lon": 7.6312593,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Filsum",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2023669059,
+      "lat": 53.1367566,
+      "lon": 8.1913213,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10744",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10745",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10743",
+        "highway": "motorway_junction",
+        "name": "Oldenburg-Eversten",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2035559971,
+      "lat": 53.2597897,
+      "lon": 7.5744545,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Nortmoor",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2039091217,
+      "lat": 53.2666648,
+      "lon": 7.5011112,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Leer",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2493926762,
+      "lat": 53.0346795,
+      "lon": 8.624046,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Delmenhorst-Adelheide",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2553843984,
+      "lat": 53.2631292,
+      "lon": 7.5434575,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Leer-Ost",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2553844078,
+      "lat": 53.2628659,
+      "lon": 7.5446445,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Leer-Ost",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2825942166,
+      "lat": 53.1549462,
+      "lon": 8.1822519,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10741",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10742",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59480",
+        "highway": "motorway_junction",
+        "name": "Oldenburg-Wechloy",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3144110901,
+      "lat": 53.1233919,
+      "lon": 8.2275675,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10746",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10747",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10745",
+        "highway": "motorway_junction",
+        "name": "Oldenburg-Kreyenbrück",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4704519751,
+      "lat": 53.2794293,
+      "lon": 7.9046025,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Westerstede-West",
+        "ref": "5"
+      }
+    }
+  ]
+}

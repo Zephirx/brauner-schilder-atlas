@@ -1,0 +1,459 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T11:22:04Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 378765,
+      "lat": 49.9057517,
+      "lon": 8.5157205,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12229",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12230",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12228",
+        "highway": "motorway_junction",
+        "name": "Büttelborn",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 450233,
+      "lat": 49.905652,
+      "lon": 8.516095,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12229",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12230",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12228",
+        "highway": "motorway_junction",
+        "name": "Büttelborn",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 457327,
+      "lat": 49.8559438,
+      "lon": 8.6006979,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "11",
+        "TMC:cid_58:tabcd_1:LocationCode": "12226",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12227",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12224",
+        "highway": "motorway_junction",
+        "name": "Darmstädter Kreuz",
+        "ref": "26"
+      }
+    },
+    {
+      "type": "node",
+      "id": 463178,
+      "lat": 49.8607711,
+      "lon": 8.5985115,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Darmstädter Kreuz",
+        "ref": "26"
+      }
+    },
+    {
+      "type": "node",
+      "id": 499848,
+      "lat": 49.8155971,
+      "lon": 8.5802809,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12224",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12226",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39071",
+        "highway": "motorway_junction",
+        "name": "Rastanlage Pfungstadt West",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 499907,
+      "lat": 49.6646502,
+      "lon": 8.555078,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12222",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59656",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12221",
+        "highway": "motorway_junction",
+        "name": "Lorsch",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 501885,
+      "lat": 49.7409267,
+      "lon": 8.5433646,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Gernsheim",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 502952,
+      "lat": 49.5615395,
+      "lon": 8.5584857,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Viernheimer Dreieck",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 503077,
+      "lat": 49.928926,
+      "lon": 8.4938968,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12230",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12231",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12229",
+        "highway": "motorway_junction",
+        "name": "Groß-Gerau",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 503086,
+      "lat": 49.9677162,
+      "lon": 8.4682321,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12231",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12233",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12230",
+        "highway": "motorway_junction",
+        "name": "Rüsselsheimer Dreieck",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 503096,
+      "lat": 49.8670004,
+      "lon": 8.589804,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Griesheimer Dreieck",
+        "note": "Knotenpunktsname ist nicht ausgeschildert, ist aber offiziell vergeben",
+        "old_name": "Autobahndreieck Darmstadt/Griesheim",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 503146,
+      "lat": 49.9872965,
+      "lon": 8.4668062,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12233",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59653",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12231",
+        "highway": "motorway_junction",
+        "name": "Rüsselsheim-Ost",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 503153,
+      "lat": 50.021796,
+      "lon": 8.4969083,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12234",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59652",
+        "highway": "motorway_junction",
+        "name": "Mönchhof-Dreieck",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 503280,
+      "lat": 49.8604391,
+      "lon": 8.5961109,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12226",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12227",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12224",
+        "highway": "motorway_junction",
+        "name": "Darmstädter Kreuz",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 503352,
+      "lat": 49.9338113,
+      "lon": 8.4839654,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12230",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12231",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12229",
+        "highway": "motorway_junction",
+        "name": "Groß-Gerau",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 503364,
+      "lat": 49.9940505,
+      "lon": 8.470708,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12233",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59653",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12231",
+        "highway": "motorway_junction",
+        "name": "Rüsselsheim-Ost",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 503387,
+      "lat": 49.8692109,
+      "lon": 8.5855393,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Griesheimer Dreieck",
+        "note": "Knotenpunktsname ist nicht ausgeschildert, ist aber offiziell vergeben",
+        "old_name": "Autobahndreieck Darmstadt/Griesheim",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 503717,
+      "lat": 49.8554424,
+      "lon": 8.5975384,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12226",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12227",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12224",
+        "highway": "motorway_junction",
+        "name": "Darmstädter Kreuz",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 503737,
+      "lat": 49.9762556,
+      "lon": 8.4534497,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rüsselsheimer Dreieck",
+        "ref": "30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 503781,
+      "lat": 49.9831115,
+      "lon": 8.4653078,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12231",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12233",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12230",
+        "highway": "motorway_junction",
+        "name": "Rüsselsheimer Dreieck",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 615945,
+      "lat": 49.8025311,
+      "lon": 8.5715042,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39071",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12224",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12223",
+        "highway": "motorway_junction",
+        "name": "Pfungstadt",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10705270,
+      "lat": 49.8091647,
+      "lon": 8.5761284,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12224",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12226",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39071",
+        "highway": "motorway_junction",
+        "name": "Rastanlage Pfungstadt Ost",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 22322540,
+      "lat": 49.8011864,
+      "lon": 8.5707746,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39071",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12224",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12223",
+        "highway": "motorway_junction",
+        "name": "Pfungstadt",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1563697977,
+      "lat": 49.6562733,
+      "lon": 8.5527927,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12222",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59656",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12221",
+        "highway": "motorway_junction",
+        "name": "Lorsch",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1623455825,
+      "lat": 50.0287295,
+      "lon": 8.4972786,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Mönchhof-Dreieck",
+        "ref": "48"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1623455858,
+      "lat": 50.0303412,
+      "lon": 8.5028698,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10874",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10875",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10873",
+        "highway": "motorway_junction",
+        "name": "Mönchhof-Dreieck;Raunheim",
+        "ref": "48"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1672189765,
+      "lat": 49.6935166,
+      "lon": 8.5506008,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "59656",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59655",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12222",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Forsthaus",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1672189826,
+      "lat": 49.6986577,
+      "lon": 8.5490815,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "59655",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12223",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59656",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Jägersburger Wald",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1672237692,
+      "lat": 49.7469911,
+      "lon": 8.5433719,
+      "tags": {
+        "ele": "103.0",
+        "highway": "motorway_junction",
+        "name": "Gernsheim",
+        "ref": "8"
+      }
+    }
+  ]
+}

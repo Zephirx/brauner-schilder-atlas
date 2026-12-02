@@ -1,0 +1,30 @@
+[
+  {
+    "kandidaten": [
+      "gleiberger-land"
+    ],
+    "titel": "Gleiberger Land",
+    "kategorie": "natur",
+    "ort": "Wettenberg",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 50.62,
+      "lng": 8.63
+    },
+    "bundesland": "Hessen",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Das Gleiberger Land ist ein Landstrich nordwestlich von Gießen in Mittelhessen und zugleich eine Kooperation der vier Gemeinden Biebertal, Heuchelheim, Lahnau und Wettenberg. Benannt ist es nach der Burg Gleiberg, die auf einem Basaltkegel über dem Lahntal thront.\n\nDie Burg Gleiberg geht auf das 11. Jahrhundert zurück und war Sitz der Grafen von Gleiberg. Heute ist sie teils Ruine, teils bewohnt. Vom Bergfried hat man einen weiten Blick über Gießen, das Lahntal und den Vogelsberg. Gegenüber erhebt sich auf einem weiteren Kegel die Burg Vetzberg. Eine Burgschänke lädt zur Einkehr ein.\n\nDie Landschaft ist hügelig, mit Wäldern, Wiesen, Streuobst und kleinen Dörfern mit Fachwerkhäusern. Im Lahntal liegen Badeseen, und Rad- und Wanderwege verbinden die Orte. Für einen Ausflug mit Burgbesuch sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "burg-staufenberg"
+    ],
+    "titel": "Burg Staufenberg (Hessen)",
+    "kategorie": "burg",
+    "ort": "Staufenberg",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Die Burg Staufenberg ist die Ruine einer Höhenburg in der Stadt Staufenberg im Landkreis Gießen. Sie liegt auf einem Basaltkegel über dem Lahntal nordöstlich von Gießen und ist weithin sichtbar. Die Burg wurde im 12. Jahrhundert gegründet und gehörte später den Landgrafen von Hessen.\n\nDie Anlage besteht aus einer Oberburg mit Resten von Mauern und Türmen und einer Unterburg, die im 16. Jahrhundert ausgebaut wurde. In der Unterburg befindet sich heute ein Hotel mit Restaurant, während die Oberburg frei zugänglich ist. Von dort genießt man einen schönen Blick über das Lahntal, die Stadt Gießen und die umliegenden Höhen.\n\nUnterhalb der Burg liegt das kleine Städtchen Staufenberg mit Fachwerkhäusern. Wanderwege führen hinauf und durch die Wälder der Umgebung. Für einen Spaziergang zur Burg sollte man etwa eine Stunde einplanen."
+  }
+]

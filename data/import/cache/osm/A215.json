@@ -1,0 +1,129 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T11:28:20Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 21310386,
+      "lat": 54.1690714,
+      "lon": 9.9602693,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Bordesholm",
+        "ref": "12",
+        "wikidata": "Q328565"
+      }
+    },
+    {
+      "type": "node",
+      "id": 33774041,
+      "lat": 54.3154305,
+      "lon": 10.1060459,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10612",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10613",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10611",
+        "highway": "motorway_junction",
+        "name": "Kiel-Mitte",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 33775175,
+      "lat": 54.3103018,
+      "lon": 10.0669491,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10611",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10612",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "44635",
+        "highway": "motorway_junction",
+        "name": "Kreuz Kiel-West",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 33775201,
+      "lat": 54.2239872,
+      "lon": 10.0108078,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10609",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "44635",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10608",
+        "highway": "motorway_junction",
+        "name": "Blumenthal",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 34489518,
+      "lat": 54.1771387,
+      "lon": 9.9568556,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Bordesholm",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 204736024,
+      "lat": 54.301223,
+      "lon": 10.052625,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10611",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10612",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "44635",
+        "highway": "motorway_junction",
+        "name": "Kreuz Kiel-West",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 277676234,
+      "lat": 54.225561,
+      "lon": 10.0127096,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10609",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "44635",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10608",
+        "highway": "motorway_junction",
+        "name": "Blumenthal",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4380738332,
+      "lat": 54.314987,
+      "lon": 10.0888971,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kiel-Mitte",
+        "ref": "2"
+      }
+    }
+  ]
+}

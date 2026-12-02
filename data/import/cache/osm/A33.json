@@ -1,0 +1,948 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T10:51:31Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 6395064,
+      "lat": 51.840983,
+      "lon": 8.6812105,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39484",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11027",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11026",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Hövelsenne",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 16803680,
+      "lat": 51.9170162,
+      "lon": 8.6185064,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11028",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11029",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11027",
+        "highway": "motorway_junction",
+        "name": "Schloß Holte-Stukenbrock",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 16803761,
+      "lat": 51.9421987,
+      "lon": 8.5522753,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11029",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11028",
+        "highway": "motorway_junction",
+        "name": "Kreuz Bielefeld",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 20924376,
+      "lat": 52.0996153,
+      "lon": 8.199767,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11037",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "38502",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39771",
+        "highway": "motorway_junction",
+        "name": "Dissen-Süd",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 24956123,
+      "lat": 51.6848846,
+      "lon": 8.7129782,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11022",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11023",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11021",
+        "highway": "motorway_junction",
+        "name": "Paderborn-Mönkeloh",
+        "ref": "28"
+      }
+    },
+    {
+      "type": "node",
+      "id": 24956140,
+      "lat": 51.6514329,
+      "lon": 8.7146704,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11021",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11022",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39482",
+        "highway": "motorway_junction",
+        "name": "Borchen",
+        "ref": "29"
+      }
+    },
+    {
+      "type": "node",
+      "id": 24956175,
+      "lat": 51.5859302,
+      "lon": 8.723001,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11019",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11020",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11018",
+        "highway": "motorway_junction",
+        "name": "Kreuz Wünnenberg-Haaren",
+        "ref": "31"
+      }
+    },
+    {
+      "type": "node",
+      "id": 24959785,
+      "lat": 51.611902,
+      "lon": 8.7299127,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11020",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39482",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11019",
+        "highway": "motorway_junction",
+        "name": "Etteln",
+        "ref": "30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25239125,
+      "lat": 51.7354906,
+      "lon": 8.704679,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11024",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11025",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11023",
+        "highway": "motorway_junction",
+        "name": "Paderborn-Elsen",
+        "ref": "26"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30090597,
+      "lat": 51.7874862,
+      "lon": 8.7041534,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11026",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39484",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39483",
+        "highway": "motorway_junction",
+        "name": "Paderborn-Sennelager",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 33250508,
+      "lat": 51.5775766,
+      "lon": 8.7160732,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11019",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11020",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11018",
+        "highway": "motorway_junction",
+        "name": "Kreuz Wünnenberg-Haaren",
+        "ref": "31"
+      }
+    },
+    {
+      "type": "node",
+      "id": 34026923,
+      "lat": 51.7870138,
+      "lon": 8.7040088,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11026",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39484",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39483",
+        "highway": "motorway_junction",
+        "name": "Paderborn-Sennelager",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 56312577,
+      "lat": 52.2487805,
+      "lon": 8.0887505,
+      "tags": {
+        "TMC:cid_58:tabcd_1:LocationCode": "11033",
+        "highway": "motorway_junction",
+        "name": "Kreuz Osnabrück-Süd",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 56341336,
+      "lat": 52.2449839,
+      "lon": 8.0874682,
+      "tags": {
+        "TMC:cid_58:tabcd_1:LocationCode": "11033",
+        "highway": "motorway_junction",
+        "name": "Kreuz Osnabrück-Süd",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 80155361,
+      "lat": 52.2685876,
+      "lon": 8.1034009,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11035",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11036",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11034",
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Osnabrück-Lüstringen",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 84797451,
+      "lat": 52.143536,
+      "lon": 8.1578282,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11030",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "38871",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "38502",
+        "highway": "motorway_junction",
+        "name": "Hilter am Teutoburger Wald",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 84797471,
+      "lat": 52.1154529,
+      "lon": 8.1803422,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "38502",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11030",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11037",
+        "highway": "motorway_junction",
+        "name": "Dissen/Bad Rothenfelde",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 84797516,
+      "lat": 52.1489602,
+      "lon": 8.1562991,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11030",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "38871",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "38502",
+        "highway": "motorway_junction",
+        "name": "Hilter am Teutoburger Wald",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 84797600,
+      "lat": 52.1203231,
+      "lon": 8.1789546,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "38502",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11030",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11037",
+        "highway": "motorway_junction",
+        "name": "Dissen/Bad Rothenfelde",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 84797644,
+      "lat": 52.1023678,
+      "lon": 8.1923316,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11037",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "38502",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39771",
+        "highway": "motorway_junction",
+        "name": "Dissen-Süd",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 84797729,
+      "lat": 52.0803798,
+      "lon": 8.2420505,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39771",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11037",
+        "highway": "motorway_junction",
+        "name": "Borgholzhausen",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 245974034,
+      "lat": 51.9185351,
+      "lon": 8.6177157,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11028",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11029",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11027",
+        "highway": "motorway_junction",
+        "name": "Schloß Holte-Stukenbrock",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 249924123,
+      "lat": 52.2003489,
+      "lon": 8.1414361,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11031",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11032",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "38871",
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Borgloh/Kloster Oesede",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 250378784,
+      "lat": 51.8555201,
+      "lon": 8.6682528,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11027",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11028",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39484",
+        "highway": "motorway_junction",
+        "name": "Stukenbrock-Senne",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 255856335,
+      "lat": 51.856477,
+      "lon": 8.66729,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11027",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11028",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39484",
+        "highway": "motorway_junction",
+        "name": "Stukenbrock-Senne",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 286800028,
+      "lat": 51.7454601,
+      "lon": 8.6997369,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11025",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39483",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11024",
+        "highway": "motorway_junction",
+        "name": "Paderborn-Schloß Neuhaus",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 290801370,
+      "lat": 52.1729002,
+      "lon": 8.1542042,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "38871",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11031",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11030",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Teutoburger Wald-West",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 301014918,
+      "lat": 52.2258338,
+      "lon": 8.0959511,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11032",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11033",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11031",
+        "highway": "motorway_junction",
+        "name": "Harderberg",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 303365747,
+      "lat": 51.7567986,
+      "lon": 8.6937653,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39483",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11026",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11025",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Lippesee",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 303366157,
+      "lat": 51.7593194,
+      "lon": 8.6931295,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39483",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11026",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11025",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Lippesee",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 326044613,
+      "lat": 52.1681854,
+      "lon": 8.1574772,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "38871",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11031",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11030",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Teutoburger Wald-Ost",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 326055288,
+      "lat": 52.2021752,
+      "lon": 8.1395091,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11031",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11032",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "38871",
+        "highway": "motorway_junction",
+        "name": "Borgloh/Kloster Oesede",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 368346998,
+      "lat": 51.943613,
+      "lon": 8.5215192,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bielefeld-Senne",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 368347015,
+      "lat": 51.9440216,
+      "lon": 8.5183172,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bielefeld-Senne",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1097857837,
+      "lat": 51.9748202,
+      "lon": 8.4737913,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bielefeld-Zentrum",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1236327076,
+      "lat": 51.943071,
+      "lon": 8.5326957,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Bielefeld",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1296186313,
+      "lat": 51.9711027,
+      "lon": 8.4872359,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bielefeld-Zentrum",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1584019944,
+      "lat": 52.0759907,
+      "lon": 8.2486334,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Borgholzhausen",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1584831837,
+      "lat": 52.0236525,
+      "lon": 8.3797503,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Künsebeck",
+        "note": "Die Ausfahrt wird durch Strassen.NRW und auf der Beschilderung nur als \"Künsebeck\" (ohne \"Halle\" davor) bezeichnet. Quelle: https://www.youtube.com/watch?v=9cbTxtI-GH0",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1584831890,
+      "lat": 52.0207963,
+      "lon": 8.3875048,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Künsebeck",
+        "note": "Die Ausfahrt wird durch Strassen.NRW und auf der Beschilderung nur als \"Künsebeck\" (ohne \"Halle\" davor) bezeichnet. Quelle: https://www.youtube.com/watch?v=9cbTxtI-GH0",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1584845592,
+      "lat": 52.0101459,
+      "lon": 8.4253828,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Steinhagen",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1584845624,
+      "lat": 52.0072787,
+      "lon": 8.4342504,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Steinhagen",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1584875186,
+      "lat": 52.0421032,
+      "lon": 8.3395445,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Halle (Westf.)",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1634669345,
+      "lat": 51.6460779,
+      "lon": 8.7175725,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11021",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11022",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39482",
+        "highway": "motorway_junction",
+        "name": "Borchen",
+        "ref": "29"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1634669346,
+      "lat": 51.6101175,
+      "lon": 8.7298742,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11020",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39482",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11019",
+        "highway": "motorway_junction",
+        "name": "Etteln",
+        "ref": "30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1634669349,
+      "lat": 51.6808029,
+      "lon": 8.7137703,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11022",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11023",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11021",
+        "highway": "motorway_junction",
+        "name": "Paderborn-Mönkeloh",
+        "ref": "28"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1634669756,
+      "lat": 51.6279063,
+      "lon": 8.7250512,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39482",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11021",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11020",
+        "highway": "motorway_junction",
+        "name": "Letzter Heller",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1634669762,
+      "lat": 51.6287424,
+      "lon": 8.7244209,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Letzter Heller",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2853776982,
+      "lat": 51.7304786,
+      "lon": 8.7058927,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11024",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11025",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11023",
+        "highway": "motorway_junction",
+        "name": "Paderborn-Elsen",
+        "ref": "26"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2860195143,
+      "lat": 51.7462265,
+      "lon": 8.6994378,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11025",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39483",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11024",
+        "highway": "motorway_junction",
+        "name": "Paderborn-Schloß Neuhaus",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2873712576,
+      "lat": 52.2988056,
+      "lon": 8.1077643,
+      "tags": {
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Osnabrück-Widukindland",
+        "ref": "6",
+        "source:name": "traffic_signs"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3119543213,
+      "lat": 51.8362154,
+      "lon": 8.6877065,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39484",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11027",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11026",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Hövelsenne",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3296765485,
+      "lat": 51.7021045,
+      "lon": 8.7057384,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11023",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11024",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11022",
+        "highway": "motorway_junction",
+        "name": "Paderborn-Zentrum",
+        "ref": "27"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3296765674,
+      "lat": 51.7071976,
+      "lon": 8.704554,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11023",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11024",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11022",
+        "highway": "motorway_junction",
+        "name": "Paderborn-Zentrum",
+        "ref": "27"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3301330006,
+      "lat": 52.2220317,
+      "lon": 8.1017052,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11032",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11033",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11031",
+        "highway": "motorway_junction",
+        "name": "Harderberg",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3301492326,
+      "lat": 52.2418647,
+      "lon": 8.0872984,
+      "tags": {
+        "TMC:cid_58:tabcd_1:LocationCode": "11033",
+        "highway": "motorway_junction",
+        "name": "Kreuz Osnabrück-Süd",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3301492327,
+      "lat": 52.2462862,
+      "lon": 8.0879711,
+      "tags": {
+        "TMC:cid_58:tabcd_1:LocationCode": "11033",
+        "highway": "motorway_junction",
+        "name": "Kreuz Osnabrück-Süd",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3301492328,
+      "lat": 52.2552463,
+      "lon": 8.0926953,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11034",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11035",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11033",
+        "highway": "motorway_junction",
+        "name": "Osnabrück-Fledder",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3301492329,
+      "lat": 52.2564956,
+      "lon": 8.0937202,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11034",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11035",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11033",
+        "highway": "motorway_junction",
+        "name": "Osnabrück-Fledder",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3301534837,
+      "lat": 52.2709454,
+      "lon": 8.1042963,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11035",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11036",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11034",
+        "highway": "motorway_junction",
+        "layer": "1",
+        "name": "Osnabrück-Lüstringen",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3589823250,
+      "lat": 52.0435598,
+      "lon": 8.3393313,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Halle (Westf.)",
+        "ref": "16"
+      }
+    }
+  ]
+}

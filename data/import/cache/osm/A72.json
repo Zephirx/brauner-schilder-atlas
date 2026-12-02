@@ -1,0 +1,1181 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T10:01:29Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 541153,
+      "lat": 50.5067233,
+      "lon": 12.2139986,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "20117",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12441",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12440",
+        "check_date": "2024-04-07",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Neuensalz",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 541219,
+      "lat": 50.8031128,
+      "lon": 12.8578059,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12448",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "52462",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "51582",
+        "highway": "motorway_junction",
+        "name": "Chemnitz-Süd",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11253166,
+      "lat": 50.8425809,
+      "lon": 12.8455643,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Chemnitz",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 15856632,
+      "lat": 50.8137177,
+      "lon": 12.8585499,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12448",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "52462",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "51582",
+        "highway": "motorway_junction",
+        "name": "Chemnitz-Süd",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 20100830,
+      "lat": 51.2522585,
+      "lon": 12.387392,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "51584",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "42969",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "21507",
+        "alt_name": "Kreuz Leipzig",
+        "highway": "motorway_junction",
+        "name": "Kreuz Leipzig",
+        "old_name": "Kreuz Leipzig-Süd"
+      }
+    },
+    {
+      "type": "node",
+      "id": 20238525,
+      "lat": 50.3276859,
+      "lon": 11.7988757,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12434",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12435",
+        "highway": "motorway_junction",
+        "name": "Dreieck Bayerisches Vogtland",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 20975255,
+      "lat": 50.6946582,
+      "lon": 12.7281129,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "52370",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12447",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12446",
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 20975311,
+      "lat": 50.6385569,
+      "lon": 12.4397897,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12443",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "20119",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "20118",
+        "check_date": "2024-04-15",
+        "highway": "motorway_junction",
+        "name": "Zwickau-West",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21454541,
+      "lat": 50.6823986,
+      "lon": 12.5854445,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12444",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12446",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "20119",
+        "check_date": "2024-04-06",
+        "highway": "motorway_junction",
+        "name": "Zwickau-Ost",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21524708,
+      "lat": 50.4354763,
+      "lon": 12.0922001,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12438",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "42632",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "20116",
+        "highway": "motorway_junction",
+        "name": "Pirk",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21525355,
+      "lat": 50.3814686,
+      "lon": 11.9565916,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12437",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "51522",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12436",
+        "highway": "motorway_junction",
+        "name": "Dreieck Hochfranken",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 23716121,
+      "lat": 50.6915556,
+      "lon": 12.7022477,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12446",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "52370",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12444",
+        "highway": "motorway_junction",
+        "name": "Hartenstein",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 28377040,
+      "lat": 50.8484609,
+      "lon": 12.8444415,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12449",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12707",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "52462",
+        "highway": "motorway_junction",
+        "name": "Kreuz Chemnitz",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 28377085,
+      "lat": 50.8826336,
+      "lon": 12.7807131,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12708",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12709",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12707",
+        "highway": "motorway_junction",
+        "name": "Hartmannsdorf",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 28377697,
+      "lat": 50.9021233,
+      "lon": 12.7387491,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12709",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12710",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12708",
+        "highway": "motorway_junction",
+        "name": "Niederfrohna",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 28384547,
+      "lat": 50.8673483,
+      "lon": 12.8067566,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12707",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12708",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12449",
+        "highway": "motorway_junction",
+        "name": "Chemnitz-Röhrsdorf",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 32047912,
+      "lat": 50.729383,
+      "lon": 12.779368,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "42635",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "51582",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12447",
+        "check_date": "2024-04-15",
+        "highway": "motorway_junction",
+        "name": "Stollberg-Nord",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 32048146,
+      "lat": 50.3856117,
+      "lon": 11.9684352,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12437",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "51522",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12436",
+        "highway": "motorway_junction",
+        "name": "Dreieck Hochfranken",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 34780676,
+      "lat": 50.68038,
+      "lon": 12.5802441,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12444",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12446",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "20119",
+        "check_date": "2024-04-06",
+        "highway": "motorway_junction",
+        "name": "Zwickau-Ost",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 67386181,
+      "lat": 50.6392152,
+      "lon": 12.4416808,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12443",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "20119",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "20118",
+        "highway": "motorway_junction",
+        "name": "Zwickau-West",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 67437148,
+      "lat": 50.5957639,
+      "lon": 12.339032,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12442",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "20118",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12441",
+        "check_date": "2024-04-15",
+        "highway": "motorway_junction",
+        "name": "Reichenbach",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 70904509,
+      "lat": 50.5038131,
+      "lon": 12.2066943,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12440",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "20117",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "42633",
+        "check_date": "2024-04-07",
+        "highway": "motorway_junction",
+        "name": "Plauen-Ost",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 70904515,
+      "lat": 50.4690625,
+      "lon": 12.1858858,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "42633",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12440",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12439",
+        "highway": "motorway_junction",
+        "name": "Rasthof Vogtland",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 86128524,
+      "lat": 50.5513138,
+      "lon": 12.2745765,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12441",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12442",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "20117",
+        "highway": "motorway_junction",
+        "name": "Treuen",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 86132165,
+      "lat": 50.4995142,
+      "lon": 12.2003826,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12440",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "20117",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "42633",
+        "check_date": "2024-04-15",
+        "highway": "motorway_junction",
+        "name": "Plauen-Ost",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 97681249,
+      "lat": 50.7031027,
+      "lon": 12.7512638,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12447",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "42635",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "52370",
+        "check_date": "2024-04-15",
+        "highway": "motorway_junction",
+        "name": "Stollberg-West",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 114945729,
+      "lat": 50.8805759,
+      "lon": 12.7834178,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12708",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12709",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12707",
+        "highway": "motorway_junction",
+        "name": "Hartmannsdorf",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 160377841,
+      "lat": 50.3428372,
+      "lon": 11.833258,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12435",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12436",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12434",
+        "highway": "motorway_junction",
+        "name": "Hof-Nord",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 160378792,
+      "lat": 50.3429122,
+      "lon": 11.828299,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12435",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12436",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12434",
+        "highway": "motorway_junction",
+        "name": "Hof-Nord",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 160398690,
+      "lat": 50.3699826,
+      "lon": 11.8941492,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12436",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12437",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12435",
+        "highway": "motorway_junction",
+        "name": "Hof/Töpen",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 160401076,
+      "lat": 50.3712396,
+      "lon": 11.8977198,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12436",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12437",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12435",
+        "highway": "motorway_junction",
+        "name": "Hof/Töpen",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 198032345,
+      "lat": 51.1141637,
+      "lon": 12.5181954,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12714",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "52371",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12713",
+        "highway": "motorway_junction",
+        "name": "Borna-Süd",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 204134989,
+      "lat": 50.8673852,
+      "lon": 12.8052845,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12707",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12708",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12449",
+        "highway": "motorway_junction",
+        "name": "Chemnitz-Röhrsdorf",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 204147097,
+      "lat": 50.9048599,
+      "lon": 12.7337851,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12709",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12710",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12708",
+        "highway": "motorway_junction",
+        "name": "Niederfrohna",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 237760796,
+      "lat": 50.7299421,
+      "lon": 12.7793089,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "42635",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "51582",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12447",
+        "highway": "motorway_junction",
+        "name": "Stollberg-Nord",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 247089326,
+      "lat": 50.6915235,
+      "lon": 12.6998118,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12446",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "52370",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12444",
+        "highway": "motorway_junction",
+        "name": "Hartenstein",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 259064105,
+      "lat": 50.4079928,
+      "lon": 12.0295398,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Großzöbern",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 276805672,
+      "lat": 50.7824652,
+      "lon": 12.8262157,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "51582",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12448",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "42635",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Am Neukirchener Wald",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 317301549,
+      "lat": 50.8875025,
+      "lon": 12.7523353,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Am Mühlbachtal",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 321580992,
+      "lat": 50.6931457,
+      "lon": 12.7227277,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "52370",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12447",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12446",
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 321581171,
+      "lat": 50.7796718,
+      "lon": 12.8237779,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "51582",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12448",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "42635",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Am Neukirchener Wald",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 385844970,
+      "lat": 50.8897134,
+      "lon": 12.7480479,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Am Mühlbachtal",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 420393669,
+      "lat": 50.4343133,
+      "lon": 12.1262168,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "42632",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12439",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12438",
+        "highway": "motorway_junction",
+        "name": "Rasthof Vogtland",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 442181568,
+      "lat": 50.8283319,
+      "lon": 12.849322,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "52462",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12449",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12448",
+        "highway": "motorway_junction",
+        "name": "Chemnitz-Rottluff",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 442197041,
+      "lat": 50.8284065,
+      "lon": 12.8494589,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "52462",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12449",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12448",
+        "highway": "motorway_junction",
+        "name": "Chemnitz-Rottluff",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 449314440,
+      "lat": 50.4095988,
+      "lon": 12.0353818,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Großzöbern",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 934589489,
+      "lat": 51.047747,
+      "lon": 12.6428609,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12712",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12713",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12711",
+        "highway": "motorway_junction",
+        "name": "Geithain",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 934589490,
+      "lat": 51.0506811,
+      "lon": 12.631353,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12712",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12713",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12711",
+        "highway": "motorway_junction",
+        "name": "Geithain",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 938338254,
+      "lat": 51.1128471,
+      "lon": 12.5185154,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Borna-Süd",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1137611417,
+      "lat": 51.2428743,
+      "lon": 12.3933244,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "51584",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "42969",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "21507",
+        "alt_name": "Kreuz Leipzig",
+        "highway": "motorway_junction",
+        "name": "Kreuz Leipzig",
+        "old_name": "Kreuz Leipzig-Süd",
+        "ref": "30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1188074565,
+      "lat": 50.9945475,
+      "lon": 12.6916154,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rochlitz",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1188074617,
+      "lat": 50.9927981,
+      "lon": 12.6921345,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rochlitz",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1359277759,
+      "lat": 50.9433198,
+      "lon": 12.6888704,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12710",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12711",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12709",
+        "highway": "motorway_junction",
+        "name": "Penig",
+        "note:TMC": "Anschlussstelle noch in Bau",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1359277777,
+      "lat": 50.9474166,
+      "lon": 12.6901204,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12710",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12711",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12709",
+        "highway": "motorway_junction",
+        "name": "Penig",
+        "note:TMC": "Anschlussstelle noch in Bau",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1364162185,
+      "lat": 51.1746614,
+      "lon": 12.4880331,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Espenhain",
+        "ref": "27"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1364162214,
+      "lat": 51.1954736,
+      "lon": 12.441886,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rötha",
+        "ref": "28"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1374760126,
+      "lat": 50.4355879,
+      "lon": 12.0907576,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12438",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "42632",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "20116",
+        "highway": "motorway_junction",
+        "name": "Pirk",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1462148477,
+      "lat": 51.1690745,
+      "lon": 12.4934532,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Espenhain",
+        "ref": "27"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1631073761,
+      "lat": 50.8544573,
+      "lon": 12.8344291,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12449",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12707",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "52462",
+        "highway": "motorway_junction",
+        "name": "Kreuz Chemnitz",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1914164820,
+      "lat": 50.6486876,
+      "lon": 12.4844229,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "20119",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12444",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12443",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Niedercrinitz",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2065179571,
+      "lat": 50.6067207,
+      "lon": 12.3890531,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "20118",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12443",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12442",
+        "check_date": "2024-04-15",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Waldkirchen",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2079879021,
+      "lat": 50.6073751,
+      "lon": 12.3838192,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "20118",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12443",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12442",
+        "check_date": "2024-04-15",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Waldkirchen",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2080105612,
+      "lat": 50.6506781,
+      "lon": 12.4927504,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "20119",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12444",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12443",
+        "check_date": "2024-04-15",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Niedercrinitz",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2663541245,
+      "lat": 50.5528786,
+      "lon": 12.276226,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12441",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12442",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "20117",
+        "highway": "motorway_junction",
+        "name": "Treuen",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2906969729,
+      "lat": 51.2196738,
+      "lon": 12.3878166,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Zwenkau",
+        "ref": "29"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3082781602,
+      "lat": 50.5954363,
+      "lon": 12.3384736,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12442",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "20118",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12441",
+        "check_date": "2024-04-15",
+        "highway": "motorway_junction",
+        "name": "Reichenbach",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3132028785,
+      "lat": 50.7049722,
+      "lon": 12.7538558,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12447",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "42635",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "52370",
+        "highway": "motorway_junction",
+        "name": "Stollberg-West",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3163226003,
+      "lat": 50.4424877,
+      "lon": 12.1584443,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12439",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "42633",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "42632",
+        "highway": "motorway_junction",
+        "name": "Plauen-Süd",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3163226004,
+      "lat": 50.4434972,
+      "lon": 12.160071,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12439",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "42633",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "42632",
+        "highway": "motorway_junction",
+        "name": "Plauen-Süd",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3325979966,
+      "lat": 51.1823079,
+      "lon": 12.4657261,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Hainer See",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3720232562,
+      "lat": 51.2262921,
+      "lon": 12.3879004,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Zwenkau",
+        "ref": "29"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5070122896,
+      "lat": 51.1928552,
+      "lon": 12.4456578,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rötha",
+        "ref": "28"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5125955591,
+      "lat": 51.1396636,
+      "lon": 12.5077134,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Borna-Nord",
+        "ref": "26"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6680074088,
+      "lat": 51.1461896,
+      "lon": 12.5036861,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Borna-Nord",
+        "ref": "26"
+      }
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T10:34:00Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 34423278,
+      "lat": 49.9592593,
+      "lon": 6.8492999,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wittlich-West",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 34428745,
+      "lat": 50.2263772,
+      "lon": 6.1938832,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Winterspelt",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 208596666,
+      "lat": 50.1731308,
+      "lon": 6.3902751,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Prüm",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 253240837,
+      "lat": 49.948404,
+      "lon": 6.8762086,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Wittlich",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 260238329,
+      "lat": 50.1780925,
+      "lon": 6.3893083,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Prüm",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 289504973,
+      "lat": 50.0177736,
+      "lon": 6.611137,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Badem",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 332281308,
+      "lat": 50.0207552,
+      "lon": 6.6362937,
+      "tags": {
+        "highway": "motorway_junction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 492898634,
+      "lat": 49.9905989,
+      "lon": 6.7824062,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Landscheid",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 703464271,
+      "lat": 50.0948405,
+      "lon": 6.4475698,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Waxweiler",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 801126398,
+      "lat": 50.0177006,
+      "lon": 6.6094302,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Badem",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 897847693,
+      "lat": 50.0073347,
+      "lon": 6.6919062,
+      "tags": {
+        "highway": "motorway_junction",
+        "motorway_junction": "8",
+        "name": "Spangdahlem",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 897847823,
+      "lat": 50.0078397,
+      "lon": 6.68953,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Spangdahlem",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1430643535,
+      "lat": 49.9912388,
+      "lon": 6.7810663,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Landscheid",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1436609515,
+      "lat": 50.0201779,
+      "lon": 6.6322355,
+      "tags": {
+        "highway": "motorway_junction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2098206110,
+      "lat": 49.9599893,
+      "lon": 6.8480707,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wittlich-West",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3648040901,
+      "lat": 50.037729,
+      "lon": 6.5330619,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bitburg",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3648040918,
+      "lat": 50.0389457,
+      "lon": 6.5208121,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bitburg",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3648062500,
+      "lat": 50.0937428,
+      "lon": 6.4483776,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Waxweiler",
+        "ref": "5"
+      }
+    }
+  ]
+}

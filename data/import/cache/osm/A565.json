@@ -1,0 +1,294 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T11:30:20Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 2703430,
+      "lat": 50.7601289,
+      "lon": 7.1085192,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11766",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11767",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39278",
+        "highway": "motorway_junction",
+        "name": "Bonn-Beuel",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21290097,
+      "lat": 50.7514965,
+      "lon": 7.084349,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11765",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39278",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11764",
+        "highway": "motorway_junction",
+        "name": "Bonn-Auerberg",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26041866,
+      "lat": 50.7648316,
+      "lon": 7.1319802,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11767",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11766",
+        "highway": "motorway_junction",
+        "name": "Dreieck Bonn-Nordost",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26306981,
+      "lat": 50.7283213,
+      "lon": 7.0796995,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11761",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11762",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11760",
+        "highway": "motorway_junction",
+        "name": "Bonn-Poppelsdorf",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26307010,
+      "lat": 50.7318402,
+      "lon": 7.0745401,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11762",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11763",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11761",
+        "highway": "motorway_junction",
+        "name": "Bonn-Endenich",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26307034,
+      "lat": 50.7485165,
+      "lon": 7.0773606,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11764",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11765",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11763",
+        "highway": "motorway_junction",
+        "name": "Kreuz Bonn-Nord",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26402185,
+      "lat": 50.7393892,
+      "lon": 7.0723525,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11763",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11764",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11762",
+        "highway": "motorway_junction",
+        "name": "Bonn-Tannenbusch",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26402196,
+      "lat": 50.7442538,
+      "lon": 7.0722698,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11764",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11765",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11763",
+        "highway": "motorway_junction",
+        "name": "Kreuz Bonn-Nord",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26402199,
+      "lat": 50.7222965,
+      "lon": 7.0811391,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11761",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11762",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11760",
+        "highway": "motorway_junction",
+        "name": "Bonn-Poppelsdorf",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26402230,
+      "lat": 50.7141353,
+      "lon": 7.0642146,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11760",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11761",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11759",
+        "highway": "motorway_junction",
+        "name": "Bonn-Lengsdorf",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26405814,
+      "lat": 50.651235,
+      "lon": 7.0461102,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11758",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11759",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11757",
+        "highway": "motorway_junction",
+        "name": "Meckenheim-Nord",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26405822,
+      "lat": 50.6359953,
+      "lon": 7.0580526,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11757",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11758",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11756",
+        "highway": "motorway_junction",
+        "name": "Merl",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30952258,
+      "lat": 50.717677,
+      "lon": 7.0704371,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11760",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11761",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11759",
+        "highway": "motorway_junction",
+        "name": "Bonn-Lengsdorf",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 270508045,
+      "lat": 50.6298978,
+      "lon": 7.0617503,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11757",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11758",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11756",
+        "highway": "motorway_junction",
+        "name": "Merl",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 600207294,
+      "lat": 50.7092437,
+      "lon": 7.0610232,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11759",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11760",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11758",
+        "highway": "motorway_junction",
+        "name": "Bonn-Hardtberg",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 600207295,
+      "lat": 50.70178,
+      "lon": 7.0651286,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11759",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11760",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11758",
+        "highway": "motorway_junction",
+        "name": "Bonn-Hardtberg",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1426287973,
+      "lat": 50.76102,
+      "lon": 7.112821,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11766",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11767",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39278",
+        "highway": "motorway_junction",
+        "name": "Bonn-Beuel",
+        "ref": "2"
+      }
+    }
+  ]
+}

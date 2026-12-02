@@ -1,0 +1,1433 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T11:53:50Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 17689737,
+      "lat": 51.8489999,
+      "lon": 7.0062706,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10985",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39474",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10984",
+        "highway": "motorway_junction",
+        "name": "Borken",
+        "ref": "34"
+      }
+    },
+    {
+      "type": "node",
+      "id": 17689743,
+      "lat": 51.8869856,
+      "lon": 7.0180276,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Hochmoor Ost",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21275372,
+      "lat": 52.2453304,
+      "lon": 7.1620294,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10990",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "54391",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39481",
+        "highway": "motorway_junction",
+        "name": "Ochtrup - Nord",
+        "ref": "29"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26892011,
+      "lat": 51.5573758,
+      "lon": 6.9261268,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Bottrop",
+        "ref": "42"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27040586,
+      "lat": 52.1873846,
+      "lon": 7.1131344,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10989",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39480",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10988",
+        "highway": "motorway_junction",
+        "name": "Gronau / Ochtrup",
+        "ref": "30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27316714,
+      "lat": 53.1642772,
+      "lon": 7.2838614,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Bunde",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27316737,
+      "lat": 53.2290887,
+      "lon": 7.3963518,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Jemgum",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27316789,
+      "lat": 53.1652601,
+      "lon": 7.2841639,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Bunde",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 28339322,
+      "lat": 52.8114746,
+      "lon": 7.188708,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Haren",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 28339339,
+      "lat": 52.525241,
+      "lon": 7.1988412,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Raststätte Ems-Vechte",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 28339343,
+      "lat": 52.4786158,
+      "lon": 7.2140534,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Lingen",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29007181,
+      "lat": 52.0536574,
+      "lon": 7.0631093,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10987",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39478",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39477",
+        "highway": "motorway_junction",
+        "name": "Legden / Ahaus",
+        "ref": "32"
+      }
+    },
+    {
+      "type": "node",
+      "id": 33200490,
+      "lat": 51.8074915,
+      "lon": 6.9839249,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10984",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10985",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39473",
+        "highway": "motorway_junction",
+        "name": "Reken",
+        "ref": "35"
+      }
+    },
+    {
+      "type": "node",
+      "id": 34909224,
+      "lat": 51.8078865,
+      "lon": 6.9840365,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10984",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10985",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39473",
+        "highway": "motorway_junction",
+        "name": "Reken",
+        "ref": "35"
+      }
+    },
+    {
+      "type": "node",
+      "id": 34911246,
+      "lat": 51.9406138,
+      "lon": 7.0440815,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10986",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39476",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39475",
+        "highway": "motorway_junction",
+        "name": "Gescher;Coesfeld",
+        "ref": "33"
+      }
+    },
+    {
+      "type": "node",
+      "id": 34911289,
+      "lat": 52.0075619,
+      "lon": 7.0523089,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39476",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39477",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10986",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Bürener Esch",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 34911718,
+      "lat": 51.7010242,
+      "lon": 6.9250916,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10982",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10983",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39471",
+        "highway": "motorway_junction",
+        "name": "Schermbeck",
+        "ref": "37"
+      }
+    },
+    {
+      "type": "node",
+      "id": 34911723,
+      "lat": 51.6852251,
+      "lon": 6.9209917,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Lüningskamp",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 34916210,
+      "lat": 51.701325,
+      "lon": 6.9253379,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10982",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10983",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39471",
+        "highway": "motorway_junction",
+        "name": "Schermbeck",
+        "ref": "37"
+      }
+    },
+    {
+      "type": "node",
+      "id": 35092513,
+      "lat": 52.1200896,
+      "lon": 7.0868866,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10988",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10989",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39479",
+        "highway": "motorway_junction",
+        "name": "Heek",
+        "ref": "31"
+      }
+    },
+    {
+      "type": "node",
+      "id": 69091519,
+      "lat": 53.298151,
+      "lon": 7.4780552,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Veenhusen",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 80263031,
+      "lat": 52.8132428,
+      "lon": 7.1905869,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Haren",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 146904834,
+      "lat": 52.3960322,
+      "lon": 7.2473927,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Bergler Feld West",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 193936129,
+      "lat": 53.181201,
+      "lon": 7.2951301,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Weener",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 195615520,
+      "lat": 53.1789028,
+      "lon": 7.293599,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Weener",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 196113486,
+      "lat": 53.3131265,
+      "lon": 7.4605662,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Neermoor",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 246843188,
+      "lat": 52.3884941,
+      "lon": 7.2454041,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Bergler Feld Ost",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 248096480,
+      "lat": 52.589843,
+      "lon": 7.1796579,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Geeste",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 248096496,
+      "lat": 52.6333514,
+      "lon": 7.1903817,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Heseper Moor Ost",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 252019033,
+      "lat": 51.6059399,
+      "lon": 6.9408705,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10979",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10980",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10978",
+        "highway": "motorway_junction",
+        "name": "Bottrop-Kirchhellen",
+        "ref": "40"
+      }
+    },
+    {
+      "type": "node",
+      "id": 257171106,
+      "lat": 52.2530659,
+      "lon": 7.168613,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10990",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "54391",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39481",
+        "highway": "motorway_junction",
+        "name": "Ochtrup - Nord",
+        "ref": "29"
+      }
+    },
+    {
+      "type": "node",
+      "id": 259839546,
+      "lat": 53.2956885,
+      "lon": 7.4810554,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Veenhusen",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 260067225,
+      "lat": 53.2391131,
+      "lon": 7.414175,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Leer - West",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 260591015,
+      "lat": 51.5859276,
+      "lon": 6.9389512,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10978",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10979",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10977",
+        "highway": "motorway_junction",
+        "name": "Gladbeck",
+        "ref": "41"
+      }
+    },
+    {
+      "type": "node",
+      "id": 265714294,
+      "lat": 53.3677291,
+      "lon": 7.3441116,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Riepe",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 268102374,
+      "lat": 53.0892269,
+      "lon": 7.2412538,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Olle Rheen-West",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 268436533,
+      "lat": 51.6816803,
+      "lon": 6.9195368,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39471",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10982",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39470",
+        "highway": "motorway_junction",
+        "name": "Dorsten-Holsterhausen",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 275699403,
+      "lat": 53.1380386,
+      "lon": 7.2734359,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Papenburg",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 281568467,
+      "lat": 52.7171858,
+      "lon": 7.1656274,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Meppen-Nord",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 281730342,
+      "lat": 52.6690057,
+      "lon": 7.1754978,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Twist",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 282054826,
+      "lat": 52.7860991,
+      "lon": 7.1676869,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Dankern",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 282569848,
+      "lat": 53.3674189,
+      "lon": 7.3518356,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Riepe",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 288430191,
+      "lat": 52.3584614,
+      "lon": 7.2574785,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Emsbüren",
+        "ref": "26"
+      }
+    },
+    {
+      "type": "node",
+      "id": 288448939,
+      "lat": 52.3451593,
+      "lon": 7.2588776,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Schüttorf",
+        "ref": "27"
+      }
+    },
+    {
+      "type": "node",
+      "id": 288748234,
+      "lat": 52.3234177,
+      "lon": 7.2576789,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Schüttorf-Ost",
+        "ref": "28"
+      }
+    },
+    {
+      "type": "node",
+      "id": 289387425,
+      "lat": 53.2377047,
+      "lon": 7.4119434,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Leer - West",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 289791307,
+      "lat": 53.0681061,
+      "lon": 7.2384988,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rhede (Ems)",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 290930034,
+      "lat": 53.3788785,
+      "lon": 7.2383104,
+      "tags": {
+        "check_date": "2024-04-15",
+        "destination": "Leer;Oldenburg;Bremen;Oberhausen",
+        "highway": "motorway_junction",
+        "name": "Emden-Wolthusen",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 290932084,
+      "lat": 53.3655941,
+      "lon": 7.2492328,
+      "tags": {
+        "destination": "Emden;Norddeich",
+        "highway": "motorway_junction",
+        "name": "Emden - Ost",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 290935906,
+      "lat": 53.3880305,
+      "lon": 7.2111489,
+      "tags": {
+        "check_date": "2024-04-15",
+        "highway": "motorway_junction",
+        "name": "Emden - Mitte",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 290935965,
+      "lat": 53.3879921,
+      "lon": 7.2172553,
+      "tags": {
+        "check_date": "2024-03-19",
+        "destination": "Emden;Norddeich;Aurich",
+        "highway": "motorway_junction",
+        "name": "Emden - Mitte",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 291412156,
+      "lat": 52.8741405,
+      "lon": 7.2259278,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Lathen",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 294700786,
+      "lat": 53.3849671,
+      "lon": 7.1812087,
+      "tags": {
+        "check_date": "2024-04-17",
+        "highway": "motorway_junction",
+        "name": "Pewsum",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 294702546,
+      "lat": 53.3848743,
+      "lon": 7.1806011,
+      "tags": {
+        "check_date": "2024-04-17",
+        "highway": "motorway_junction",
+        "name": "Pewsum",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 294825243,
+      "lat": 53.377292,
+      "lon": 7.2396657,
+      "tags": {
+        "check_date": "2024-04-15",
+        "destination": "Emden;Norddeich",
+        "highway": "motorway_junction",
+        "name": "Emden-Wolthusen",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 299786025,
+      "lat": 52.7558758,
+      "lon": 7.1625699,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wesuwe",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 299786321,
+      "lat": 52.9212661,
+      "lon": 7.2539054,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Walchum-Ost",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 299791197,
+      "lat": 53.0837041,
+      "lon": 7.2401576,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Olle Rheen-Ost",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 299791283,
+      "lat": 53.1378919,
+      "lon": 7.2735276,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Papenburg",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 299792262,
+      "lat": 53.2275442,
+      "lon": 7.3933241,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Jemgum",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 301829927,
+      "lat": 52.3553775,
+      "lon": 7.2580915,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Emsbüren",
+        "ref": "26"
+      }
+    },
+    {
+      "type": "node",
+      "id": 301892834,
+      "lat": 52.4840691,
+      "lon": 7.2096108,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Lingen",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 301920434,
+      "lat": 52.7254449,
+      "lon": 7.164403,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Meppen-Nord",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 302288008,
+      "lat": 52.5859773,
+      "lon": 7.1794584,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Geeste",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 302298628,
+      "lat": 52.5468056,
+      "lon": 7.1937332,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wietmarschen",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 302298651,
+      "lat": 52.5312345,
+      "lon": 7.1973893,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Raststätte Ems-Vechte",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 302349928,
+      "lat": 53.3114328,
+      "lon": 7.4627546,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Neermoor",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 309985047,
+      "lat": 51.9348485,
+      "lon": 7.041758,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10986",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39476",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39475",
+        "highway": "motorway_junction",
+        "name": "Gescher",
+        "ref": "33"
+      }
+    },
+    {
+      "type": "node",
+      "id": 313775109,
+      "lat": 53.2695571,
+      "lon": 7.4968378,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Leer",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 316681911,
+      "lat": 51.7556848,
+      "lon": 6.9656948,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10983",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39472",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10982",
+        "highway": "motorway_junction",
+        "name": "Lembeck",
+        "ref": "36"
+      }
+    },
+    {
+      "type": "node",
+      "id": 318522179,
+      "lat": 52.0526701,
+      "lon": 7.0626348,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10987",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39478",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39477",
+        "highway": "motorway_junction",
+        "name": "Legden / Ahaus",
+        "ref": "32"
+      }
+    },
+    {
+      "type": "node",
+      "id": 319824297,
+      "lat": 52.1214117,
+      "lon": 7.0868877,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10988",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10989",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39479",
+        "highway": "motorway_junction",
+        "name": "Heek",
+        "ref": "31"
+      }
+    },
+    {
+      "type": "node",
+      "id": 323803910,
+      "lat": 52.989052,
+      "lon": 7.250771,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dörpen",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 323803912,
+      "lat": 52.9839868,
+      "lon": 7.250648,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dörpen",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 331916055,
+      "lat": 52.2817982,
+      "lon": 7.2018494,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Gut Friedrichstal",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 331919178,
+      "lat": 52.2850758,
+      "lon": 7.2155803,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Forsthaus",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 360747410,
+      "lat": 51.7579483,
+      "lon": 6.9657766,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10983",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39472",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10982",
+        "highway": "motorway_junction",
+        "name": "Lembeck",
+        "ref": "36"
+      }
+    },
+    {
+      "type": "node",
+      "id": 360747531,
+      "lat": 51.785349,
+      "lon": 6.9686675,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39473",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10984",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39472",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Im Elwen",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 360747548,
+      "lat": 51.7810759,
+      "lon": 6.9673439,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39472",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39473",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10983",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Kalter Bach",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 360839693,
+      "lat": 52.0008431,
+      "lon": 7.050483,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39477",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10987",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39476",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Holtwicker Mark",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 364291999,
+      "lat": 52.7988631,
+      "lon": 7.1756032,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Hebel",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 378490787,
+      "lat": 52.879348,
+      "lon": 7.2298909,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Lathen",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 553204097,
+      "lat": 52.1019647,
+      "lon": 7.0859286,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39479",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10988",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39478",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Averbeck",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 576446895,
+      "lat": 53.2638307,
+      "lon": 7.4591118,
+      "tags": {
+        "destination": "Oberhausen;Groningen",
+        "highway": "motorway_junction",
+        "name": "Leer - Nord",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 620068765,
+      "lat": 52.9421395,
+      "lon": 7.2528729,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Walchum-West",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 807901882,
+      "lat": 52.7575235,
+      "lon": 7.1624937,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wesuwe",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 877530909,
+      "lat": 52.1010198,
+      "lon": 7.0856703,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39478",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39479",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10987",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Ahler Mark",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 946960669,
+      "lat": 52.1968545,
+      "lon": 7.118491,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10989",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39480",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10988",
+        "highway": "motorway_junction",
+        "name": "Gronau / Ochtrup",
+        "ref": "30",
+        "wikidata": "Q4488513"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1028165503,
+      "lat": 52.2230037,
+      "lon": 7.1375893,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39480",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39481",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10989",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Lau Brechte",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1189210481,
+      "lat": 51.8592782,
+      "lon": 7.0063913,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10985",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39474",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10984",
+        "highway": "motorway_junction",
+        "name": "Borken",
+        "ref": "34"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1212895312,
+      "lat": 52.2261428,
+      "lon": 7.1404994,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "39481",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10990",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39480",
+        "highway": "motorway_junction",
+        "name": "Rastplatz Wester Mark",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1456549812,
+      "lat": 53.3661627,
+      "lon": 7.1716386,
+      "tags": {
+        "check_date": "2024-04-15",
+        "destination": "VW-Werk Emden;Hafen;Hochschule Emden",
+        "highway": "motorway_junction",
+        "name": "Emden - West",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1586698195,
+      "lat": 51.6314913,
+      "lon": 6.9332476,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "21843",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10981",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "21842",
+        "highway": "motorway_junction",
+        "name": "Bottrop-Feldhausen",
+        "ref": "39"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1635019653,
+      "lat": 51.609817,
+      "lon": 6.9399378,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bottrop-Kirchhellen",
+        "ref": "40"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1639465621,
+      "lat": 51.6534746,
+      "lon": 6.9299046,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10981",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39470",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10980",
+        "highway": "motorway_junction",
+        "name": "Dorsten",
+        "ref": "38"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1639465639,
+      "lat": 51.6536257,
+      "lon": 6.9296053,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10981",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39470",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10980",
+        "highway": "motorway_junction",
+        "name": "Dorsten",
+        "ref": "38"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1639468327,
+      "lat": 51.6295715,
+      "lon": 6.93372,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10980",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10981",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10979",
+        "highway": "motorway_junction",
+        "name": "Bottrop-Feldhausen",
+        "ref": "39"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1715834819,
+      "lat": 53.3705127,
+      "lon": 7.2415795,
+      "tags": {
+        "destination": "Leer;Oldenburg;Bremen;Oberhausen",
+        "highway": "motorway_junction",
+        "name": "Emden - Ost",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1782782948,
+      "lat": 53.2666012,
+      "lon": 7.5007271,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Leer",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1908214545,
+      "lat": 53.2227249,
+      "lon": 7.3742902,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Rheiderland",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2039091217,
+      "lat": 53.2666648,
+      "lon": 7.5011112,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Leer",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2041019892,
+      "lat": 53.2627835,
+      "lon": 7.4555942,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Leer - Nord",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2155223947,
+      "lat": 53.0653641,
+      "lon": 7.2386401,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rhede (Ems)",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2568873158,
+      "lat": 52.5438839,
+      "lon": 7.1946975,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wietmarschen",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2953874507,
+      "lat": 52.3213929,
+      "lon": 7.2580537,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Schüttorf-Ost",
+        "ref": "28"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2975597062,
+      "lat": 53.2214684,
+      "lon": 7.3675585,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Rheiderland",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5793845880,
+      "lat": 51.587595,
+      "lon": 6.9392769,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "10978",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "10979",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "10977",
+        "highway": "motorway_junction",
+        "name": "Gladbeck",
+        "ref": "41"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5985006215,
+      "lat": 52.3376541,
+      "lon": 7.2581899,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Schüttorf",
+        "ref": "27"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5999255219,
+      "lat": 52.6644074,
+      "lon": 7.1802253,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Twist",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10412372761,
+      "lat": 51.9042635,
+      "lon": 7.0256825,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Hochmoor",
+        "noref": "yes"
+      }
+    }
+  ]
+}

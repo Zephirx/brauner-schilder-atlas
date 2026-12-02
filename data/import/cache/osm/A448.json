@@ -1,0 +1,312 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T11:31:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 160321,
+      "lat": 51.4669334,
+      "lon": 7.196481,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bochum-Eppendorf",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 164462,
+      "lat": 51.4582751,
+      "lon": 7.3494978,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11348",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11349",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11347",
+        "highway": "motorway_junction",
+        "name": "Witten-Stockum",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 164480,
+      "lat": 51.4587751,
+      "lon": 7.3613097,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11348",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11349",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11347",
+        "highway": "motorway_junction",
+        "name": "Witten-Stockum",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 164624,
+      "lat": 51.4577414,
+      "lon": 7.2325529,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bochum-Wiemelhausen",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25639639,
+      "lat": 51.4543132,
+      "lon": 7.2198162,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bochum-Süd",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25639644,
+      "lat": 51.4539991,
+      "lon": 7.2150449,
+      "tags": {
+        "destination": "Bochum-Weitmar;Bochum-Dahlhausen;Bochum-Linden",
+        "highway": "motorway_junction",
+        "name": "Bochum-Weitmar",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26727007,
+      "lat": 51.4590107,
+      "lon": 7.3149533,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11347",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11348",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11346",
+        "highway": "motorway_junction",
+        "name": "Witten-Zentrum",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27204015,
+      "lat": 51.4714895,
+      "lon": 7.1900095,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bochum-Stahlhausen",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 190307610,
+      "lat": 51.459533,
+      "lon": 7.3855547,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11349",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11350",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11348",
+        "highway": "motorway_junction",
+        "name": "Witten-Annen",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 211102645,
+      "lat": 51.4609609,
+      "lon": 7.2409001,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bochum-Wiemelhausen",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 211171556,
+      "lat": 51.45778,
+      "lon": 7.3228206,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11347",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11348",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11346",
+        "highway": "motorway_junction",
+        "name": "Witten-Zentrum",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 469292733,
+      "lat": 51.4615453,
+      "lon": 7.3026275,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11346",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11347",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11345",
+        "highway": "motorway_junction",
+        "name": "Kreuz Bochum/Witten",
+        "ref": "8 (19)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 732912205,
+      "lat": 51.4630963,
+      "lon": 7.4089059,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11350",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11349",
+        "highway": "motorway_junction",
+        "name": "Kreuz Dortmund / Witten",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 799032995,
+      "lat": 51.4808105,
+      "lon": 7.1804725,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Bochum-West",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 879517572,
+      "lat": 51.4594723,
+      "lon": 7.3838998,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11349",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11350",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11348",
+        "highway": "motorway_junction",
+        "name": "Witten-Annen",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 975988533,
+      "lat": 51.4549174,
+      "lon": 7.2252324,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bochum-Süd",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 987625443,
+      "lat": 51.4630862,
+      "lon": 7.280174,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Bochum/Witten",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1081051007,
+      "lat": 51.4793863,
+      "lon": 7.1847627,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bochum-West",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1661155902,
+      "lat": 51.4636473,
+      "lon": 7.2658855,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bochum-Altenbochum",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2177617513,
+      "lat": 51.4578423,
+      "lon": 7.2053454,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bochum-Weitmar",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2314872329,
+      "lat": 51.4563237,
+      "lon": 7.2290952,
+      "tags": {
+        "destination": "Bochum-Zentrum",
+        "highway": "motorway_junction",
+        "name": "Bochum-Süd",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2314955260,
+      "lat": 51.4712345,
+      "lon": 7.1901812,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bochum-Stahlhausen",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4781704404,
+      "lat": 51.4614508,
+      "lon": 7.2443133,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bochum-Altenbochum",
+        "ref": "7"
+      }
+    }
+  ]
+}
