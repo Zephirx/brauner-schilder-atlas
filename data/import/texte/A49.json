@@ -1,0 +1,70 @@
+[
+  {
+    "kandidaten": [
+      "historische-altstadt-gudensberg"
+    ],
+    "titel": "Historische Altstadt Gudensberg",
+    "kategorie": "stadt",
+    "ort": "Gudensberg",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Gudensberg ist eine Kleinstadt im Schwalm-Eder-Kreis südwestlich von Kassel. Sie liegt am Fuß des Schlossbergs, eines Basaltkegels, auf dem die Ruine der Obernburg steht, und gehört zu den ältesten Orten in Nordhessen. Der Name wird mit dem germanischen Gott Wodan in Verbindung gebracht.\n\nDie Altstadt ist von Fachwerkhäusern geprägt, die sich in engen Gassen am Hang aneinanderreihen. Sehenswert sind die gotische Stadtkirche, das Rathaus und die Reste der Stadtbefestigung. Ein Spaziergang führt hinauf zum Schlossberg, von dem man einen weiten Blick über das Chattengau hat, eine fruchtbare Landschaft, in der einst der germanische Stamm der Chatten siedelte.\n\nGudensberg ist bekannt für Sagen und Legenden, die die Brüder Grimm in dieser Gegend sammelten. In der Umgebung liegen Basaltkuppen, Wälder und die Domstadt Fritzlar. Für einen Rundgang sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "mittelalterliches-fritzlar"
+    ],
+    "titel": "Mittelalterliches Fritzlar",
+    "kategorie": "stadt",
+    "ort": "Fritzlar",
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "beschreibung": "Fritzlar im Schwalm-Eder-Kreis ist eine der ältesten Städte Hessens. Im Jahr 723 fällte der Missionar Bonifatius in der Nähe die Donareiche, ein Heiligtum der Chatten, und gründete hier eine Kirche und ein Kloster. Später fanden in Fritzlar Reichsversammlungen statt, und 919 wurde hier Heinrich I. zum König gewählt.\n\nDie Altstadt auf einer Anhöhe über der Eder hat ihr mittelalterliches Bild bewahrt. Der Marktplatz ist von prächtigen Fachwerkhäusern umgeben, und über der Stadt ragen die Türme des Doms St. Peter auf, einer romanisch-gotischen Stiftskirche mit einem reichen Domschatz. Große Teile der Stadtmauer mit zahlreichen Türmen sind erhalten, darunter der Graue Turm, einer der höchsten Wehrtürme Deutschlands.\n\nEin Rundgang entlang der Mauer führt um die ganze Altstadt. Das Hochzeitshaus ist ein großer Fachwerkbau, in dem ein Museum untergebracht ist. Für die Altstadt sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "borkener-seenland"
+    ],
+    "titel": "Borkener Seenland",
+    "kategorie": "natur",
+    "ort": "Borken (Hessen)",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 51.04,
+      "lng": 9.3
+    },
+    "bundesland": "Hessen",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Das Borkener Seenland bei Borken im Schwalm-Eder-Kreis besteht aus einer Reihe künstlicher Seen. Sie entstanden in ehemaligen Tagebauen, in denen bis in die 1990er-Jahre Braunkohle für ein Kraftwerk in Borken abgebaut wurde. Nach dem Ende des Bergbaus wurden die Gruben geflutet und renaturiert.\n\nHeute ist das Seenland ein Naturschutzgebiet und Erholungsgebiet. Einige Seen sind wertvolle Lebensräume für Wasservögel, Amphibien und Libellen, und hier rasten im Frühjahr und Herbst Zugvögel. Am Singliser See und am Borkener See gibt es Badestellen, Rundwege und Aussichtspunkte. Radwege verbinden die Seen miteinander.\n\nIn Borken erzählt das Hessische Braunkohle Bergbaumuseum von der Geschichte des Bergbaus, mit einem Freigelände und Großgeräten. So lassen sich Natur und Industriegeschichte verbinden. Für einen Abstecher sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "bad-wildungen"
+    ],
+    "titel": "Bad Wildungen",
+    "kategorie": "stadt",
+    "ort": "Bad Wildungen",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "beschreibung": "Bad Wildungen im Landkreis Waldeck-Frankenberg ist eine Kurstadt und gilt mit ihrem Kurpark als eines der größten Heilbäderzentren in Europa. Die Heilquellen wurden schon im Mittelalter genutzt, und seit dem 19. Jahrhundert kommen Kurgäste hierher, vor allem um Nieren- und Blasenleiden zu behandeln.\n\nDer Kurpark ist weitläufig und gepflegt, mit alten Bäumen, Blumenbeeten, einem Kurhaus und der Wandelhalle, in der man das Heilwasser trinken kann. Prachtvolle Hotels und Villen aus der Gründerzeit erinnern an die große Zeit des Badelebens. Die Altstadt hat Fachwerkhäuser und die Stadtkirche, in der ein berühmter Flügelaltar des Malers Conrad von Soest aus dem Jahr 1403 steht.\n\nÜber der Stadt liegt Schloss Friedrichstein, ein Barockschloss mit einem Museum für Militär- und Jagdgeschichte. Der Edersee und der Nationalpark Kellerwald-Edersee sind nicht weit. Für einen Besuch sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "kurhessisches-bergland"
+    ],
+    "titel": "Kurhessisches Bergland",
+    "kategorie": "natur",
+    "ort": "Schwalm-Eder-Kreis",
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 51.0,
+      "lng": 9.45
+    },
+    "bundesland": "Hessen",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "artikel": null,
+    "beschreibung": "Das Kurhessische Bergland ist eine Ferienregion in Nordhessen südlich von Kassel, die große Teile des Schwalm-Eder-Kreises umfasst. Die Landschaft gehört zum Hessischen Bergland, einem Mosaik aus kleineren Mittelgebirgen, Kuppen und Senken zwischen den großen Gebirgen.\n\nTypisch sind bewaldete Höhen wie der Knüll, der Kellerwald und die Basaltkegel des Chattengaus, dazwischen Täler mit Flüssen wie Eder, Fulda und Schwalm. In den Dörfern stehen Fachwerkhäuser und Kirchen, und die Schwalm ist bekannt für ihre farbenfrohen Trachten und als Rotkäppchenland, denn die Brüder Grimm sollen sich hier für das Märchen inspiriert haben.\n\nSehenswerte Städte sind Fritzlar, Homberg mit seiner Burg, Melsungen mit seinem Fachwerkrathaus und Gudensberg. Wander- und Radwege führen durch die ruhige Landschaft. Für einen Abstecher sollte man einen ganzen Tag einplanen."
+  }
+]

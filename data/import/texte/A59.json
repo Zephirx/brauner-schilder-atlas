@@ -1,0 +1,55 @@
+[
+  {
+    "kandidaten": [
+      "schloss-benrath"
+    ],
+    "titel": "Schloss Benrath",
+    "kategorie": "burg",
+    "ort": "Düsseldorf-Benrath",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Schloss Benrath im Süden von Düsseldorf war eine Residenz der Kurfürsten von der Pfalz. Kurfürst Carl Theodor ließ es ab 1755 von dem Architekten Nicolas de Pigage als Lust- und Jagdschloss erbauen. Es gilt als eines der schönsten Schlösser des späten Rokoko in Deutschland.\n\nDie Anlage besteht aus dem Corps de Logis, dem Hauptbau mit den Wohnräumen, und zwei geschwungenen Seitenflügeln. Von außen wirkt das Schloss eher bescheiden, doch im Inneren verbergen sich auf mehreren Ebenen rund 80 Räume. Die prachtvoll ausgestatteten Säle mit Stuck, Parkett und Möbeln kann man bei Führungen besichtigen. In den Seitenflügeln befinden sich das Museum für Europäische Gartenkunst und das Museum für Naturkunde.\n\nDer große Schlosspark mit einem Spiegelweiher, Alleen, Sichtachsen und Gärten reicht bis zum Rhein. Er lädt zu langen Spaziergängen ein. Für Schloss und Park sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "schiffsbruecke-wuppermuendung"
+    ],
+    "titel": "Schiffbrücke Wuppermündung",
+    "kategorie": "industrie",
+    "ort": "Leverkusen-Rheindorf",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Die Schiffbrücke an der Wuppermündung liegt bei Leverkusen-Rheindorf am Rhein. Sie ist eine historische Schwimmbrücke über die alte Mündung der Wupper und ruht auf Pontons, also schwimmenden Booten, statt auf festen Pfeilern. Solche Brücken waren früher an vielen Flüssen üblich, heute sind sie selten.\n\nDie Brücke verbindet Wanderwege und Radwege auf beiden Seiten des Mündungsarms und ist ein beliebtes Ausflugsziel. Sie wird als technisches Denkmal erhalten und ist für Fußgänger und Radfahrer zugänglich. Wenn man darüber geht, spürt man die leichte Bewegung auf dem Wasser.\n\nDie Umgebung der Wuppermündung ist eine naturnahe Auenlandschaft mit Wiesen, Weiden und Altwassern, in der viele Vögel leben. Am Rheinufer kann man den Schiffen zusehen, und Radwege führen am Rhein entlang nach Köln oder Düsseldorf. Für einen Spaziergang sollte man etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "industrieland-nrw-groesster-stahlstandort-europas"
+    ],
+    "titel": "Stahlstandort Duisburg",
+    "kategorie": "industrie",
+    "ort": "Duisburg",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "koordinaten_ziel": {
+      "lat": 51.492,
+      "lng": 6.739
+    },
+    "bundesland": "Nordrhein-Westfalen",
+    "artikel": {
+      "titel": "Duisburg",
+      "url": "https://de.wikipedia.org/wiki/Duisburg"
+    },
+    "beschreibung": "Die Tafel weist auf Duisburg als größten Stahlstandort Europas hin. Im Duisburger Norden, in Stadtteilen wie Bruckhausen, Hamborn und Beeckerwerth, stehen riesige Hochöfen, Stahlwerke und Walzwerke, in denen ein großer Teil des deutschen Rohstahls erzeugt wird. Die Werke liegen direkt am Rhein, über den Erz und Kohle angeliefert werden.\n\nDie Stahlindustrie hat Duisburg seit dem 19. Jahrhundert geprägt. Familien wie Thyssen bauten hier große Unternehmen auf, und Hunderttausende Menschen fanden Arbeit. Heute steht die Branche vor einem großen Umbruch, denn die Produktion soll künftig mit Wasserstoff statt Kohle klimafreundlicher werden.\n\nEinen Eindruck von der Industrie bekommt man vom Landschaftspark Duisburg-Nord, einem stillgelegten Hüttenwerk, das man besteigen kann, oder von der Halde Alsumer Berg mit Blick auf die aktiven Werke. Für einen Abstecher sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "doppelkirche-schwarzrheindorf"
+    ],
+    "titel": "Doppelkirche Schwarzrheindorf",
+    "kategorie": "kirche",
+    "ort": "Bonn-Schwarzrheindorf",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Die Doppelkirche St. Maria und Clemens liegt im Bonner Ortsteil Schwarzrheindorf auf der rechten Rheinseite. Sie wurde um 1151 von Arnold von Wied, dem späteren Erzbischof von Köln, als Burg- und Grabkapelle gestiftet und ist eines der bedeutendsten romanischen Bauwerke im Rheinland.\n\nDas Besondere ist ihre Bauweise mit zwei übereinanderliegenden Kirchen. Die Unterkirche und die Oberkirche sind durch eine achteckige Öffnung in der Decke miteinander verbunden, sodass man von oben in die untere Kirche blicken kann. Die Oberkirche war wohl dem Stifter und seiner Familie vorbehalten, die Unterkirche den übrigen Gläubigen.\n\nBerühmt sind die Wandmalereien aus dem 12. Jahrhundert in der Unterkirche, die Visionen aus dem Buch Ezechiel darstellen. Sie gehören zu den wichtigsten romanischen Malereien in Deutschland. Außen umläuft eine Zwerggalerie die Kirche. Für einen Besuch sollte man etwa eine Stunde einplanen."
+  }
+]
