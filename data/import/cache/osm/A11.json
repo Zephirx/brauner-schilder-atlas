@@ -1,0 +1,429 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T09:52:05Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 28115118,
+      "lat": 53.2487738,
+      "lon": 14.0165252,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Uckermark",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29340912,
+      "lat": 52.8508834,
+      "lon": 13.667242,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Finowfurt",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29340915,
+      "lat": 52.8492685,
+      "lon": 13.6665828,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Finowfurt",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29363963,
+      "lat": 52.8917687,
+      "lon": 13.7177831,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Werbellin",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29736408,
+      "lat": 52.9392767,
+      "lon": 13.7934948,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Chorin",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29750650,
+      "lat": 52.9539489,
+      "lon": 13.8076322,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Joachimsthal",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29753525,
+      "lat": 52.774389,
+      "lon": 13.5656604,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Lanke",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29768509,
+      "lat": 52.690519,
+      "lon": 13.5583764,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bernau-Nord",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 39933927,
+      "lat": 52.644794,
+      "lon": 13.5672961,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bernau-Süd",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 49395182,
+      "lat": 52.6495199,
+      "lon": 13.5682995,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bernau-Süd",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 60635477,
+      "lat": 52.6895754,
+      "lon": 13.5591261,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bernau-Nord",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 96504495,
+      "lat": 52.8902131,
+      "lon": 13.7153147,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Werbellin",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 96504515,
+      "lat": 52.9529387,
+      "lon": 13.806986,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Joachimsthal",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 96504569,
+      "lat": 53.2152804,
+      "lon": 13.9648152,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parkplatz Rathsburgseen Süd",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 96504573,
+      "lat": 53.2422847,
+      "lon": 14.0070833,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Uckermark",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 246765558,
+      "lat": 52.7139112,
+      "lon": 13.5458764,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parkplatz Probstheide",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 280572505,
+      "lat": 53.3339635,
+      "lon": 14.3964385,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bundesgrenze Pomellen",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 280577787,
+      "lat": 53.230038,
+      "lon": 13.9879337,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Gramzow",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 281677287,
+      "lat": 53.228676,
+      "lon": 13.9860604,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Gramzow",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 313171091,
+      "lat": 52.8820564,
+      "lon": 13.7015967,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Raststätte Buckowsee-Ost",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 329288509,
+      "lat": 53.3161503,
+      "lon": 14.2735802,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Penkun",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 378280963,
+      "lat": 52.773569,
+      "lon": 13.5646577,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Lanke",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 417329857,
+      "lat": 53.3156938,
+      "lon": 14.2708576,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Penkun",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 417330348,
+      "lat": 53.2938823,
+      "lon": 14.1168976,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Schmölln",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 417336906,
+      "lat": 53.293465,
+      "lon": 14.1132236,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Schmölln",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 417385491,
+      "lat": 53.1267813,
+      "lon": 13.8789074,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Pfingstberg",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 417395596,
+      "lat": 52.8843966,
+      "lon": 13.7049035,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Raststätte Buckowsee-West",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 463290348,
+      "lat": 52.7083137,
+      "lon": 13.5490746,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parkplatz Ladeburger Heide",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 663076844,
+      "lat": 53.1282054,
+      "lon": 13.8801436,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Pfingstberg",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 677325015,
+      "lat": 53.1844948,
+      "lon": 13.9306504,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Warnitz",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 677325056,
+      "lat": 53.1836779,
+      "lon": 13.9302101,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Warnitz",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 766150478,
+      "lat": 52.9380323,
+      "lon": 13.7924365,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Chorin",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1313885463,
+      "lat": 52.6235832,
+      "lon": 13.5633385,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Barnim",
+        "old_name": "Dreieck Schwanebeck",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1364709011,
+      "lat": 52.7246854,
+      "lon": 13.5412108,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wandlitz",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1364709027,
+      "lat": 52.730578,
+      "lon": 13.5400964,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Wandlitz",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1757595123,
+      "lat": 53.0904337,
+      "lon": 13.8500208,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parkplatz Wilmersdorfer Forst",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1842856284,
+      "lat": 53.2122217,
+      "lon": 13.9597009,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parkplatz Rathsburgseen Nord",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2166569201,
+      "lat": 53.0933481,
+      "lon": 13.8508518,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parkplatz Suckower Forst",
+        "noref": "yes"
+      }
+    }
+  ]
+}

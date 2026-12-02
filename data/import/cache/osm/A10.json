@@ -1,0 +1,1117 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T09:54:08Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 483967,
+      "lat": 52.3003708,
+      "lon": 13.0714009,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Nuthetal",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9671124,
+      "lat": 52.313439,
+      "lon": 13.6011669,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Königs Wusterhausen",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9671136,
+      "lat": 52.3238123,
+      "lon": 13.7095698,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parkplatz Uckleysee",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9679651,
+      "lat": 52.7056384,
+      "lon": 13.188597,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Oranienburg",
+        "old_name": "Dreieck Oranienburg",
+        "ref": "31"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12456377,
+      "lat": 52.3434964,
+      "lon": 12.8156244,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Werder",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21360449,
+      "lat": 52.5411477,
+      "lon": 13.6945866,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rasthof Seeberg Ost",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21469307,
+      "lat": 52.323921,
+      "lon": 13.7366354,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Spreeau",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21469318,
+      "lat": 52.3216867,
+      "lon": 13.7013776,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parkplatz Lankensee",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21469386,
+      "lat": 52.3131733,
+      "lon": 13.6649658,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Niederlehme",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21483106,
+      "lat": 52.3065403,
+      "lon": 13.3129066,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Genshagen",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21483112,
+      "lat": 52.3075229,
+      "lon": 13.2955163,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Ludwigsfelde-Ost",
+        "note": "Kreuz-Symbol auf den Vorwegweisern steht nicht für \"Kreuz\" im Knotenname!",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21483139,
+      "lat": 52.3016852,
+      "lon": 13.2142948,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Ludwigsfelde-West",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 24557100,
+      "lat": 52.395189,
+      "lon": 12.8410696,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Groß Kreutz",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 24557201,
+      "lat": 52.5577373,
+      "lon": 12.9654721,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Berlin-Spandau",
+        "ref": "26"
+      }
+    },
+    {
+      "type": "node",
+      "id": 24557216,
+      "lat": 52.5755347,
+      "lon": 12.9727463,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Brieselang",
+        "ref": "27"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27085941,
+      "lat": 52.7071657,
+      "lon": 13.1037043,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Oberkrämer",
+        "ref": "30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27219550,
+      "lat": 52.6186389,
+      "lon": 12.9777708,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Falkensee",
+        "ref": "28"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27219560,
+      "lat": 52.618044,
+      "lon": 12.9771505,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Falkensee",
+        "ref": "28"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27220382,
+      "lat": 52.552424,
+      "lon": 12.9640231,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Berlin-Spandau",
+        "ref": "26"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27239990,
+      "lat": 52.5384756,
+      "lon": 12.9653329,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Berlin-Spandau",
+        "ref": "26"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27240300,
+      "lat": 52.4745703,
+      "lon": 12.9536796,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Potsdam-Nord",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27240971,
+      "lat": 52.4201175,
+      "lon": 12.9220508,
+      "tags": {
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27241955,
+      "lat": 52.5744715,
+      "lon": 12.9727668,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Brieselang",
+        "ref": "27"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27243037,
+      "lat": 52.4764267,
+      "lon": 12.9560578,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Potsdam-Nord",
+        "ref": "25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27472708,
+      "lat": 52.5526611,
+      "lon": 13.6737305,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Berlin-Marzahn",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27472715,
+      "lat": 52.5444417,
+      "lon": 13.6885982,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rasthof Seeberg West",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27472971,
+      "lat": 52.4941431,
+      "lon": 13.7532688,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Berlin-Hellersdorf",
+        "ref": "4",
+        "wikidata": "Q13427687"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27472981,
+      "lat": 52.4776976,
+      "lon": 13.7581786,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rüdersdorf",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27473042,
+      "lat": 52.5025855,
+      "lon": 13.7440314,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Berlin-Hellersdorf",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27473236,
+      "lat": 52.4391383,
+      "lon": 13.7985421,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parkplatz Kranichberge",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27473241,
+      "lat": 52.4233627,
+      "lon": 13.7858881,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Erkner",
+        "ref": "6a"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27473453,
+      "lat": 52.3884152,
+      "lon": 13.7862284,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Freienbrink",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27473466,
+      "lat": 52.4204349,
+      "lon": 13.7854492,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Erkner",
+        "ref": "6a"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27473474,
+      "lat": 52.4529793,
+      "lon": 13.7994677,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parkplatz Kalkberge",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27473862,
+      "lat": 52.3308094,
+      "lon": 13.7509612,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Spreeau",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27473896,
+      "lat": 52.3864662,
+      "lon": 13.7855075,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Freienbrink",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27474205,
+      "lat": 52.3127709,
+      "lon": 13.6619556,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Niederlehme",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27487359,
+      "lat": 52.3067599,
+      "lon": 13.4460451,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rangsdorf",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27487378,
+      "lat": 52.3186424,
+      "lon": 13.5441367,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Schönefelder Kreuz",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30819408,
+      "lat": 52.4112844,
+      "lon": 12.8986046,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Phöben",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30819415,
+      "lat": 52.4100539,
+      "lon": 12.896099,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Phöben",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 31019831,
+      "lat": 52.3944868,
+      "lon": 12.8385559,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Groß Kreutz",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 31562274,
+      "lat": 52.4768452,
+      "lon": 13.7591607,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rüdersdorf",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 32913889,
+      "lat": 52.4325978,
+      "lon": 12.9301316,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Leest",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 32914082,
+      "lat": 52.4340976,
+      "lon": 12.9300142,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Leest",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 34159275,
+      "lat": 52.3194551,
+      "lon": 13.5661525,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Schönefelder Kreuz",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 34160979,
+      "lat": 52.3143078,
+      "lon": 13.5987352,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Königs Wusterhausen",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 40446866,
+      "lat": 52.6013117,
+      "lon": 13.6063992,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Berlin-Hohenschönhausen",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 51310599,
+      "lat": 52.3016612,
+      "lon": 13.2108959,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Ludwigsfelde-West",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 59316768,
+      "lat": 52.7001124,
+      "lon": 13.2739965,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Birkenwerder",
+        "ref": "33"
+      }
+    },
+    {
+      "type": "node",
+      "id": 128057183,
+      "lat": 52.3182389,
+      "lon": 13.5017461,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rasthof Am Fichtenplan",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 267522785,
+      "lat": 52.6846803,
+      "lon": 13.0083889,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Tankstelle Wolfslake",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 267525614,
+      "lat": 52.6666759,
+      "lon": 13.0054099,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Tankstelle Wolfslake",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 267565202,
+      "lat": 52.6297593,
+      "lon": 12.9846797,
+      "tags": {
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 267577037,
+      "lat": 52.5555912,
+      "lon": 12.9646219,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Berlin-Spandau",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 267583058,
+      "lat": 52.5208652,
+      "lon": 12.9646997,
+      "tags": {
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 267633762,
+      "lat": 52.3283805,
+      "lon": 12.8268993,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Werder",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 267638096,
+      "lat": 52.3218651,
+      "lon": 12.8488433,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parkplatz Schwielowsee",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 267639801,
+      "lat": 52.2928894,
+      "lon": 12.9109099,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Potsdam",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 267643149,
+      "lat": 52.2913181,
+      "lon": 12.9215163,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Potsdam",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 267718354,
+      "lat": 52.303182,
+      "lon": 12.9745769,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Ferch",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 267730694,
+      "lat": 52.2985576,
+      "lon": 13.0353014,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Michendorf",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 267737051,
+      "lat": 52.3018353,
+      "lon": 13.092854,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Nuthetal",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 267742140,
+      "lat": 52.2999084,
+      "lon": 13.1880991,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parkplatz Siethener Elsbruch",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 267742983,
+      "lat": 52.3007331,
+      "lon": 13.1921303,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parkplatz Schieferberg",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 267758040,
+      "lat": 52.3086165,
+      "lon": 13.2801925,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Ludwigsfelde-Ost",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 267767450,
+      "lat": 52.3077811,
+      "lon": 13.3725541,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parkplatz Jühnsdorfer Heide",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 268831893,
+      "lat": 52.5511184,
+      "lon": 13.676873,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Berlin-Marzahn",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 442533922,
+      "lat": 52.3158066,
+      "lon": 13.4905932,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rasthof Am Fichtenplan",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1313885412,
+      "lat": 52.6135888,
+      "lon": 13.5627536,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Barnim",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1313885544,
+      "lat": 52.6144349,
+      "lon": 13.5534298,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Barnim",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1594541219,
+      "lat": 52.6499705,
+      "lon": 13.418427,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Pankow",
+        "ref": "35"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1610137170,
+      "lat": 52.6367875,
+      "lon": 13.4387576,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Pankow",
+        "ref": "35"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1610205068,
+      "lat": 52.67575,
+      "lon": 13.3954316,
+      "tags": {
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1643085529,
+      "lat": 52.308566,
+      "lon": 13.4541764,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rangsdorf",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1654644694,
+      "lat": 52.7101024,
+      "lon": 13.0293158,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Havelland",
+        "ref": "29"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1655292243,
+      "lat": 52.6783279,
+      "lon": 13.3888782,
+      "tags": {
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1655303233,
+      "lat": 52.6812251,
+      "lon": 13.3691785,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Mühlenbeck",
+        "ref": "34"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1655838251,
+      "lat": 52.3034946,
+      "lon": 12.9752851,
+      "tags": {
+        "ele": "49.16",
+        "highway": "motorway_junction",
+        "name": "Ferch",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1657848780,
+      "lat": 52.7050952,
+      "lon": 13.1964844,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Oranienburg",
+        "ref": "31"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1657851646,
+      "lat": 52.3012299,
+      "lon": 13.0210231,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Michendorf",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1657863214,
+      "lat": 52.7030419,
+      "lon": 13.2109904,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Oranienburg",
+        "ref": "31"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1659735515,
+      "lat": 52.6999968,
+      "lon": 13.2699176,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Birkenwerder",
+        "ref": "33"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1779370518,
+      "lat": 52.7049207,
+      "lon": 13.0113939,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Havelland",
+        "ref": "29"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2002737970,
+      "lat": 52.7046632,
+      "lon": 13.0701767,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parkplatz Ziethener Luch"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2002737980,
+      "lat": 52.7048256,
+      "lon": 13.0629638,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parkplatz Krämer Forst"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2026362778,
+      "lat": 52.6119546,
+      "lon": 13.5746887,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Barnim",
+        "old_name": "Dreieck Schwanebeck",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2026362779,
+      "lat": 52.6153646,
+      "lon": 13.5392462,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Dreieck Barnim",
+        "old_name": "Dreieck Schwanebeck",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2506722833,
+      "lat": 52.6021012,
+      "lon": 13.6049038,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Berlin-Hohenschönhausen",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2552084809,
+      "lat": 52.3066401,
+      "lon": 13.309706,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Genshagen",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2649699470,
+      "lat": 52.2997208,
+      "lon": 13.0269716,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rasthof Michendorf",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2682164574,
+      "lat": 52.3090988,
+      "lon": 12.8786837,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Glindow",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2682164579,
+      "lat": 52.3095121,
+      "lon": 12.8774218,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Glindow",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2685717557,
+      "lat": 52.3172141,
+      "lon": 12.8622387,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Parkplatz Caputh",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2911358801,
+      "lat": 52.7067828,
+      "lon": 13.1007233,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Oberkrämer",
+        "ref": "30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3035492084,
+      "lat": 52.5338097,
+      "lon": 12.9663731,
+      "tags": {
+        "highway": "motorway_junction",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4965266084,
+      "lat": 52.3033605,
+      "lon": 13.0098798,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Raststätte Michendorf",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7934455668,
+      "lat": 52.6811588,
+      "lon": 13.3733883,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Mühlenbeck",
+        "ref": "34"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8503980195,
+      "lat": 52.6188546,
+      "lon": 13.5084646,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kappgraben-Süd"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9196296292,
+      "lat": 52.4035158,
+      "lon": 13.7864396,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Freienbrink-Nord",
+        "ref": "6b"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9743105271,
+      "lat": 52.6180222,
+      "lon": 13.5133258,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kappgraben-Nord"
+      }
+    }
+  ]
+}
