@@ -55307,5 +55307,827 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-990",
+    "slug": "oberpfaelzer-seenland",
+    "titel": "Oberpfälzer Seenland",
+    "schildtext": "Oberpfälzer Seenland",
+    "autobahn": "A93",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 149.9
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 169.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "natur",
+    "ort": "Steinberg am See",
+    "koordinaten_schild": {
+      "lat": 49.28631,
+      "lng": 12.14023,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.279,
+      "lng": 12.163
+    },
+    "beschreibung": "Das Oberpfälzer Seenland liegt im Süden des Landkreises Schwandorf. Die Seen sind nicht natürlich entstanden: Bis in die 1980er-Jahre wurde hier im Tagebau Braunkohle abgebaut, und nach dem Ende des Bergbaus füllten sich die Gruben mit Wasser. So entstand eine Landschaft mit zahlreichen Seen, die heute ein beliebtes Erholungsgebiet ist.\n\nDer größte ist der Steinberger See, mit knapp zwei Quadratkilometern der größte See der Oberpfalz. Daneben gibt es den Murner See, den Brückelsee und viele kleinere Gewässer. An den Ufern liegen Badestrände, Campingplätze, Bootsverleihe und Anlagen für Wassersport wie Wakeboarden und Segeln. Rad- und Wanderwege führen rund um die Seen und durch die Wälder dazwischen.\n\nFür einen Abstecher eignen sich im Sommer ein Bad in einem der Seen, eine Radtour oder ein Besuch der Erlebniskugel am Steinberger See.\n\nAn der A93 gibt es laut unserer Quelle zwei Tafeln für „Oberpfälzer Seenland“: bei Kilometer 149,9 in Fahrtrichtung Süden und bei Kilometer 169,2 in Fahrtrichtung Norden. Von der Autobahn bis Steinberg am See sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 11,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Oberpf%C3%A4lzer_Seenland_2012_03.jpg/1920px-Oberpf%C3%A4lzer_Seenland_2012_03.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Oberpf%C3%A4lzer_Seenland_2012_03.jpg",
+      "urheber": "Alois Köppl, Gleiritsch (=Zusatz)",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Oberpfälzer Seenland (Oberpfälzer Seenland 2012 03)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Oberpfälzer Seenland",
+        "url": "https://de.wikipedia.org/wiki/Oberpf%C3%A4lzer_Seenland"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-991",
+    "slug": "schwandorfer-felsenkeller-labyrinth",
+    "titel": "Schwandorfer Felsenkeller-Labyrinth",
+    "schildtext": "Schwandorfer Felsenkeller-Labyrinth",
+    "autobahn": "A93",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 156.2
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 170.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "museum",
+    "ort": "Schwandorf",
+    "koordinaten_schild": {
+      "lat": 49.335,
+      "lng": 12.15087,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.3295,
+      "lng": 12.1087
+    },
+    "beschreibung": "Unter der Stadt Schwandorf liegt ein Labyrinth aus Felsenkellern, die in den Sandstein gehauen wurden, vor allem im Weinberg und im Holzberg. Bisher wurden über 130 Keller gefunden, die zum Teil über Gänge miteinander verbunden sind. Sie stehen als Baudenkmal unter Schutz.\n\nDie Keller entstanden über Jahrhunderte. Sie dienten vor allem zur Lagerung von Bier, denn in den kühlen Gewölben blieb es auch im Sommer frisch, bevor es Kühlschränke gab. Viele Bürger und Brauer besaßen einen eigenen Keller. Im Zweiten Weltkrieg suchten die Menschen hier Schutz vor Luftangriffen.\n\nBei Führungen kann man einen Teil des Labyrinths besichtigen und erfährt mehr über die Geschichte der Keller und der Schwandorfer Brautradition. Im Inneren ist es das ganze Jahr kühl, eine Jacke ist sinnvoll. Für die Führung sollte man etwa eine Stunde einplanen.\n\nAn der A93 gibt es laut unserer Quelle zwei Tafeln für „Schwandorfer Felsenkeller-Labyrinth“: bei Kilometer 156,2 in Fahrtrichtung Süden und bei Kilometer 170,1 in Fahrtrichtung Norden. Von der Autobahn bis Schwandorf sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Felsenkeller_in_Schwandorf_01.jpg/1920px-Felsenkeller_in_Schwandorf_01.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Felsenkeller_in_Schwandorf_01.jpg",
+      "urheber": "Derzno",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Felsenkeller (Schwandorf) (Felsenkeller in Schwandorf 01)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Felsenkeller (Schwandorf)",
+        "url": "https://de.wikipedia.org/wiki/Felsenkeller_(Schwandorf)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-992",
+    "slug": "erlebniskugel-am-steinberger-see",
+    "titel": "Erlebniskugel am Steinberger See",
+    "schildtext": "Erlebniskugel · am Steinberger See",
+    "autobahn": "A93",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 163
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 171.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "natur",
+    "ort": "Steinberg am See",
+    "koordinaten_schild": {
+      "lat": 49.2878,
+      "lng": 12.14148,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.2797,
+      "lng": 12.1625
+    },
+    "beschreibung": "Am Ufer des Steinberger Sees, des größten Sees der Oberpfalz, steht die Erlebniskugel, ein ungewöhnlicher Aussichtsturm. Er hat die Form einer großen Kugel aus Holz und Stahl, in deren Inneren ein spiralförmiger Weg nach oben führt.\n\nDer Aufstieg ist barrierearm angelegt und auch für Kinder gut zu schaffen. Von der Plattform oben hat man einen weiten Blick über den See, das Oberpfälzer Seenland und die Wälder ringsum. Wer es eilig hat, kann auf dem Rückweg eine lange Röhrenrutsche nehmen, die von oben bis nach unten führt und vor allem bei Kindern beliebt ist.\n\nRund um die Erlebniskugel gibt es einen Spielplatz, einen Strand und Wege am Seeufer. Der Steinberger See entstand aus einem früheren Braunkohletagebau und ist heute ein beliebtes Ausflugsziel. Für einen Besuch sollte man ein bis zwei Stunden einplanen.\n\nAn der A93 gibt es laut unserer Quelle zwei Tafeln für „Erlebniskugel am Steinberger See“: bei Kilometer 163 in Fahrtrichtung Süden und bei Kilometer 171,4 in Fahrtrichtung Norden. Von der Autobahn bis Steinberg am See sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 11,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Steinbergersee_2012_01.jpg/1920px-Steinbergersee_2012_01.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Steinbergersee_2012_01.jpg",
+      "urheber": "Alois Köppl, Gleiritsch",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Steinberger See (Steinbergersee 2012 01)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Steinberger See",
+        "url": "https://de.wikipedia.org/wiki/Steinberger_See"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-993",
+    "slug": "naturpark-oberer-bayerischer-wald",
+    "titel": "Naturpark Oberer Bayerischer Wald",
+    "schildtext": "Naturpark Oberer Bayerischer Wald",
+    "autobahn": "A93",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 170.2
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 187.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "natur",
+    "ort": "Cham",
+    "koordinaten_schild": {
+      "lat": 49.3083,
+      "lng": 12.15263,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.2414,
+      "lng": 12.6959
+    },
+    "beschreibung": "Der Naturpark Oberer Bayerischer Wald ist mit rund 1700 Quadratkilometern der viertgrößte Naturpark in Bayern. Er liegt im Landkreis Cham und angrenzenden Gebieten, an der Grenze zu Tschechien zwischen Oberpfälzer Wald und dem inneren Bayerischen Wald.\n\nDie Landschaft wird vom Tal des Regen geprägt, der sich in Schleifen durch Wiesen und Wälder windet. Ringsum erheben sich bewaldete Höhen wie der Hohe Bogen, und an den Hängen liegen Burgruinen, Klöster und kleine Dörfer. In Furth im Wald wird jedes Jahr der Drachenstich aufgeführt, eines der ältesten Volksschauspiele Deutschlands, mit einem riesigen mechanischen Drachen.\n\nFür einen Abstecher eignen sich eine Kanutour auf dem Regen, eine Radtour auf dem Regental-Radweg, eine Wanderung auf den Hohen Bogen oder ein Besuch in Cham mit seinem Biertor. Mindestens einen Tag sollte man einplanen.\n\nAn der A93 gibt es laut unserer Quelle zwei Tafeln für „Naturpark Oberer Bayerischer Wald“: bei Kilometer 170,2 in Fahrtrichtung Süden und bei Kilometer 187,1 in Fahrtrichtung Norden. Von der Autobahn bis Cham sind es nach unserer Schätzung rund 52 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 52,
+    "abstecher_min": 45,
+    "abstecher_index": 1,
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Schwimmende_Insel_auf_dem_Kleinen_Arbersee.JPG/1920px-Schwimmende_Insel_auf_dem_Kleinen_Arbersee.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schwimmende_Insel_auf_dem_Kleinen_Arbersee.JPG",
+      "urheber": "Rosa-Maria Rinkl",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Naturpark Oberer Bayerischer Wald (Schwimmende Insel auf dem Kleinen Arbersee)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Naturpark Oberer Bayerischer Wald",
+        "url": "https://de.wikipedia.org/wiki/Naturpark_Oberer_Bayerischer_Wald"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-994",
+    "slug": "burg-burglengenfeld",
+    "titel": "Burg Burglengenfeld",
+    "schildtext": "Kaiser- und Herzogsburg · Historisches Burglengenfeld",
+    "autobahn": "A93",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 170.7
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 182.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "burg",
+    "ort": "Burglengenfeld",
+    "koordinaten_schild": {
+      "lat": 49.20327,
+      "lng": 12.11524,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.2088,
+      "lng": 12.0447
+    },
+    "beschreibung": "Die Burg Burglengenfeld steht auf einem Höhenzug über der Stadt Burglengenfeld an der Naab im Landkreis Schwandorf. Sie gilt als besterhaltene Burganlage aus der Zeit der Salier in Bayern, also aus dem 11. Jahrhundert. Die Tafel nennt sie Kaiser- und Herzogsburg, denn hier hielten sich Kaiser und bayerische Herzöge auf.\n\nDie große Anlage hat mehrere Türme, Ringmauern und Höfe und ist schon von der Stadt aus eindrucksvoll. Sie befindet sich in Privatbesitz und beherbergt ein heilpädagogisches Zentrum, daher ist sie nur zu bestimmten Anlässen zugänglich. Von außen und vom Burgweg aus lässt sie sich aber gut betrachten.\n\nBurglengenfeld hat eine kleine Altstadt mit Marktplatz und einem Oberpfälzer Volkskundemuseum. Die Naab fließt durch die Stadt, und Wege führen am Ufer entlang. Für Reisende auf der A93 ist Burglengenfeld ein kurzer Halt mit Blick auf die Burg.\n\nAn der A93 gibt es laut unserer Quelle zwei Tafeln für „Burg Burglengenfeld“: bei Kilometer 170,7 in Fahrtrichtung Süden und bei Kilometer 182,4 in Fahrtrichtung Norden. Von der Autobahn bis Burglengenfeld sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 10,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Aerial_image_of_the_Burg_Burglengenfeld_%28view_from_the_southwest%29.jpg/1920px-Aerial_image_of_the_Burg_Burglengenfeld_%28view_from_the_southwest%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Burg_Burglengenfeld_(view_from_the_southwest).jpg",
+      "urheber": "Carsten Steger",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Burg Burglengenfeld (Aerial image of the Burg Burglengenfeld (view from the southwest))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Burg Burglengenfeld",
+        "url": "https://de.wikipedia.org/wiki/Burg_Burglengenfeld"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-995",
+    "slug": "burgen-und-schloesser-im-regental",
+    "titel": "Burgen und Schlösser im Regental",
+    "schildtext": "Burgen und Schlösser im Regental",
+    "autobahn": "A93",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 182
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 187.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "burg",
+    "ort": "Regental",
+    "koordinaten_schild": {
+      "lat": 49.18233,
+      "lng": 12.12356,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.17,
+      "lng": 12.25
+    },
+    "beschreibung": "Der Regen ist ein rund 190 Kilometer langer Fluss, der im Bayerischen Wald und in Tschechien entspringt und in Regensburg in die Donau mündet. Nach der Naab ist er der zweitlängste Fluss der Oberpfalz. Sein Tal ist eine malerische Landschaft mit Wiesen, Wäldern und Felsen.\n\nDie Tafel weist auf die zahlreichen Burgen und Schlösser im Regental hin. Auf Felsen und Hängen über dem Fluss stehen Burgruinen wie Stockenfels, um die sich Sagen ranken, und Burgen wie Stefling und Kürnberg. Dazu kommen Klöster wie Reichenbach und Walderbach mit ihren Kirchen. Viele Orte haben einen kleinen Burgstall oder ein Schloss, Zeugen einer Zeit, in der das Tal ein wichtiger Verkehrsweg war.\n\nFür einen Abstecher eignen sich eine Radtour auf dem Regental-Radweg, eine Kanufahrt oder ein Besuch einer der Burgen mit Blick ins Tal.\n\nAn der A93 gibt es laut unserer Quelle zwei Tafeln für „Burgen und Schlösser im Regental“: bei Kilometer 182 in Fahrtrichtung Süden und bei Kilometer 187,8 in Fahrtrichtung Norden. Von der Autobahn bis Regental sind es nach unserer Schätzung rund 22 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 22,
+    "abstecher_min": 26,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Regen (Fluss)",
+        "url": "https://de.wikipedia.org/wiki/Regen_(Fluss)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-996",
+    "slug": "museum-der-bayerischen-geschichte",
+    "titel": "Museum der Bayerischen Geschichte",
+    "schildtext": "HAUS DER BAYERISCHEN GESCHICHTE",
+    "autobahn": "A93",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 190.4
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 206.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "museum",
+    "ort": "Regensburg",
+    "koordinaten_schild": {
+      "lat": 49.0309,
+      "lng": 12.08142,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.0197,
+      "lng": 12.1013
+    },
+    "beschreibung": "Das Haus der Bayerischen Geschichte ist eine Einrichtung des Freistaats Bayern, die Ausstellungen zur Geschichte des Landes erarbeitet. 2019 eröffnete es in Regensburg das Museum der Bayerischen Geschichte, auf das die Tafel hinweist. Der moderne Bau liegt am Donaumarkt direkt an der Donau, am Rand der Altstadt.\n\nDie Dauerausstellung erzählt die Geschichte Bayerns vom Beginn des Königreichs 1806 bis in die Gegenwart. Anhand von Objekten, Filmen und Mitmachstationen geht es um Könige und Revolutionen, um Krieg und Wiederaufbau, um Wirtschaft, Alltag und Lebensgefühl. Dazu kommen jährlich wechselnde Landesausstellungen an verschiedenen Orten in Bayern.\n\nVom Museum aus ist es nur ein kurzer Weg in die Regensburger Altstadt, die zum UNESCO-Welterbe gehört, mit dem Dom und der Steinernen Brücke. Für das Museum sollte man etwa zwei Stunden einplanen.\n\nAn der A93 gibt es laut unserer Quelle zwei Tafeln für „Museum der Bayerischen Geschichte“: bei Kilometer 190,4 in Fahrtrichtung Süden und bei Kilometer 206,5 in Fahrtrichtung Norden. Von der Autobahn bis Regensburg sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 10,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Museum der Bayerischen Geschichte",
+        "url": "https://de.wikipedia.org/wiki/Museum_der_Bayerischen_Geschichte"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-997",
+    "slug": "befreiungshalle-kelheim",
+    "titel": "Befreiungshalle Kelheim",
+    "schildtext": "Befreiungshalle Kelheim",
+    "autobahn": "A93",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 205.6
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 229.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "museum",
+    "ort": "Kelheim",
+    "koordinaten_schild": {
+      "lat": 48.82646,
+      "lng": 11.95886,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.9183,
+      "lng": 11.8606
+    },
+    "beschreibung": "Die Befreiungshalle steht auf dem Michelsberg über Kelheim, dort wo die Altmühl in die Donau mündet. König Ludwig I. von Bayern ließ sie von 1842 bis 1863 errichten, nach Plänen von Friedrich von Gärtner und Leo von Klenze. Sie erinnert an die Befreiungskriege gegen Napoleon von 1813 bis 1815.\n\nDer runde, kuppelgekrönte Bau ist weithin zu sehen. Außen stehen 18 Kolossalfiguren, die die deutschen Volksstämme darstellen. Im Inneren reichen sich 34 Siegesgöttinnen aus Marmor die Hände, zwischen ihnen hängen Schilde aus erbeuteten Kanonen. Die Zahl 18 soll an den 18. Oktober 1813 erinnern, den Tag der Völkerschlacht bei Leipzig. Von der Galerie oben hat man einen weiten Blick über das Donautal.\n\nUnterhalb der Befreiungshalle beginnt die Weltenburger Enge, durch die Schiffe zum Kloster Weltenburg fahren. Für den Besuch sollte man ein bis zwei Stunden einplanen.\n\nAn der A93 gibt es laut unserer Quelle zwei Tafeln für „Befreiungshalle Kelheim“: bei Kilometer 205,6 in Fahrtrichtung Süden und bei Kilometer 229,2 in Fahrtrichtung Norden. Von der Autobahn bis Kelheim sind es nach unserer Schätzung rund 20 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 20,
+    "abstecher_min": 18,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Befreiungshalle_Hall_of_Liberation_Kelheim.jpg/1920px-Befreiungshalle_Hall_of_Liberation_Kelheim.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Befreiungshalle_Hall_of_Liberation_Kelheim.jpg",
+      "urheber": "Richard Bartz",
+      "lizenz": "CC BY-SA 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt": "Foto: Befreiungshalle (Befreiungshalle Hall of Liberation Kelheim)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Befreiungshalle",
+        "url": "https://de.wikipedia.org/wiki/Befreiungshalle"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-998",
+    "slug": "kurort-bad-abbach",
+    "titel": "Kurort Bad Abbach",
+    "schildtext": "Thermal- und Schwefelwasser, Moor · Bad Abbach",
+    "autobahn": "A93",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 211
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Bad Abbach",
+    "koordinaten_schild": {
+      "lat": 48.92963,
+      "lng": 12.0885,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.9333,
+      "lng": 12.05
+    },
+    "beschreibung": "Bad Abbach ist ein Markt und Kurort im Landkreis Kelheim, im Donautal zwischen Kelheim und Regensburg. Die Tafel nennt seine drei Heilmittel: Thermalwasser, Schwefelwasser und Moor. Sie werden vor allem bei Erkrankungen der Gelenke und des Rheumas angewandt; im Ort gibt es eine bekannte Rheumaklinik.\n\nDas Kurmittelhaus und ein Thermalbad bieten Bäder und Anwendungen an, die auch Tagesgäste nutzen können. Im Kurpark kann man spazieren und sich ausruhen. Über dem Ort steht der Heinrichsturm, ein Rest der mittelalterlichen Burg. Der Überlieferung nach soll hier der spätere Kaiser Heinrich II. geboren worden sein.\n\nBad Abbach liegt direkt an der Donau, und der Donauradweg führt durch den Ort. Für Reisende auf der A93 ist Bad Abbach ein Halt für eine erholsame Pause im warmen Wasser oder einen Spaziergang am Fluss.\n\nDie braune Tafel für „Kurort Bad Abbach“ steht laut unserer Quelle an der A93 bei Kilometer 211 in Fahrtrichtung Norden. Von der Autobahn bis Bad Abbach sind es nach unserer Schätzung rund 4 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 4,
+    "abstecher_min": 4,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Bad_Abbach_Innenstadt.JPG/1920px-Bad_Abbach_Innenstadt.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bad_Abbach_Innenstadt.JPG",
+      "urheber": "Reise-Line",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Bad Abbach (Bad Abbach Innenstadt)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Bad Abbach",
+        "url": "https://de.wikipedia.org/wiki/Bad_Abbach"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-999",
+    "slug": "weltenburger-enge",
+    "titel": "Weltenburger Enge",
+    "schildtext": "Nationales Naturmonument · Weltenburger Enge",
+    "autobahn": "A93",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 217.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "natur",
+    "ort": "Kelheim",
+    "koordinaten_schild": {
+      "lat": 48.82417,
+      "lng": 11.95482,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.9003,
+      "lng": 11.8303
+    },
+    "beschreibung": "Die Weltenburger Enge, auch Donaudurchbruch genannt, ist eine etwa fünfeinhalb Kilometer lange Engstelle des Donautals zwischen Kelheim und dem Kloster Weltenburg. Die Donau hat sich hier tief in den Kalkstein der Fränkischen Alb eingeschnitten. Steile, bis zu 80 Meter hohe Felswände ragen über dem Fluss auf. Seit 2020 ist sie als Nationales Naturmonument geschützt.\n\nAm schönsten erlebt man die Enge vom Wasser aus: Von Kelheim fahren Ausflugsschiffe durch den Donaudurchbruch zum Kloster Weltenburg. Unterwegs sieht man Felsformationen, denen die Menschen Namen gegeben haben, etwa die Bayerische Löwin oder die Drei Brüder.\n\nDas Kloster Weltenburg am Ende der Enge hat eine prächtige Barockkirche der Brüder Asam und die älteste Klosterbrauerei der Welt, deren Biergarten im Sommer ein beliebtes Ziel ist. Für Schifffahrt und Kloster sollte man einen halben Tag einplanen.\n\nDie braune Tafel für „Weltenburger Enge“ steht laut unserer Quelle an der A93 bei Kilometer 217,1 in Fahrtrichtung Süden. Von der Autobahn bis Kelheim sind es nach unserer Schätzung rund 18 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 18,
+    "abstecher_min": 25,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/2013_Weltenburg_17.jpg/1920px-2013_Weltenburg_17.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:2013_Weltenburg_17.jpg",
+      "urheber": "Derzno",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Donaudurchbruch bei Weltenburg (2013 Weltenburg 17)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Donaudurchbruch bei Weltenburg",
+        "url": "https://de.wikipedia.org/wiki/Donaudurchbruch_bei_Weltenburg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1000",
+    "slug": "asamkirche-kloster-rohr",
+    "titel": "Asamkirche Kloster Rohr",
+    "schildtext": "Asam-Kirche Kloster Rohr",
+    "autobahn": "A93",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 223
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 238.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "kirche",
+    "ort": "Rohr in Niederbayern",
+    "koordinaten_schild": {
+      "lat": 48.81477,
+      "lng": 11.94615,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.7691,
+      "lng": 11.9671
+    },
+    "beschreibung": "Die Asamkirche im Markt Rohr in Niederbayern ist die Abteikirche eines Benediktinerklosters und zugleich Pfarrkirche. Sie wurde in der ersten Hälfte des 18. Jahrhunderts unter der Leitung von Egid Quirin Asam errichtet und ausgestattet, einem der bedeutendsten Künstler des bayerischen Barock.\n\nBerühmt ist der Hochaltar, der wie eine Theaterbühne gestaltet ist. Er zeigt die Himmelfahrt Mariens: Die Apostel stehen staunend um das leere Grab, während Maria, von Engeln getragen, scheinbar schwerelos in den Himmel schwebt. Das Licht fällt von oben auf die Szene und verstärkt die Wirkung. Der Altar gilt als eines der eindrucksvollsten Werke des Barock in Bayern.\n\nSeit 1946 leben in Rohr Benediktinermönche, die nach dem Zweiten Weltkrieg aus dem böhmischen Braunau vertrieben wurden. Das Kloster betreibt eine Schule. Für die Besichtigung der Kirche sollte man etwa eine Stunde einplanen.\n\nAn der A93 gibt es laut unserer Quelle zwei Tafeln für „Asamkirche Kloster Rohr“: bei Kilometer 223 in Fahrtrichtung Süden und bei Kilometer 238,2 in Fahrtrichtung Norden. Von der Autobahn bis Rohr in Niederbayern sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Stiftskirche_Mari%C3%A4_Himmelfahrt_in_Rohr.jpg/1920px-Stiftskirche_Mari%C3%A4_Himmelfahrt_in_Rohr.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Stiftskirche_Mari%C3%A4_Himmelfahrt_in_Rohr.jpg",
+      "urheber": "Burkhard Mücke",
+      "lizenz": "CC BY 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt": "Foto: Klosterkirche Rohr (Niederbayern) (Stiftskirche Mariä Himmelfahrt in Rohr)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Klosterkirche Rohr (Niederbayern)",
+        "url": "https://de.wikipedia.org/wiki/Klosterkirche_Rohr_(Niederbayern)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1001",
+    "slug": "abensberger-spargelland",
+    "titel": "Abensberger Spargelland",
+    "schildtext": "Abensberger Spargelland",
+    "autobahn": "A93",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 223.6
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 244.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "natur",
+    "ort": "Abensberg",
+    "koordinaten_schild": {
+      "lat": 48.81477,
+      "lng": 11.94615,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.8133,
+      "lng": 11.8456
+    },
+    "beschreibung": "Rund um Abensberg im Landkreis Kelheim liegt eines der bekanntesten Spargelanbaugebiete Bayerns. Die sandigen Böden im Tal der Abens eignen sich besonders gut für den Anbau, und der Abensberger Spargel ist bei Feinschmeckern geschätzt.\n\nVon April bis Juni ist Spargelzeit. Dann sieht man auf den Feldern die langen Erdwälle, unter denen der weiße Spargel wächst, und die Erntehelfer, die die Stangen von Hand stechen. In vielen Hofläden und an Ständen am Straßenrand kann man frischen Spargel kaufen, und die Gasthäuser der Region bieten Spargelgerichte an. Ein Spargelfest gehört zur Saison.\n\nAbensberg selbst ist eine kleine Stadt mit einer hübschen Altstadt, dem Herzogskasten und einer Stadtmauer. Ein Wahrzeichen ist der Kuchlbauer-Turm nach Entwürfen von Friedensreich Hundertwasser. Für einen Abstecher in der Spargelzeit lohnt sich eine Einkehr.\n\nAn der A93 gibt es laut unserer Quelle zwei Tafeln für „Abensberger Spargelland“: bei Kilometer 223,6 in Fahrtrichtung Süden und bei Kilometer 244,4 in Fahrtrichtung Norden. Von der Autobahn bis Abensberg sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 9,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1002",
+    "slug": "kuchlbauer-turm-abensberg",
+    "titel": "Kuchlbauer-Turm Abensberg",
+    "schildtext": "Hundertwasser in Abensberg",
+    "autobahn": "A93",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 223.9
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 229.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "museum",
+    "ort": "Abensberg",
+    "koordinaten_schild": {
+      "lat": 48.81477,
+      "lng": 11.94615,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.8169,
+      "lng": 11.8421
+    },
+    "beschreibung": "Der Kuchlbauer-Turm steht auf dem Gelände der Brauerei Kuchlbauer in Abensberg. Er wurde nach Plänen des österreichischen Künstlers Friedensreich Hundertwasser gestaltet und 2010 fertiggestellt, also nach dessen Tod. Der Turm ist das letzte Bauwerk, das auf seine Entwürfe zurückgeht.\n\nWie für Hundertwasser typisch, gibt es kaum gerade Linien. Der Turm ist bunt, mit unregelmäßigen Fenstern, Säulen in verschiedenen Farben, Bäumen auf dem Dach und einer goldenen Kugel an der Spitze. Im Inneren und rund um den Turm erzählt eine Bierwelt von der Geschichte des Bieres und der Brauerei; Führungen enden oft mit einer Kostprobe.\n\nGleich daneben zeigt das KunstHausAbensberg Werke von Hundertwasser und anderen Künstlern. Ein Biergarten lädt zur Pause ein. Für Turm und Ausstellung sollte man ein bis zwei Stunden einplanen.\n\nAn der A93 gibt es laut unserer Quelle zwei Tafeln für „Kuchlbauer-Turm Abensberg“: bei Kilometer 223,9 in Fahrtrichtung Süden und bei Kilometer 229,5 in Fahrtrichtung Norden. Von der Autobahn bis Abensberg sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 9,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/%D0%91%D0%B0%D1%88%D0%BD%D1%8F_%D0%A5%D1%83%D0%BD%D0%B4%D0%B5%D1%80%D1%82%D0%B2%D0%B0%D1%81%D1%81%D0%B5%D1%80%D0%B0.JPG/1920px-%D0%91%D0%B0%D1%88%D0%BD%D1%8F_%D0%A5%D1%83%D0%BD%D0%B4%D0%B5%D1%80%D1%82%D0%B2%D0%B0%D1%81%D1%81%D0%B5%D1%80%D0%B0.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B0%D1%88%D0%BD%D1%8F_%D0%A5%D1%83%D0%BD%D0%B4%D0%B5%D1%80%D1%82%D0%B2%D0%B0%D1%81%D1%81%D0%B5%D1%80%D0%B0.JPG",
+      "urheber": "Vitold Muratov",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Kuchlbauer-Turm (Башня Хундертвассера)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Kuchlbauer-Turm",
+        "url": "https://de.wikipedia.org/wiki/Kuchlbauer-Turm"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1003",
+    "slug": "bad-goegging",
+    "titel": "Bad Gögging",
+    "schildtext": "Thermal- und Schwefelwasser, Moor · Bad Gögging",
+    "autobahn": "A93",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 232.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Neustadt an der Donau-Bad Gögging",
+    "koordinaten_schild": {
+      "lat": 48.81477,
+      "lng": 11.94615,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.82,
+      "lng": 11.78
+    },
+    "beschreibung": "Bad Gögging ist ein Ortsteil der Stadt Neustadt an der Donau in Niederbayern. Als einziger Kurort in Bayern verfügt er über drei staatlich anerkannte Naturheilmittel: Schwefelwasser, Mineral-Thermalwasser und Naturmoor. Sie werden vor allem bei Beschwerden von Gelenken, Muskeln und Haut angewandt.\n\nSchon die Römer badeten hier. Unter der Kirche St. Andreas wurden die Reste eines römischen Bades entdeckt, das zu einer Siedlung am nahen Limes gehörte; sie können besichtigt werden. Heute gibt es eine große Therme mit Thermal- und Schwefelbecken, Saunen und Anwendungen, die auch Tagesgästen offensteht.\n\nRund um den Ort liegen Wiesen, Auwälder an der Donau und Radwege. Das Kloster Weltenburg und der Donaudurchbruch sind nicht weit entfernt. Für einen Besuch mit Bad sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Bad Gögging“ steht laut unserer Quelle an der A93 bei Kilometer 232,9 in Fahrtrichtung Süden. Von der Autobahn bis Neustadt an der Donau-Bad Gögging sind es nach unserer Schätzung rund 16 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 16,
+    "abstecher_min": 17,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Bad Gögging",
+        "url": "https://de.wikipedia.org/wiki/Bad_G%C3%B6gging"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1004",
+    "slug": "deutsches-hopfenmuseum-wolnzach",
+    "titel": "Deutsches Hopfenmuseum Wolnzach",
+    "schildtext": "Wolnzach · Deutsches Hopfenmuseum",
+    "autobahn": "A93",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 259.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "museum",
+    "ort": "Wolnzach",
+    "koordinaten_schild": {
+      "lat": 48.59324,
+      "lng": 11.62072,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.6,
+      "lng": 11.6167
+    },
+    "beschreibung": "Wolnzach ist ein Markt im Landkreis Pfaffenhofen an der Ilm, mitten in der Hallertau, dem größten zusammenhängenden Hopfenanbaugebiet der Welt. Wichtige Einrichtungen des Hopfenanbaus haben hier ihren Sitz, darunter Forschungsinstitute und Verbände.\n\nDas Deutsche Hopfenmuseum erzählt die Geschichte des Hopfens und seiner Nutzung. Man erfährt, wie die Pflanze an hohen Gerüsten wächst, wie sie früher mühsam von Hand und heute mit Maschinen geerntet wird und warum sie für das Bierbrauen so wichtig ist. Alte Geräte, Fotos und Mitmachstationen zeigen die Arbeit der Hopfenbauern über die Jahrhunderte. Auch Riechproben verschiedener Hopfensorten gehören dazu.\n\nRund um Wolnzach führen Wege durch die Hopfengärten, die im Spätsommer, kurz vor der Ernte, besonders eindrucksvoll sind. Für das Museum sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Deutsches Hopfenmuseum Wolnzach“ steht laut unserer Quelle an der A93 bei Kilometer 259,4 in Fahrtrichtung Süden. Von der Autobahn bis Wolnzach sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 4,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Wolnzach_Ortszentrum.jpg/1920px-Wolnzach_Ortszentrum.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Wolnzach_Ortszentrum.jpg",
+      "urheber": "H.Helmlechner",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Wolnzach (Wolnzach Ortszentrum)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Wolnzach",
+        "url": "https://de.wikipedia.org/wiki/Wolnzach"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
   }
 ]
