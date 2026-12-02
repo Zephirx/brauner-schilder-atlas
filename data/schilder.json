@@ -68063,5 +68063,758 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1220",
+    "slug": "zeche-zollern",
+    "titel": "Zeche Zollern",
+    "schildtext": "Industriekultur · Zeche Zollern",
+    "autobahn": "A45",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 5.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "industrie",
+    "ort": "Dortmund-Bövinghausen",
+    "koordinaten_schild": {
+      "lat": 51.3652,
+      "lng": 7.51445,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.5178,
+      "lng": 7.3347
+    },
+    "beschreibung": "Die Zeche Zollern ist ein stillgelegtes Steinkohlebergwerk im Nordwesten Dortmunds. Sie wurde Anfang des 20. Jahrhunderts als Musterzeche gebaut und sollte zeigen, wie modern und repräsentativ ein Bergwerk sein konnte. Wegen ihrer prächtigen Backsteinbauten wird sie auch Schloss der Arbeit genannt.\n\nBerühmt ist die Maschinenhalle mit ihrem Eingangsportal im Jugendstil, dessen bunte Glasfenster weit über das Ruhrgebiet hinaus bekannt sind. Die Verwaltungsgebäude, die Lohnhalle und die Fördergerüste sind ebenfalls erhalten. Heute ist die Zeche Sitz des LWL-Museums für Industriekultur und zeigt die Sozial- und Kulturgeschichte des Bergbaus: das Leben der Bergleute, ihrer Familien und die Arbeit unter Tage.\n\nDie Zeche gehört zur Route der Industriekultur. Für Kinder gibt es eigene Angebote. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Zeche Zollern“ steht laut unserer Quelle an der A45 bei Kilometer 5,2 in Fahrtrichtung Süden. Von der Autobahn bis Dortmund-Bövinghausen sind es nach unserer Schätzung rund 30 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 30,
+    "abstecher_min": 22,
+    "abstecher_index": 2,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Zeche_Zollern%2C_Maachinenhalle.jpg/1920px-Zeche_Zollern%2C_Maachinenhalle.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Zeche_Zollern,_Maachinenhalle.jpg",
+      "urheber": "Norden06",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Zeche Zollern (Zeche Zollern, Maachinenhalle)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Zeche Zollern",
+        "url": "https://de.wikipedia.org/wiki/Zeche_Zollern"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1221",
+    "slug": "lwl-freilichtmuseum-hagen",
+    "titel": "LWL-Freilichtmuseum Hagen",
+    "schildtext": "Industriekultur · LWL-Freilichtmuseum Hagen",
+    "autobahn": "A45",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 33.4
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 38.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "museum",
+    "ort": "Hagen",
+    "koordinaten_schild": {
+      "lat": 51.32987,
+      "lng": 7.52894,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.3217,
+      "lng": 7.4836
+    },
+    "beschreibung": "Das LWL-Freilichtmuseum Hagen liegt im Mäckingerbachtal im Süden von Hagen, am Übergang vom Ruhrgebiet zum Sauerland. Es ist das Westfälische Landesmuseum für Handwerk und Technik und zeigt, wie Menschen in Westfalen vom 18. bis ins 20. Jahrhundert gearbeitet haben.\n\nIm Tal stehen Dutzende historische Werkstätten und Fabrikgebäude, die an ihren ursprünglichen Orten abgebaut und hier wieder aufgebaut wurden: Schmieden, Hammerwerke, eine Brauerei, eine Druckerei, eine Bäckerei, eine Papiermühle und viele mehr. Der Bach treibt Wasserräder an, und in vielen Werkstätten führen Handwerker ihre Arbeit vor. Man kann zusehen, wie Messer geschmiedet, Seile gedreht oder Zinn gegossen wird, und manches auch kaufen.\n\nDas Museum ist für Familien besonders interessant, denn hier wird Technik anschaulich. Für den Besuch sollte man einen halben Tag einplanen.\n\nAn der A45 gibt es laut unserer Quelle zwei Tafeln für „LWL-Freilichtmuseum Hagen“: bei Kilometer 33,4 in Fahrtrichtung Süden und bei Kilometer 38,9 in Fahrtrichtung Norden. Von der Autobahn bis Hagen sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 17,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Hagen_Freilichtmuseum_R01.jpg/1920px-Hagen_Freilichtmuseum_R01.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Hagen_Freilichtmuseum_R01.jpg",
+      "urheber": "Marc Ryckaert ( MJJR )",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: LWL-Freilichtmuseum Hagen (Hagen Freilichtmuseum R01)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: LWL-Freilichtmuseum Hagen",
+        "url": "https://de.wikipedia.org/wiki/LWL-Freilichtmuseum_Hagen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1222",
+    "slug": "burg-altena",
+    "titel": "Burg Altena",
+    "schildtext": "Burg Altena",
+    "autobahn": "A45",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 46
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 50.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "burg",
+    "ort": "Altena",
+    "koordinaten_schild": {
+      "lat": 51.27351,
+      "lng": 7.59893,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.2989,
+      "lng": 7.6753
+    },
+    "beschreibung": "Die Burg Altena thront auf einem Bergsporn über der Stadt Altena an der Lenne im Märkischen Kreis. Sie wurde im 12. Jahrhundert gegründet und war ein Stammsitz der Grafen von der Mark. Nach Jahrhunderten des Verfalls wurde sie Anfang des 20. Jahrhunderts aufwendig wieder aufgebaut.\n\n1912 richtete der Lehrer Richard Schirrmann hier die erste Jugendherberge der Welt ein, und bis heute gibt es auf der Burg eine Jugendherberge. Die historische Herberge mit Schlafsaal ist im Museum zu sehen. Die Museen der Burg zeigen außerdem Waffen, Rüstungen, Möbel und die Geschichte der Grafschaft Mark.\n\nVon der Altstadt führt ein Erlebnisaufzug durch einen Stollen im Berg direkt hinauf zur Burg. In Altena gibt es außerdem das Deutsche Drahtmuseum, denn die Stadt war ein Zentrum der Drahtherstellung. Für Burg und Museen sollte man etwa zwei Stunden einplanen.\n\nAn der A45 gibt es laut unserer Quelle zwei Tafeln für „Burg Altena“: bei Kilometer 46 in Fahrtrichtung Süden und bei Kilometer 50,5 in Fahrtrichtung Norden. Von der Autobahn bis Altena sind es nach unserer Schätzung rund 16 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 16,
+    "abstecher_min": 22,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Aerial_image_of_the_Altena_Castle_%28view_from_the_east%29.jpg/1920px-Aerial_image_of_the_Altena_Castle_%28view_from_the_east%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Altena_Castle_(view_from_the_east).jpg",
+      "urheber": "Carsten Steger",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Burg Altena (Aerial image of the Altena Castle (view from the east))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Burg Altena",
+        "url": "https://de.wikipedia.org/wiki/Burg_Altena"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1223",
+    "slug": "phaenomenta-luedenscheid",
+    "titel": "Phänomenta Lüdenscheid",
+    "schildtext": "PHÄNOMENA Lüdenscheid",
+    "autobahn": "A45",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 50.7
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 56.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "museum",
+    "ort": "Lüdenscheid",
+    "koordinaten_schild": {
+      "lat": 51.19136,
+      "lng": 7.66117,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.2218,
+      "lng": 7.6285
+    },
+    "beschreibung": "Die Phänomenta in Lüdenscheid ist ein Science Center, in dem Besucher grundlegende Phänomene aus Naturwissenschaft und Technik selbst ausprobieren und verstehen können. Statt Schildern mit Bitte nicht berühren gibt es hier Hunderte Experimentierstationen, an denen man drehen, schieben, hören und staunen darf. Zwei Tafeln an der A45 weisen darauf hin.\n\nDie Stationen zeigen Phänomene aus Mechanik, Optik, Akustik, Elektrizität und Wahrnehmung: Man kann Seifenblasen so groß machen, dass man darin steht, mit optischen Täuschungen spielen oder herausfinden, wie ein Flaschenzug funktioniert. Zum Science Center gehört ein hoher Turm, in dem weitere Experimente zu Schwerkraft und Bewegung zu erleben sind, und von dem man über die Stadt blickt.\n\nDie Phänomenta ist besonders für Familien mit Kindern ein lohnendes Ziel, auch bei schlechtem Wetter. Lüdenscheid nennt sich Stadt des Lichts, weil hier viele Leuchtenhersteller sitzen. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nAn der A45 gibt es laut unserer Quelle zwei Tafeln für „Phänomenta Lüdenscheid“: bei Kilometer 50,7 in Fahrtrichtung Süden und bei Kilometer 56,5 in Fahrtrichtung Norden. Von der Autobahn bis Lüdenscheid sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 10,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/PhaenomentaLuedenscheid01.jpg/1920px-PhaenomentaLuedenscheid01.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:PhaenomentaLuedenscheid01.jpg",
+      "urheber": "Silvercork",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Phänomenta Lüdenscheid (PhaenomentaLuedenscheid01)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Phänomenta Lüdenscheid",
+        "url": "https://de.wikipedia.org/wiki/Ph%C3%A4nomenta_L%C3%BCdenscheid"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1224",
+    "slug": "atta-hoehle-attendorn",
+    "titel": "Atta-Höhle Attendorn",
+    "schildtext": "Atta-Höhle Attendorn",
+    "autobahn": "A45",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 65.3
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 87.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "natur",
+    "ort": "Attendorn",
+    "koordinaten_schild": {
+      "lat": 51.04716,
+      "lng": 7.79447,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.1254,
+      "lng": 7.915
+    },
+    "beschreibung": "Die Atta-Höhle in Attendorn im Kreis Olpe gilt als eine der größten und schönsten begehbaren Tropfsteinhöhlen Deutschlands. Sie wurde 1907 bei Sprengarbeiten in einem Kalksteinbruch zufällig entdeckt und schon kurz darauf für Besucher geöffnet.\n\nBei einer Führung geht es durch verzweigte Gänge und Hallen, in denen über Hunderttausende Jahre Tropfsteine gewachsen sind: Stalaktiten hängen von der Decke, Stalagmiten wachsen vom Boden, und vielerorts sind Vorhänge, Sinterbecken und Säulen entstanden. Die Formen und Farben sind abwechslungsreich, und ein unterirdischer See spiegelt das Licht. In der Höhle herrscht das ganze Jahr eine Temperatur von etwa neun Grad.\n\nIn einem Teil der Höhle reift außerdem ein Käse, der Atta-Käse, der im Laden verkauft wird. Attendorn hat eine kleine Altstadt, und der Biggesee liegt ganz in der Nähe. Für die Führung sollte man ein bis zwei Stunden einplanen.\n\nAn der A45 gibt es laut unserer Quelle zwei Tafeln für „Atta-Höhle Attendorn“: bei Kilometer 65,3 in Fahrtrichtung Süden und bei Kilometer 87,5 in Fahrtrichtung Norden. Von der Autobahn bis Attendorn sind es nach unserer Schätzung rund 19 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 19,
+    "abstecher_min": 20,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Atta-H%C3%B6hle.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Atta-H%C3%B6hle.jpg",
+      "urheber": "Rainer Lippert",
+      "lizenz": "Public domain",
+      "alt": "Foto: Atta-Höhle (Atta Höhle)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Atta-Höhle",
+        "url": "https://de.wikipedia.org/wiki/Atta-H%C3%B6hle"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1225",
+    "slug": "siegerland-wittgenstein",
+    "titel": "Siegerland und Wittgenstein",
+    "schildtext": "Siegerland–Wittgenstein",
+    "autobahn": "A45",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 96.5
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 118.9
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 122.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "natur",
+    "ort": "Siegen-Wittgenstein",
+    "koordinaten_schild": {
+      "lat": 50.86056,
+      "lng": 7.9837,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.9,
+      "lng": 8.1
+    },
+    "beschreibung": "Das Siegerland liegt im Süden Westfalens rund um Siegen und deckt sich weitgehend mit dem früheren Landkreis Siegen. Zusammen mit dem nördlich angrenzenden Wittgensteiner Land bildet es den Kreis Siegen-Wittgenstein. Zwei Tafeln an der A45 weisen auf die Region hin.\n\nDas Siegerland war über Jahrhunderte ein Zentrum des Bergbaus und der Eisenverarbeitung. Erz wurde in vielen kleinen Gruben abgebaut und in Hütten verhüttet. Für die Holzkohle entwickelten die Bewohner die Haubergswirtschaft, eine besondere Form der Waldnutzung, bei der Niederwald regelmäßig geschlagen wurde. Reste davon sind noch zu sehen. Wittgenstein mit Bad Berleburg ist dagegen von großen Wäldern und dem Rothaargebirge geprägt.\n\nFür einen Abstecher eignen sich eine Wanderung auf dem Rothaarsteig, ein Besuch in Siegen oder im Fachwerkstädtchen Freudenberg.\n\nAn der A45 gibt es laut unserer Quelle drei Tafeln für „Siegerland und Wittgenstein“: bei Kilometer 96,5 in Fahrtrichtung Süden, bei Kilometer 118,9 in Fahrtrichtung Norden und bei Kilometer 122,3 in Fahrtrichtung Norden. Von der Autobahn bis Siegen-Wittgenstein sind es nach unserer Schätzung rund 15 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 15,
+    "abstecher_min": 37,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Bergh%C3%A4user_Tal.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bergh%C3%A4user_Tal.JPG",
+      "urheber": "Lene",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Siegerland (Berghäuser Tal)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Siegerland",
+        "url": "https://de.wikipedia.org/wiki/Siegerland"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1226",
+    "slug": "historischer-stadtkern-freudenberg",
+    "titel": "Historischer Stadtkern Freudenberg",
+    "schildtext": "Historischer Stadtkern Freudenberg",
+    "autobahn": "A45",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 97
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 102
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "stadt",
+    "ort": "Freudenberg (Siegerland)",
+    "koordinaten_schild": {
+      "lat": 50.91748,
+      "lng": 7.90237,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.8997,
+      "lng": 7.8667
+    },
+    "beschreibung": "Freudenberg im Kreis Siegen-Wittgenstein besitzt eines der bekanntesten Fachwerkensembles Deutschlands, den Alten Flecken. Nach einem großen Stadtbrand im Jahr 1666 wurde der Ortskern nach einem einheitlichen Plan wiederaufgebaut: Die Häuser stehen in parallelen Reihen, sind alle gleich ausgerichtet und haben schwarze Balken, weiß verputzte Felder und dunkle Schieferdächer.\n\nDieses ungewöhnlich geschlossene Bild macht den Alten Flecken zu einem beliebten Fotomotiv. Am schönsten sieht man ihn vom Kurpark oberhalb des Ortes, von dem aus die Häuserzeilen wie aus einem Guss wirken. Zwischen den Häusern führen kleine Gassen hindurch, und ein Rundgang erklärt die Geschichte.\n\nFreudenberg liegt an der Oranier-Route, einer Ferienstraße, die an die Verbindungen der Region zum niederländischen Königshaus erinnert. Für einen Spaziergang durch den Alten Flecken und zum Aussichtspunkt sollte man etwa eine Stunde einplanen.\n\nAn der A45 gibt es laut unserer Quelle zwei Tafeln für „Historischer Stadtkern Freudenberg“: bei Kilometer 97 in Fahrtrichtung Süden und bei Kilometer 102 in Fahrtrichtung Norden. Von der Autobahn bis Freudenberg (Siegerland) sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Freudenberg_Alter_Flecken.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Freudenberg_Alter_Flecken.jpg",
+      "urheber": "Christian Stamm",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Freudenberg (Siegerland) (Freudenberg Alter Flecken)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Freudenberg (Siegerland)",
+        "url": "https://de.wikipedia.org/wiki/Freudenberg_(Siegerland)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1227",
+    "slug": "historischer-stadtkern-siegen",
+    "titel": "Historischer Stadtkern Siegen",
+    "schildtext": "Historischer Stadtkern Siegen",
+    "autobahn": "A45",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 105.5
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 111.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "stadt",
+    "ort": "Siegen",
+    "koordinaten_schild": {
+      "lat": 50.86056,
+      "lng": 7.9837,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.8744,
+      "lng": 8.0244
+    },
+    "beschreibung": "Siegen ist eine Universitätsstadt im Süden Westfalens und Verwaltungssitz des Kreises Siegen-Wittgenstein. Die Altstadt liegt auf einem Hügel, dem Siegberg, und wird von zwei Schlössern geprägt, die an die Grafen und Fürsten von Nassau-Siegen erinnern.\n\nIm Oberen Schloss ist das Siegerlandmuseum untergebracht. Es zeigt unter anderem Gemälde von Peter Paul Rubens, der 1577 in Siegen geboren wurde, sowie die Geschichte des Bergbaus im Siegerland mit einem nachgebauten Schaubergwerk. Das Untere Schloss beherbergt die Fürstengruft der Nassauer. Die Nikolaikirche mit ihrem sechseckigen Turm, auf dem eine vergoldete Krone sitzt, ist ein Wahrzeichen der Stadt.\n\nRund um den Siegberg führen steile Gassen mit alten Häusern. Siegen war im Zweiten Weltkrieg stark zerstört, doch die Schlösser und Kirchen wurden wiederaufgebaut. Für einen Rundgang mit Museum sollte man etwa zwei Stunden einplanen.\n\nAn der A45 gibt es laut unserer Quelle zwei Tafeln für „Historischer Stadtkern Siegen“: bei Kilometer 105,5 in Fahrtrichtung Süden und bei Kilometer 111,7 in Fahrtrichtung Norden. Von der Autobahn bis Siegen sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Siegen_-_panoramio_%289%29.jpg/1920px-Siegen_-_panoramio_%289%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Siegen_-_panoramio_(9).jpg",
+      "urheber": "ngocchat1014",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Siegen (Siegen   panoramio (9))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Siegen",
+        "url": "https://de.wikipedia.org/wiki/Siegen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1228",
+    "slug": "rothaarsteig",
+    "titel": "Rothaarsteig",
+    "schildtext": "Rothaarsteig",
+    "autobahn": "A45",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 124.7
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 131.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "natur",
+    "ort": "Rothaargebirge",
+    "koordinaten_schild": {
+      "lat": 50.815,
+      "lng": 8.0952,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.95,
+      "lng": 8.2
+    },
+    "beschreibung": "Der Rothaarsteig ist ein rund 157 Kilometer langer Fernwanderweg, der 2001 eröffnet wurde. Er verläuft auf dem Kamm des Rothaargebirges, eines Mittelgebirges in Nordrhein-Westfalen und Hessen, von Brilon im Sauerland bis nach Dillenburg in Hessen. Er wird auch Weg der Sinne genannt.\n\nDer Weg führt durch große Wälder, über Bergwiesen und Hochheiden, vorbei an Quellen von Flüssen wie Ruhr, Lenne, Eder und Sieg. Entlang des Weges gibt es Aussichtstürme, Hängebrücken, Kunstwerke und Ruheplätze mit Waldliegen. Auf einem Teilstück liegt das Gebiet der Wisente, die im Rothaargebirge in freier Wildbahn ausgewildert wurden.\n\nFür Reisende auf der A45 bietet sich eine Tageswanderung auf einem der südlichen Abschnitte an, etwa im Siegerland. Gute Schuhe und wetterfeste Kleidung sind empfehlenswert. Für eine Etappe sollte man mindestens einen halben Tag einplanen.\n\nAn der A45 gibt es laut unserer Quelle zwei Tafeln für „Rothaarsteig“: bei Kilometer 124,7 in Fahrtrichtung Süden und bei Kilometer 131,2 in Fahrtrichtung Norden. Von der Autobahn bis Rothaargebirge sind es nach unserer Schätzung rund 30 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 30,
+    "abstecher_min": 66,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/NSG_Schwarzbachtal.JPG/1920px-NSG_Schwarzbachtal.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:NSG_Schwarzbachtal.JPG",
+      "urheber": "Dampftrain",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Rothaarsteig (NSG Schwarzbachtal)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Rothaarsteig",
+        "url": "https://de.wikipedia.org/wiki/Rothaarsteig"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1229",
+    "slug": "naturpark-lahn-dill-bergland",
+    "titel": "Naturpark Lahn-Dill-Bergland",
+    "schildtext": "Naturpark Lahn-Dill-Bergland",
+    "autobahn": "A45",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 125.3
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 165
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "natur",
+    "ort": "Lahn-Dill-Bergland",
+    "koordinaten_schild": {
+      "lat": 50.73874,
+      "lng": 8.27357,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.8,
+      "lng": 8.5
+    },
+    "beschreibung": "Der Naturpark Lahn-Dill-Bergland wurde 2007 gegründet und ist der elfte Naturpark in Hessen. Er umfasst rund 830 Quadratkilometer im Westen Mittelhessens, zwischen Lahn und Dill, nördlich von Wetzlar und Marburg.\n\nDie Landschaft ist ein bewaldetes Bergland mit sanften Höhen, tief eingeschnittenen Tälern, Bächen und kleinen Dörfern. Die Gegend war lange vom Bergbau auf Eisenerz geprägt, an den alte Gruben und Halden erinnern. Heute dominieren Wälder, Wiesen und Weiden. Viele Wanderwege, darunter der Lahn-Dill-Bergland-Pfad mit mehreren Rundwegen, führen durch die Landschaft.\n\nAm Rand des Naturparks liegen sehenswerte Städte wie Dillenburg, Herborn und Wetzlar. Für einen Abstecher eignen sich eine Wanderung auf einem der Pfade oder eine Radtour entlang der Dill.\n\nAn der A45 gibt es laut unserer Quelle zwei Tafeln für „Naturpark Lahn-Dill-Bergland“: bei Kilometer 125,3 in Fahrtrichtung Süden und bei Kilometer 165 in Fahrtrichtung Norden. Von der Autobahn bis Lahn-Dill-Bergland sind es nach unserer Schätzung rund 25 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 25,
+    "abstecher_min": 30,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Hartenrod_%28Bad_Endbach%29_%28004%29.JPG/1920px-Hartenrod_%28Bad_Endbach%29_%28004%29.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Hartenrod_(Bad_Endbach)_(004).JPG",
+      "urheber": "Gerold Rosenberg 18:56, 13 July 2014 (UTC)",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Naturpark Lahn-Dill-Bergland (Hartenrod (Bad Endbach) (004))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Naturpark Lahn-Dill-Bergland",
+        "url": "https://de.wikipedia.org/wiki/Naturpark_Lahn-Dill-Bergland"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1230",
+    "slug": "nationales-automuseum-the-loh-collection",
+    "titel": "Nationales Automuseum – The Loh Collection",
+    "schildtext": "Nationales Automuseum – The Loh Collection",
+    "autobahn": "A45",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 129.5
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 139
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "museum",
+    "ort": "Dietzhölztal-Ewersbach",
+    "koordinaten_schild": {
+      "lat": 50.74187,
+      "lng": 8.26782,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.836,
+      "lng": 8.305
+    },
+    "beschreibung": "Das Nationale Automuseum in Dietzhölztal-Ewersbach im Lahn-Dill-Kreis zeigt die private Fahrzeugsammlung des Unternehmers Friedhelm Loh. Seit Juli 2023 ist die Sammlung, die von einer gemeinnützigen Gesellschaft getragen wird, für die Öffentlichkeit zugänglich.\n\nIn modernen Hallen stehen Hunderte Automobile aus über hundert Jahren Automobilgeschichte: frühe Motorwagen, elegante Limousinen der Zwischenkriegszeit, seltene Rennwagen und Sportwagen sowie Fahrzeuge, die Technikgeschichte geschrieben haben. Viele Exemplare sind sehr selten oder Einzelstücke. Die Ausstellung erzählt dazu die Geschichte der Hersteller und der Menschen, die die Autos bauten und fuhren.\n\nFür Autoliebhaber ist das Museum ein lohnender Abstecher von der A45. Ewersbach liegt im Tal der Dietzhölze, nicht weit von Dillenburg. Öffnungszeiten und Besuchsmöglichkeiten sollte man vorher prüfen. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nAn der A45 gibt es laut unserer Quelle zwei Tafeln für „Nationales Automuseum – The Loh Collection“: bei Kilometer 129,5 in Fahrtrichtung Süden und bei Kilometer 139 in Fahrtrichtung Norden. Von der Autobahn bis Dietzhölztal-Ewersbach sind es nach unserer Schätzung rund 19 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 19,
+    "abstecher_min": 19,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Nationales_Automuseum_Oldtimer.jpg/1920px-Nationales_Automuseum_Oldtimer.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Nationales_Automuseum_Oldtimer.jpg",
+      "urheber": "Wikiwal",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Nationales Automuseum – The Loh Collection (Nationales Automuseum Oldtimer)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Nationales Automuseum – The Loh Collection",
+        "url": "https://de.wikipedia.org/wiki/Nationales_Automuseum_%E2%80%93_The_Loh_Collection"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1231",
+    "slug": "fernwanderweg-sauerland-hoehenflug",
+    "titel": "Fernwanderweg Sauerland-Höhenflug",
+    "schildtext": "Fernwanderweg Sauerland-Höhenflug",
+    "autobahn": "A45",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 68
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 71.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "natur",
+    "ort": "Meinerzhagen",
+    "koordinaten_schild": {
+      "lat": 51.10157,
+      "lng": 7.67547,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.0999,
+      "lng": 7.6527
+    },
+    "beschreibung": "Der Sauerland-Höhenflug ist ein Fernwanderweg, der die Stadt Altena an der Lenne mit Korbach in Hessen verbindet. Eine Alternativroute beginnt in Meinerzhagen. Der Weg ist über 200 Kilometer lang und führt über die Höhen des Sauerlands, häufig über Kämme und Bergrücken.\n\nUnterwegs hat man immer wieder weite Ausblicke über die bewaldeten Höhen, Täler und Seen des Sauerlands. Der Weg verbindet Aussichtspunkte und Gipfel wie den Kahlen Asten und den Langenberg, den höchsten Berg Nordrhein-Westfalens. Er führt durch Buchen- und Fichtenwälder, über Bergwiesen und an kleinen Orten vorbei, in denen man übernachten kann.\n\nFür Reisende auf der A45 bietet sich eine Tagesetappe oder ein kurzer Abschnitt an, etwa im Ebbegebirge in der Nähe von Meinerzhagen. Für eine Wanderung sollte man mindestens einen halben Tag einplanen; gute Schuhe sind wichtig.\n\nAn der A45 gibt es laut unserer Quelle zwei Tafeln für „Fernwanderweg Sauerland-Höhenflug“: bei Kilometer 68 in Fahrtrichtung Süden und bei Kilometer 71,5 in Fahrtrichtung Norden. Von der Autobahn bis Meinerzhagen sind es nach unserer Schätzung rund 22 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 22,
+    "abstecher_min": 15,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/51/Markierungszeichen-SauerlandHoehenflug2-Asio.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Markierungszeichen-SauerlandHoehenflug2-Asio.JPG",
+      "urheber": "Asio otus",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Sauerland-Höhenflug (Markierungszeichen SauerlandHoehenflug2 Asio)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Sauerland-Höhenflug",
+        "url": "https://de.wikipedia.org/wiki/Sauerland-H%C3%B6henflug"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1232",
+    "slug": "biggesee",
+    "titel": "Biggesee",
+    "schildtext": "Biggesee",
+    "autobahn": "A45",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 81.6
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 85.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "natur",
+    "ort": "Olpe",
+    "koordinaten_schild": {
+      "lat": 51.04716,
+      "lng": 7.79447,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.1103,
+      "lng": 7.8958
+    },
+    "beschreibung": "Der Biggesee ist der Stausee der Biggetalsperre im Kreis Olpe im südlichen Sauerland. Die Talsperre gehört zu den größten in Deutschland und ist nach ihrem Stauvolumen die zweitgrößte in Nordrhein-Westfalen. Sie wurde in den 1950er- und 1960er-Jahren gebaut, um die Wasserversorgung des Ruhrgebiets zu sichern; dafür mussten mehrere Dörfer umgesiedelt werden.\n\nHeute ist der Biggesee ein beliebtes Ausflugsziel. Ausflugsschiffe fahren über den See, und an den Ufern gibt es Badestellen, Segel- und Surfschulen, Campingplätze und Bootsverleihe. Ein Rundweg führt um den verzweigten See, mit Blicken auf bewaldete Hügel und Buchten. Mit dem Biggesee verbunden ist die Listertalsperre.\n\nIn der Nähe liegen die Stadt Olpe, Attendorn mit der Atta-Höhle und die Burg Schnellenberg. Für einen Abstecher sollte man einen halben Tag einplanen, etwa für eine Schifffahrt oder ein Bad.\n\nAn der A45 gibt es laut unserer Quelle zwei Tafeln für „Biggesee“: bei Kilometer 81,6 in Fahrtrichtung Süden und bei Kilometer 85,9 in Fahrtrichtung Norden. Von der Autobahn bis Olpe sind es nach unserer Schätzung rund 20 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 20,
+    "abstecher_min": 24,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/OlpeKreis-Biggesee1-Asio.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:OlpeKreis-Biggesee1-Asio.JPG",
+      "urheber": "Asio otus",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Biggetalsperre (OlpeKreis Biggesee1 Asio)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Biggetalsperre",
+        "url": "https://de.wikipedia.org/wiki/Biggetalsperre"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
   }
 ]
