@@ -60544,5 +60544,1232 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1085",
+    "slug": "deutsch-deutsches-museum-moedlareuth",
+    "titel": "Deutsch-Deutsches Museum Mödlareuth",
+    "schildtext": "Deutsch-Deutsches Museum · Mödlareuth",
+    "autobahn": "A72",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 7
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 12
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 15.8
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 16.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "museum",
+    "ort": "Töpen-Mödlareuth",
+    "koordinaten_schild": {
+      "lat": 50.37608,
+      "lng": 11.9132,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.4148,
+      "lng": 11.8834
+    },
+    "beschreibung": "Mödlareuth ist ein kleines Dorf an der Grenze zwischen Bayern und Thüringen. Bis 1990 war es mitten durchgeteilt: Ein Bach, der seit Jahrhunderten die Grenze zwischen den Ländern bildete, wurde nach dem Zweiten Weltkrieg zur Grenze zwischen Bundesrepublik und DDR. 1966 baute die DDR eine Betonmauer quer durch den Ort. Amerikanische Soldaten nannten Mödlareuth deshalb Little Berlin. Zwei Tafeln an der A72 erinnern an diese Teilung.\n\nDas Deutsch-Deutsche Museum zeigt im Freigelände ein erhaltenes Stück der Mauer, Grenzzäune, einen Wachturm und Sperranlagen. In der Ausstellung erfährt man, wie die Bewohner auf beiden Seiten lebten, getrennt von Nachbarn und Verwandten im selben Dorf, und wie die Grenze nach dem Fall der Mauer geöffnet wurde.\n\nDer Besuch macht die Teilung Deutschlands auf eindrückliche Weise greifbar. Für das Museum sollte man etwa zwei Stunden einplanen.\n\nAn der A72 gibt es laut unserer Quelle vier Tafeln für „Deutsch-Deutsches Museum Mödlareuth“: bei Kilometer 7 in Fahrtrichtung Norden, bei Kilometer 12 in Fahrtrichtung Süden, bei Kilometer 15,8 in Fahrtrichtung Norden und bei Kilometer 16,2 in Fahrtrichtung Süden. Von der Autobahn bis Töpen-Mödlareuth sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 10,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Freilichtmuseum_Moedlareuth_%282019%29_IMG_1349.jpg/1920px-Freilichtmuseum_Moedlareuth_%282019%29_IMG_1349.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Freilichtmuseum_Moedlareuth_(2019)_IMG_1349.jpg",
+      "urheber": "Alexander Migl",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Deutsch-Deutsches Museum Mödlareuth (Freilichtmuseum Moedlareuth (2019) IMG 1349)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Deutsch-Deutsches Museum Mödlareuth",
+        "url": "https://de.wikipedia.org/wiki/Deutsch-Deutsches_Museum_M%C3%B6dlareuth"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1086",
+    "slug": "naturpark-frankenwald",
+    "titel": "Naturpark Frankenwald",
+    "schildtext": "Naturpark Frankenwald",
+    "autobahn": "A72",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 7.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "natur",
+    "ort": "Frankenwald",
+    "koordinaten_schild": {
+      "lat": 50.37063,
+      "lng": 11.89615,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.2878,
+      "lng": 11.5384
+    },
+    "beschreibung": "Der Naturpark Frankenwald liegt im Norden Oberfrankens an der Grenze zu Thüringen. Er wurde 1973 gegründet und ist gut 1000 Quadratkilometer groß. Er umfasst den Landkreis Kronach sowie Teile der Landkreise Hof und Kulmbach.\n\nDer Frankenwald ist ein Mittelgebirge mit dichten Wäldern, tief eingeschnittenen Tälern und Bächen. Früher wurde hier Holz geschlagen und auf Flößen über die Flüsse bis an den Rhein und nach Holland transportiert; in einigen Orten wird die Flößerei als Tradition gepflegt. Typisch für die Dörfer sind Häuser mit Schieferdächern und -fassaden. Die Festung Rosenberg in Kronach ist eine der größten Festungsanlagen Deutschlands.\n\nFür einen Abstecher eignen sich Wanderungen auf den Frankenwaldsteigla, kurzen Rundwegen mit Aussicht, eine Floßfahrt oder ein Besuch in Kronach. Die Gegend ist ruhig und dünn besiedelt.\n\nDie braune Tafel für „Naturpark Frankenwald“ steht laut unserer Quelle an der A72 bei Kilometer 7,3 in Fahrtrichtung Süden. Von der Autobahn bis Frankenwald sind es nach unserer Schätzung rund 37 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 37,
+    "abstecher_min": 34,
+    "abstecher_index": 1,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Blick_vom_K%C3%A4mmleinsfelsen_%28MGK13116%29.jpg/1920px-Blick_vom_K%C3%A4mmleinsfelsen_%28MGK13116%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Blick_vom_K%C3%A4mmleinsfelsen_(MGK13116).jpg",
+      "urheber": "Markus G. Klötzer",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Naturpark Frankenwald (Blick vom Kämmleinsfelsen (MGK13116))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Naturpark Frankenwald",
+        "url": "https://de.wikipedia.org/wiki/Naturpark_Frankenwald"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1087",
+    "slug": "kultur-und-festspielstadt-bad-elster",
+    "titel": "Kultur- und Festspielstadt Bad Elster",
+    "schildtext": "Bad Elster · Kultur- und Festspielstadt",
+    "autobahn": "A72",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 28.3
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 37.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "stadt",
+    "ort": "Bad Elster",
+    "koordinaten_schild": {
+      "lat": 50.41387,
+      "lng": 12.05341,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.2819,
+      "lng": 12.2347
+    },
+    "beschreibung": "Bad Elster im sächsischen Vogtlandkreis ist eines der ältesten Mineral- und Moorheilbäder Deutschlands. Die Stadt liegt im Dreiländereck von Sachsen, Bayern und Böhmen und gehört zum Bäderdreieck mit den tschechischen Kurorten Franzensbad, Marienbad und Karlsbad.\n\nIm 19. Jahrhundert wurde Bad Elster zum Königlich Sächsischen Staatsbad ausgebaut, und die prächtigen Kurbauten aus dieser Zeit prägen den Ort bis heute: das Badehaus, die Wandelhalle, das Kurhaus und das König Albert Theater. In der Soletherme kann man in warmem Salzwasser baden. Im großen Kurpark mit alten Bäumen und Quellen lässt es sich gut spazieren.\n\nDie Tafel nennt Bad Elster Kultur- und Festspielstadt, denn hier finden das ganze Jahr Konzerte, Theater und Festivals statt, gespielt unter anderem von der Chursächsischen Philharmonie. Für einen Besuch sollte man einen halben Tag einplanen.\n\nAn der A72 gibt es laut unserer Quelle zwei Tafeln für „Kultur- und Festspielstadt Bad Elster“: bei Kilometer 28,3 in Fahrtrichtung Norden und bei Kilometer 37,6 in Fahrtrichtung Süden. Von der Autobahn bis Bad Elster sind es nach unserer Schätzung rund 32 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 32,
+    "abstecher_min": 33,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Bad_Elster_Kurhaus_K%C3%B6nig-Albert-Bad.JPG/1920px-Bad_Elster_Kurhaus_K%C3%B6nig-Albert-Bad.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bad_Elster_Kurhaus_K%C3%B6nig-Albert-Bad.JPG",
+      "urheber": "Benreis",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Bad Elster (Bad Elster Kurhaus König Albert Bad)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Bad Elster",
+        "url": "https://de.wikipedia.org/wiki/Bad_Elster"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1088",
+    "slug": "plauen-stadt-der-spitze",
+    "titel": "Plauen – Stadt der Spitze",
+    "schildtext": "Plauen · Stadt der Spitze",
+    "autobahn": "A72",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 29.2
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 43
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "industrie",
+    "ort": "Plauen",
+    "koordinaten_schild": {
+      "lat": 50.50098,
+      "lng": 12.20239,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.495,
+      "lng": 12.1383
+    },
+    "beschreibung": "Plauen ist die größte Stadt im sächsischen Vogtland. Bekannt wurde sie durch die Plauener Spitze, eine maschinell gestickte Spitze, die im 19. Jahrhundert entwickelt wurde. 1900 erhielt sie auf der Weltausstellung in Paris einen Grand Prix, und die Stadt wurde reich durch den Export in die ganze Welt.\n\nBis heute wird in Plauen Spitze hergestellt. Im Spitzenmuseum im Alten Rathaus mit seiner Kunstuhr kann man sehen, wie vielfältig die Muster sind, von Tischdecken über Gardinen bis zu Mode. In einer Schaustickerei zeigen alte Maschinen, wie die Spitze entsteht. Jedes Jahr feiert die Stadt ein Spitzenfest.\n\nPlauen hat außerdem eine Altstadt mit der Johanniskirche, dem Malzhaus und einer großen Steinbogenbrücke, der Friedensbrücke. Für Spitzenmuseum und Stadtrundgang sollte man ein bis zwei Stunden einplanen.\n\nAn der A72 gibt es laut unserer Quelle zwei Tafeln für „Plauen – Stadt der Spitze“: bei Kilometer 29,2 in Fahrtrichtung Norden und bei Kilometer 43 in Fahrtrichtung Süden. Von der Autobahn bis Plauen sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Plauen%2C_Altes_und_Neues_Rathaus%2C_004.jpg/1920px-Plauen%2C_Altes_und_Neues_Rathaus%2C_004.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Plauen,_Altes_und_Neues_Rathaus,_004.jpg",
+      "urheber": "Tilman2007",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Plauen (Plauen, Altes und Neues Rathaus, 004)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Plauen",
+        "url": "https://de.wikipedia.org/wiki/Plauen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1089",
+    "slug": "schloss-voigtsberg",
+    "titel": "Schloss Voigtsberg",
+    "schildtext": "Schloss Voigtsberg · Oelsnitz/Vogtl.",
+    "autobahn": "A72",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 29.4
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 33
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "burg",
+    "ort": "Oelsnitz/Vogtl.",
+    "koordinaten_schild": {
+      "lat": 50.43548,
+      "lng": 12.0922,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.4227,
+      "lng": 12.1837
+    },
+    "beschreibung": "Schloss Voigtsberg in Oelsnitz im Vogtland ist eine typische Höhenburg des Hochmittelalters. Sie steht auf einem Felsen über der Weißen Elster und war ein Sitz der Vögte von Weida, nach denen das Vogtland benannt ist. Nach Zerstörungen im Dreißigjährigen Krieg wurde sie zum Schloss umgebaut.\n\nIm 19. und 20. Jahrhundert diente die Anlage als Gefängnis und Strafanstalt. Heute ist sie saniert und beherbergt Museen und Ausstellungen. Ein Schwerpunkt ist die Geschichte der Teppichherstellung, für die Oelsnitz lange bekannt war; die Stadt hatte eine bedeutende Teppichfabrik. Dazu kommen Ausstellungen zur Burggeschichte und wechselnde Kunstausstellungen.\n\nVom Burghof und dem Bergfried hat man einen Blick über die Stadt und das Elstertal. Für den Besuch sollte man ein bis zwei Stunden einplanen.\n\nAn der A72 gibt es laut unserer Quelle zwei Tafeln für „Schloss Voigtsberg“: bei Kilometer 29,4 in Fahrtrichtung Norden und bei Kilometer 33 in Fahrtrichtung Süden. Von der Autobahn bis Oelsnitz/Vogtl. sind es nach unserer Schätzung rund 10 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 10,
+    "abstecher_min": 10,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Schloss_Voigtsberg_Oelsnitz_V_30.4.2010.jpg/1920px-Schloss_Voigtsberg_Oelsnitz_V_30.4.2010.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schloss_Voigtsberg_Oelsnitz_V_30.4.2010.jpg",
+      "urheber": "Hobbyelektroniker .",
+      "lizenz": "Public domain",
+      "alt": "Foto: Burg Voigtsberg (Schloss Voigtsberg Oelsnitz V 30.4.2010)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Burg Voigtsberg",
+        "url": "https://de.wikipedia.org/wiki/Burg_Voigtsberg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1090",
+    "slug": "vogtland-arena-klingenthal",
+    "titel": "Vogtland Arena Klingenthal",
+    "schildtext": "Vogtland Arena",
+    "autobahn": "A72",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 32.3
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 60.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "natur",
+    "ort": "Klingenthal",
+    "koordinaten_schild": {
+      "lat": 50.50875,
+      "lng": 12.21777,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.3839,
+      "lng": 12.4489
+    },
+    "beschreibung": "Die Vogtland Arena am Schwarzberg in Klingenthal ist eine moderne Skisprungschanze im oberen Vogtland. Sie wurde 2006 eröffnet und ist regelmäßig Austragungsort von Weltcups im Skispringen und in der Nordischen Kombination. Im Dezember 2025 wurde sie dem Klingenthaler Skispringer Harry Glaß gewidmet.\n\nKlingenthal ist eine Hochburg des Wintersports, und viele erfolgreiche Skispringer stammen von hier. Die Schanze ist beeindruckend, auch wenn man selbst nicht springt: Mit einem Aufzug kann man auf den Schanzenturm fahren und von oben die Anlaufspur hinunter und weit über das Vogtland blicken. Im Sommer wird auf Matten gesprungen, sodass man Training und Wettkämpfe auch ohne Schnee erleben kann.\n\nKlingenthal ist außerdem für den Musikinstrumentenbau bekannt; im Musik- und Wintersportmuseum wird beides vorgestellt. Für einen Besuch sollte man ein bis zwei Stunden einplanen.\n\nAn der A72 gibt es laut unserer Quelle zwei Tafeln für „Vogtland Arena Klingenthal“: bei Kilometer 32,3 in Fahrtrichtung Norden und bei Kilometer 60,8 in Fahrtrichtung Süden. Von der Autobahn bis Klingenthal sind es nach unserer Schätzung rund 29 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 29,
+    "abstecher_min": 31,
+    "abstecher_index": 2,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/2024-02-17_HC_Energie_Karlovy_Vary_gegen_HC_%C5%A0koda_Plze%C5%88_%28Extraliga%2C_Hockey_Outdoor_Triple_Klingenthal%29_by_Sandro_Halank%E2%80%93005.jpg/1920px-2024-02-17_HC_Energie_Karlovy_Vary_gegen_HC_%C5%A0koda_Plze%C5%88_%28Extraliga%2C_Hockey_Outdoor_Triple_Klingenthal%29_by_Sandro_Halank%E2%80%93005.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:2024-02-17_HC_Energie_Karlovy_Vary_gegen_HC_%C5%A0koda_Plze%C5%88_(Extraliga,_Hockey_Outdoor_Triple_Klingenthal)_by_Sandro_Halank%E2%80%93005.jpg",
+      "urheber": "Sandro Halank, Wikimedia Commons",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Vogtland Arena (2024 02 17 HC Energie Karlovy Vary gegen HC Škoda Plzeň (Extraliga, Hockey Outdoor Triple Klingenthal) by Sandro Halank–005)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Vogtland Arena",
+        "url": "https://de.wikipedia.org/wiki/Vogtland_Arena"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1091",
+    "slug": "erich-ohser-haus-plauen",
+    "titel": "Erich Ohser in Plauen",
+    "schildtext": "Erich Ohser in Plauen",
+    "autobahn": "A72",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 32.6
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 49
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "museum",
+    "ort": "Plauen",
+    "koordinaten_schild": {
+      "lat": 50.50098,
+      "lng": 12.20239,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.4955,
+      "lng": 12.1372
+    },
+    "beschreibung": "Erich Ohser war einer der bekanntesten deutschen Zeichner des 20. Jahrhunderts. Er wuchs in Plauen auf und nannte sich später nach den Anfangsbuchstaben seines Namens und seiner Heimatstadt e.o.plauen. Weltberühmt wurde er mit der Bildergeschichte Vater und Sohn, die in den 1930er-Jahren erschien und ohne Worte auskommt.\n\nOhser stand dem Nationalsozialismus kritisch gegenüber und durfte als politischer Karikaturist nicht mehr arbeiten. 1944 wurde er wegen regimekritischer Äußerungen denunziert und verhaftet. Vor dem Prozess vor dem Volksgerichtshof nahm er sich in der Haft das Leben.\n\nIm Erich-Ohser-Haus in Plauen ist eine Galerie mit seinen Zeichnungen und Werken anderer Künstler eingerichtet. Die liebevollen Geschichten von Vater und Sohn begeistern bis heute Kinder und Erwachsene; in der Stadt erinnert außerdem eine Skulptur der beiden Figuren an ihn. Für den Besuch sollte man etwa eine Stunde einplanen.\n\nAn der A72 gibt es laut unserer Quelle zwei Tafeln für „Erich Ohser in Plauen“: bei Kilometer 32,6 in Fahrtrichtung Norden und bei Kilometer 49 in Fahrtrichtung Süden. Von der Autobahn bis Plauen sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 9,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Erich Ohser",
+        "url": "https://de.wikipedia.org/wiki/Erich_Ohser"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1092",
+    "slug": "plauen-friedliche-revolution",
+    "titel": "Plauen 7.10.89 – Friedliche Revolution",
+    "schildtext": "Plauen 7.10.89 · Friedliche Revolution",
+    "autobahn": "A72",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 33.1
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 43.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "museum",
+    "ort": "Plauen",
+    "koordinaten_schild": {
+      "lat": 50.50098,
+      "lng": 12.20239,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.4972,
+      "lng": 12.1355
+    },
+    "beschreibung": "Am 7. Oktober 1989, dem 40. Jahrestag der DDR, gingen in Plauen rund 15.000 Menschen auf die Straße und forderten Freiheit und Reformen. Es war eine der ersten großen Demonstrationen der Friedlichen Revolution, noch zwei Tage vor der berühmten Montagsdemonstration in Leipzig am 9. Oktober. Die Volkspolizei setzte Wasserwerfer ein, doch die Menge ließ sich nicht vertreiben, und die Staatsmacht musste schließlich nachgeben.\n\nDiese Demonstration machte Plauen zu einem wichtigen Ort der Wende. Ein Wendedenkmal in der Innenstadt erinnert an die mutigen Menschen, die damals auf die Straße gingen, ohne zu wissen, wie der Staat reagieren würde. Infotafeln erzählen den Ablauf des Tages.\n\nFür Reisende auf der A72 ist ein Halt in Plauen eine Gelegenheit, an diesen Teil der deutschen Geschichte zu erinnern und ihn mit einem Bummel durch die Stadt zu verbinden.\n\nAn der A72 gibt es laut unserer Quelle zwei Tafeln für „Plauen 7.10.89 – Friedliche Revolution“: bei Kilometer 33,1 in Fahrtrichtung Norden und bei Kilometer 43,4 in Fahrtrichtung Süden. Von der Autobahn bis Plauen sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 11,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Plauen",
+        "url": "https://de.wikipedia.org/wiki/Plauen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1093",
+    "slug": "goeltzschtalbruecke",
+    "titel": "Göltzschtalbrücke",
+    "schildtext": "Göltzschtalbrücke",
+    "autobahn": "A72",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 42.1
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 47.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "industrie",
+    "ort": "Netzschkau",
+    "koordinaten_schild": {
+      "lat": 50.57538,
+      "lng": 12.29079,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.6226,
+      "lng": 12.2437
+    },
+    "beschreibung": "Die Göltzschtalbrücke im Vogtland ist die größte Ziegelsteinbrücke der Welt. Die Eisenbahnbrücke überspannt das Tal der Göltzsch zwischen Netzschkau und Reichenbach. Sie wurde von 1846 bis 1851 für die Bahnstrecke von Leipzig nach Hof gebaut und ist bis heute in Betrieb.\n\nDie Brücke ist über 570 Meter lang und fast 80 Meter hoch. Sie besteht aus 98 Bögen in vier Etagen und wurde aus Millionen Ziegelsteinen errichtet, die in Ziegeleien der Umgebung gebrannt wurden. Für die Planung schrieb man einen Wettbewerb aus; die Berechnungen übernahm der Ingenieur Johann Andreas Schubert. Die gewaltigen Maße machten sie damals zur höchsten Eisenbahnbrücke der Welt.\n\nAm Fuß der Brücke gibt es einen Park mit Wegen, von denen aus man das Bauwerk aus verschiedenen Blickwinkeln sehen kann. Besonders eindrucksvoll ist es, wenn ein Zug darüber fährt. Für einen Besuch sollte man etwa eine Stunde einplanen.\n\nAn der A72 gibt es laut unserer Quelle zwei Tafeln für „Göltzschtalbrücke“: bei Kilometer 42,1 in Fahrtrichtung Norden und bei Kilometer 47,6 in Fahrtrichtung Süden. Von der Autobahn bis Netzschkau sind es nach unserer Schätzung rund 13 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 13,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/G%C3%B6ltzschtalbr%C3%BCcke_2012.jpg/1920px-G%C3%B6ltzschtalbr%C3%BCcke_2012.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:G%C3%B6ltzschtalbr%C3%BCcke_2012.jpg",
+      "urheber": "user:UlrichAAB",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Göltzschtalbrücke (Göltzschtalbrücke 2012)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Göltzschtalbrücke",
+        "url": "https://de.wikipedia.org/wiki/G%C3%B6ltzschtalbr%C3%BCcke"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1094",
+    "slug": "deutsche-raumfahrtausstellung",
+    "titel": "Deutsche Raumfahrtausstellung",
+    "schildtext": "Deutsche Raumfahrtausstellung",
+    "autobahn": "A72",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 47.7
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 55.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "museum",
+    "ort": "Muldenhammer-Morgenröthe-Rautenkranz",
+    "koordinaten_schild": {
+      "lat": 50.6072,
+      "lng": 12.39802,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.4629,
+      "lng": 12.4926
+    },
+    "beschreibung": "Morgenröthe-Rautenkranz ist ein kleiner Ort im Vogtland, und doch ging von hier ein Stück Raumfahrtgeschichte aus. Hier wurde 1937 Sigmund Jähn geboren, der 1978 als erster Deutscher ins All flog. Mit einer sowjetischen Sojus-Kapsel reiste er zur Raumstation Saljut 6 und blieb acht Tage im Weltraum.\n\nDie Deutsche Raumfahrtausstellung in Jähns Heimatort erzählt die Geschichte der Raumfahrt und besonders der deutschen Astronauten. Zu sehen sind Originalobjekte wie Raumanzüge, eine Landekapsel, Modelle von Raketen und Raumstationen und Ausrüstung aus dem Alltag im All. Im Freigelände stehen Großexponate wie ein Hubschrauber und eine Rakete.\n\nDie Ausstellung ist besonders für Kinder und Technikinteressierte spannend. Sie liegt mitten im Wald, abseits großer Städte, was den Besuch zu einem kleinen Abenteuer macht. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nAn der A72 gibt es laut unserer Quelle zwei Tafeln für „Deutsche Raumfahrtausstellung“: bei Kilometer 47,7 in Fahrtrichtung Norden und bei Kilometer 55,9 in Fahrtrichtung Süden. Von der Autobahn bis Muldenhammer-Morgenröthe-Rautenkranz sind es nach unserer Schätzung rund 29 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 29,
+    "abstecher_min": 32,
+    "abstecher_index": 2,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Deutsche_Raumfahrtausstellung_in_Morgenr%C3%B6the-Rautenkranz.jpg/1920px-Deutsche_Raumfahrtausstellung_in_Morgenr%C3%B6the-Rautenkranz.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Deutsche_Raumfahrtausstellung_in_Morgenr%C3%B6the-Rautenkranz.jpg",
+      "urheber": "Photographer: Mosbatho",
+      "lizenz": "CC BY 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt": "Foto: Deutsche Raumfahrtausstellung (Deutsche Raumfahrtausstellung in Morgenröthe Rautenkranz)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Deutsche Raumfahrtausstellung",
+        "url": "https://de.wikipedia.org/wiki/Deutsche_Raumfahrtausstellung"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1095",
+    "slug": "waldpark-gruenheide-auerbach",
+    "titel": "Waldpark Grünheide Auerbach",
+    "schildtext": "Auerbach · Kiez Waldpark Grünheide",
+    "autobahn": "A72",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 50.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "natur",
+    "ort": "Auerbach/Vogtl.",
+    "koordinaten_schild": {
+      "lat": 50.5564,
+      "lng": 12.28069,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.5094,
+      "lng": 12.4
+    },
+    "beschreibung": "Auerbach im Vogtland gilt als Zentrum des östlichen Vogtlands und ist nach Plauen und Reichenbach die drittgrößte Stadt des Landkreises. Über der Stadt erheben sich die Türme von Schloss und Kirche, die der Stadt den Beinamen Stadt der drei Türme geben.\n\nDie Tafel weist auf den Waldpark Grünheide hin, ein Freizeitgelände im Wald oberhalb der Stadt. Hier gibt es Spielplätze, Wander- und Lehrpfade, Tiergehege und Gaststätten, und im Sommer finden Veranstaltungen statt. Das Gelände ist besonders bei Familien beliebt. Der Kiez, wie das Angebot auf der Tafel heißt, richtet sich mit Freizeitangeboten vor allem an Kinder und Jugendliche.\n\nAuerbach selbst hat eine kleine Altstadt mit Fachwerk und Kirchen. Ringsum liegen die Wälder des Vogtlands, durch die Wanderwege führen. Für einen Ausflug in den Waldpark sollte man einen halben Tag einplanen.\n\nDie braune Tafel für „Waldpark Grünheide Auerbach“ steht laut unserer Quelle an der A72 bei Kilometer 50,7 in Fahrtrichtung Süden. Von der Autobahn bis Auerbach/Vogtl. sind es nach unserer Schätzung rund 12 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 12,
+    "abstecher_min": 13,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Auerbach_Vogtl_015.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Auerbach_Vogtl_015.JPG",
+      "urheber": "PeterBraun74",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Auerbach/Vogtl. (Auerbach Vogtl 015)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Auerbach/Vogtl.",
+        "url": "https://de.wikipedia.org/wiki/Auerbach%2FVogtl."
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1096",
+    "slug": "park-der-generationen-reichenbach",
+    "titel": "Park der Generationen Reichenbach",
+    "schildtext": "Reichenbach · Park der Generationen",
+    "autobahn": "A72",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 50.8
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 55
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "natur",
+    "ort": "Reichenbach im Vogtland",
+    "koordinaten_schild": {
+      "lat": 50.59316,
+      "lng": 12.33226,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.6208,
+      "lng": 12.3031
+    },
+    "beschreibung": "Reichenbach im Vogtland ist eine Große Kreisstadt im Vogtlandkreis, nicht weit von der Göltzschtalbrücke entfernt. 2009 fand hier die Sächsische Landesgartenschau statt, und aus ihrem Gelände entstand der Park der Generationen, auf den die Tafel hinweist.\n\nDer Park richtet sich an alle Altersgruppen, wie sein Name sagt. Es gibt Spielplätze für Kinder, Sport- und Bewegungsflächen, Gärten, Wasserläufe und Ruhezonen, Wege für Spaziergänge und Plätze für Veranstaltungen. Das Gelände verbindet Grünflächen mit früheren Industrieanlagen und gehört zu den Orten, an denen sich die Stadt nach der Wende neu erfunden hat.\n\nReichenbach war lange eine Stadt der Textilindustrie, an die noch einige Fabrikgebäude erinnern. Für Reisende auf der A72 ist der Park ein angenehmer Ort für eine Pause und einen Spaziergang, und die Göltzschtalbrücke ist nur wenige Minuten entfernt.\n\nAn der A72 gibt es laut unserer Quelle zwei Tafeln für „Park der Generationen Reichenbach“: bei Kilometer 50,8 in Fahrtrichtung Norden und bei Kilometer 55 in Fahrtrichtung Süden. Von der Autobahn bis Reichenbach im Vogtland sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Reichenbach_-_Peter_Paul_church_2009_1_%28aka%29.jpg/1920px-Reichenbach_-_Peter_Paul_church_2009_1_%28aka%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Reichenbach_-_Peter_Paul_church_2009_1_(aka).jpg",
+      "urheber": "André Karwath aka Aka",
+      "lizenz": "CC BY-SA 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt": "Foto: Reichenbach im Vogtland (Reichenbach   Peter Paul church 2009 1 (aka))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Reichenbach im Vogtland",
+        "url": "https://de.wikipedia.org/wiki/Reichenbach_im_Vogtland"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1097",
+    "slug": "freizeitpark-plohn",
+    "titel": "Freizeitpark Plohn",
+    "schildtext": "Freizeitpark Plohn",
+    "autobahn": "A72",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 51
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 65.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "natur",
+    "ort": "Lengenfeld",
+    "koordinaten_schild": {
+      "lat": 50.60646,
+      "lng": 12.39321,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.5658,
+      "lng": 12.3997
+    },
+    "beschreibung": "Der Freizeitpark Plohn liegt in der vogtländischen Stadt Lengenfeld, zwischen Reichenbach und Auerbach. Er wurde 1996 eröffnet, zunächst als Märchen- und Erlebnispark Forellenhof Plohn, und hat sich seitdem zu einem der größten Freizeitparks in Ostdeutschland entwickelt.\n\nDer Park bietet Achterbahnen, darunter eine große Holzachterbahn, Wasserbahnen, Karussells und viele Fahrgeschäfte für kleinere Kinder. Daneben gibt es Märchenszenen, Spielplätze, Shows und Themenbereiche. Der Park ist in eine hügelige Landschaft mit Wald und Teichen eingebettet.\n\nPlohn ist vor allem für Familien gedacht und weniger überlaufen als die ganz großen Parks. Wer mit Kindern auf der A72 unterwegs ist, findet hier eine willkommene Unterbrechung der Fahrt. Für den Besuch sollte man einen ganzen Tag einplanen.\n\nAn der A72 gibt es laut unserer Quelle zwei Tafeln für „Freizeitpark Plohn“: bei Kilometer 51 in Fahrtrichtung Norden und bei Kilometer 65,3 in Fahrtrichtung Süden. Von der Autobahn bis Lengenfeld sind es nach unserer Schätzung rund 11 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 11,
+    "abstecher_min": 13,
+    "abstecher_index": 3,
+    "besuchsdauer": "ein Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Freizeitpark Plohn",
+        "url": "https://de.wikipedia.org/wiki/Freizeitpark_Plohn"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1098",
+    "slug": "badegaerten-eibenstock",
+    "titel": "Badegärten Eibenstock",
+    "schildtext": "Badegärten Eibenstock",
+    "autobahn": "A72",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 51.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "stadt",
+    "ort": "Eibenstock",
+    "koordinaten_schild": {
+      "lat": 50.60965,
+      "lng": 12.40351,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.4945,
+      "lng": 12.5985
+    },
+    "beschreibung": "Eibenstock ist eine Kleinstadt im westlichen Erzgebirge, nahe der Talsperre Eibenstock, einem der größten Trinkwasserspeicher Sachsens. Die Tafel weist auf die Badegärten hin, eine Bade- und Saunalandschaft am Rand des Ortes.\n\nDie Badegärten sind ungewöhnlich gestaltet: Sie greifen Motive aus verschiedenen Kulturen auf, etwa asiatische Gärten und Bauten. Es gibt Becken innen und außen, Saunen, Ruhebereiche und Gärten, in denen man nach dem Baden entspannen kann. Die Anlage richtet sich vor allem an Erwachsene, die Ruhe und Erholung suchen. Angebote und Öffnungszeiten sollte man vorher prüfen.\n\nEibenstock selbst war früher für seine Stickereien bekannt, an die ein Museum erinnert. Rund um die Stadt laden die Wälder des Erzgebirges und die Talsperre zu Wanderungen ein. Für einen Besuch in den Badegärten sollte man einen halben Tag einplanen.\n\nDie braune Tafel für „Badegärten Eibenstock“ steht laut unserer Quelle an der A72 bei Kilometer 51,3 in Fahrtrichtung Norden. Von der Autobahn bis Eibenstock sind es nach unserer Schätzung rund 31 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 31,
+    "abstecher_min": 36,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1099",
+    "slug": "bergstadt-schneeberg",
+    "titel": "Bergstadt Schneeberg und Filzteich",
+    "schildtext": "Bergstadt Schneeberg",
+    "autobahn": "A72",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 57.3
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 73
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "stadt",
+    "ort": "Schneeberg (Erzgebirge)",
+    "koordinaten_schild": {
+      "lat": 50.63922,
+      "lng": 12.44168,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.5942,
+      "lng": 12.6456
+    },
+    "beschreibung": "Schneeberg im Erzgebirgskreis wurde 1471 gegründet, nachdem man hier reiche Silbervorkommen entdeckt hatte. Die Stadt wuchs rasch und wurde eine der reichsten im Erzgebirge. Später wurden auch Kobalt, das für die Blaufarbe im Porzellan gebraucht wurde, und im 20. Jahrhundert Uran gefördert. Zwei Tafeln weisen auf Schneeberg hin.\n\nWahrzeichen ist die St.-Wolfgangs-Kirche, eine der größten spätgotischen Hallenkirchen Sachsens. Ihr Altar stammt aus der Werkstatt von Lucas Cranach dem Älteren. Die Altstadt hat barocke Bürgerhäuser. In der Weihnachtszeit ist Schneeberg berühmt für das Lichtelfest und die Bergparade, Traditionen des erzgebirgischen Bergbaus.\n\nDie zweite Tafel nennt den Filzteich, einen Stausee aus dem 15. Jahrhundert, der Wasser für den Bergbau lieferte. Heute ist er ein beliebter Badesee mit Strand und Campingplatz. Für Stadt und See sollte man einen halben Tag einplanen.\n\nAn der A72 gibt es laut unserer Quelle zwei Tafeln für „Bergstadt Schneeberg und Filzteich“: bei Kilometer 57,3 in Fahrtrichtung Norden und bei Kilometer 73 in Fahrtrichtung Süden. Von der Autobahn bis Schneeberg (Erzgebirge) sind es nach unserer Schätzung rund 26 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 26,
+    "abstecher_min": 26,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Schneeberg_panorama_from_south_east_%28aka%29.jpg/1920px-Schneeberg_panorama_from_south_east_%28aka%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schneeberg_panorama_from_south_east_(aka).jpg",
+      "urheber": "André Karwath aka Aka",
+      "lizenz": "CC BY-SA 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt": "Foto: Schneeberg (Erzgebirge) (Schneeberg panorama from south east (aka))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Schneeberg (Erzgebirge)",
+        "url": "https://de.wikipedia.org/wiki/Schneeberg_(Erzgebirge)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1100",
+    "slug": "tierpark-hirschfeld",
+    "titel": "Tierpark Hirschfeld",
+    "schildtext": "Tierpark Hirschfeld",
+    "autobahn": "A72",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 59.3
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 63.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "natur",
+    "ort": "Hirschfeld-Voigtsgrün",
+    "koordinaten_schild": {
+      "lat": 50.63396,
+      "lng": 12.43054,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.6278,
+      "lng": 12.4403
+    },
+    "beschreibung": "Der Tierpark Hirschfeld liegt im Ortsteil Voigtsgrün der Gemeinde Hirschfeld bei Zwickau. Das Gelände mit seinem alten Baumbestand war früher ein Park eines Gutshauses, und aus diesem Park entstand der heutige Tierpark.\n\nIn naturnahen Gehegen leben Hunderte Tiere, vor allem heimische Arten wie Rothirsche, Wildschweine, Luchse, Wölfe und Füchse, dazu Tiere aus anderen Ländern, etwa Affen, Kängurus und Bären. Durch den alten Baumbestand ist der Park auch an heißen Tagen angenehm schattig. Ein Streichelgehege und Spielplätze machen ihn besonders bei Familien mit kleinen Kindern beliebt.\n\nDer Tierpark ist überschaubar und lässt sich in etwa zwei Stunden gut erkunden. Für Reisende auf der A72 ist er eine erholsame Pause im Grünen, nur wenige Kilometer von Zwickau entfernt.\n\nAn der A72 gibt es laut unserer Quelle zwei Tafeln für „Tierpark Hirschfeld“: bei Kilometer 59,3 in Fahrtrichtung Norden und bei Kilometer 63,8 in Fahrtrichtung Süden. Von der Autobahn bis Hirschfeld-Voigtsgrün sind es nach unserer Schätzung rund 4 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 4,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Tierpark_Hirschfeld_2.JPG/1920px-Tierpark_Hirschfeld_2.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Tierpark_Hirschfeld_2.JPG",
+      "urheber": "Markscheider",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Tierpark Hirschfeld (Tierpark Hirschfeld 2)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Tierpark Hirschfeld",
+        "url": "https://de.wikipedia.org/wiki/Tierpark_Hirschfeld"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1101",
+    "slug": "burg-schoenfels",
+    "titel": "Burg Schönfels",
+    "schildtext": "Burg Schönfels",
+    "autobahn": "A72",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 60.8
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 64.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "burg",
+    "ort": "Lichtentanne-Schönfels",
+    "koordinaten_schild": {
+      "lat": 50.63752,
+      "lng": 12.43744,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.6756,
+      "lng": 12.4008
+    },
+    "beschreibung": "Die Burg Schönfels ist eine Höhenburg im Ortsteil Schönfels der Gemeinde Lichtentanne bei Zwickau. Sie wurde im 12. Jahrhundert auf einem Felssporn aus Diabasgestein errichtet und ist eine der am besten erhaltenen mittelalterlichen Burgen im Westen Sachsens.\n\nDie Anlage hat einen hohen Bergfried, Wohnbauten, einen Burghof und Wehrmauern, die über die Jahrhunderte immer wieder umgebaut wurden. Im Inneren zeigt ein Museum die Geschichte der Burg und das Leben ihrer Bewohner, mit Räumen aus verschiedenen Epochen. Vom Bergfried hat man einen weiten Blick über das Land bis zum Erzgebirge.\n\nIm Sommer finden auf der Burg Mittelalterfeste, Konzerte und Theater statt. Für Reisende auf der A72 ist Schönfels ein lohnender kurzer Abstecher, nur wenige Minuten von der Autobahn entfernt.\n\nAn der A72 gibt es laut unserer Quelle zwei Tafeln für „Burg Schönfels“: bei Kilometer 60,8 in Fahrtrichtung Norden und bei Kilometer 64,5 in Fahrtrichtung Süden. Von der Autobahn bis Lichtentanne-Schönfels sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Sch%C3%B6nfels_Castle_%28aka%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Sch%C3%B6nfels_Castle_(aka).jpg",
+      "urheber": "André Karwath aka Aka",
+      "lizenz": "CC BY-SA 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt": "Foto: Burg Schönfels (Schönfels Castle (aka))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Burg Schönfels",
+        "url": "https://de.wikipedia.org/wiki/Burg_Sch%C3%B6nfels"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1102",
+    "slug": "kurort-oberwiesenthal",
+    "titel": "Kurort Oberwiesenthal",
+    "schildtext": "Kurort Oberwiesenthal",
+    "autobahn": "A72",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 67.9
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 94
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "natur",
+    "ort": "Oberwiesenthal",
+    "koordinaten_schild": {
+      "lat": 50.81295,
+      "lng": 12.85885,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.4192,
+      "lng": 12.9708
+    },
+    "beschreibung": "Oberwiesenthal liegt am Fuß des Fichtelbergs und ist mit über 900 Metern die höchstgelegene Stadt Deutschlands. Der Fichtelberg ist mit gut 1200 Metern der höchste Berg Sachsens. Oberwiesenthal ist der Wintersportort im Erzgebirge mit den meisten Übernachtungen.\n\nIm Winter gibt es Skipisten, Loipen und Sprungschanzen. Auf den Fichtelberg führt eine Schwebebahn, die 1924 eröffnet wurde und als älteste Luftseilbahn Deutschlands gilt. Oben stehen eine Wetterwarte und ein Berghotel, und der Blick reicht weit ins Erzgebirge und nach Böhmen. Im Sommer laden Wanderwege, Mountainbike-Strecken und eine Sommerrodelbahn ein.\n\nEine Attraktion ist die Fichtelbergbahn, eine Schmalspurbahn mit Dampflokomotive, die von Cranzahl hinauf nach Oberwiesenthal fährt. Für einen Ausflug sollte man einen ganzen Tag einplanen; die Anfahrt von der A72 ist länger.\n\nAn der A72 gibt es laut unserer Quelle zwei Tafeln für „Kurort Oberwiesenthal“: bei Kilometer 67,9 in Fahrtrichtung Norden und bei Kilometer 94 in Fahrtrichtung Süden. Von der Autobahn bis Oberwiesenthal sind es nach unserer Schätzung rund 60 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 60,
+    "abstecher_min": 56,
+    "abstecher_index": 1,
+    "besuchsdauer": "ein Tag",
+    "eintritt": null,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Oberwiesenthal",
+        "url": "https://de.wikipedia.org/wiki/Oberwiesenthal"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1103",
+    "slug": "kurbad-schlema",
+    "titel": "Kurbad Schlema",
+    "schildtext": "Kurbad Schlema",
+    "autobahn": "A72",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 71.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "stadt",
+    "ort": "Aue-Bad Schlema",
+    "koordinaten_schild": {
+      "lat": 50.63922,
+      "lng": 12.44168,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.6026,
+      "lng": 12.6729
+    },
+    "beschreibung": "Bad Schlema ist seit 2019 ein Ortsteil der Stadt Aue-Bad Schlema im Erzgebirgskreis. Der Ort hat eine wechselvolle Geschichte: Anfang des 20. Jahrhunderts entdeckte man hier radonhaltige Quellen, und Schlema wurde zu einem der bekanntesten Radonbäder der Welt.\n\nNach dem Zweiten Weltkrieg begann die sowjetisch-deutsche Wismut hier mit dem Uranabbau für Atomwaffen. Der Bergbau zerstörte große Teile des alten Kurorts, Halden und Senkungen veränderten die Landschaft. Nach dem Ende des Uranbergbaus 1990 wurden die Flächen saniert, und Schlema wurde wieder Kurort. Heute ist das Kurbad mit Kurpark, Radonbädern und einem Thermalbad ein Beispiel für eine gelungene Verwandlung.\n\nEin Uranbergbaumuseum erzählt die Geschichte der Wismut. Im Kurpark kann man über frühere Halden spazieren. Für einen Besuch sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Kurbad Schlema“ steht laut unserer Quelle an der A72 bei Kilometer 71,1 in Fahrtrichtung Norden. Von der Autobahn bis Aue-Bad Schlema sind es nach unserer Schätzung rund 28 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 28,
+    "abstecher_min": 27,
+    "abstecher_index": 2,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Bad_Schlema_in_Sachsen._2H1A6231WI.jpg/1920px-Bad_Schlema_in_Sachsen._2H1A6231WI.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bad_Schlema_in_Sachsen._2H1A6231WI.jpg",
+      "urheber": "Kora27",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Bad Schlema (Bad Schlema in Sachsen. 2H1A6231WI)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Bad Schlema",
+        "url": "https://de.wikipedia.org/wiki/Bad_Schlema"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1104",
+    "slug": "schwarzenberg-perle-des-erzgebirges",
+    "titel": "Schwarzenberg – Perle des Erzgebirges",
+    "schildtext": "Schwarzenberg · Perle des Erzgebirges",
+    "autobahn": "A72",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 78
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 90.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "stadt",
+    "ort": "Schwarzenberg/Erzgeb.",
+    "koordinaten_schild": {
+      "lat": 50.63922,
+      "lng": 12.44168,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.5453,
+      "lng": 12.7792
+    },
+    "beschreibung": "Schwarzenberg ist eine Große Kreisstadt im Erzgebirgskreis. Sie entstand im 12. Jahrhundert um eine Befestigungsanlage, die einen Handelsweg nach Böhmen schützte, und wuchs später durch den Bergbau. Wegen ihrer malerischen Lage wird sie Perle des Erzgebirges genannt.\n\nDie Altstadt liegt auf einem Felsen über dem Schwarzwasser. Ganz oben stehen das Schloss, das auf die mittelalterliche Burg zurückgeht und heute ein Museum beherbergt, und die barocke St.-Georgen-Kirche. Enge Gassen mit alten Häusern führen hinauf. Im Schloss erfährt man mehr über die Stadtgeschichte und über das Erzgebirge.\n\nRund um Schwarzenberg laden Wälder und Täler zu Wanderungen ein. In der Adventszeit ist die Stadt mit Schwibbögen und Pyramiden geschmückt, wie es im Erzgebirge Tradition ist. Für einen Bummel durch die Altstadt sollte man ein bis zwei Stunden einplanen.\n\nAn der A72 gibt es laut unserer Quelle zwei Tafeln für „Schwarzenberg – Perle des Erzgebirges“: bei Kilometer 78 in Fahrtrichtung Norden und bei Kilometer 90,3 in Fahrtrichtung Süden. Von der Autobahn bis Schwarzenberg/Erzgeb. sind es nach unserer Schätzung rund 42 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 42,
+    "abstecher_min": 36,
+    "abstecher_index": 1,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Schwarzenberg_Erzgebirge_%2800573%29.jpg/1920px-Schwarzenberg_Erzgebirge_%2800573%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schwarzenberg_Erzgebirge_(00573).jpg",
+      "urheber": "Miles530",
+      "lizenz": "Public domain",
+      "alt": "Foto: Schwarzenberg/Erzgeb. (Schwarzenberg Erzgebirge (00573))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Schwarzenberg/Erzgeb.",
+        "url": "https://de.wikipedia.org/wiki/Schwarzenberg%2FErzgeb."
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1105",
+    "slug": "thermenregion-erzgebirge",
+    "titel": "Thermenregion Erzgebirge",
+    "schildtext": "Thermenregion Erzgebirge",
+    "autobahn": "A72",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 80.2
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 95.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "natur",
+    "ort": "Erzgebirge",
+    "koordinaten_schild": {
+      "lat": 50.81295,
+      "lng": 12.85885,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.62,
+      "lng": 13
+    },
+    "beschreibung": "Das Erzgebirge ist ein Mittelgebirge an der Grenze zwischen Sachsen und Böhmen. Jahrhundertelang wurde hier Erz abgebaut, vor allem Silber, Zinn und später Uran. Die Montanregion Erzgebirge gehört seit 2019 zum UNESCO-Welterbe. Die Tafel weist auf eine andere Seite der Region hin: die Thermen.\n\nMehrere Orte im Erzgebirge haben warme oder mineralhaltige Quellen und Kurbäder. Bekannt sind Warmbad bei Wolkenstein, das als ältestes Bad Sachsens gilt, Thermalbad Wiesenbad, das Radonbad in Bad Schlema und die Kurorte am Fichtelberg. In ihren Thermen kann man in warmem Wasser schwimmen, saunieren und sich nach einer Wanderung erholen.\n\nFür einen Abstecher eignet sich die Verbindung von Natur und Erholung: eine Wanderung durch die Wälder und Täler, ein Besuch eines Bergwerks und anschließend ein Bad in einer der Thermen.\n\nAn der A72 gibt es laut unserer Quelle zwei Tafeln für „Thermenregion Erzgebirge“: bei Kilometer 80,2 in Fahrtrichtung Norden und bei Kilometer 95,1 in Fahrtrichtung Süden. Von der Autobahn bis Erzgebirge sind es nach unserer Schätzung rund 41 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 41,
+    "abstecher_min": 38,
+    "abstecher_index": 1,
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Auersberg_panorama_%28aka%29.jpg/1920px-Auersberg_panorama_%28aka%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Auersberg_panorama_(aka).jpg",
+      "urheber": "André Karwath aka Aka",
+      "lizenz": "CC BY-SA 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt": "Foto: Erzgebirge (Auersberg panorama (aka))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Erzgebirge",
+        "url": "https://de.wikipedia.org/wiki/Erzgebirge"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1106",
+    "slug": "wernesgruener-brauerei",
+    "titel": "Wernesgrüner Brauerei",
+    "schildtext": "Industriekultur · Wernesgrüner Brauerei",
+    "autobahn": "A72",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 42.4
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 59.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Sachsen",
+    "kategorie": "industrie",
+    "ort": "Steinberg-Wernesgrün",
+    "koordinaten_schild": {
+      "lat": 50.60792,
+      "lng": 12.40021,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.5347,
+      "lng": 12.474
+    },
+    "beschreibung": "Die Wernesgrüner Brauerei in Steinberg im sächsischen Vogtland wurde 1436 im Dorf Wernesgrün gegründet und ist die älteste noch bestehende Brauerei Sachsens. Ihr Pils war schon zu DDR-Zeiten bekannt und begehrt, denn es wurde vor allem exportiert oder als Bückware nur unter der Ladentheke verkauft.\n\nDie Brauerei gehört heute zu einem großen Konzern, doch die alten Brauereigebäude prägen noch das Ortsbild. Bei Brauereiführungen erfährt man, wie das Bier gebraut wird, sieht Sudhaus und Lagerkeller und kann zum Abschluss probieren. Ein Brauereigasthof lädt zur Einkehr ein.\n\nWernesgrün liegt im östlichen Vogtland, umgeben von Wäldern und Hügeln. Die Tafel weist im Rahmen der Industriekultur auf die Brauerei hin, die zu den Zeugnissen der Wirtschaftsgeschichte Sachsens gehört. Für eine Führung mit Einkehr sollte man ein bis zwei Stunden einplanen; Autofahrer bleiben beim alkoholfreien Bier.\n\nAn der A72 gibt es laut unserer Quelle zwei Tafeln für „Wernesgrüner Brauerei“: bei Kilometer 42,4 in Fahrtrichtung Norden und bei Kilometer 59,7 in Fahrtrichtung Süden. Von der Autobahn bis Steinberg-Wernesgrün sind es nach unserer Schätzung rund 21 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 21,
+    "abstecher_min": 24,
+    "abstecher_index": 2,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Brauerei_Wernesgr%C3%BCn_Luftaufnahme_-_panoramio.jpg/1920px-Brauerei_Wernesgr%C3%BCn_Luftaufnahme_-_panoramio.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Brauerei_Wernesgr%C3%BCn_Luftaufnahme_-_panoramio.jpg",
+      "urheber": "Rico Baumgärtel",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Wernesgrüner Brauerei (Brauerei Wernesgrün Luftaufnahme   panoramio)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_7xx&oldid=269432112"
+      },
+      {
+        "titel": "Wikipedia: Wernesgrüner Brauerei",
+        "url": "https://de.wikipedia.org/wiki/Wernesgr%C3%BCner_Brauerei"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
   }
 ]
