@@ -66959,5 +66959,1109 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1200",
+    "slug": "roemerkastell-boppard",
+    "titel": "Römerkastell Boppard",
+    "schildtext": "Boppard · Römer-Kastell · im Welterbe Oberes Mittelrheintal",
+    "autobahn": "A61",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 243
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 248
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "stadt",
+    "ort": "Boppard",
+    "koordinaten_schild": {
+      "lat": 50.20949,
+      "lng": 7.56625,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.2314,
+      "lng": 7.5908
+    },
+    "beschreibung": "Boppard liegt im UNESCO-Welterbe Oberes Mittelrheintal an einer großen Schleife des Rheins. Die frühere Reichsstadt geht auf das römische Kastell Bodobrica zurück, das im 4. Jahrhundert zum Schutz der Rheingrenze errichtet wurde. Seine Mauern gehören zu den am besten erhaltenen römischen Befestigungen in Deutschland.\n\nMitten in der Altstadt sind lange Abschnitte der Kastellmauer mit Resten von Türmen zu sehen, und ein Archäologischer Park zeigt freigelegte Fundamente. Rund um den Marktplatz stehen die romanische Severuskirche, Fachwerkhäuser und Bauten aus späteren Jahrhunderten. Die Rheinpromenade lädt zum Spazieren ein.\n\nEine Sesselbahn fährt hinauf zum Gedeonseck, von dem man auf die große Rheinschleife und den Bopparder Hamm blickt, eine der bekanntesten Weinlagen am Mittelrhein. Vom Vierseenblick scheint der Rhein in vier Seen geteilt zu sein. Für Boppard sollte man etwa zwei Stunden einplanen.\n\nAn der A61 gibt es laut unserer Quelle zwei Tafeln für „Römerkastell Boppard“: bei Kilometer 243 in Fahrtrichtung Süden und bei Kilometer 248 in Fahrtrichtung Norden. Von der Autobahn bis Boppard sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 10,
+    "abstecher_index": 5,
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "unesco": true,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Boppard_Stadszicht_vanuit_het_noorden_1.jpg/1920px-Boppard_Stadszicht_vanuit_het_noorden_1.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Boppard_Stadszicht_vanuit_het_noorden_1.jpg",
+      "urheber": "RomkeHoekstra",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Boppard (Boppard Stadszicht vanuit het noorden 1)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Boppard",
+        "url": "https://de.wikipedia.org/wiki/Boppard"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1201",
+    "slug": "burg-rheinfels-st-goar",
+    "titel": "Burg Rheinfels St. Goar",
+    "schildtext": "Burg Rheinfels · St. Goar · im Welterbe Oberes Mittelrheintal",
+    "autobahn": "A61",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 248
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 254.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "burg",
+    "ort": "St. Goar",
+    "koordinaten_schild": {
+      "lat": 50.14969,
+      "lng": 7.59609,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.1541,
+      "lng": 7.7044
+    },
+    "beschreibung": "Die Burg Rheinfels liegt auf einem Bergrücken über St. Goar am linken Rheinufer, im UNESCO-Welterbe Oberes Mittelrheintal. Sie wurde 1245 von den Grafen von Katzenelnbogen gegründet, um Zoll vom Schiffsverkehr auf dem Rhein zu erheben, und später zur Festung ausgebaut. Sie war eine der größten Burganlagen am Mittelrhein.\n\n1797 wurde die Festung von französischen Revolutionstruppen gesprengt. Trotzdem ist die Ruine gewaltig: Man kann durch Höfe, Säle und Gewölbe streifen und den mächtigen Bergfried besteigen. Unter der Burg verlaufen lange Minengänge, in denen die Verteidiger früher Sprengladungen gegen Angreifer legen konnten; mit Taschenlampe kann man einen Teil davon erkunden. Ein Museum zeigt Modelle der Burg.\n\nVon den Mauern blickt man auf den Rhein, die Burg Katz am anderen Ufer und in Richtung Loreley. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nAn der A61 gibt es laut unserer Quelle zwei Tafeln für „Burg Rheinfels St. Goar“: bei Kilometer 248 in Fahrtrichtung Süden und bei Kilometer 254,3 in Fahrtrichtung Norden. Von der Autobahn bis St. Goar sind es nach unserer Schätzung rund 12 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 12,
+    "abstecher_min": 15,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": true,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Burg Rheinfels",
+        "url": "https://de.wikipedia.org/wiki/Burg_Rheinfels"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1202",
+    "slug": "burg-kastellaun",
+    "titel": "Burg Kastellaun",
+    "schildtext": "Burg Kastellaun",
+    "autobahn": "A61",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 254.1
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 261
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "burg",
+    "ort": "Kastellaun",
+    "koordinaten_schild": {
+      "lat": 50.09426,
+      "lng": 7.60378,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.0708,
+      "lng": 7.4383
+    },
+    "beschreibung": "Die Burg Kastellaun ist die Ruine einer Höhenburg auf dem Burgberg über der Stadt Kastellaun im Rhein-Hunsrück-Kreis. Sie war im Mittelalter ein Sitz der Grafen von Sponheim und mit der Stadtmauer verbunden, von der noch Teile erhalten sind.\n\nVon der Burg stehen noch Mauern, Reste der Wohnbauten und Kellergewölbe. Ein Teil der Anlage wurde wieder hergerichtet und wird für Veranstaltungen genutzt, und im Sommer finden auf dem Burggelände Feste und Konzerte statt. Vom Burgberg hat man einen weiten Blick über die Hochfläche des Hunsrücks.\n\nKastellaun ist eine kleine Stadt im Herzen des Hunsrücks mit einem Marktplatz und Geschäften. In der Umgebung laden Wälder und Wanderwege ein, und die Hängeseilbrücke Geierlay ist nicht weit entfernt. Für Reisende auf der A61 ist ein Spaziergang auf den Burgberg ein angenehmer kurzer Halt.\n\nAn der A61 gibt es laut unserer Quelle zwei Tafeln für „Burg Kastellaun“: bei Kilometer 254,1 in Fahrtrichtung Süden und bei Kilometer 261 in Fahrtrichtung Norden. Von der Autobahn bis Kastellaun sind es nach unserer Schätzung rund 18 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 18,
+    "abstecher_min": 17,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Kastellaun_Burg01.jpg/1920px-Kastellaun_Burg01.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Kastellaun_Burg01.jpg",
+      "urheber": "Achim Berg 09:22, 19 September 2007 (UTC)",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Burg Kastellaun (Kastellaun Burg01)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Burg Kastellaun",
+        "url": "https://de.wikipedia.org/wiki/Burg_Kastellaun"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1203",
+    "slug": "stadtmauer-oberwesel",
+    "titel": "Stadtmauer Oberwesel",
+    "schildtext": "Stadtmauer Oberwesel · im Welterbe Oberes Mittelrheintal",
+    "autobahn": "A61",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 260.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "stadt",
+    "ort": "Oberwesel",
+    "koordinaten_schild": {
+      "lat": 50.07197,
+      "lng": 7.62769,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.1111,
+      "lng": 7.7214
+    },
+    "beschreibung": "Oberwesel ist eine kleine Stadt am Mittelrhein im UNESCO-Welterbe Oberes Mittelrheintal. Sie wird auch Stadt der Türme genannt, denn ihre mittelalterliche Stadtmauer ist mit zahlreichen Türmen fast vollständig erhalten.\n\nEin Rundweg führt entlang der Mauer und auf einem Teil des Wehrgangs, vorbei an Türmen, die zum Teil bewohnt sind. Von dort hat man immer wieder schöne Blicke auf den Rhein und die Weinberge. In der Stadt stehen die Liebfrauenkirche, wegen ihrer roten Farbe auch Rote Kirche genannt, mit bedeutenden Altären, und die Martinskirche. Über Oberwesel thront die Schönburg, eine mittelalterliche Burg, die heute ein Hotel ist.\n\nOberwesel ist ein Weinort, und jedes Jahr findet ein Weinmarkt statt. Die Loreley liegt nur wenige Kilometer flussabwärts. Für einen Rundgang auf der Stadtmauer sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Stadtmauer Oberwesel“ steht laut unserer Quelle an der A61 bei Kilometer 260,4 in Fahrtrichtung Süden. Von der Autobahn bis Oberwesel sind es nach unserer Schätzung rund 13 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 13,
+    "abstecher_min": 14,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "unesco": true,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Oberwesel",
+        "url": "https://de.wikipedia.org/wiki/Oberwesel"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1204",
+    "slug": "bacharach-und-wernerkapelle",
+    "titel": "Bacharach und Wernerkapelle",
+    "schildtext": "Bacharach · Werner Kapelle · im Welterbe Oberes Mittelrheintal",
+    "autobahn": "A61",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 269.5
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 275
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "stadt",
+    "ort": "Bacharach",
+    "koordinaten_schild": {
+      "lat": 50.02109,
+      "lng": 7.67852,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.0611,
+      "lng": 7.7694
+    },
+    "beschreibung": "Bacharach ist eine kleine Stadt im UNESCO-Welterbe Oberes Mittelrheintal. Mit ihren Fachwerkhäusern, der Stadtmauer mit Türmen und den Weinbergen ringsum gilt sie als eine der romantischsten Städte am Rhein. Schon im Mittelalter war Bacharach ein bedeutender Umschlagplatz für Wein.\n\nÜber der Altstadt steht die Ruine der Wernerkapelle, eine gotische Kapelle aus rotem Sandstein, von der nur noch die filigranen Mauern und Fensterbögen erhalten sind. Sie wurde im 13. und 14. Jahrhundert gebaut und im 17. Jahrhundert schwer beschädigt. Gerade als Ruine wirkt sie besonders eindrucksvoll. Noch höher liegt die Burg Stahleck, die heute eine Jugendherberge beherbergt.\n\nIn der Altstadt stehen das Alte Haus, ein bekanntes Fachwerkhaus, und die evangelische Peterskirche. Ein Rundweg führt über die Stadtmauer. Für einen Bummel sollte man etwa zwei Stunden einplanen.\n\nAn der A61 gibt es laut unserer Quelle zwei Tafeln für „Bacharach und Wernerkapelle“: bei Kilometer 269,5 in Fahrtrichtung Süden und bei Kilometer 275 in Fahrtrichtung Norden. Von der Autobahn bis Bacharach sind es nach unserer Schätzung rund 18 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 18,
+    "abstecher_min": 18,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "unesco": true,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Bacharach1.jpg/1920px-Bacharach1.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bacharach1.jpg",
+      "urheber": "Peter Weller",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Bacharach (Bacharach1)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Bacharach",
+        "url": "https://de.wikipedia.org/wiki/Bacharach"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1205",
+    "slug": "schinderhannesturm-simmern",
+    "titel": "Schinderhannesturm Simmern",
+    "schildtext": "Schinderhannesturm Simmern",
+    "autobahn": "A61",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 270.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "museum",
+    "ort": "Simmern/Hunsrück",
+    "koordinaten_schild": {
+      "lat": 50.0387,
+      "lng": 7.64275,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.9833,
+      "lng": 7.5167
+    },
+    "beschreibung": "Simmern ist die Kreisstadt des Rhein-Hunsrück-Kreises. Ihr bekanntestes Bauwerk ist der Schinderhannesturm, ein Turm der früheren Stadtbefestigung, der nach dem berühmtesten Räuber des Hunsrücks benannt ist.\n\nJohannes Bückler, genannt Schinderhannes, trieb um 1800 im Hunsrück und an der Nahe mit seiner Bande sein Unwesen. Er überfiel Händler und Reisende und wurde vom Volk teils als Rebell bewundert. 1799 saß er in diesem Turm gefangen, konnte aber durch einen Sprung in die Tiefe fliehen. 1803 wurde er schließlich in Mainz hingerichtet. Seine Geschichte wurde in Büchern, Theaterstücken und Filmen erzählt.\n\nIm Neuen Schloss in Simmern zeigt das Hunsrück-Museum die Geschichte der Region, auch zum Schinderhannes. Die Stephanskirche birgt prächtige Grabmäler der Herzöge von Pfalz-Simmern. Für einen Besuch sollte man etwa eine Stunde einplanen.\n\nDie braune Tafel für „Schinderhannesturm Simmern“ steht laut unserer Quelle an der A61 bei Kilometer 270,5 in Fahrtrichtung Süden. Von der Autobahn bis Simmern/Hunsrück sind es nach unserer Schätzung rund 21 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 21,
+    "abstecher_min": 22,
+    "abstecher_index": 2,
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/12/Simmern_street_1.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Simmern_street_1.jpg",
+      "urheber": "Stan Shebs",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Simmern/Hunsrück (Simmern street 1)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Simmern/Hunsrück",
+        "url": "https://de.wikipedia.org/wiki/Simmern%2FHunsr%C3%BCck"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1206",
+    "slug": "stromburg",
+    "titel": "Stromburg",
+    "schildtext": "Stromburg",
+    "autobahn": "A61",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 281
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 284.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "burg",
+    "ort": "Stromberg (Hunsrück)",
+    "koordinaten_schild": {
+      "lat": 49.94678,
+      "lng": 7.79251,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.9429,
+      "lng": 7.776
+    },
+    "beschreibung": "Die Stromburg steht auf einem lang gestreckten Bergsporn über der kleinen Stadt Stromberg am Rand des Soonwalds, im Landkreis Bad Kreuznach. Sie wurde im Mittelalter errichtet und später zerstört; heute ist sie wieder aufgebaut und wird als Hotel und Restaurant genutzt.\n\nMit der Burg ist die Geschichte des Deutschen Michel verbunden. Michael von Obentraut war im Dreißigjährigen Krieg ein Reiterführer, der wegen seines Mutes so genannt wurde. Er stammte aus der Gegend, und ein Denkmal in Stromberg erinnert an ihn. Der Begriff Deutscher Michel wurde später zu einer Figur für den Deutschen schlechthin.\n\nStromberg selbst hat Reste der Stadtbefestigung und liegt im Guldenbachtal. Rund um den Ort führen Wanderwege in den Soonwald. Für einen Spaziergang zur Burg und durch das Städtchen sollte man etwa eine Stunde einplanen.\n\nAn der A61 gibt es laut unserer Quelle zwei Tafeln für „Stromburg“: bei Kilometer 281 in Fahrtrichtung Süden und bei Kilometer 284,9 in Fahrtrichtung Norden. Von der Autobahn bis Stromberg (Hunsrück) sind es nach unserer Schätzung rund 2 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 2,
+    "abstecher_min": 4,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Stromburg-mit-Kanone.jpg/1920px-Stromburg-mit-Kanone.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Stromburg-mit-Kanone.jpg",
+      "urheber": "CTHOE",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Stromburg (Stromburg mit Kanone)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Stromburg",
+        "url": "https://de.wikipedia.org/wiki/Stromburg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1207",
+    "slug": "orgel-art-museum-windesheim",
+    "titel": "Orgel ART Museum Windesheim",
+    "schildtext": "Orgel ART Museum Rhein-Nahe",
+    "autobahn": "A61",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 284.3
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 289.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "museum",
+    "ort": "Windesheim",
+    "koordinaten_schild": {
+      "lat": 49.92428,
+      "lng": 7.82903,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.9112,
+      "lng": 7.8194
+    },
+    "beschreibung": "Das Orgel ART Museum in Windesheim im Landkreis Bad Kreuznach ist ein Museum für Musikinstrumente, das sich vor allem der Orgel widmet. Es wurde von einer Orgelbauerfamilie gegründet, deren Werkstatt im Ort seit Generationen Orgeln baut.\n\nAuf rund 900 Quadratmetern sind über 30 Tasteninstrumente aus mehreren Jahrhunderten zu sehen: Kirchenorgeln, Hausorgeln, Harmonien, Cembali und mechanische Musikinstrumente. Viele von ihnen sind spielbar, und bei Führungen und Konzerten erklingen sie. Man erfährt, wie eine Orgel aufgebaut ist, wie die Pfeifen den Ton erzeugen und wie die Mechanik funktioniert.\n\nDas Museum ist ein ungewöhnliches Ziel für Musikfreunde und für alle, die einmal hinter die Fassade einer Orgel blicken möchten. Windesheim liegt in einem Weinbaugebiet an der Nahe. Für den Besuch sollte man ein bis zwei Stunden einplanen.\n\nAn der A61 gibt es laut unserer Quelle zwei Tafeln für „Orgel ART Museum Windesheim“: bei Kilometer 284,3 in Fahrtrichtung Süden und bei Kilometer 289,6 in Fahrtrichtung Norden. Von der Autobahn bis Windesheim sind es nach unserer Schätzung rund 10 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 10,
+    "abstecher_min": 7,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Orgelartmuseum2.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Orgelartmuseum2.jpg",
+      "urheber": "Bodoklecksel",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Orgel Art Museum (Orgelartmuseum2)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Orgel Art Museum",
+        "url": "https://de.wikipedia.org/wiki/Orgel_Art_Museum"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1208",
+    "slug": "nahetal",
+    "titel": "Nahetal",
+    "schildtext": "Nahetal",
+    "autobahn": "A61",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 284.8
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 288.8
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 297.2
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 300.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "natur",
+    "ort": "Bad Kreuznach",
+    "koordinaten_schild": {
+      "lat": 49.87,
+      "lng": 7.96058,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.83,
+      "lng": 7.85
+    },
+    "beschreibung": "Die Nahe ist ein linker Nebenfluss des Rheins, der im Saarland entspringt und bei Bingen in den Rhein mündet. Ihr Tal ist eines der vielfältigsten Weinanbaugebiete Deutschlands, mit Böden aus Vulkangestein, Schiefer, Sandstein und Kalk, die den Weinen ihren besonderen Charakter geben.\n\nRund um Bad Kreuznach und Bad Münster am Stein ist das Tal besonders eindrucksvoll. Hier ragt der Rotenfels auf, eine rund 200 Meter hohe Felswand aus rötlichem Vulkangestein, die zu den höchsten Steilwänden in Mitteleuropa außerhalb der Alpen gehört. Auf den Felsen stehen Burgruinen wie die Ebernburg und die Rheingrafenstein. Bad Kreuznach ist ein Kurort mit Salinen und Gradierwerken.\n\nFür einen Abstecher eignen sich eine Radtour auf dem Nahe-Radweg, eine Wanderung auf dem Nahesteig zu den Felsen oder eine Weinprobe in einem der Winzerorte.\n\nAn der A61 gibt es laut unserer Quelle vier Tafeln für „Nahetal“: bei Kilometer 284,8 in Fahrtrichtung Süden, bei Kilometer 288,8 in Fahrtrichtung Norden, bei Kilometer 297,2 in Fahrtrichtung Süden und bei Kilometer 300,9 in Fahrtrichtung Norden. Von der Autobahn bis Bad Kreuznach sind es nach unserer Schätzung rund 13 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 13,
+    "abstecher_min": 16,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1209",
+    "slug": "binger-maeuseturm",
+    "titel": "Binger Mäuseturm",
+    "schildtext": "Binger Mäuseturm · im Welterbe Oberes Mittelrheintal",
+    "autobahn": "A61",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 291.2
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 297.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "burg",
+    "ort": "Bingen am Rhein",
+    "koordinaten_schild": {
+      "lat": 49.93295,
+      "lng": 7.89109,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.9719,
+      "lng": 7.8808
+    },
+    "beschreibung": "Der Mäuseturm steht auf einer kleinen Insel im Rhein vor Bingerbrück, am Eingang zum UNESCO-Welterbe Oberes Mittelrheintal. Er war ein Wehr- und Wachturm, der zusammen mit der Burg Ehrenfels am anderen Ufer den Schiffsverkehr kontrollierte und Zoll erhob.\n\nUm den Turm rankt sich eine bekannte Sage. Der Mainzer Erzbischof Hatto soll in einer Hungersnot die Armen grausam behandelt haben und zur Strafe von Mäusen verfolgt worden sein. Er floh auf die Insel in den Turm, doch die Mäuse schwammen hinterher und fraßen ihn. Wahrscheinlich kommt der Name aber vom Wort Maut, also Zoll.\n\nDer Turm kann nur von außen betrachtet werden. Den schönsten Blick hat man vom Ufer in Bingen oder von einem Ausflugsschiff. In Bingen lohnen auch die Burg Klopp und der Park am Mäuseturm einen Besuch. Für einen Spaziergang am Ufer sollte man etwa eine Stunde einplanen.\n\nAn der A61 gibt es laut unserer Quelle zwei Tafeln für „Binger Mäuseturm“: bei Kilometer 291,2 in Fahrtrichtung Süden und bei Kilometer 297,3 in Fahrtrichtung Norden. Von der Autobahn bis Bingen am Rhein sind es nach unserer Schätzung rund 10 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 10,
+    "abstecher_min": 14,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": true,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Bingen_am_Rhein_-_Mouse_Tower_-_20240606013442.jpg/1920px-Bingen_am_Rhein_-_Mouse_Tower_-_20240606013442.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bingen_am_Rhein_-_Mouse_Tower_-_20240606013442.jpg",
+      "urheber": "Gillfoto",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Binger Mäuseturm (Bingen am Rhein   Mouse Tower   20240606013442)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Binger Mäuseturm",
+        "url": "https://de.wikipedia.org/wiki/Binger_M%C3%A4useturm"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1210",
+    "slug": "brueckenhaeuser-bad-kreuznach",
+    "titel": "Brückenhäuser Bad Kreuznach",
+    "schildtext": "Brückenhäuser Bad Kreuznach",
+    "autobahn": "A61",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 296.5
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 303.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "stadt",
+    "ort": "Bad Kreuznach",
+    "koordinaten_schild": {
+      "lat": 49.87966,
+      "lng": 7.95149,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.8447,
+      "lng": 7.8578
+    },
+    "beschreibung": "Bad Kreuznach ist die Kreisstadt des gleichnamigen Landkreises an der Nahe. Ihr Wahrzeichen sind die Brückenhäuser auf der Alten Nahebrücke, einer Steinbrücke aus dem 14. Jahrhundert, die die Nahe und einen Seitenarm überquert.\n\nAuf den Pfeilern der Brücke stehen seit dem 15. Jahrhundert Häuser, die über das Wasser hinausragen. Sie gehören zu den wenigen erhaltenen Brücken mit Häusern auf der Welt. Mit ihren Fachwerkfassaden und Erkern über dem Fluss sind sie ein beliebtes Fotomotiv. In einem der Häuser ist ein Museum zur Stadtgeschichte untergebracht.\n\nBad Kreuznach ist außerdem ein Kurort mit Salinen und Gradierwerken im Salinental, an denen man salzhaltige Luft atmen kann. Die Neustadt hat Fachwerkhäuser, und im Kurviertel stehen Bauten aus der Kaiserzeit. Für einen Bummel über die Brücke und durch die Altstadt sollte man ein bis zwei Stunden einplanen.\n\nAn der A61 gibt es laut unserer Quelle zwei Tafeln für „Brückenhäuser Bad Kreuznach“: bei Kilometer 296,5 in Fahrtrichtung Süden und bei Kilometer 303,5 in Fahrtrichtung Norden. Von der Autobahn bis Bad Kreuznach sind es nach unserer Schätzung rund 11 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 11,
+    "abstecher_min": 13,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Alte_Nahebr%C3%BCcke_in_Bad_Kreuznach.jpg/1920px-Alte_Nahebr%C3%BCcke_in_Bad_Kreuznach.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Alte_Nahebr%C3%BCcke_in_Bad_Kreuznach.jpg",
+      "urheber": "Jörg Braukmann",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Alte Nahebrücke (Bad Kreuznach) (Alte Nahebrücke in Bad Kreuznach)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Alte Nahebrücke (Bad Kreuznach)",
+        "url": "https://de.wikipedia.org/wiki/Alte_Nahebr%C3%BCcke_(Bad_Kreuznach)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1211",
+    "slug": "klosterkirche-pfaffen-schwabenheim",
+    "titel": "Klosterkirche Pfaffen-Schwabenheim",
+    "schildtext": "ehem. Klosterkirche · Pfaffen-Schwabenheim",
+    "autobahn": "A61",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 301
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 309.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "kirche",
+    "ort": "Pfaffen-Schwabenheim",
+    "koordinaten_schild": {
+      "lat": 49.85801,
+      "lng": 7.97188,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.85,
+      "lng": 7.9534
+    },
+    "beschreibung": "Pfaffen-Schwabenheim ist eine kleine Gemeinde im Landkreis Bad Kreuznach am Übergang vom Nahetal nach Rheinhessen. Hier stand vom Mittelalter bis zum 16. Jahrhundert ein Stift der Augustiner-Chorherren, dem der Ort seinen Namenszusatz verdankt.\n\nErhalten ist die Stiftskirche St. Mariä Himmelfahrt, im Ort Klosterkirche genannt. Sie verbindet Bauteile aus der Romanik und Gotik: Der romanische Chor mit seinen Rundbögen und Kapitellen stammt aus dem 12. Jahrhundert, andere Teile wurden später verändert. Das Innere ist barock ausgestattet. Die Kirche steht unter Denkmalschutz und gehört zu den bedeutenden mittelalterlichen Kirchen in der Region.\n\nPfaffen-Schwabenheim ist ein ruhiger Weinort mit kleinen Gassen. Rund um den Ort liegen Weinberge und Felder. Für Reisende auf der A61 ist die Kirche ein stiller, kurzer Halt.\n\nAn der A61 gibt es laut unserer Quelle zwei Tafeln für „Klosterkirche Pfaffen-Schwabenheim“: bei Kilometer 301 in Fahrtrichtung Süden und bei Kilometer 309,5 in Fahrtrichtung Norden. Von der Autobahn bis Pfaffen-Schwabenheim sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Kirche_Pfaffen-Schwabenheim-2.jpg/1920px-Kirche_Pfaffen-Schwabenheim-2.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Kirche_Pfaffen-Schwabenheim-2.jpg",
+      "urheber": "Kirche_Pfaffen-Schwabenheim.JPG : Nahefoto 16:59, 1 January 2008 (UTC) derivative work: Rabanus Flavus",
+      "lizenz": "Public domain",
+      "alt": "Foto: Stiftskirche (Pfaffen-Schwabenheim) (Kirche Pfaffen Schwabenheim 2)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Stiftskirche (Pfaffen-Schwabenheim)",
+        "url": "https://de.wikipedia.org/wiki/Stiftskirche_(Pfaffen-Schwabenheim)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1212",
+    "slug": "rheinhessen",
+    "titel": "Rheinhessen",
+    "schildtext": "Rheinhessen",
+    "autobahn": "A61",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 303.6
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 334
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "natur",
+    "ort": "Rheinhessen",
+    "koordinaten_schild": {
+      "lat": 49.78993,
+      "lng": 8.09171,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.8,
+      "lng": 8.1
+    },
+    "beschreibung": "Rheinhessen liegt im Nordwesten des Oberrheingrabens, im großen Knie, das der Rhein zwischen Worms, Mainz und Bingen beschreibt. Mit rund 1300 Quadratkilometern ist es das größte Weinanbaugebiet Deutschlands. Wegen seiner sanften Hügel wird es auch Land der tausend Hügel genannt.\n\nWeinberge, Felder und Obstbäume prägen die Landschaft, dazwischen liegen Winzerdörfer mit Kirchen und Weingütern. In den Weinbergen stehen kleine Wingertshäuschen, und an vielen Orten gibt es Straußwirtschaften und Weinfeste. Angebaut werden Riesling, Silvaner, Müller-Thurgau und Burgundersorten. Die Städte Mainz, Worms und Alzey bieten Dome, Kirchen und Museen.\n\nFür einen Abstecher eignen sich eine Wanderung auf dem Rheinterrassenweg oder einem der Hiwweltouren, eine Weinprobe oder eine Radtour durch die Hügel. Die A61 führt mitten durch Rheinhessen.\n\nAn der A61 gibt es laut unserer Quelle zwei Tafeln für „Rheinhessen“: bei Kilometer 303,6 in Fahrtrichtung Süden und bei Kilometer 334 in Fahrtrichtung Norden. Von der Autobahn bis Rheinhessen sind es nach unserer Schätzung rund 2 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 2,
+    "abstecher_min": 9,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Rheinhessen-selztal-bei-dolgesheim-d-schmidt-10-2002.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Rheinhessen-selztal-bei-dolgesheim-d-schmidt-10-2002.jpg",
+      "urheber": "Dirk Schmidt (Celsius auf Wikivoyage)",
+      "lizenz": "CC BY-SA 1.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/1.0",
+      "alt": "Foto: Rheinhessen (Rheinhessen selztal bei dolgesheim d schmidt 10 2002)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Rheinhessen",
+        "url": "https://de.wikipedia.org/wiki/Rheinhessen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1213",
+    "slug": "wallfahrtskirche-armsheim",
+    "titel": "Wallfahrtskirche Armsheim",
+    "schildtext": "ehem. Wallfahrtskirche Armsheim",
+    "autobahn": "A61",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 313.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "kirche",
+    "ort": "Armsheim",
+    "koordinaten_schild": {
+      "lat": 49.80673,
+      "lng": 8.05114,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.808,
+      "lng": 8.0575
+    },
+    "beschreibung": "Armsheim ist eine Gemeinde im Landkreis Alzey-Worms in Rheinhessen. Die Kirche Zum Heiligen Blut Christi war im Mittelalter eine bekannte Wallfahrtskirche, zu der Pilger aus weitem Umkreis kamen. Heute ist sie eine evangelische Kirche und steht unter Denkmalschutz.\n\nDie Kirche ist ein spätgotischer Bau aus dem 15. Jahrhundert. Bemerkenswert sind ihr hoher, lichter Chor mit schönen Gewölben und das Maßwerk der Fenster. Im Inneren sind Grabplatten, Reste von Wandmalereien und eine historische Orgel erhalten. Für eine Dorfkirche ist sie ungewöhnlich groß und prächtig, ein Zeichen für die Bedeutung, die die Wallfahrt einst hatte.\n\nArmsheim liegt inmitten der Weinberge Rheinhessens, und rund um den Ort laden Wege zu Spaziergängen ein. Für Reisende auf der A61 ist die Kirche ein ruhiger, kurzer Halt.\n\nDie braune Tafel für „Wallfahrtskirche Armsheim“ steht laut unserer Quelle an der A61 bei Kilometer 313,8 in Fahrtrichtung Süden. Von der Autobahn bis Armsheim sind es nach unserer Schätzung rund 10 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 10,
+    "abstecher_min": 8,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Armsheim_%E2%80%93_ev._Kirche.jpg/1920px-Armsheim_%E2%80%93_ev._Kirche.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Armsheim_%E2%80%93_ev._Kirche.jpg",
+      "urheber": "giggel",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Zum Heilgen Blut Christi (Armsheim – ev. Kirche)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Zum Heilgen Blut Christi",
+        "url": "https://de.wikipedia.org/wiki/Zum_Heilgen_Blut_Christi"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1214",
+    "slug": "schloss-alzey",
+    "titel": "Schloss Alzey",
+    "schildtext": "Schloss Alzey",
+    "autobahn": "A61",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 318.7
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 324.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "burg",
+    "ort": "Alzey",
+    "koordinaten_schild": {
+      "lat": 49.75435,
+      "lng": 8.12551,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.746,
+      "lng": 8.1137
+    },
+    "beschreibung": "Alzey ist eine Kreisstadt in Rheinhessen und wird auch Volkerstadt genannt, nach Volker von Alzey, dem Spielmann und Helden aus dem Nibelungenlied. Über der Altstadt steht das Alzeyer Schloss, das aus einer Burg hervorging, die vermutlich schon zur Stauferzeit entstand.\n\nIm 15. Jahrhundert wurde die Burg zu einem Schloss der Kurfürsten von der Pfalz ausgebaut. Nach der Zerstörung im Pfälzischen Erbfolgekrieg Ende des 17. Jahrhunderts stand sie lange als Ruine, bis sie im 20. Jahrhundert wiederaufgebaut wurde. Heute dient das Schloss als Amtsgericht und ist deshalb nur von außen und im Hof zugänglich.\n\nDie Altstadt von Alzey hat Fachwerkhäuser, einen Marktplatz und Reste der Stadtmauer. Im Museum der Stadt sieht man Funde aus der Römerzeit, als Alzey ein Kastell war. Für einen Bummel durch die Altstadt sollte man ein bis zwei Stunden einplanen.\n\nAn der A61 gibt es laut unserer Quelle zwei Tafeln für „Schloss Alzey“: bei Kilometer 318,7 in Fahrtrichtung Süden und bei Kilometer 324,2 in Fahrtrichtung Norden. Von der Autobahn bis Alzey sind es nach unserer Schätzung rund 2 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 2,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Alzeyer Schloss",
+        "url": "https://de.wikipedia.org/wiki/Alzeyer_Schloss"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1215",
+    "slug": "basilika-st-lambert-bechtheim",
+    "titel": "Basilika St. Lambert Bechtheim",
+    "schildtext": "Basilika Bechtheim",
+    "autobahn": "A61",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 328.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "kirche",
+    "ort": "Bechtheim",
+    "koordinaten_schild": {
+      "lat": 49.68859,
+      "lng": 8.23991,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.7281,
+      "lng": 8.2961
+    },
+    "beschreibung": "Bechtheim ist ein Weinort im Landkreis Alzey-Worms in Rheinhessen. Am Rand des Dorfes steht die Basilika St. Lambert, eine romanische Kirche, die zu den bedeutendsten mittelalterlichen Dorfkirchen in Rheinhessen gehört.\n\nDie dreischiffige Pfeilerbasilika stammt in ihren ältesten Teilen aus dem 11. und 12. Jahrhundert. Sie ist schlicht und eindrucksvoll, mit einem wuchtigen Westturm. Im Inneren wurden mittelalterliche Wandmalereien freigelegt, die Heilige und biblische Szenen zeigen. Die Kirche wird von der katholischen Gemeinde genutzt und ist für Besucher zugänglich.\n\nRund um die Kirche liegt ein alter Friedhof, und von dort hat man einen Blick über die Weinberge. Bechtheim ist ein ruhiger Ort mit Weingütern und Straußwirtschaften. Für Reisende auf der A61 ist die Basilika ein kurzer Halt, der sich gut mit einer Weinprobe verbinden lässt.\n\nDie braune Tafel für „Basilika St. Lambert Bechtheim“ steht laut unserer Quelle an der A61 bei Kilometer 328,2 in Fahrtrichtung Süden. Von der Autobahn bis Bechtheim sind es nach unserer Schätzung rund 12 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 12,
+    "abstecher_min": 12,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Basilika_St._Lambert.JPG/1920px-Basilika_St._Lambert.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Basilika_St._Lambert.JPG",
+      "urheber": "Symposiarch",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: St. Lambert (Bechtheim) (Basilika St. Lambert)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: St. Lambert (Bechtheim)",
+        "url": "https://de.wikipedia.org/wiki/St._Lambert_(Bechtheim)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1216",
+    "slug": "fleckenmauer-dalsheim",
+    "titel": "Fleckenmauer Dalsheim",
+    "schildtext": "Fleckenmauer Flörsheim-Dalsheim",
+    "autobahn": "A61",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 329.2
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 340.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "stadt",
+    "ort": "Flörsheim-Dalsheim",
+    "koordinaten_schild": {
+      "lat": 49.68653,
+      "lng": 8.24316,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.663,
+      "lng": 8.2057
+    },
+    "beschreibung": "Dalsheim ist ein Ortsteil von Flörsheim-Dalsheim im Landkreis Alzey-Worms. Der Ort ist von der Fleckenmauer umgeben, einer spätmittelalterlichen Befestigung, die als einzige fast vollständig erhaltene Ortsbefestigung in Rheinhessen gilt.\n\nDie Mauer umschließt den alten Ortskern auf einer Länge von rund einem Kilometer. In sie sind mehrere Türme eingebaut, und an einigen Stellen kann man auf der Mauer entlanggehen. Weil Dalsheim kein Stadtrecht hatte, sondern ein Flecken war, also ein größeres Dorf mit Marktrecht, heißt die Mauer Fleckenmauer. Innerhalb der Mauer stehen Fachwerkhäuser, Weingüter und eine Kirche.\n\nEin Rundweg führt außen an der Mauer entlang und durch die Weinberge, von denen man einen schönen Blick auf den befestigten Ort hat. Für einen Spaziergang sollte man etwa eine Stunde einplanen.\n\nAn der A61 gibt es laut unserer Quelle zwei Tafeln für „Fleckenmauer Dalsheim“: bei Kilometer 329,2 in Fahrtrichtung Süden und bei Kilometer 340,2 in Fahrtrichtung Norden. Von der Autobahn bis Flörsheim-Dalsheim sind es nach unserer Schätzung rund 11 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 11,
+    "abstecher_min": 9,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Fleckenmauer-Dalsheim-05.JPG/1920px-Fleckenmauer-Dalsheim-05.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Fleckenmauer-Dalsheim-05.JPG",
+      "urheber": "Immanuel Giel",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Fleckenmauer (Dalsheim) (Fleckenmauer Dalsheim 05)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Fleckenmauer (Dalsheim)",
+        "url": "https://de.wikipedia.org/wiki/Fleckenmauer_(Dalsheim)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1217",
+    "slug": "gemuesegarten-rheinpfalz",
+    "titel": "Gemüsegarten RheinPfalz",
+    "schildtext": "Gemüsegarten RheinPfalz",
+    "autobahn": "A61",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 347.6
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 373.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "natur",
+    "ort": "Vorderpfalz",
+    "koordinaten_schild": {
+      "lat": 49.48111,
+      "lng": 8.31221,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.42,
+      "lng": 8.36
+    },
+    "beschreibung": "Die Vorderpfalz zwischen Ludwigshafen, Speyer und Frankenthal gehört zu den größten Gemüseanbaugebieten Deutschlands. Unter dem Namen Gemüsegarten RheinPfalz weist eine Tafel an der A61 auf diese Landschaft hin, durch die die Autobahn führt.\n\nDank des milden Klimas, der fruchtbaren Böden der Rheinebene und der Möglichkeit zur Bewässerung wächst hier fast das ganze Jahr Gemüse. Auf großen Feldern werden Salate, Radieschen, Kohl, Möhren, Zwiebeln, Spargel und viele andere Sorten angebaut, oft unter Folien oder Vlies, damit sie früher reifen. Ein großer Teil des Gemüses in deutschen Supermärkten stammt von hier. In Hofläden kann man frisch geerntetes Gemüse kaufen.\n\nFür einen Abstecher eignen sich eine Radtour durch die Felder, ein Einkauf in einem Hofladen oder ein Besuch eines der Feste, etwa zur Spargelzeit.\n\nAn der A61 gibt es laut unserer Quelle zwei Tafeln für „Gemüsegarten RheinPfalz“: bei Kilometer 347,6 in Fahrtrichtung Süden und bei Kilometer 373,1 in Fahrtrichtung Norden. Von der Autobahn bis Vorderpfalz sind es nach unserer Schätzung rund 13 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 13,
+    "abstecher_min": 10,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1218",
+    "slug": "hockenheimring",
+    "titel": "Hockenheimring",
+    "schildtext": "Hockenheimring · Baden-Württemberg",
+    "autobahn": "A61",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 382.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Baden-Württemberg",
+    "kategorie": "industrie",
+    "ort": "Hockenheim",
+    "koordinaten_schild": {
+      "lat": 49.3306,
+      "lng": 8.50459,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.3277,
+      "lng": 8.5659
+    },
+    "beschreibung": "Der Hockenheimring ist eine Motorsport-Rennstrecke in Hockenheim südlich von Mannheim. Er wurde 1932 eröffnet, zunächst als Teststrecke, und gehört heute zu den bekanntesten Rennstrecken Deutschlands. Über Jahrzehnte fand hier immer wieder der Große Preis von Deutschland der Formel 1 statt.\n\nDie Strecke wurde mehrfach umgebaut. Früher führte sie mit langen Geraden durch den Wald, heute ist sie kürzer und kurvenreicher, mit einem großen Motodrom, dessen Tribünen Zehntausende Zuschauer fassen. Neben Formel-1-Rennen finden hier Tourenwagenrennen, Motorradrennen, Dragster-Wettbewerbe und große Konzerte statt. An manchen Tagen kann man selbst Fahrten auf der Strecke buchen.\n\nAm Ring liegt das Motor-Sport-Museum mit Rennwagen und Motorrädern aus vielen Jahrzehnten. Auch an rennfreien Tagen lohnt sich ein Besuch für Motorsportfans. Man sollte etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Hockenheimring“ steht laut unserer Quelle an der A61 bei Kilometer 382,7 in Fahrtrichtung Süden. Von der Autobahn bis Hockenheim sind es nach unserer Schätzung rund 10 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 10,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Kimi_Raikkonen_-_Turn_1_of_the_Hockenheimring_-_2014_German_Grand_Prix.jpg/1920px-Kimi_Raikkonen_-_Turn_1_of_the_Hockenheimring_-_2014_German_Grand_Prix.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Kimi_Raikkonen_-_Turn_1_of_the_Hockenheimring_-_2014_German_Grand_Prix.jpg",
+      "urheber": "Justin LaBerge",
+      "lizenz": "CC BY 2.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt": "Foto: Hockenheimring Baden-Württemberg (Kimi Raikkonen   Turn 1 of the Hockenheimring   2014 German Grand Prix)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Hockenheimring Baden-Württemberg",
+        "url": "https://de.wikipedia.org/wiki/Hockenheimring_Baden-W%C3%BCrttemberg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1219",
+    "slug": "goldener-hut-von-schifferstadt",
+    "titel": "Goldener Hut von Schifferstadt",
+    "schildtext": "Goldener Hut Schifferstadt",
+    "autobahn": "A61",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 368.1
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 370.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "museum",
+    "ort": "Schifferstadt",
+    "koordinaten_schild": {
+      "lat": 49.353,
+      "lng": 8.41995,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.4,
+      "lng": 8.3664
+    },
+    "beschreibung": "1835 fanden Bauern bei Feldarbeiten auf einem Acker bei Schifferstadt im Rhein-Pfalz-Kreis einen ungewöhnlichen Gegenstand: einen hohen, kegelförmigen Hut aus dünnem Goldblech. Der Goldene Hut von Schifferstadt stammt aus der Bronzezeit und ist über 3000 Jahre alt.\n\nDer Hut ist mit Ringen und Kreisen verziert, die wahrscheinlich Sonne und Gestirne darstellen. Forscher vermuten, dass solche Goldhüte bei religiösen Zeremonien getragen wurden und vielleicht sogar als Kalender dienten, um den Lauf von Sonne und Mond zu berechnen. Nur vier dieser Goldhüte sind weltweit bekannt; der aus Schifferstadt war der erste, der gefunden wurde.\n\nDas Original befindet sich im Historischen Museum der Pfalz in Speyer. In Schifferstadt erinnern eine Nachbildung und ein Denkmal am Fundort an den Hut. Speyer mit seinem Dom ist nur wenige Kilometer entfernt.\n\nAn der A61 gibt es laut unserer Quelle zwei Tafeln für „Goldener Hut von Schifferstadt“: bei Kilometer 368,1 in Fahrtrichtung Süden und bei Kilometer 370,8 in Fahrtrichtung Norden. Von der Autobahn bis Schifferstadt sind es nach unserer Schätzung rund 10 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 10,
+    "abstecher_min": 10,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Speyer_%28DerHexer%29_2010-12-19_054.jpg/1920px-Speyer_%28DerHexer%29_2010-12-19_054.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Speyer_(DerHexer)_2010-12-19_054.jpg",
+      "urheber": "DerHexer , Wikimedia Commons",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Goldener Hut von Schifferstadt (Speyer (DerHexer) 2010 12 19 054)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Goldener Hut von Schifferstadt",
+        "url": "https://de.wikipedia.org/wiki/Goldener_Hut_von_Schifferstadt"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
   }
 ]
