@@ -1,0 +1,76 @@
+[
+  {
+    "kandidaten": [
+      "klassizismus-in-oldenburg"
+    ],
+    "titel": "Klassizismus in Oldenburg",
+    "kategorie": "stadt",
+    "ort": "Oldenburg (Oldb)",
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "beschreibung": "Oldenburg war bis 1918 Residenzstadt der Herzöge und Großherzöge von Oldenburg. Im frühen 19. Jahrhundert, als die Stadt nach dem Abriss der Festungswälle wuchs, entstanden zahlreiche Bauten im Stil des Klassizismus. Darauf weist die Tafel hin; das Stadtbild Oldenburgs gilt als eines der geschlossensten klassizistischen Ensembles in Norddeutschland.\n\nTypisch sind schlichte, helle Gebäude mit Säulen, Giebeln und strengen Proportionen nach dem Vorbild der Antike. Dazu gehören die Lambertikirche, die von außen gotisch wirkt, innen aber einen runden klassizistischen Kirchenraum besitzt, das Peter Friedrich Ludwigs Hospital, die Hauptwache, das Prinzenpalais und viele Bürgerhäuser am Damm und in der Gartenstraße. Der Schlossgarten wurde zur gleichen Zeit als englischer Landschaftspark angelegt.\n\nEin Spaziergang führt vom Schloss über den Schlossplatz durch die Innenstadt und die angrenzenden Villenviertel. Für einen Rundgang sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "tier-freizeitpark-jaderberg"
+    ],
+    "titel": "Jaderpark Jaderberg",
+    "kategorie": "natur",
+    "ort": "Jade-Jaderberg",
+    "besuchsdauer": "ein Tag",
+    "eintritt": true,
+    "beschreibung": "Der Jaderpark in Jaderberg im Landkreis Wesermarsch ist ein Tier- und Freizeitpark in Privatbesitz. Er entstand aus einem kleinen Tierpark und wurde über Jahrzehnte ausgebaut. Heute verbindet er einen Zoo mit Fahrgeschäften und Spielplätzen und ist ein beliebtes Ausflugsziel für Familien im Nordwesten.\n\nIm historischen Teil des Parks leben Tiere aus vielen Teilen der Welt, darunter Großkatzen, Affen, Kamele, Strauße und Bauernhoftiere. In Streichelgehegen können Kinder Ziegen und Schafe füttern. Daneben gibt es Fahrgeschäfte wie eine Achterbahn, Wasserbahnen und Karussells, die sich vor allem an jüngere Kinder richten, sowie große Spiellandschaften.\n\nDer Park liegt in einem alten Baumbestand, sodass man auch an warmen Tagen Schatten findet. Öffnungszeiten und Saison sollte man vor dem Besuch prüfen. Für den Besuch sollte man einen ganzen Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "weites-land-und-meer-friesland-an-der-nordsee"
+    ],
+    "titel": "Friesland an der Nordsee",
+    "kategorie": "natur",
+    "ort": "Jever",
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 53.57,
+      "lng": 7.95
+    },
+    "bundesland": "Niedersachsen",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "artikel": {
+      "titel": "Landkreis Friesland",
+      "url": "https://de.wikipedia.org/wiki/Landkreis_Friesland"
+    },
+    "beschreibung": "Die Tafel wirbt mit dem Motto Weites Land und Meer für den Landkreis Friesland an der Nordseeküste, nordwestlich von Wilhelmshaven. Kreisstadt ist Jever, bekannt für sein Schloss und seine Brauerei. Zum Landkreis gehören außerdem Varel, Schortens, Zetel, das Wangerland und die Insel Wangerooge.\n\nDie Landschaft ist flach und weit, mit grünen Marschwiesen, Gräben, Deichen und alten Dörfern auf Warften. Im Wangerland liegen Badeorte wie Hooksiel, Horumersiel und Schillig mit Grünstränden und Sandstränden am Wattenmeer, das zum UNESCO-Welterbe gehört. Von Harlesiel fahren Fähren nach Wangerooge.\n\nSehenswert sind das Schloss Jever mit dem Schlossmuseum, die Kirchen auf den Warften, Windmühlen und der Hafen von Hooksiel. Am Jadebusen bei Dangast lässt sich das Watt erkunden. Radwege führen am Deich entlang. Für einen Abstecher sollte man einen ganzen Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "deutsches-marinemuseum"
+    ],
+    "titel": "Deutsches Marinemuseum Wilhelmshaven",
+    "kategorie": "museum",
+    "ort": "Wilhelmshaven",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "beschreibung": "Das Deutsche Marinemuseum in Wilhelmshaven zeigt die Geschichte der deutschen Marine seit 1848. Wilhelmshaven wurde im 19. Jahrhundert als preußischer Kriegshafen an der Nordsee gegründet und ist bis heute der größte Stützpunkt der Deutschen Marine. Das Museum liegt am Südstrand in Hallen der früheren Marinewerft.\n\nDie Ausstellung erzählt von Kaiserlicher Marine, Reichsmarine, Kriegsmarine, Volksmarine der DDR und Bundesmarine. Dabei geht es nicht nur um Schiffe und Technik, sondern auch um das Leben der Matrosen, um Kriege und ihre Folgen. Ein Schwerpunkt liegt auf der Rolle der Marine in der Gesellschaft.\n\nBesonders beliebt sind die Museumsschiffe im Freigelände, die man betreten kann: ein Zerstörer, ein Minenjagdboot und ein U-Boot, durch dessen enge Röhre man sich zwängt. Dazu kommen Schnellboote und Bordgeschütze. Für den Besuch sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "marine-und-hafenstadt-wilhelmshaven"
+    ],
+    "titel": "Marine- und Hafenstadt Wilhelmshaven",
+    "kategorie": "stadt",
+    "ort": "Wilhelmshaven",
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "koordinaten_ziel": {
+      "lat": 53.515,
+      "lng": 8.12
+    },
+    "bundesland": "Niedersachsen",
+    "artikel": {
+      "titel": "Wilhelmshaven",
+      "url": "https://de.wikipedia.org/wiki/Wilhelmshaven"
+    },
+    "beschreibung": "Wilhelmshaven liegt am Jadebusen an der Nordsee und wurde 1869 als preußischer Kriegshafen gegründet. Die Stadt ist bis heute vom Meer und von der Marine geprägt: Sie ist der größte Stützpunkt der Deutschen Marine, und der JadeWeserPort ist Deutschlands einziger Tiefwasser-Containerhafen, an dem die größten Schiffe der Welt anlegen können.\n\nAm Südstrand, einem der wenigen Strände in Deutschland mit Südausrichtung, liegen Cafés, eine Promenade und die maritimen Museen. Dazu gehören das Deutsche Marinemuseum mit begehbaren Schiffen, das Wattenmeer-Besucherzentrum, das über den Nationalpark informiert, und das Küstenmuseum. Die Kaiser-Wilhelm-Brücke, eine große Drehbrücke aus Stahl, ist das Wahrzeichen der Stadt.\n\nVon Wilhelmshaven aus fahren Ausflugsschiffe zu Hafenrundfahrten und zu den Seehundbänken. Der Rathausturm im Backsteinexpressionismus ist ein weiteres markantes Bauwerk. Für einen Besuch sollte man einen halben Tag einplanen."
+  }
+]
