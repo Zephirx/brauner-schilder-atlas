@@ -90934,5 +90934,1036 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1635",
+    "slug": "naturpark-schwalm-nette",
+    "titel": "Naturpark Schwalm-Nette",
+    "schildtext": "Naturpark Schwalm-Nette",
+    "autobahn": "A52",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 5.7
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 17
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "natur",
+    "ort": "Brüggen",
+    "koordinaten_schild": {
+      "lat": 51.20763,
+      "lng": 6.21488,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.25,
+      "lng": 6.2
+    },
+    "beschreibung": "Der Naturpark Schwalm-Nette liegt im Westen von Nordrhein-Westfalen an der Grenze zu den Niederlanden und ist rund 435 Quadratkilometer groß. Er ist Teil des grenzüberschreitenden Naturparks Maas-Schwalm-Nette und umfasst die Täler der kleinen Flüsse Schwalm und Nette.\n\nTypisch für die Landschaft sind Seen, Bruchwälder, Heiden und Moore. Die Krickenbecker Seen und die Netteseen entstanden durch Torfabbau und sind heute wertvolle Lebensräume für Wasservögel. In den Bruchwäldern wachsen Erlen auf nassem Boden, und in den Heiden blüht im Spätsommer das Heidekraut. Dazwischen liegen kleine Orte mit Backsteinhäusern, Windmühlen und Wasserburgen.\n\nDer Naturpark ist flach und eignet sich gut zum Radfahren und Wandern; viele Wege führen auch in die Niederlande. Orte wie Brüggen, Nettetal und Schwalmtal sind gute Ausgangspunkte. Für einen Abstecher sollte man einen halben Tag einplanen.\n\nAn der A52 gibt es laut unserer Quelle zwei Tafeln für „Naturpark Schwalm-Nette“: bei Kilometer 5,7 in Fahrtrichtung Osten und bei Kilometer 17 in Fahrtrichtung Westen. Von der Autobahn bis Brüggen sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/DSC_0033Birken_im_Brachter_Wald%2C_Naturpark_Maas-Schwalm-Nette.jpg/1920px-DSC_0033Birken_im_Brachter_Wald%2C_Naturpark_Maas-Schwalm-Nette.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:DSC_0033Birken_im_Brachter_Wald,_Naturpark_Maas-Schwalm-Nette.jpg",
+      "urheber": "Monika boncuk",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Naturpark Schwalm-Nette (DSC 0033Birken im Brachter Wald, Naturpark Maas Schwalm Nette)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Naturpark Schwalm-Nette",
+        "url": "https://de.wikipedia.org/wiki/Naturpark_Schwalm-Nette"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1636",
+    "slug": "burg-brueggen",
+    "titel": "Burg Brüggen",
+    "schildtext": "Burg Brüggen",
+    "autobahn": "A52",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 7.1
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 12
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "burg",
+    "ort": "Brüggen",
+    "koordinaten_schild": {
+      "lat": 51.20582,
+      "lng": 6.166,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.2403,
+      "lng": 6.1859
+    },
+    "beschreibung": "Die Burg Brüggen ist eine Wasserburg im Südosten der Gemeinde Brüggen am Niederrhein. Sie war die bedeutendste Burg der Herzöge von Jülich im Norden ihres Landes und sicherte die Grenze zum benachbarten Geldern. Die Anlage stammt aus dem Mittelalter und wurde mehrfach zerstört und wieder aufgebaut.\n\nErhalten sind der mächtige Torturm, Teile der Ringmauer und das Haupthaus aus Backstein, umgeben von einem Wassergraben. Heute ist in der Burg das Jagd- und Naturkundemuseum untergebracht, das Tiere und Lebensräume des Niederrheins, die Geschichte der Jagd und das Leben im Naturpark Schwalm-Nette vorstellt.\n\nBrüggen selbst ist ein hübscher Ort mit einem Kreuzherrenkloster, Backsteinhäusern und einer alten Wassermühle an der Schwalm. Rund um den Ort führen Rad- und Wanderwege durch den Naturpark. Für Burg und Ortskern sollte man ein bis zwei Stunden einplanen.\n\nAn der A52 gibt es laut unserer Quelle zwei Tafeln für „Burg Brüggen“: bei Kilometer 7,1 in Fahrtrichtung Osten und bei Kilometer 12 in Fahrtrichtung Westen. Von der Autobahn bis Brüggen sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/0c/BurgBrueggenFront.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:BurgBrueggenFront.jpg",
+      "urheber": "sodele",
+      "lizenz": "CC BY-SA 2.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt": "Foto: Burg Brüggen (BurgBrueggenFront)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Burg Brüggen",
+        "url": "https://de.wikipedia.org/wiki/Burg_Br%C3%BCggen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1637",
+    "slug": "museum-abteiberg",
+    "titel": "Museum Abteiberg",
+    "schildtext": "Museum Abteiberg",
+    "autobahn": "A52",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 24.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "museum",
+    "ort": "Mönchengladbach",
+    "koordinaten_schild": {
+      "lat": 51.18139,
+      "lng": 6.40852,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.1928,
+      "lng": 6.4331
+    },
+    "beschreibung": "Das Museum Abteiberg in Mönchengladbach ist ein städtisches Museum für moderne und zeitgenössische Kunst. Der Bau wurde 1982 eröffnet und nach Plänen des Wiener Architekten Hans Hollein errichtet. Er gilt als eines der bedeutendsten Museumsgebäude der Postmoderne und wurde international bekannt.\n\nDas Museum liegt am Hang des Abteibergs unterhalb des Münsters St. Vitus. Es besteht aus mehreren verschachtelten Baukörpern mit Terrassen und Gärten, und die Ausstellungsräume sind so angeordnet, dass Besucher immer neue Blickwinkel entdecken. Die Sammlung umfasst Werke des 20. und 21. Jahrhunderts, darunter Arbeiten von Joseph Beuys, Andy Warhol, Gerhard Richter und Künstlern der Gruppe ZERO sowie Pop Art und Konzeptkunst.\n\nDer Skulpturengarten und die Terrassen bieten Blicke auf die Stadt. Wechselausstellungen zeigen aktuelle Kunst. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Museum Abteiberg“ steht laut unserer Quelle an der A52 bei Kilometer 24,7 in Fahrtrichtung Osten. Von der Autobahn bis Mönchengladbach sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/57/M%C3%B6nchengladbach_museum_mit_skulpturengarten.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:M%C3%B6nchengladbach_museum_mit_skulpturengarten.jpg",
+      "urheber": "Der ursprünglich hochladende Benutzer war Hps-poll in der Wikipedia auf Deutsch",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Museum Abteiberg (Mönchengladbach museum mit skulpturengarten)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Museum Abteiberg",
+        "url": "https://de.wikipedia.org/wiki/Museum_Abteiberg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1638",
+    "slug": "schloss-rheydt",
+    "titel": "Schloss Rheydt",
+    "schildtext": "Schloss Rheydt",
+    "autobahn": "A52",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 32.8
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 36.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "burg",
+    "ort": "Mönchengladbach-Rheydt",
+    "koordinaten_schild": {
+      "lat": 51.18139,
+      "lng": 6.40852,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.1821,
+      "lng": 6.4816
+    },
+    "beschreibung": "Schloss Rheydt ist eine Wasserschlossanlage im Stil der Renaissance in Mönchengladbach. Es gilt als eines der schönsten Renaissanceschlösser am Niederrhein. Im 16. Jahrhundert ließ Otto von Bylandt eine mittelalterliche Burg zu einem prächtigen Schloss umbauen, das von Wassergräben und Bastionen umgeben ist.\n\nDas Herrenhaus mit Arkaden im Innenhof zeigt italienische Einflüsse, die damals am Niederrhein neu waren. Heute beherbergt es das Städtische Museum Schloss Rheydt mit Kunst und Kunsthandwerk der Renaissance und des Barock, darunter Möbel, Gemälde, Waffen und Gläser. Eine Ausstellung zeigt außerdem die Geschichte der Textilindustrie, die Mönchengladbach groß gemacht hat.\n\nDie Vorburg mit Wirtschaftsgebäuden, die Bastionen und der Park laden zum Spazieren ein. Im Sommer finden Konzerte und Märkte statt. Für den Besuch sollte man ein bis zwei Stunden einplanen.\n\nAn der A52 gibt es laut unserer Quelle zwei Tafeln für „Schloss Rheydt“: bei Kilometer 32,8 in Fahrtrichtung Osten und bei Kilometer 36,6 in Fahrtrichtung Westen. Von der Autobahn bis Mönchengladbach-Rheydt sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 13,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Ritterschloss_Rheydt_---_M%C3%B6nchengladbach_---_Herrenhaus_%287655321750%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Ritterschloss_Rheydt_---_M%C3%B6nchengladbach_---_Herrenhaus_(7655321750).jpg",
+      "urheber": "Heribert Pohl --- Thanks for half a million clicks! from Germering bei München, Bayern",
+      "lizenz": "CC BY-SA 2.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt": "Foto: Schloss Rheydt (Ritterschloss Rheydt   Mönchengladbach   Herrenhaus (7655321750))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Schloss Rheydt",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Rheydt"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1639",
+    "slug": "textilfabrik-cromford-ratingen",
+    "titel": "Textilfabrik Cromford Ratingen",
+    "schildtext": "Industriekultur · Industriemuseum Ratingen",
+    "autobahn": "A52",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 59.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "industrie",
+    "ort": "Ratingen",
+    "koordinaten_schild": {
+      "lat": 51.32327,
+      "lng": 6.83026,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.3058,
+      "lng": 6.8531
+    },
+    "beschreibung": "Die Textilfabrik Cromford in Ratingen wurde 1783 von dem Kaufmann Johann Gottfried Brügelmann gegründet. Sie gilt als eine der ersten Fabriken auf dem europäischen Festland. Brügelmann übernahm die Technik aus England, wo Richard Arkwright im Ort Cromford eine wassergetriebene Baumwollspinnerei gebaut hatte, und benannte seine Fabrik danach.\n\nHeute ist die Fabrik ein Museum des Landschaftsverbands Rheinland. Im historischen Fabrikgebäude laufen nachgebaute Spinnmaschinen, die zeigen, wie Baumwolle zu Garn verarbeitet wurde. Ein Wasserrad trieb einst die Maschinen an. Die Ausstellung erzählt auch von der harten Arbeit der Menschen, darunter viele Kinder, die hier lange Schichten arbeiteten.\n\nZum Ensemble gehört das Herrenhaus Cromford, in dem die Familie Brügelmann lebte, mit Räumen im Stil des späten 18. Jahrhunderts und einem Park. Für den Besuch sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Textilfabrik Cromford Ratingen“ steht laut unserer Quelle an der A52 bei Kilometer 59,2 in Fahrtrichtung Osten. Von der Autobahn bis Ratingen sind es nach unserer Schätzung rund 4 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 4,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/09/Ratingen_industriemuseum_cromford_spinnerei.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Ratingen_industriemuseum_cromford_spinnerei.jpg",
+      "urheber": "Hans Peter Schaefer",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Textilfabrik Cromford (Ratingen industriemuseum cromford spinnerei)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Textilfabrik Cromford",
+        "url": "https://de.wikipedia.org/wiki/Textilfabrik_Cromford"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1640",
+    "slug": "historischer-stadtkern-kaiserswerth",
+    "titel": "Historischer Stadtkern Kaiserswerth",
+    "schildtext": "Historischer Stadtkern Kaiserswerth",
+    "autobahn": "A52",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 60.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "stadt",
+    "ort": "Düsseldorf-Kaiserswerth",
+    "koordinaten_schild": {
+      "lat": 51.2902,
+      "lng": 6.80399,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.2917,
+      "lng": 6.7392
+    },
+    "beschreibung": "Kaiserswerth ist ein Stadtteil im Norden von Düsseldorf direkt am Rhein. Bis 1929 war es eine eigene Stadt, und im Mittelalter war es eine Reichsstadt mit einer Kaiserpfalz. Der Ort hat seinen historischen Charakter bewahrt und gehört zu den ältesten Teilen Düsseldorfs.\n\nAm Rheinufer liegt die Ruine der Kaiserpfalz, die Kaiser Friedrich Barbarossa im 12. Jahrhundert ausbauen ließ. Hier soll 1062 der junge König Heinrich IV. vom Kölner Erzbischof entführt worden sein. Die mächtigen Mauern aus Basalt und Tuff lassen die einstige Größe erahnen. In der Ortsmitte steht die romanische Basilika St. Suitbertus mit dem Schrein des heiligen Suitbert, der hier im 8. Jahrhundert ein Kloster gründete.\n\nRund um den Kaiserswerther Markt stehen barocke Häuser mit Cafés und Restaurants. Kaiserswerth ist außerdem Sitz der Diakonie, die Theodor Fliedner 1836 gründete. Für einen Spaziergang sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Historischer Stadtkern Kaiserswerth“ steht laut unserer Quelle an der A52 bei Kilometer 60,8 in Fahrtrichtung Westen. Von der Autobahn bis Düsseldorf-Kaiserswerth sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 10,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Ddf_11-2011_Kaiserswerther_Markt.jpg/1920px-Ddf_11-2011_Kaiserswerther_Markt.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Ddf_11-2011_Kaiserswerther_Markt.jpg",
+      "urheber": "A.Savin",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Kaiserswerth (Ddf 11 2011 Kaiserswerther Markt)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Kaiserswerth",
+        "url": "https://de.wikipedia.org/wiki/Kaiserswerth"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1641",
+    "slug": "villa-huegel",
+    "titel": "Villa Hügel",
+    "schildtext": "Industriekultur · Villa Hügel",
+    "autobahn": "A52",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 71.5
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 76.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "museum",
+    "ort": "Essen-Bredeney",
+    "koordinaten_schild": {
+      "lat": 51.41908,
+      "lng": 6.99876,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.4069,
+      "lng": 7.0083
+    },
+    "beschreibung": "Die Villa Hügel im Essener Stadtteil Bredeney wurde von 1870 bis 1873 im Auftrag des Industriellen Alfred Krupp erbaut. Sie war das Wohn- und Repräsentationshaus der Familie Krupp, deren Stahlwerke Essen über ein Jahrhundert prägten. Kaiser, Könige und Staatsgäste wurden hier empfangen.\n\nDie Villa liegt hoch über dem Baldeneysee in einem großen Park. Sie hat rund 270 Räume und war für ihre Zeit technisch fortschrittlich, mit einer eigenen Heizung, Lüftung und Wasserversorgung. Bei einem Rundgang sieht man die prunkvollen Empfangssäle, Wohnräume und Treppenhäuser. Im Kleinen Haus erzählt eine Ausstellung die Geschichte der Familie Krupp und ihres Unternehmens, mit seinen Licht- und Schattenseiten.\n\nIn der Villa finden auch große Kunstausstellungen statt. Der Park mit alten Bäumen lädt zum Spazieren ein, und unten am Baldeneysee kann man Schiff fahren. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nAn der A52 gibt es laut unserer Quelle zwei Tafeln für „Villa Hügel“: bei Kilometer 71,5 in Fahrtrichtung Osten und bei Kilometer 76,3 in Fahrtrichtung Westen. Von der Autobahn bis Essen-Bredeney sind es nach unserer Schätzung rund 2 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 2,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Villa_H%C3%BCgel_in_Essen.jpg/1920px-Villa_H%C3%BCgel_in_Essen.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Villa_H%C3%BCgel_in_Essen.jpg",
+      "urheber": "Burkhard Mücke",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Villa Hügel (Essen) (Villa Hügel in Essen)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Villa Hügel (Essen)",
+        "url": "https://de.wikipedia.org/wiki/Villa_H%C3%BCgel_(Essen)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1642",
+    "slug": "bostalsee",
+    "titel": "Bostalsee",
+    "schildtext": "Bostalsee · Lac de Bostal",
+    "autobahn": "A62",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 167
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 171
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Saarland",
+    "kategorie": "natur",
+    "ort": "Nohfelden",
+    "koordinaten_schild": {
+      "lat": 49.5852,
+      "lng": 7.08431,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.5683,
+      "lng": 7.0719
+    },
+    "beschreibung": "Der Bostalsee ist ein Stausee bei Nohfelden im Norden des Saarlandes und wurde 1979 angestaut. Mit einer Wasserfläche von rund 120 Hektar ist er einer der größten Freizeitseen im Südwesten Deutschlands. Er liegt im Naturpark Saar-Hunsrück, umgeben von bewaldeten Hügeln.\n\nDer See ist ein beliebtes Ziel für Wassersport und Erholung. Es gibt Badestrände, einen Bootsverleih für Tretboote und Segelboote, und ein Fahrgastschiff fährt über den See. Ein rund sieben Kilometer langer Rundweg führt um das Ufer und eignet sich zum Spazieren, Joggen und Radfahren. An den Ufern liegen Ferienparks, Campingplätze und Gaststätten.\n\nIm Sommer finden am See Feste und Konzerte statt. In der Umgebung laden der keltische Ringwall bei Otzenhausen und die Wälder des Hunsrücks zu Ausflügen ein. Für einen Badetag oder eine Runde um den See sollte man einen halben Tag einplanen.\n\nAn der A62 gibt es laut unserer Quelle zwei Tafeln für „Bostalsee“: bei Kilometer 167 in Fahrtrichtung Süden und bei Kilometer 171 in Fahrtrichtung Norden. Von der Autobahn bis Nohfelden sind es nach unserer Schätzung rund 19 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 19,
+    "abstecher_min": 16,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Aerial_image_of_Bostalsee_%28view_from_the_southwest%29.jpg/1920px-Aerial_image_of_Bostalsee_%28view_from_the_southwest%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Bostalsee_(view_from_the_southwest).jpg",
+      "urheber": "Carsten Steger",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Bostalsee (Aerial image of Bostalsee (view from the southwest))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Bostalsee",
+        "url": "https://de.wikipedia.org/wiki/Bostalsee"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1643",
+    "slug": "edelsteinregion-idar-oberstein",
+    "titel": "Edelsteinregion Idar-Oberstein",
+    "schildtext": "Edelsteinregion Idar-Oberstein",
+    "autobahn": "A62",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 174.1
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 187.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "museum",
+    "ort": "Idar-Oberstein",
+    "koordinaten_schild": {
+      "lat": 49.59953,
+      "lng": 7.18691,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.7133,
+      "lng": 7.3119
+    },
+    "beschreibung": "Idar-Oberstein im Landkreis Birkenfeld ist weltweit als Edelsteinstadt bekannt. Schon im Mittelalter wurden hier Achate und Jaspis gefunden und in Schleifmühlen am Idarbach bearbeitet. Als die heimischen Vorkommen im 19. Jahrhundert erschöpft waren, holten Auswanderer Edelsteine aus Brasilien, und Idar-Oberstein wurde zum Zentrum des Edelsteinhandels und der Schleiferei.\n\nIm Deutschen Edelsteinmuseum und im Museum Idar-Oberstein unter der Felsenkirche sieht man prachtvolle Mineralien, Edelsteine und Kunstwerke aus Stein. Im Edelsteinbergwerk Steinkaulenberg kann man durch Stollen gehen, in denen früher Achate abgebaut wurden. Die Historische Weiherschleife zeigt, wie Schleifer früher bäuchlings an wassergetriebenen Schleifsteinen arbeiteten.\n\nEin besonderes Bauwerk ist die Felsenkirche, die in eine Felswand über der Stadt gebaut wurde. Darüber liegen die Burgruinen Schloss Oberstein und Bosselstein. Für einen Besuch sollte man einen halben Tag einplanen.\n\nAn der A62 gibt es laut unserer Quelle zwei Tafeln für „Edelsteinregion Idar-Oberstein“: bei Kilometer 174,1 in Fahrtrichtung Süden und bei Kilometer 187,5 in Fahrtrichtung Norden. Von der Autobahn bis Idar-Oberstein sind es nach unserer Schätzung rund 23 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 23,
+    "abstecher_min": 26,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Schloss_Oberstein.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schloss_Oberstein.JPG",
+      "urheber": "User Rkal on de.wikipedia",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Idar-Oberstein (Schloss Oberstein)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Idar-Oberstein",
+        "url": "https://de.wikipedia.org/wiki/Idar-Oberstein"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1644",
+    "slug": "naturwildpark-freisen",
+    "titel": "Naturwildpark Freisen",
+    "schildtext": "Naturwildpark Freisen · Parc animalier",
+    "autobahn": "A62",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 182.7
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 186.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Saarland",
+    "kategorie": "natur",
+    "ort": "Freisen",
+    "koordinaten_schild": {
+      "lat": 49.57535,
+      "lng": 7.2369,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.5637,
+      "lng": 7.2337
+    },
+    "beschreibung": "Der Naturwildpark Freisen liegt bei Freisen im nördlichen Saarland, nahe der Grenze zu Rheinland-Pfalz. Er wurde 1999 von Horst und Liesel Broszeit eröffnet und ist ein familiär geführter Wildpark in einer hügeligen Landschaft mit Wiesen und Wald.\n\nIm Park leben einheimische und exotische Tiere, darunter Rot- und Damwild, Wildschweine, Wölfe, Bären, Luchse und Wisente, aber auch Kängurus, Lamas und Affen. Viele Gehege sind großzügig angelegt. Auf einem Rundweg kommt man an den Gehegen vorbei, und an manchen Stellen können Besucher Tiere füttern. Für Kinder gibt es Spielplätze und Streichelgehege.\n\nDer Wildpark ist ein beliebtes Ausflugsziel für Familien aus dem Saarland und der Westpfalz. Ein Restaurant lädt zur Einkehr ein. Öffnungszeiten sollte man vorher prüfen. Für den Besuch sollte man zwei bis drei Stunden einplanen.\n\nAn der A62 gibt es laut unserer Quelle zwei Tafeln für „Naturwildpark Freisen“: bei Kilometer 182,7 in Fahrtrichtung Süden und bei Kilometer 186,8 in Fahrtrichtung Norden. Von der Autobahn bis Freisen sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Freisen%2C_der_Naturwildpark%2C_Alpakas.jpg/1920px-Freisen%2C_der_Naturwildpark%2C_Alpakas.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Freisen,_der_Naturwildpark,_Alpakas.jpg",
+      "urheber": "Dguendel",
+      "lizenz": "CC BY 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt": "Foto: Naturwildpark Freisen (Freisen, der Naturwildpark, Alpakas)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Naturwildpark Freisen",
+        "url": "https://de.wikipedia.org/wiki/Naturwildpark_Freisen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1645",
+    "slug": "burg-lichtenberg",
+    "titel": "Burg Lichtenberg",
+    "schildtext": "Burg Lichtenberg",
+    "autobahn": "A62",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 189.8
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 198.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "burg",
+    "ort": "Thallichtenberg",
+    "koordinaten_schild": {
+      "lat": 49.534,
+      "lng": 7.31573,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.5557,
+      "lng": 7.3558
+    },
+    "beschreibung": "Die Burg Lichtenberg liegt auf einem Bergsporn bei Thallichtenberg im Landkreis Kusel in der Westpfalz. Mit rund 425 Metern Länge ist sie eine der längsten Burganlagen Deutschlands. Sie wurde um 1200 von den Grafen von Veldenz erbaut und später von den Herzögen von Pfalz-Zweibrücken genutzt.\n\nDie Anlage besteht aus einer Oberburg und einer Unterburg, verbunden durch lange Mauern. Erhalten sind der Bergfried, den man besteigen kann, Teile der Wohngebäude, eine Kirche und die Zehntscheune. Vom Bergfried reicht der Blick weit über das Westrich, das hügelige Land der Westpfalz.\n\nIn der Burg sind heute mehrere Museen untergebracht: das Musikantenland-Museum erinnert an die Wandermusikanten aus der Westpfalz, die im 19. und frühen 20. Jahrhundert in aller Welt auftraten, und das Urweltmuseum Geoskop zeigt Fossilien aus der Region. Außerdem gibt es eine Jugendherberge. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nAn der A62 gibt es laut unserer Quelle zwei Tafeln für „Burg Lichtenberg“: bei Kilometer 189,8 in Fahrtrichtung Süden und bei Kilometer 198,4 in Fahrtrichtung Norden. Von der Autobahn bis Thallichtenberg sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 10,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Burg_Lichtenberg_total.jpg/1920px-Burg_Lichtenberg_total.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Burg_Lichtenberg_total.jpg",
+      "urheber": "LoKiLeCh",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Burg Lichtenberg (Pfalz) (Burg Lichtenberg total)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Burg Lichtenberg (Pfalz)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Lichtenberg_(Pfalz)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1646",
+    "slug": "wildpark-potzberg",
+    "titel": "Wildpark Potzberg",
+    "schildtext": "Wildpark Potzberg",
+    "autobahn": "A62",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 200.5
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 206.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "natur",
+    "ort": "Föckelberg",
+    "koordinaten_schild": {
+      "lat": 49.48677,
+      "lng": 7.41287,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.5217,
+      "lng": 7.4808
+    },
+    "beschreibung": "Der Wildpark und Greifvogelzoo Potzberg liegt auf dem Potzberg im Nordpfälzer Bergland, gut zwanzig Kilometer nordwestlich von Kaiserslautern. Der Potzberg ist ein markanter Berg, von dessen Gipfel man weit über die Westpfalz blickt.\n\nIm Wildpark leben vor allem heimische Tiere wie Rotwild, Damwild, Wildschweine und Mufflons in naturnahen Gehegen im Wald. Ein Schwerpunkt ist die Greifvogelstation: Bei Flugvorführungen zeigen Falkner Adler, Falken, Bussarde und Eulen im Flug und erzählen von ihrem Leben. Für Kinder gibt es einen Streichelzoo und Spielplätze.\n\nAuf dem Gipfel steht ein Aussichtsturm, und ein Hotel mit Restaurant lädt zur Einkehr ein. Wanderwege führen über den Berg. Öffnungszeiten und Zeiten der Flugschau sollte man vorher prüfen. Für den Besuch sollte man zwei bis drei Stunden einplanen.\n\nAn der A62 gibt es laut unserer Quelle zwei Tafeln für „Wildpark Potzberg“: bei Kilometer 200,5 in Fahrtrichtung Süden und bei Kilometer 206,1 in Fahrtrichtung Norden. Von der Autobahn bis Föckelberg sind es nach unserer Schätzung rund 19 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 19,
+    "abstecher_min": 20,
+    "abstecher_index": 3,
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Potzberg%2C_Germany_aerial_view.JPG/1920px-Potzberg%2C_Germany_aerial_view.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Potzberg,_Germany_aerial_view.JPG",
+      "urheber": "U.S. Air Force photo by Airman 1st Class Caleb Pierce",
+      "lizenz": "Public domain",
+      "alt": "Foto: Wildpark Potzberg (Potzberg, Germany aerial view)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_6xx&oldid=268812351"
+      },
+      {
+        "titel": "Wikipedia: Wildpark Potzberg",
+        "url": "https://de.wikipedia.org/wiki/Wildpark_Potzberg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1647",
+    "slug": "slawenburg-raddusch",
+    "titel": "Slawenburg Raddusch",
+    "schildtext": "Slawenburg Raddusch",
+    "autobahn": "A15",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 8.4
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 8.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "museum",
+    "ort": "Vetschau-Raddusch",
+    "koordinaten_schild": {
+      "lat": 51.80538,
+      "lng": 14.03685,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.8049,
+      "lng": 14.0304
+    },
+    "beschreibung": "Die Slawenburg Raddusch liegt bei Vetschau im Spreewald. Sie ist eine weitgehend originalgetreue Nachbildung einer slawischen Burg aus dem 9. und 10. Jahrhundert. In dieser Zeit errichteten die Lusizer, ein slawischer Stamm, in der Niederlausitz zahlreiche runde Ringwälle aus Holz und Erde, in die sich die Menschen bei Gefahr zurückziehen konnten.\n\nDie originale Burg wurde beim Braunkohleabbau entdeckt und untersucht, bevor der Tagebau sie zerstörte. Danach wurde sie in der Nähe nachgebaut. Der kreisrunde Wall hat einen Durchmesser von rund 58 Metern. Im Inneren befindet sich eine Ausstellung über die Archäologie der Niederlausitz, die Funde aus 12.000 Jahren zeigt, die bei den Ausgrabungen vor den Tagebauen gemacht wurden.\n\nVom Wall hat man einen Blick über die Landschaft, und im Burgbereich gibt es eine Gaststätte. Der Spreewald mit seinen Kahnfahrten ist ganz nah. Für den Besuch sollte man ein bis zwei Stunden einplanen.\n\nAn der A15 gibt es laut unserer Quelle zwei Tafeln für „Slawenburg Raddusch“: bei Kilometer 8,4 in Fahrtrichtung Westen und bei Kilometer 8,8 in Fahrtrichtung Osten. Von der Autobahn bis Vetschau-Raddusch sind es nach unserer Schätzung rund 10 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 10,
+    "abstecher_min": 12,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Slawenburg_Raddusch_%28Radu%C5%A1%29_01.JPG/1920px-Slawenburg_Raddusch_%28Radu%C5%A1%29_01.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Slawenburg_Raddusch_(Radu%C5%A1)_01.JPG",
+      "urheber": "Pudelek (Marcin Szala)",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Slawenburg Raddusch (Slawenburg Raddusch (Raduš) 01)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Slawenburg Raddusch",
+        "url": "https://de.wikipedia.org/wiki/Slawenburg_Raddusch"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1648",
+    "slug": "kurort-burg-spreewald",
+    "titel": "Kurort Burg (Spreewald)",
+    "schildtext": "Burg (Spreewald) · anerkannter Kurort",
+    "autobahn": "A15",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 9.7
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 16
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "natur",
+    "ort": "Burg (Spreewald)",
+    "koordinaten_schild": {
+      "lat": 51.79131,
+      "lng": 14.0584,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.8342,
+      "lng": 14.1481
+    },
+    "beschreibung": "Burg im Spreewald ist eine Gemeinde im Landkreis Spree-Neiße und ein staatlich anerkannter Kurort. Sie liegt mitten im Oberspreewald, wo sich die Spree in Hunderte kleiner Wasserläufe, die Fließe, verzweigt. Burg ist eine Streusiedlung: Die Höfe liegen verstreut auf kleinen Inseln zwischen Wiesen, Wald und Wasser.\n\nViele Höfe waren früher nur per Kahn erreichbar, und bis heute wird die Post im Sommer teilweise mit dem Kahn ausgetragen. Besucher können sich in traditionellen Spreewaldkähnen durch die Fließe staken lassen oder selbst ein Kanu leihen. Die sorbisch-wendische Kultur ist hier lebendig, mit eigener Sprache, Trachten und Festen.\n\nDie Spreewald Therme mit Solewasser lädt zur Erholung ein. Vom Bismarckturm auf dem Schlossberg hat man einen Blick über den Spreewald. Radwege führen auf Dämmen durch die Landschaft. Für eine Kahnfahrt und einen Bummel sollte man einen halben Tag einplanen.\n\nAn der A15 gibt es laut unserer Quelle zwei Tafeln für „Kurort Burg (Spreewald)“: bei Kilometer 9,7 in Fahrtrichtung Osten und bei Kilometer 16 in Fahrtrichtung Westen. Von der Autobahn bis Burg (Spreewald) sind es nach unserer Schätzung rund 11 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 11,
+    "abstecher_min": 15,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/45/Burg_%28Spreewald%29_-_Kahnhafen_0001.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Burg_(Spreewald)_-_Kahnhafen_0001.jpg",
+      "urheber": "Stefan Fussan",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Burg (Spreewald) (Burg (Spreewald)   Kahnhafen 0001)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Burg (Spreewald)",
+        "url": "https://de.wikipedia.org/wiki/Burg_(Spreewald)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1649",
+    "slug": "niederlausitz",
+    "titel": "Niederlausitz",
+    "schildtext": "Niederlausitz Dolna Łužyca",
+    "autobahn": "A15",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 21
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 48.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "natur",
+    "ort": "Cottbus",
+    "koordinaten_schild": {
+      "lat": 51.72715,
+      "lng": 14.20799,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.7,
+      "lng": 14.2
+    },
+    "beschreibung": "Die Niederlausitz ist eine Region im Süden Brandenburgs, die sich bis nach Sachsen und Polen erstreckt. Ihr niedersorbischer Name Dolna Łužyca steht auch auf der Tafel, denn hier leben die Sorben beziehungsweise Wenden, eine slawische Minderheit mit eigener Sprache und Kultur. Mittelpunkt ist die Stadt Cottbus.\n\nDie Landschaft ist vielfältig: Im Norden liegt der Spreewald mit seinen Fließen, im Süden prägte über ein Jahrhundert der Braunkohlebergbau das Land. Riesige Tagebaue fraßen sich durch Dörfer und Wälder. Heute werden viele Gruben geflutet, und es entsteht das Lausitzer Seenland, eine der größten künstlichen Seenlandschaften Europas.\n\nSehenswert sind der Branitzer Park des Fürsten Pückler, die Slawenburg Raddusch, das Besucherbergwerk F60, eine stillgelegte Abraumförderbrücke, und die sorbischen Bräuche wie das Zapust-Fest. Für einen Abstecher sollte man einen ganzen Tag einplanen.\n\nAn der A15 gibt es laut unserer Quelle zwei Tafeln für „Niederlausitz“: bei Kilometer 21 in Fahrtrichtung Osten und bei Kilometer 48,8 in Fahrtrichtung Westen. Von der Autobahn bis Cottbus sind es nach unserer Schätzung rund 17 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 17,
+    "abstecher_min": 20,
+    "abstecher_index": 3,
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Cottbus_07-2017_img23_Altmarkt.jpg/1920px-Cottbus_07-2017_img23_Altmarkt.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Cottbus_07-2017_img23_Altmarkt.jpg",
+      "urheber": "A.Savin",
+      "lizenz": "FAL",
+      "lizenz_url": "https://artlibre.org/licence/lal/en",
+      "alt": "Foto: Niederlausitz (Cottbus 07 2017 img23 Altmarkt)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Niederlausitz",
+        "url": "https://de.wikipedia.org/wiki/Niederlausitz"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1650",
+    "slug": "schloss-und-park-branitz",
+    "titel": "Schloss und Park Branitz",
+    "schildtext": "Schloss & Park Branitz",
+    "autobahn": "A15",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 28
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 39
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "natur",
+    "ort": "Cottbus-Branitz",
+    "koordinaten_schild": {
+      "lat": 51.73768,
+      "lng": 14.35089,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.7428,
+      "lng": 14.3633
+    },
+    "beschreibung": "Der Branitzer Park am Rand von Cottbus ist das Spätwerk des Fürsten Hermann von Pückler-Muskau, eines der berühmtesten Gartenkünstler des 19. Jahrhunderts. Ab 1846 gestaltete er auf seinem Familiengut Branitz eine Landschaft im englischen Stil, nachdem er seinen Park in Muskau verkaufen musste.\n\nPückler ließ in die flache, sandige Lausitzer Landschaft Hügel aufschütten, Seen graben und Tausende Bäume pflanzen, sodass ein abwechslungsreicher Park mit Wiesen, Wasserflächen und Sichtachsen entstand. Besonders ungewöhnlich sind zwei Erdpyramiden: In der Seepyramide, die in einem See steht, ist Pückler selbst begraben, neben ihm seine Frau Lucie.\n\nDas Schloss, ein spätbarocker Bau, zeigt Räume mit Pücklers Einrichtung und Erinnerungsstücke an seine Reisen in den Orient. Im Marstall ist eine Ausstellung über sein Leben zu sehen. Für Park und Schloss sollte man einen halben Tag einplanen.\n\nAn der A15 gibt es laut unserer Quelle zwei Tafeln für „Schloss und Park Branitz“: bei Kilometer 28 in Fahrtrichtung Osten und bei Kilometer 39 in Fahrtrichtung Westen. Von der Autobahn bis Cottbus-Branitz sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 13,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Cottbus_Branitzer_Park_31.jpg/1920px-Cottbus_Branitzer_Park_31.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Cottbus_Branitzer_Park_31.jpg",
+      "urheber": "Presse03",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Branitzer Park (Cottbus Branitzer Park 31)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Branitzer Park",
+        "url": "https://de.wikipedia.org/wiki/Branitzer_Park"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1651",
+    "slug": "geopark-muskauer-faltenbogen",
+    "titel": "Geopark Muskauer Faltenbogen",
+    "schildtext": "Geopark Muskauer Faltenbogen",
+    "autobahn": "A15",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 46.8
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 55.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "natur",
+    "ort": "Döbern",
+    "koordinaten_schild": {
+      "lat": 51.71245,
+      "lng": 14.60689,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.58,
+      "lng": 14.62
+    },
+    "beschreibung": "Der Muskauer Faltenbogen ist eine hufeisenförmige Stauchendmoräne an der Grenze zwischen Brandenburg, Sachsen und Polen. Er entstand in der Elstereiszeit, als ein Gletscher die Erdschichten vor sich herschob und wie einen Teppich in Falten legte. Dabei wurden Braunkohle, Ton und Sande an die Oberfläche gedrückt.\n\nSeit 2015 ist der Faltenbogen ein UNESCO Global Geopark, einer der wenigen grenzüberschreitenden Geoparks. Über Jahrhunderte wurden hier Braunkohle, Alaun und Ton abgebaut. Die alten Gruben füllten sich mit Wasser, und so entstanden zahlreiche kleine Seen, die je nach gelösten Mineralien grün, blau oder rot schimmern. Dazwischen liegen Wälder und Moore.\n\nEin Netz von Wanderwegen und Geopfaden führt zu den Seen, Aussichtstürmen und Zeugnissen des Bergbaus. Der Fürst-Pückler-Park in Bad Muskau, ein UNESCO-Welterbe, liegt am Rand des Geoparks. Für einen Abstecher sollte man einen halben Tag einplanen.\n\nAn der A15 gibt es laut unserer Quelle zwei Tafeln für „Geopark Muskauer Faltenbogen“: bei Kilometer 46,8 in Fahrtrichtung Osten und bei Kilometer 55,2 in Fahrtrichtung Westen. Von der Autobahn bis Döbern sind es nach unserer Schätzung rund 17 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 17,
+    "abstecher_min": 19,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Gablenz_Kromlau_Faltenbogen_Pan.jpg/1920px-Gablenz_Kromlau_Faltenbogen_Pan.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Gablenz_Kromlau_Faltenbogen_Pan.jpg",
+      "urheber": "PaulT (Gunther Tschuch)",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Muskauer Faltenbogen (Gablenz Kromlau Faltenbogen Pan)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Muskauer Faltenbogen",
+        "url": "https://de.wikipedia.org/wiki/Muskauer_Faltenbogen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1652",
+    "slug": "ostdeutscher-rosengarten-forst",
+    "titel": "Ostdeutscher Rosengarten Forst",
+    "schildtext": "Ostdeutscher Rosengarten · Forst (Lausitz)",
+    "autobahn": "A15",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 48.1
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 59.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "natur",
+    "ort": "Forst (Lausitz)",
+    "koordinaten_schild": {
+      "lat": 51.71245,
+      "lng": 14.60689,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.7315,
+      "lng": 14.6622
+    },
+    "beschreibung": "Der Ostdeutsche Rosengarten in Forst in der Lausitz liegt nahe der Neiße und der polnischen Grenze. Er wurde 1913 anlässlich einer Rosen- und Gartenbauausstellung angelegt und ist einer der größten Rosengärten in Deutschland. Auf rund 17 Hektar wachsen etwa tausend Rosensorten an zehntausenden Rosenstöcken.\n\nDer Garten ist ein Gartendenkmal mit Wegen, Hecken, Laubengängen, Wasserbecken und Skulpturen. Die Rosen sind nach Sorten und Farben in Beeten angeordnet, von alten historischen Rosen bis zu modernen Züchtungen. Die Hauptblüte ist im Juni und Juli, doch viele Sorten blühen bis in den Herbst. Jedes Jahr findet im Sommer das Forster Rosengartenfest statt.\n\nForst war früher eine bedeutende Tuchmacherstadt; daran erinnert das Brandenburgische Textilmuseum. Für einen Spaziergang durch den Rosengarten sollte man etwa zwei Stunden einplanen.\n\nAn der A15 gibt es laut unserer Quelle zwei Tafeln für „Ostdeutscher Rosengarten Forst“: bei Kilometer 48,1 in Fahrtrichtung Osten und bei Kilometer 59,4 in Fahrtrichtung Westen. Von der Autobahn bis Forst (Lausitz) sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/ForstLausitz_09-2016_photo04.jpg/1920px-ForstLausitz_09-2016_photo04.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:ForstLausitz_09-2016_photo04.jpg",
+      "urheber": "A.Savin",
+      "lizenz": "FAL",
+      "lizenz_url": "https://artlibre.org/licence/lal/en",
+      "alt": "Foto: Ostdeutscher Rosengarten Forst (Lausitz) (ForstLausitz 09 2016 photo04)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Ostdeutscher Rosengarten Forst (Lausitz)",
+        "url": "https://de.wikipedia.org/wiki/Ostdeutscher_Rosengarten_Forst_(Lausitz)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
   }
 ]

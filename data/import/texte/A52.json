@@ -1,0 +1,85 @@
+[
+  {
+    "kandidaten": [
+      "naturpark-schwalm-nette"
+    ],
+    "titel": "Naturpark Schwalm-Nette",
+    "kategorie": "natur",
+    "ort": "Brüggen",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 51.25,
+      "lng": 6.2
+    },
+    "bundesland": "Nordrhein-Westfalen",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Der Naturpark Schwalm-Nette liegt im Westen von Nordrhein-Westfalen an der Grenze zu den Niederlanden und ist rund 435 Quadratkilometer groß. Er ist Teil des grenzüberschreitenden Naturparks Maas-Schwalm-Nette und umfasst die Täler der kleinen Flüsse Schwalm und Nette.\n\nTypisch für die Landschaft sind Seen, Bruchwälder, Heiden und Moore. Die Krickenbecker Seen und die Netteseen entstanden durch Torfabbau und sind heute wertvolle Lebensräume für Wasservögel. In den Bruchwäldern wachsen Erlen auf nassem Boden, und in den Heiden blüht im Spätsommer das Heidekraut. Dazwischen liegen kleine Orte mit Backsteinhäusern, Windmühlen und Wasserburgen.\n\nDer Naturpark ist flach und eignet sich gut zum Radfahren und Wandern; viele Wege führen auch in die Niederlande. Orte wie Brüggen, Nettetal und Schwalmtal sind gute Ausgangspunkte. Für einen Abstecher sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "burg-brueggen"
+    ],
+    "titel": "Burg Brüggen",
+    "kategorie": "burg",
+    "ort": "Brüggen",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Die Burg Brüggen ist eine Wasserburg im Südosten der Gemeinde Brüggen am Niederrhein. Sie war die bedeutendste Burg der Herzöge von Jülich im Norden ihres Landes und sicherte die Grenze zum benachbarten Geldern. Die Anlage stammt aus dem Mittelalter und wurde mehrfach zerstört und wieder aufgebaut.\n\nErhalten sind der mächtige Torturm, Teile der Ringmauer und das Haupthaus aus Backstein, umgeben von einem Wassergraben. Heute ist in der Burg das Jagd- und Naturkundemuseum untergebracht, das Tiere und Lebensräume des Niederrheins, die Geschichte der Jagd und das Leben im Naturpark Schwalm-Nette vorstellt.\n\nBrüggen selbst ist ein hübscher Ort mit einem Kreuzherrenkloster, Backsteinhäusern und einer alten Wassermühle an der Schwalm. Rund um den Ort führen Rad- und Wanderwege durch den Naturpark. Für Burg und Ortskern sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "museum-abteiberg"
+    ],
+    "titel": "Museum Abteiberg",
+    "kategorie": "museum",
+    "ort": "Mönchengladbach",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Das Museum Abteiberg in Mönchengladbach ist ein städtisches Museum für moderne und zeitgenössische Kunst. Der Bau wurde 1982 eröffnet und nach Plänen des Wiener Architekten Hans Hollein errichtet. Er gilt als eines der bedeutendsten Museumsgebäude der Postmoderne und wurde international bekannt.\n\nDas Museum liegt am Hang des Abteibergs unterhalb des Münsters St. Vitus. Es besteht aus mehreren verschachtelten Baukörpern mit Terrassen und Gärten, und die Ausstellungsräume sind so angeordnet, dass Besucher immer neue Blickwinkel entdecken. Die Sammlung umfasst Werke des 20. und 21. Jahrhunderts, darunter Arbeiten von Joseph Beuys, Andy Warhol, Gerhard Richter und Künstlern der Gruppe ZERO sowie Pop Art und Konzeptkunst.\n\nDer Skulpturengarten und die Terrassen bieten Blicke auf die Stadt. Wechselausstellungen zeigen aktuelle Kunst. Für den Besuch sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "schloss-rheydt"
+    ],
+    "titel": "Schloss Rheydt",
+    "kategorie": "burg",
+    "ort": "Mönchengladbach-Rheydt",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Schloss Rheydt ist eine Wasserschlossanlage im Stil der Renaissance in Mönchengladbach. Es gilt als eines der schönsten Renaissanceschlösser am Niederrhein. Im 16. Jahrhundert ließ Otto von Bylandt eine mittelalterliche Burg zu einem prächtigen Schloss umbauen, das von Wassergräben und Bastionen umgeben ist.\n\nDas Herrenhaus mit Arkaden im Innenhof zeigt italienische Einflüsse, die damals am Niederrhein neu waren. Heute beherbergt es das Städtische Museum Schloss Rheydt mit Kunst und Kunsthandwerk der Renaissance und des Barock, darunter Möbel, Gemälde, Waffen und Gläser. Eine Ausstellung zeigt außerdem die Geschichte der Textilindustrie, die Mönchengladbach groß gemacht hat.\n\nDie Vorburg mit Wirtschaftsgebäuden, die Bastionen und der Park laden zum Spazieren ein. Im Sommer finden Konzerte und Märkte statt. Für den Besuch sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "industriekultur-industriemuseum-ratingen"
+    ],
+    "titel": "Textilfabrik Cromford Ratingen",
+    "kategorie": "industrie",
+    "ort": "Ratingen",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Die Textilfabrik Cromford in Ratingen wurde 1783 von dem Kaufmann Johann Gottfried Brügelmann gegründet. Sie gilt als eine der ersten Fabriken auf dem europäischen Festland. Brügelmann übernahm die Technik aus England, wo Richard Arkwright im Ort Cromford eine wassergetriebene Baumwollspinnerei gebaut hatte, und benannte seine Fabrik danach.\n\nHeute ist die Fabrik ein Museum des Landschaftsverbands Rheinland. Im historischen Fabrikgebäude laufen nachgebaute Spinnmaschinen, die zeigen, wie Baumwolle zu Garn verarbeitet wurde. Ein Wasserrad trieb einst die Maschinen an. Die Ausstellung erzählt auch von der harten Arbeit der Menschen, darunter viele Kinder, die hier lange Schichten arbeiteten.\n\nZum Ensemble gehört das Herrenhaus Cromford, in dem die Familie Brügelmann lebte, mit Räumen im Stil des späten 18. Jahrhunderts und einem Park. Für den Besuch sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "historischer-stadtkern-kaiserswerth"
+    ],
+    "titel": "Historischer Stadtkern Kaiserswerth",
+    "kategorie": "stadt",
+    "ort": "Düsseldorf-Kaiserswerth",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Kaiserswerth ist ein Stadtteil im Norden von Düsseldorf direkt am Rhein. Bis 1929 war es eine eigene Stadt, und im Mittelalter war es eine Reichsstadt mit einer Kaiserpfalz. Der Ort hat seinen historischen Charakter bewahrt und gehört zu den ältesten Teilen Düsseldorfs.\n\nAm Rheinufer liegt die Ruine der Kaiserpfalz, die Kaiser Friedrich Barbarossa im 12. Jahrhundert ausbauen ließ. Hier soll 1062 der junge König Heinrich IV. vom Kölner Erzbischof entführt worden sein. Die mächtigen Mauern aus Basalt und Tuff lassen die einstige Größe erahnen. In der Ortsmitte steht die romanische Basilika St. Suitbertus mit dem Schrein des heiligen Suitbert, der hier im 8. Jahrhundert ein Kloster gründete.\n\nRund um den Kaiserswerther Markt stehen barocke Häuser mit Cafés und Restaurants. Kaiserswerth ist außerdem Sitz der Diakonie, die Theodor Fliedner 1836 gründete. Für einen Spaziergang sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "industriekultur-villa-huegel"
+    ],
+    "titel": "Villa Hügel",
+    "kategorie": "museum",
+    "ort": "Essen-Bredeney",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Die Villa Hügel im Essener Stadtteil Bredeney wurde von 1870 bis 1873 im Auftrag des Industriellen Alfred Krupp erbaut. Sie war das Wohn- und Repräsentationshaus der Familie Krupp, deren Stahlwerke Essen über ein Jahrhundert prägten. Kaiser, Könige und Staatsgäste wurden hier empfangen.\n\nDie Villa liegt hoch über dem Baldeneysee in einem großen Park. Sie hat rund 270 Räume und war für ihre Zeit technisch fortschrittlich, mit einer eigenen Heizung, Lüftung und Wasserversorgung. Bei einem Rundgang sieht man die prunkvollen Empfangssäle, Wohnräume und Treppenhäuser. Im Kleinen Haus erzählt eine Ausstellung die Geschichte der Familie Krupp und ihres Unternehmens, mit seinen Licht- und Schattenseiten.\n\nIn der Villa finden auch große Kunstausstellungen statt. Der Park mit alten Bäumen lädt zum Spazieren ein, und unten am Baldeneysee kann man Schiff fahren. Für den Besuch sollte man etwa zwei Stunden einplanen."
+  }
+]

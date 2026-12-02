@@ -1,0 +1,80 @@
+[
+  {
+    "kandidaten": [
+      "slawenburg-raddusch"
+    ],
+    "titel": "Slawenburg Raddusch",
+    "kategorie": "museum",
+    "ort": "Vetschau-Raddusch",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Die Slawenburg Raddusch liegt bei Vetschau im Spreewald. Sie ist eine weitgehend originalgetreue Nachbildung einer slawischen Burg aus dem 9. und 10. Jahrhundert. In dieser Zeit errichteten die Lusizer, ein slawischer Stamm, in der Niederlausitz zahlreiche runde Ringwälle aus Holz und Erde, in die sich die Menschen bei Gefahr zurückziehen konnten.\n\nDie originale Burg wurde beim Braunkohleabbau entdeckt und untersucht, bevor der Tagebau sie zerstörte. Danach wurde sie in der Nähe nachgebaut. Der kreisrunde Wall hat einen Durchmesser von rund 58 Metern. Im Inneren befindet sich eine Ausstellung über die Archäologie der Niederlausitz, die Funde aus 12.000 Jahren zeigt, die bei den Ausgrabungen vor den Tagebauen gemacht wurden.\n\nVom Wall hat man einen Blick über die Landschaft, und im Burgbereich gibt es eine Gaststätte. Der Spreewald mit seinen Kahnfahrten ist ganz nah. Für den Besuch sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "burg-spreewald-anerkannter-kurort"
+    ],
+    "titel": "Kurort Burg (Spreewald)",
+    "kategorie": "natur",
+    "ort": "Burg (Spreewald)",
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "beschreibung": "Burg im Spreewald ist eine Gemeinde im Landkreis Spree-Neiße und ein staatlich anerkannter Kurort. Sie liegt mitten im Oberspreewald, wo sich die Spree in Hunderte kleiner Wasserläufe, die Fließe, verzweigt. Burg ist eine Streusiedlung: Die Höfe liegen verstreut auf kleinen Inseln zwischen Wiesen, Wald und Wasser.\n\nViele Höfe waren früher nur per Kahn erreichbar, und bis heute wird die Post im Sommer teilweise mit dem Kahn ausgetragen. Besucher können sich in traditionellen Spreewaldkähnen durch die Fließe staken lassen oder selbst ein Kanu leihen. Die sorbisch-wendische Kultur ist hier lebendig, mit eigener Sprache, Trachten und Festen.\n\nDie Spreewald Therme mit Solewasser lädt zur Erholung ein. Vom Bismarckturm auf dem Schlossberg hat man einen Blick über den Spreewald. Radwege führen auf Dämmen durch die Landschaft. Für eine Kahnfahrt und einen Bummel sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "niederlausitz-dolna-uzyca"
+    ],
+    "titel": "Niederlausitz",
+    "kategorie": "natur",
+    "ort": "Cottbus",
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 51.7,
+      "lng": 14.2
+    },
+    "bundesland": "Brandenburg",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Die Niederlausitz ist eine Region im Süden Brandenburgs, die sich bis nach Sachsen und Polen erstreckt. Ihr niedersorbischer Name Dolna Łužyca steht auch auf der Tafel, denn hier leben die Sorben beziehungsweise Wenden, eine slawische Minderheit mit eigener Sprache und Kultur. Mittelpunkt ist die Stadt Cottbus.\n\nDie Landschaft ist vielfältig: Im Norden liegt der Spreewald mit seinen Fließen, im Süden prägte über ein Jahrhundert der Braunkohlebergbau das Land. Riesige Tagebaue fraßen sich durch Dörfer und Wälder. Heute werden viele Gruben geflutet, und es entsteht das Lausitzer Seenland, eine der größten künstlichen Seenlandschaften Europas.\n\nSehenswert sind der Branitzer Park des Fürsten Pückler, die Slawenburg Raddusch, das Besucherbergwerk F60, eine stillgelegte Abraumförderbrücke, und die sorbischen Bräuche wie das Zapust-Fest. Für einen Abstecher sollte man einen ganzen Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "schloss-park-branitz"
+    ],
+    "titel": "Schloss und Park Branitz",
+    "kategorie": "natur",
+    "ort": "Cottbus-Branitz",
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "beschreibung": "Der Branitzer Park am Rand von Cottbus ist das Spätwerk des Fürsten Hermann von Pückler-Muskau, eines der berühmtesten Gartenkünstler des 19. Jahrhunderts. Ab 1846 gestaltete er auf seinem Familiengut Branitz eine Landschaft im englischen Stil, nachdem er seinen Park in Muskau verkaufen musste.\n\nPückler ließ in die flache, sandige Lausitzer Landschaft Hügel aufschütten, Seen graben und Tausende Bäume pflanzen, sodass ein abwechslungsreicher Park mit Wiesen, Wasserflächen und Sichtachsen entstand. Besonders ungewöhnlich sind zwei Erdpyramiden: In der Seepyramide, die in einem See steht, ist Pückler selbst begraben, neben ihm seine Frau Lucie.\n\nDas Schloss, ein spätbarocker Bau, zeigt Räume mit Pücklers Einrichtung und Erinnerungsstücke an seine Reisen in den Orient. Im Marstall ist eine Ausstellung über sein Leben zu sehen. Für Park und Schloss sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "geopark-muskauer-faltenbogen"
+    ],
+    "titel": "Geopark Muskauer Faltenbogen",
+    "kategorie": "natur",
+    "ort": "Döbern",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 51.58,
+      "lng": 14.62
+    },
+    "bundesland": "Brandenburg",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Der Muskauer Faltenbogen ist eine hufeisenförmige Stauchendmoräne an der Grenze zwischen Brandenburg, Sachsen und Polen. Er entstand in der Elstereiszeit, als ein Gletscher die Erdschichten vor sich herschob und wie einen Teppich in Falten legte. Dabei wurden Braunkohle, Ton und Sande an die Oberfläche gedrückt.\n\nSeit 2015 ist der Faltenbogen ein UNESCO Global Geopark, einer der wenigen grenzüberschreitenden Geoparks. Über Jahrhunderte wurden hier Braunkohle, Alaun und Ton abgebaut. Die alten Gruben füllten sich mit Wasser, und so entstanden zahlreiche kleine Seen, die je nach gelösten Mineralien grün, blau oder rot schimmern. Dazwischen liegen Wälder und Moore.\n\nEin Netz von Wanderwegen und Geopfaden führt zu den Seen, Aussichtstürmen und Zeugnissen des Bergbaus. Der Fürst-Pückler-Park in Bad Muskau, ein UNESCO-Welterbe, liegt am Rand des Geoparks. Für einen Abstecher sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "ostdeutscher-rosengarten-forst-lausitz"
+    ],
+    "titel": "Ostdeutscher Rosengarten Forst",
+    "kategorie": "natur",
+    "ort": "Forst (Lausitz)",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Der Ostdeutsche Rosengarten in Forst in der Lausitz liegt nahe der Neiße und der polnischen Grenze. Er wurde 1913 anlässlich einer Rosen- und Gartenbauausstellung angelegt und ist einer der größten Rosengärten in Deutschland. Auf rund 17 Hektar wachsen etwa tausend Rosensorten an zehntausenden Rosenstöcken.\n\nDer Garten ist ein Gartendenkmal mit Wegen, Hecken, Laubengängen, Wasserbecken und Skulpturen. Die Rosen sind nach Sorten und Farben in Beeten angeordnet, von alten historischen Rosen bis zu modernen Züchtungen. Die Hauptblüte ist im Juni und Juli, doch viele Sorten blühen bis in den Herbst. Jedes Jahr findet im Sommer das Forster Rosengartenfest statt.\n\nForst war früher eine bedeutende Tuchmacherstadt; daran erinnert das Brandenburgische Textilmuseum. Für einen Spaziergang durch den Rosengarten sollte man etwa zwei Stunden einplanen."
+  }
+]
