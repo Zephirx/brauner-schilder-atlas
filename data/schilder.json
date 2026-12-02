@@ -74747,5 +74747,655 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1339",
+    "slug": "schloss-dankern",
+    "titel": "Schloss Dankern",
+    "schildtext": "Ferienzentrum Schloss Dankern",
+    "autobahn": "A31",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 146.6
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 152.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "natur",
+    "ort": "Haren (Ems)",
+    "koordinaten_schild": {
+      "lat": 52.80225,
+      "lng": 7.17857,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.7951,
+      "lng": 7.2005
+    },
+    "beschreibung": "Schloss Dankern ist ein barockes Wasserschloss in Haren an der Ems im Landkreis Emsland. Es geht auf einen mittelalterlichen Adelssitz zurück und erhielt seine heutige Gestalt im 17. und 18. Jahrhundert. Das Schloss ist von Gräften umgeben und wird bis heute von der Eigentümerfamilie bewohnt.\n\nBekannt ist Dankern vor allem durch das Ferienzentrum, das rund um das Schloss entstanden ist. Auf einem großen Gelände mit Seen und Wald gibt es Ferienhäuser, eine Badelandschaft, Spielplätze und eine große Spielhalle für Kinder, sodass man auch bei schlechtem Wetter etwas unternehmen kann. Das Ferienzentrum richtet sich vor allem an Familien.\n\nHaren selbst ist eine Schifferstadt an der Ems, mit einem großen Kirchenbau, der Emslanddom genannt wird. Für einen Besuch des Ferienparks als Tagesgast sollte man einen halben Tag einplanen; Angebote und Preise sollte man vorher prüfen.\n\nAn der A31 gibt es laut unserer Quelle zwei Tafeln für „Schloss Dankern“: bei Kilometer 146,6 in Fahrtrichtung Norden und bei Kilometer 152,5 in Fahrtrichtung Süden. Von der Autobahn bis Haren (Ems) sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Schloss_Dankern_Haren.jpg/1920px-Schloss_Dankern_Haren.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schloss_Dankern_Haren.jpg",
+      "urheber": "Emsland Touristik GmbH",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Schloss Dankern (Schloss Dankern Haren)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Schloss Dankern",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Dankern"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1340",
+    "slug": "schloss-clemenswerth",
+    "titel": "Schloss Clemenswerth",
+    "schildtext": "Schloss Clemenswerth Sögel",
+    "autobahn": "A31",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 154.5
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 162.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "burg",
+    "ort": "Sögel",
+    "koordinaten_schild": {
+      "lat": 52.9004,
+      "lng": 7.24666,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.8384,
+      "lng": 7.5372
+    },
+    "beschreibung": "Schloss Clemenswerth in Sögel im Landkreis Emsland ist ein ehemaliges Jagdschloss der Fürstbischöfe von Münster. Kurfürst Clemens August von Köln, der auch Fürstbischof von Münster war, ließ es zwischen 1737 und 1747 nach Plänen des Baumeisters Johann Conrad Schlaun errichten.\n\nDie Anlage ist einzigartig: Im Zentrum steht ein Hauptpavillon, um den acht kleinere Pavillons sternförmig angeordnet sind, verbunden durch Alleen, die wie Strahlen in den Wald führen. Diese Anordnung war für die Parforcejagd gedacht, bei der Wild in den Schneisen gejagt wurde. Zu den Pavillons gehört auch eine Kapelle mit einem Kapuzinerkloster.\n\nHeute beherbergen die Pavillons das Emslandmuseum mit Ausstellungen zur Jagd, zum höfischen Leben, zu Porzellan und Fayencen. Der Schlosspark mit seinen Alleen lädt zu Spaziergängen ein. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nAn der A31 gibt es laut unserer Quelle zwei Tafeln für „Schloss Clemenswerth“: bei Kilometer 154,5 in Fahrtrichtung Norden und bei Kilometer 162,3 in Fahrtrichtung Süden. Von der Autobahn bis Sögel sind es nach unserer Schätzung rund 27 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 27,
+    "abstecher_min": 31,
+    "abstecher_index": 2,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/SchlossClemenswerthPavillon.jpg/1920px-SchlossClemenswerthPavillon.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:SchlossClemenswerthPavillon.jpg",
+      "urheber": "Allie_Caulfield",
+      "lizenz": "CC BY 2.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt": "Foto: Schloss Clemenswerth (SchlossClemenswerthPavillon)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Schloss Clemenswerth",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Clemenswerth"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1341",
+    "slug": "gedenkstaette-esterwegen",
+    "titel": "Gedenkstätte Esterwegen",
+    "schildtext": "Gedenkstätte Esterwegen",
+    "autobahn": "A31",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 166.6
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 172.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "museum",
+    "ort": "Esterwegen",
+    "koordinaten_schild": {
+      "lat": 53.00227,
+      "lng": 7.25106,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.0086,
+      "lng": 7.6422
+    },
+    "beschreibung": "Die Gedenkstätte Esterwegen liegt im Landkreis Emsland in der Nähe des Küstenkanals. Sie erinnert an die 15 Emslandlager, die von 1933 bis 1945 in den Mooren des Emslands und der Grafschaft Bentheim bestanden. Das Lager Esterwegen war eines der frühen Konzentrationslager.\n\nIn den Emslandlagern waren politische Gegner des NS-Regimes, später Strafgefangene, Kriegsgefangene und Verurteilte der Militärjustiz inhaftiert. Sie mussten unter unmenschlichen Bedingungen die Moore trockenlegen. Zehntausende Menschen starben in den Lagern, vor allem sowjetische Kriegsgefangene. Zu den Häftlingen in Esterwegen gehörte der Publizist und spätere Friedensnobelpreisträger Carl von Ossietzky.\n\nDie Gedenkstätte wurde 2011 eröffnet. Auf dem früheren Lagergelände markieren Stahlwände und Bäume den Grundriss, und eine Ausstellung erzählt die Geschichte der Lager und der Gefangenen. Der Eintritt ist frei. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nAn der A31 gibt es laut unserer Quelle zwei Tafeln für „Gedenkstätte Esterwegen“: bei Kilometer 166,6 in Fahrtrichtung Norden und bei Kilometer 172,6 in Fahrtrichtung Süden. Von der Autobahn bis Esterwegen sind es nach unserer Schätzung rund 33 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 33,
+    "abstecher_min": 31,
+    "abstecher_index": 2,
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Esterwegen_-_Hinterm_Busch_-_Gedenkst%C3%A4tte_052_ies.jpg/1920px-Esterwegen_-_Hinterm_Busch_-_Gedenkst%C3%A4tte_052_ies.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Esterwegen_-_Hinterm_Busch_-_Gedenkst%C3%A4tte_052_ies.jpg",
+      "urheber": "Frank Vincentz",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Gedenkstätte Esterwegen (Esterwegen   Hinterm Busch   Gedenkstätte 052 ies)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Gedenkstätte Esterwegen",
+        "url": "https://de.wikipedia.org/wiki/Gedenkst%C3%A4tte_Esterwegen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1342",
+    "slug": "gut-altenkamp",
+    "titel": "Gut Altenkamp",
+    "schildtext": "Gut Altenkamp · Papenburg-Aschendorf",
+    "autobahn": "A31",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 176.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "burg",
+    "ort": "Papenburg-Aschendorf",
+    "koordinaten_schild": {
+      "lat": 53.04532,
+      "lng": 7.24046,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.053,
+      "lng": 7.3416
+    },
+    "beschreibung": "Gut Altenkamp ist ein ehemaliger Gutshof im Stadtteil Aschendorf von Papenburg. Das Haus wurde 1394 als Burgmannensitz einer Familie von Düthe erstmals erwähnt. Das heutige Herrenhaus stammt aus dem 18. Jahrhundert und ist ein schöner Barockbau, einer der wenigen seiner Art im nördlichen Emsland.\n\nNach Jahren des Verfalls wurde das Gut restauriert und ist heute ein Kulturzentrum. Im Herrenhaus finden Kunstausstellungen, Konzerte und Lesungen statt, und die Räume mit ihren historischen Ausstattungen können besichtigt werden. Rund um das Haus liegt ein Park mit barocken Gartenelementen und alten Bäumen.\n\nPapenburg ist außerdem für seine Kanäle und die Meyer Werft bekannt, auf der Kreuzfahrtschiffe gebaut werden. Für Reisende auf der A31 ist Gut Altenkamp ein ruhiger Halt für Kunstinteressierte. Man sollte ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Gut Altenkamp“ steht laut unserer Quelle an der A31 bei Kilometer 176,3 in Fahrtrichtung Norden. Von der Autobahn bis Papenburg-Aschendorf sind es nach unserer Schätzung rund 10 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 10,
+    "abstecher_min": 11,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Papenburg_-_Park_Altenkamp_%2B_Gut_Altenkamp_10_ies.jpg/1920px-Papenburg_-_Park_Altenkamp_%2B_Gut_Altenkamp_10_ies.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Papenburg_-_Park_Altenkamp_%2B_Gut_Altenkamp_10_ies.jpg",
+      "urheber": "Frank Vincentz",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Gut Altenkamp (Papenburg   Park Altenkamp + Gut Altenkamp 10 ies)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Gut Altenkamp",
+        "url": "https://de.wikipedia.org/wiki/Gut_Altenkamp"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1343",
+    "slug": "meyer-werft-papenburg",
+    "titel": "Meyer Werft Papenburg",
+    "schildtext": "Meyer Werft",
+    "autobahn": "A31",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 182.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "industrie",
+    "ort": "Papenburg",
+    "koordinaten_schild": {
+      "lat": 53.12635,
+      "lng": 7.26626,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.0986,
+      "lng": 7.3664
+    },
+    "beschreibung": "Die Meyer Werft in Papenburg ist eines der weltweit führenden Unternehmen im Bau großer Kreuzfahrtschiffe. Die Werft wurde im 18. Jahrhundert gegründet und ist seitdem in Familienbesitz. Erstaunlich ist ihre Lage: Papenburg liegt rund 40 Kilometer von der Nordsee entfernt an der Ems.\n\nDie Schiffe werden in riesigen überdachten Baudocks gebaut, die zu den größten Hallen der Welt gehören. Ist ein Schiff fertig, wird es in einer aufwendigen Aktion über die schmale Ems zur Nordsee überführt. Dafür wird der Fluss mit dem Emssperrwerk aufgestaut, und das Schiff wird langsam, oft rückwärts, flussabwärts gezogen. Tausende Zuschauer verfolgen diese Überführungen vom Deich aus.\n\nIm Besucherzentrum der Werft kann man Ausstellungen zum Schiffbau sehen und bei Führungen von einer Galerie in die Bauhallen blicken. Für den Besuch sollte man etwa zwei Stunden einplanen und vorher buchen.\n\nDie braune Tafel für „Meyer Werft Papenburg“ steht laut unserer Quelle an der A31 bei Kilometer 182,2 in Fahrtrichtung Norden. Von der Autobahn bis Papenburg sind es nach unserer Schätzung rund 13 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 13,
+    "abstecher_min": 15,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Jos.L.Meyer.Papenburg.jpg/1920px-Jos.L.Meyer.Papenburg.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Jos.L.Meyer.Papenburg.jpg",
+      "urheber": "Nicole-Koehler",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Meyer Werft (Jos.L.Meyer.Papenburg)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Meyer Werft",
+        "url": "https://de.wikipedia.org/wiki/Meyer_Werft"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1344",
+    "slug": "naturerlebnis-rheiderland",
+    "titel": "Naturerlebnis Rheiderland",
+    "schildtext": "Naturerlebnis Rheiderland",
+    "autobahn": "A31",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 184.1
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 198.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "natur",
+    "ort": "Rheiderland",
+    "koordinaten_schild": {
+      "lat": 53.19931,
+      "lng": 7.30381,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.2,
+      "lng": 7.3
+    },
+    "beschreibung": "Das Rheiderland ist ein Landstrich zwischen der Ems und dem Dollart, einer Meeresbucht an der Grenze zu den Niederlanden. Der deutsche Teil gehört zu Ostfriesland und liegt westlich der Ems, der niederländische Teil in der Provinz Groningen.\n\nDie Landschaft ist flach und weit, mit Marschwiesen, Gräben, Deichen und kleinen Dörfern auf Warften, künstlichen Hügeln zum Schutz vor Sturmfluten. Am Dollart liegen Salzwiesen und Watt, in denen viele Vögel rasten und brüten. Im Winter kommen Zehntausende Gänse ins Rheiderland. Dörfer wie Ditzum mit seinem Hafen und seiner Mühle oder Bunde zeigen das typische ostfriesische Ortsbild mit Backsteinkirchen.\n\nFür einen Abstecher eignen sich Radtouren auf den Deichen, Vogelbeobachtung am Dollart oder eine Fahrt mit der Fähre von Ditzum über die Ems. Man sollte einen halben Tag einplanen.\n\nAn der A31 gibt es laut unserer Quelle zwei Tafeln für „Naturerlebnis Rheiderland“: bei Kilometer 184,1 in Fahrtrichtung Norden und bei Kilometer 198,2 in Fahrtrichtung Süden. Von der Autobahn bis Rheiderland sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 17,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Rheiderland_de.png",
+      "seite": "https://commons.wikimedia.org/wiki/File:Rheiderland_de.png",
+      "urheber": "Onno Gabriel",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Rheiderland (Rheiderland de)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Rheiderland",
+        "url": "https://de.wikipedia.org/wiki/Rheiderland"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1345",
+    "slug": "fehngebiet-ostfriesland",
+    "titel": "Fehngebiet Ostfriesland",
+    "schildtext": "Fehngebiet Ostfriesland",
+    "autobahn": "A31",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 187.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "natur",
+    "ort": "Großefehn",
+    "koordinaten_schild": {
+      "lat": 53.31313,
+      "lng": 7.46057,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.35,
+      "lng": 7.55
+    },
+    "beschreibung": "Das Fehngebiet in Ostfriesland ist eine Kulturlandschaft, die durch die Moorkolonisation entstand. Fehn bedeutet so viel wie Moor oder Sumpf. Ab dem 17. Jahrhundert legten Siedler hier Kanäle in die Hochmoore, um Torf abzubauen und mit Booten abzutransportieren, und auf den abgetorften Flächen entstand Ackerland.\n\nSo entwickelten sich Fehnsiedlungen wie Großefehn, Westrhauderfehn und Ostrhauderfehn, die sich kilometerlang an den Kanälen entlangziehen. Die Häuser stehen auf beiden Seiten des Wassers, verbunden durch kleine Klappbrücken. Windmühlen, Schleusen und alte Torfschiffe prägen das Bild. Großefehn gilt als älteste Fehnkolonie Ostfrieslands. Ein Fehn- und Schiffahrtsmuseum in Westrhauderfehn erzählt die Geschichte.\n\nFür einen Abstecher eignen sich Radtouren entlang der Kanäle, eine Kanufahrt oder ein Besuch einer der Mühlen. Man sollte einen halben Tag einplanen.\n\nDie braune Tafel für „Fehngebiet Ostfriesland“ steht laut unserer Quelle an der A31 bei Kilometer 187,1 in Fahrtrichtung Norden. Von der Autobahn bis Großefehn sind es nach unserer Schätzung rund 10 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 10,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1346",
+    "slug": "unesco-weltnaturerbe-wattenmeer",
+    "titel": "UNESCO-Weltnaturerbe Wattenmeer",
+    "schildtext": "UNESCO-Weltnaturerbe Wattenmeer",
+    "autobahn": "A31",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 191.9
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 230.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "natur",
+    "ort": "Greetsiel",
+    "koordinaten_schild": {
+      "lat": 53.37711,
+      "lng": 7.2396,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.5,
+      "lng": 7.1
+    },
+    "beschreibung": "Das Wattenmeer der Nordsee ist eine einzigartige Landschaft, die von den Gezeiten geprägt wird. Es erstreckt sich über rund 500 Kilometer von Dänemark über Deutschland bis in die Niederlande. Seit 2009 gehört es zum UNESCO-Weltnaturerbe, und in Niedersachsen ist es als Nationalpark geschützt.\n\nZweimal am Tag zieht sich das Meer bei Ebbe zurück und gibt weite Flächen aus Schlick und Sand frei. Darin leben unzählige Würmer, Muscheln, Schnecken und Krebse, die wiederum Nahrung für Millionen Zugvögel sind, die hier rasten. Auf den Sandbänken ruhen Seehunde und Kegelrobben. Salzwiesen am Rand des Watts bieten weiteren Arten Lebensraum.\n\nBei geführten Wattwanderungen erfährt man viel über diese Welt; allein sollte man wegen der Gezeiten nicht losgehen. An der ostfriesischen Küste, etwa in Greetsiel oder Norddeich, gibt es Ausgangspunkte. Man sollte einen halben Tag einplanen.\n\nAn der A31 gibt es laut unserer Quelle zwei Tafeln für „UNESCO-Weltnaturerbe Wattenmeer“: bei Kilometer 191,9 in Fahrtrichtung Norden und bei Kilometer 230,5 in Fahrtrichtung Norden. Von der Autobahn bis Greetsiel sind es nach unserer Schätzung rund 20 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 20,
+    "abstecher_min": 22,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": true,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/13-09-29-nordfriesisches-wattenmeer-RalfR-19.jpg/1920px-13-09-29-nordfriesisches-wattenmeer-RalfR-19.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:13-09-29-nordfriesisches-wattenmeer-RalfR-19.jpg",
+      "urheber": "Ralf Roletschek",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Wattenmeer (Nordsee) (13 09 29 nordfriesisches wattenmeer RalfR 19)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Wattenmeer (Nordsee)",
+        "url": "https://de.wikipedia.org/wiki/Wattenmeer_(Nordsee)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1347",
+    "slug": "historische-altstadt-leer",
+    "titel": "Historische Altstadt Leer",
+    "schildtext": "Leer · Historische Altstadt",
+    "autobahn": "A31",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 197.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "stadt",
+    "ort": "Leer (Ostfriesland)",
+    "koordinaten_schild": {
+      "lat": 53.24451,
+      "lng": 7.4223,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.2308,
+      "lng": 7.4528
+    },
+    "beschreibung": "Leer ist die Kreisstadt des Landkreises Leer und nach Emden die zweitgrößte Stadt Ostfrieslands. Sie liegt an der Mündung der Leda in die Ems und wird wegen ihrer Lage auch Tor Ostfrieslands genannt. Die Altstadt am Hafen gehört zu den schönsten in Norddeutschland.\n\nIn den Gassen stehen Bürgerhäuser aus Renaissance und Barock, viele mit Giebeln nach niederländischem Vorbild. Am Hafen erhebt sich das Rathaus mit seinem Turm, daneben die Alte Waage, in der früher Waren gewogen wurden. Die Haneburg und die Harderwykenburg sind alte Adelssitze in der Stadt. Leer ist eine Teestadt: Im Teemuseum erfährt man alles über die ostfriesische Teekultur, die mit Kluntje und Sahne ein Ritual ist.\n\nVom Hafen fahren Ausflugsschiffe auf Leda und Ems. Für einen Bummel durch die Altstadt mit Tee sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Historische Altstadt Leer“ steht laut unserer Quelle an der A31 bei Kilometer 197,8 in Fahrtrichtung Norden. Von der Autobahn bis Leer (Ostfriesland) sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Leer_Rathaus_Hafen_townhall_harbour_2008.jpg/1920px-Leer_Rathaus_Hafen_townhall_harbour_2008.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Leer_Rathaus_Hafen_townhall_harbour_2008.jpg",
+      "urheber": "Benutzer:Brunswyk",
+      "lizenz": "CC BY-SA 3.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "alt": "Foto: Leer (Ostfriesland) (Leer Rathaus Hafen townhall harbour 2008)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Leer (Ostfriesland)",
+        "url": "https://de.wikipedia.org/wiki/Leer_(Ostfriesland)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1348",
+    "slug": "ostfriesland-friesische-freiheit",
+    "titel": "Ostfriesland – Friesische Freiheit",
+    "schildtext": "Ostfriesland · Friesische Freiheit",
+    "autobahn": "A31",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 213.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "natur",
+    "ort": "Aurich",
+    "koordinaten_schild": {
+      "lat": 53.36097,
+      "lng": 7.39229,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.47,
+      "lng": 7.48
+    },
+    "beschreibung": "Ostfriesland ist eine Region im äußersten Nordwesten Niedersachsens, zwischen Ems, Dollart und Jadebusen. Die Tafel erinnert an die Friesische Freiheit: Im Mittelalter kannten die Friesen keine Landesherren, sondern regierten sich in Landesgemeinden selbst. Am Upstalsboom bei Aurich, einem Grabhügel, trafen sich ihre Vertreter. Diese Tradition der Selbstbestimmung prägt das Selbstverständnis der Ostfriesen bis heute.\n\nDie Landschaft ist flach und weit, mit Marschen, Mooren, Kanälen und Deichen. Backsteinkirchen auf Warften, Windmühlen und Sielhäfen wie Greetsiel prägen das Bild. Vor der Küste liegen die Ostfriesischen Inseln von Borkum bis Wangerooge. Teekultur, Plattdeutsch und eigene Bräuche gehören zum Alltag.\n\nFür einen Abstecher eignen sich eine Radtour, ein Besuch in Aurich oder einem Sielhafen oder eine Fahrt an die Küste. Man sollte mindestens einen Tag einplanen.\n\nDie braune Tafel für „Ostfriesland – Friesische Freiheit“ steht laut unserer Quelle an der A31 bei Kilometer 213,3 in Fahrtrichtung Norden. Von der Autobahn bis Aurich sind es nach unserer Schätzung rund 23 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 23,
+    "abstecher_min": 26,
+    "abstecher_index": 2,
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Ostfriesland",
+        "url": "https://de.wikipedia.org/wiki/Ostfriesland"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1349",
+    "slug": "emssperrwerk",
+    "titel": "Emssperrwerk",
+    "schildtext": "Emssperrwerk",
+    "autobahn": "A31",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 221.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "industrie",
+    "ort": "Moormerland-Gandersum",
+    "koordinaten_schild": {
+      "lat": 53.36567,
+      "lng": 7.2915,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.3206,
+      "lng": 7.3064
+    },
+    "beschreibung": "Das Emssperrwerk ist ein großes Bauwerk des Küstenschutzes an der Unterems bei Emden. Es wurde von 1998 bis 2002 zwischen Gandersum am Nordufer und Nendorp am Südufer gebaut und überspannt die gesamte Breite der Ems.\n\nDas Sperrwerk hat zwei Aufgaben. Bei Sturmfluten wird es geschlossen und schützt das Hinterland entlang der Ems vor Überschwemmungen. Außerdem kann mit ihm die Ems aufgestaut werden, damit die riesigen Kreuzfahrtschiffe der Meyer Werft in Papenburg genug Wassertiefe haben, um zur Nordsee überführt zu werden. Der Bau war wegen seiner Auswirkungen auf die Natur der Ems lange umstritten.\n\nEin Informationszentrum am Sperrwerk erklärt die Technik und den Küstenschutz. Vom Deich aus hat man einen Blick auf die mächtigen Tore und die Ems. Für einen kurzen Halt sollte man etwa eine Stunde einplanen.\n\nDie braune Tafel für „Emssperrwerk“ steht laut unserer Quelle an der A31 bei Kilometer 221,2 in Fahrtrichtung Norden. Von der Autobahn bis Moormerland-Gandersum sind es nach unserer Schätzung rund 12 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 12,
+    "abstecher_min": 13,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Jemgum_Ditzum%2BMoormerland_-_Emssperrwerk_03_ies.jpg/1920px-Jemgum_Ditzum%2BMoormerland_-_Emssperrwerk_03_ies.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Jemgum_Ditzum%2BMoormerland_-_Emssperrwerk_03_ies.jpg",
+      "urheber": "Frank Vincentz",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Emssperrwerk (Jemgum Ditzum+Moormerland   Emssperrwerk 03 ies)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Emssperrwerk",
+        "url": "https://de.wikipedia.org/wiki/Emssperrwerk"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1350",
+    "slug": "seehafenstadt-emden",
+    "titel": "Seehafenstadt Emden",
+    "schildtext": "Seehafenstadt Emden",
+    "autobahn": "A31",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 228.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "stadt",
+    "ort": "Emden",
+    "koordinaten_schild": {
+      "lat": 53.36985,
+      "lng": 7.24168,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.3669,
+      "lng": 7.2056
+    },
+    "beschreibung": "Emden ist die größte Stadt Ostfrieslands und liegt an der Mündung der Ems am Nordufer des Dollarts. Seit Jahrhunderten ist die Stadt ein bedeutender Seehafen. Im 16. Jahrhundert war Emden für kurze Zeit einer der größten Häfen Europas, und heute werden von hier vor allem Autos verschifft, die zum Teil im Volkswagenwerk der Stadt gebaut werden.\n\nIn der Innenstadt laden Hafenbecken, Museumsschiffe und Grachten zu einem Spaziergang ein. Das Ostfriesische Landesmuseum im Rathaus am Delft zeigt eine berühmte Rüstkammer mit Waffen und Rüstungen. Die Kunsthalle Emden, gegründet von dem Journalisten Henri Nannen, besitzt eine bedeutende Sammlung von Kunst des 20. Jahrhunderts. Im Otto-Huus wird an den Komiker Otto Waalkes erinnert, der aus Emden stammt.\n\nFür einen Bummel durch die Stadt mit Museumsbesuch sollte man einen halben Tag einplanen.\n\nDie braune Tafel für „Seehafenstadt Emden“ steht laut unserer Quelle an der A31 bei Kilometer 228,2 in Fahrtrichtung Norden. Von der Autobahn bis Emden sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Rathaus_Emden-msu--5641.jpg/1920px-Rathaus_Emden-msu--5641.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Rathaus_Emden-msu--5641.jpg",
+      "urheber": "Matthias Süßen",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Emden (Rathaus Emden msu 5641)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_3xx&oldid=268658761"
+      },
+      {
+        "titel": "Wikipedia: Emden",
+        "url": "https://de.wikipedia.org/wiki/Emden"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
   }
 ]
