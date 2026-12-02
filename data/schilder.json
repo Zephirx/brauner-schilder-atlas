@@ -79265,5 +79265,835 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1421",
+    "slug": "mecklenburgische-seenplatte",
+    "titel": "Mecklenburgische Seenplatte",
+    "schildtext": "Mecklenburgische Seenplatte",
+    "autobahn": "A19",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 15.7
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 65
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "natur",
+    "ort": "Mecklenburgische Seenplatte",
+    "koordinaten_schild": {
+      "lat": 53.4067,
+      "lng": 12.44303,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.45,
+      "lng": 12.65
+    },
+    "beschreibung": "Die Mecklenburgische Seenplatte ist eine seenreiche Landschaft im Nordosten Deutschlands, die in der letzten Eiszeit entstand. Über tausend Seen liegen hier, viele davon durch Flüsse und Kanäle miteinander verbunden. Größter ist die Müritz, der größte See, der vollständig in Deutschland liegt.\n\nDie Landschaft wird von Wasser, Wäldern, Wiesen und kleinen Städten geprägt. Am Ufer der Müritz liegen Waren und Röbel, an anderen Seen Plau, Malchow und Mirow. Der Müritz-Nationalpark schützt große Wälder und Moore, in denen Seeadler, Fischadler und Kraniche leben. Für Wassersportler ist die Seenplatte ein Paradies: Man kann von See zu See paddeln oder mit einem Hausboot ohne Führerschein durch die Kanäle fahren.\n\nFür einen Abstecher eignen sich eine Schifffahrt auf der Müritz, eine Kanutour, eine Radtour oder ein Besuch in einer der Kleinstädte. Man sollte mindestens einen ganzen Tag einplanen.\n\nAn der A19 gibt es laut unserer Quelle zwei Tafeln für „Mecklenburgische Seenplatte“: bei Kilometer 15,7 in Fahrtrichtung Norden und bei Kilometer 65 in Fahrtrichtung Süden. Von der Autobahn bis Mecklenburgische Seenplatte sind es nach unserer Schätzung rund 24 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 24,
+    "abstecher_min": 22,
+    "abstecher_index": 2,
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/K%C3%B6lpinsee_bei_Jabel.jpg/1920px-K%C3%B6lpinsee_bei_Jabel.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:K%C3%B6lpinsee_bei_Jabel.jpg",
+      "urheber": "Niklas Tschöpe",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Mecklenburgische Seenplatte (Kölpinsee bei Jabel)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Mecklenburgische Seenplatte",
+        "url": "https://de.wikipedia.org/wiki/Mecklenburgische_Seenplatte"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1422",
+    "slug": "schlossinsel-mirow",
+    "titel": "Schlossinsel Mirow",
+    "schildtext": "Schlossinsel Mirow · Mecklenburg-Strelitz",
+    "autobahn": "A19",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 22.2
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 30.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "burg",
+    "ort": "Mirow",
+    "koordinaten_schild": {
+      "lat": 53.30861,
+      "lng": 12.47664,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.2767,
+      "lng": 12.8097
+    },
+    "beschreibung": "Die Schlossinsel in Mirow liegt im Mirower See im Süden Mecklenburg-Vorpommerns. Sie war eine der Nebenresidenzen der Herzöge von Mecklenburg-Strelitz. Auf der Insel bilden das Schloss, die Johanniterkirche und weitere Gebäude ein reizvolles Ensemble.\n\nDas Schloss wurde im 18. Jahrhundert im Barock erbaut und mit Rokoko-Stuck ausgestattet. Hier wuchs Sophie Charlotte von Mecklenburg-Strelitz auf, die später als Ehefrau Georgs III. Königin von Großbritannien wurde. Das Schloss ist heute ein Museum und zeigt Räume aus der Zeit der Herzöge. Die Johanniterkirche erinnert an den Johanniterorden, der hier im Mittelalter eine Niederlassung hatte; in ihrer Gruft liegen Mitglieder des Herzogshauses.\n\nAuf einer kleinen Liebesinsel im See ist der letzte Großherzog begraben. Von der Insel hat man einen schönen Blick über den See. Für den Besuch sollte man ein bis zwei Stunden einplanen.\n\nAn der A19 gibt es laut unserer Quelle zwei Tafeln für „Schlossinsel Mirow“: bei Kilometer 22,2 in Fahrtrichtung Norden und bei Kilometer 30,5 in Fahrtrichtung Süden. Von der Autobahn bis Mirow sind es nach unserer Schätzung rund 35 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 35,
+    "abstecher_min": 31,
+    "abstecher_index": 2,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Mirow_Schloss.jpg/1920px-Mirow_Schloss.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Mirow_Schloss.jpg",
+      "urheber": "Pelz",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Schlossinsel (Mirow) (Mirow Schloss)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Schlossinsel (Mirow)",
+        "url": "https://de.wikipedia.org/wiki/Schlossinsel_(Mirow)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1423",
+    "slug": "plau-am-see-und-baerenwald-mueritz",
+    "titel": "Plau am See und Bärenwald Müritz",
+    "schildtext": "Plau am See · BÄRENWALD",
+    "autobahn": "A19",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 23.3
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 29.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "natur",
+    "ort": "Plau am See",
+    "koordinaten_schild": {
+      "lat": 53.46634,
+      "lng": 12.3809,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.4581,
+      "lng": 12.2625
+    },
+    "beschreibung": "Plau am See ist eine Kleinstadt am Westufer des Plauer Sees im Osten des Landkreises Ludwigslust-Parchim und ein staatlich anerkannter Luftkurort. Die Altstadt mit ihren Fachwerkhäusern liegt an der Elde, die hier aus dem See fließt. Eine Hubbrücke, die angehoben wird, wenn Schiffe passieren, und der Burgturm mit einem tiefen Verlies sind Wahrzeichen der Stadt.\n\nDie Tafel nennt außerdem den Bärenwald Müritz in Stuer, nicht weit von Plau. Er ist ein Schutzzentrum für Bären, die zuvor in schlechter Haltung lebten, etwa in Zirkussen oder engen Gehegen. Auf einem großen Waldgelände können die Tiere wieder ihr natürliches Verhalten zeigen, graben, schwimmen und Winterruhe halten. Besucher beobachten sie von Wegen und Plattformen aus.\n\nAm Plauer See gibt es Badestellen und Schiffsfahrten. Für Stadt und Bärenwald sollte man einen halben Tag einplanen.\n\nAn der A19 gibt es laut unserer Quelle zwei Tafeln für „Plau am See und Bärenwald Müritz“: bei Kilometer 23,3 in Fahrtrichtung Norden und bei Kilometer 29,5 in Fahrtrichtung Süden. Von der Autobahn bis Plau am See sind es nach unserer Schätzung rund 20 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 20,
+    "abstecher_min": 18,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Plau_lock.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Plau_lock.jpg",
+      "urheber": "Doris Antony , Berlin",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Plau am See (Plau lock)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Plau am See",
+        "url": "https://de.wikipedia.org/wiki/Plau_am_See"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1424",
+    "slug": "mueritzeum-waren",
+    "titel": "Müritzeum Waren",
+    "schildtext": "MÜRITZEUM WAREN · Haus der 1000 Seen",
+    "autobahn": "A19",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 34.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "museum",
+    "ort": "Waren (Müritz)",
+    "koordinaten_schild": {
+      "lat": 53.41413,
+      "lng": 12.43652,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.515,
+      "lng": 12.6844
+    },
+    "beschreibung": "Das Müritzeum in Waren an der Müritz ist ein Naturmuseum und zugleich ein Erlebniszentrum für die Mecklenburgische Seenplatte. Der Beiname Haus der 1000 Seen verweist auf die wasserreiche Landschaft, die es vorstellt.\n\nAuf rund 2300 Quadratmetern zeigt das Museum die Natur der Region: Seen, Moore, Wälder und ihre Bewohner. Höhepunkt ist ein großes Süßwasseraquarium, in dem heimische Fische wie Hecht, Wels, Zander und Karpfen in naturnah gestalteten Becken schwimmen. Ausstellungen zu Vögeln, Säugetieren und der Entstehung der Landschaft in der Eiszeit ergänzen das Angebot, und viele Stationen laden Kinder zum Mitmachen ein.\n\nDas Müritzeum liegt am Herrensee, nahe der Altstadt von Waren mit ihrem Hafen. Von dort fahren Schiffe über die Müritz. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Müritzeum Waren“ steht laut unserer Quelle an der A19 bei Kilometer 34,2 in Fahrtrichtung Norden. Von der Autobahn bis Waren (Müritz) sind es nach unserer Schätzung rund 32 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 32,
+    "abstecher_min": 32,
+    "abstecher_index": 2,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Mueritzeum_in_Waren_Mueritz.JPG/1920px-Mueritzeum_in_Waren_Mueritz.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Mueritzeum_in_Waren_Mueritz.JPG",
+      "urheber": "Müritzeum gGmbH",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Müritzeum (Mueritzeum in Waren Mueritz)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Müritzeum",
+        "url": "https://de.wikipedia.org/wiki/M%C3%BCritzeum"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1425",
+    "slug": "inselstadt-malchow",
+    "titel": "Inselstadt Malchow",
+    "schildtext": "Luftkurort · Inselstadt Malchow",
+    "autobahn": "A19",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 39.6
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 44.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "stadt",
+    "ort": "Malchow",
+    "koordinaten_schild": {
+      "lat": 53.47665,
+      "lng": 12.38076,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.4758,
+      "lng": 12.4311
+    },
+    "beschreibung": "Malchow ist eine Kleinstadt im Landkreis Mecklenburgische Seenplatte und ein Luftkurort. Ihre Altstadt liegt auf einer Insel im Malchower See und ist über einen Damm und eine Drehbrücke mit dem Festland verbunden. Die Drehbrücke wird für Schiffe geöffnet, ein Schauspiel, das viele Besucher anzieht.\n\nAuf dem Festland steht das frühere Kloster Malchow mit seiner neugotischen Klosterkirche, die über dem See aufragt. Darin ist ein Orgelmuseum untergebracht, das zahlreiche Orgeln und die Kunst des Orgelbaus zeigt. Die Inselaltstadt hat kleine Gassen, alte Häuser und eine Stadtkirche.\n\nMalchow liegt zwischen dem Plauer See und dem Fleesensee, und von hier aus fahren Ausflugsschiffe über die Seen. Am Ufer laden Promenaden und Cafés zur Pause ein. Für einen Bummel mit Besuch des Klosters sollte man ein bis zwei Stunden einplanen.\n\nAn der A19 gibt es laut unserer Quelle zwei Tafeln für „Inselstadt Malchow“: bei Kilometer 39,6 in Fahrtrichtung Norden und bei Kilometer 44,5 in Fahrtrichtung Süden. Von der Autobahn bis Malchow sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 10,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Inselstadt_Malchow_-_Luftbildpanorama_2022.jpg/1920px-Inselstadt_Malchow_-_Luftbildpanorama_2022.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Inselstadt_Malchow_-_Luftbildpanorama_2022.jpg",
+      "urheber": "Eigenes Werk",
+      "lizenz": "CC BY-SA 2.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt": "Foto: Malchow (Inselstadt Malchow   Luftbildpanorama 2022)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Malchow",
+        "url": "https://de.wikipedia.org/wiki/Malchow"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1426",
+    "slug": "land-fleesensee",
+    "titel": "Land Fleesensee",
+    "schildtext": "Land Fleesensee/Göhren-Lebbin",
+    "autobahn": "A19",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 40.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "natur",
+    "ort": "Göhren-Lebbin",
+    "koordinaten_schild": {
+      "lat": 53.43736,
+      "lng": 12.41149,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.4814,
+      "lng": 12.4981
+    },
+    "beschreibung": "Land Fleesensee ist eine große Ferien- und Freizeitanlage in der Gemeinde Göhren-Lebbin, nahe dem Fleesensee in der Mecklenburgischen Seenplatte. Sie entstand um das Schloss Fleesensee, ein früheres Gutshaus, das zu einem Hotel umgebaut wurde.\n\nZur Anlage gehören mehrere Hotels, Ferienwohnungen, Golfplätze, ein Wellnessbereich und Sportangebote. Besonders bekannt ist sie bei Golfspielern, denn hier gibt es mehrere Plätze in einer Landschaft aus Wiesen, Wäldern und Seen. Daneben laden Rad- und Wanderwege, Badestellen und Bootsverleihe am Fleesensee zu Aktivitäten ein.\n\nFür Reisende auf der A19 ist Land Fleesensee eher ein Ziel für einen längeren Aufenthalt, aber auch Tagesgäste können Restaurants, Golfplätze und die Umgebung nutzen. Die Inselstadt Malchow liegt ganz in der Nähe. Für einen Besuch sollte man einen halben Tag einplanen.\n\nDie braune Tafel für „Land Fleesensee“ steht laut unserer Quelle an der A19 bei Kilometer 40,5 in Fahrtrichtung Süden. Von der Autobahn bis Göhren-Lebbin sind es nach unserer Schätzung rund 14 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 14,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Land Fleesensee",
+        "url": "https://de.wikipedia.org/wiki/Land_Fleesensee"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1427",
+    "slug": "agroneum-alt-schwerin",
+    "titel": "Agroneum Alt Schwerin",
+    "schildtext": "AGRONEUM · Alt Schwerin",
+    "autobahn": "A19",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 47.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "museum",
+    "ort": "Alt Schwerin",
+    "koordinaten_schild": {
+      "lat": 53.51404,
+      "lng": 12.36065,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.5125,
+      "lng": 12.3569
+    },
+    "beschreibung": "Das Agroneum in Alt Schwerin im Landkreis Mecklenburgische Seenplatte ist ein agrarhistorisches Freilichtmuseum. Es zeigt die Geschichte der Landwirtschaft und der Gutsdörfer in Mecklenburg von der Mitte des 19. Jahrhunderts bis heute.\n\nDas Museum ist in einem ehemaligen Gutsdorf untergebracht, dessen Gebäude erhalten sind: Gutshaus, Katen der Landarbeiter, Ställe, Scheunen und eine Schmiede. In ihnen wird gezeigt, wie die Menschen auf dem Gut lebten und arbeiteten, wie sich die Landwirtschaft durch Maschinen veränderte und wie die Bodenreform und die Kollektivierung zu DDR-Zeiten das Dorf prägten. Zahlreiche Traktoren, Dreschmaschinen und Geräte sind ausgestellt.\n\nAn Aktionstagen werden alte Techniken vorgeführt. Alt Schwerin liegt am Plauer See, nicht weit von Malchow. Für das Museum sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Agroneum Alt Schwerin“ steht laut unserer Quelle an der A19 bei Kilometer 47,4 in Fahrtrichtung Süden. Von der Autobahn bis Alt Schwerin sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/22/Agrarhistorisches_Museum_Alt_Schwerin.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Agrarhistorisches_Museum_Alt_Schwerin.jpg",
+      "urheber": "Thomas Kohler from Waren (Müritz), Deutschland",
+      "lizenz": "CC BY-SA 2.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt": "Foto: Agroneum (Agrarhistorisches Museum Alt Schwerin)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Agroneum",
+        "url": "https://de.wikipedia.org/wiki/Agroneum"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1428",
+    "slug": "naturpark-nossentiner-schwinzer-heide",
+    "titel": "Naturpark Nossentiner/Schwinzer Heide",
+    "schildtext": "Nossentiner-Schwinzer Heide",
+    "autobahn": "A19",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 52
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "natur",
+    "ort": "Karow",
+    "koordinaten_schild": {
+      "lat": 53.55097,
+      "lng": 12.3244,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.5293,
+      "lng": 12.2823
+    },
+    "beschreibung": "Der Naturpark Nossentiner/Schwinzer Heide liegt im westlichen Teil der Mecklenburgischen Seenplatte, zwischen Plau am See, Krakow am See und Malchow. Er erstreckt sich über die Landkreise Mecklenburgische Seenplatte, Rostock und Ludwigslust-Parchim.\n\nDie Landschaft ist von großen Kiefernwäldern, Heideflächen, Mooren und zahlreichen Seen geprägt. Ein Teil des Gebiets war früher Truppenübungsplatz, und dort sind Heiden und offene Flächen erhalten geblieben. Der Naturpark ist bekannt für seine Seeadler, die hier in hoher Dichte brüten, und für Fischadler, Kraniche und Fischotter. Im Informationszentrum in Karow erfährt man mehr über die Natur.\n\nFür einen Abstecher eignen sich Wanderungen und Radtouren auf gut markierten Wegen, Kanufahrten auf den Seen oder eine Vogelbeobachtung. Man sollte einen halben Tag einplanen.\n\nDie braune Tafel für „Naturpark Nossentiner/Schwinzer Heide“ steht laut unserer Quelle an der A19 bei Kilometer 52 in Fahrtrichtung Norden. Von der Autobahn bis Karow sind es nach unserer Schätzung rund 16 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 16,
+    "abstecher_min": 12,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Neuhof_%28Dobbertin%29_Schwarzer_See_Feld_2011-04-20_078.JPG/1920px-Neuhof_%28Dobbertin%29_Schwarzer_See_Feld_2011-04-20_078.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Neuhof_(Dobbertin)_Schwarzer_See_Feld_2011-04-20_078.JPG",
+      "urheber": "photo: Niteshift , driver and motive selection: Klostermönch",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Naturpark Nossentiner/Schwinzer Heide (Neuhof (Dobbertin) Schwarzer See Feld 2011 04 20 078)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Naturpark Nossentiner/Schwinzer Heide",
+        "url": "https://de.wikipedia.org/wiki/Naturpark_Nossentiner%2FSchwinzer_Heide"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1429",
+    "slug": "festspielort-ulrichshusen",
+    "titel": "Festspielort Ulrichshusen",
+    "schildtext": "Festspielort Ulrichshusen",
+    "autobahn": "A19",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 55.3
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 62.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "burg",
+    "ort": "Moltzow-Ulrichshusen",
+    "koordinaten_schild": {
+      "lat": 53.62363,
+      "lng": 12.37611,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.6278,
+      "lng": 12.6256
+    },
+    "beschreibung": "Schloss Ulrichshusen ist ein Herrenhaus im kleinen Dorf Ulrichshusen, das zu Moltzow im Landkreis Mecklenburgische Seenplatte gehört. Das dreigeschossige Hauptgebäude mit seinen Stufengiebeln aus Backstein ist ein schönes Beispiel der Renaissance in Mecklenburg. Es liegt am Ufer eines kleinen Sees, umgeben von Feldern und Wäldern.\n\nNach einem Brand stand das Schloss lange als Ruine, bis es nach der Wende von einer Familie wieder aufgebaut wurde. Heute ist es ein Hotel. Bekannt ist Ulrichshusen vor allem als Festspielort: Die Festspiele Mecklenburg-Vorpommern nutzen die große Konzertscheune des Gutes für Konzerte, und viele berühmte Musiker sind hier aufgetreten. Im Sommer finden außerdem Open-Air-Konzerte statt.\n\nDie Umgebung gehört zur Mecklenburgischen Schweiz. Wer ein Konzert erleben möchte, sollte Karten vorher buchen. Für einen Besuch sollte man ein bis zwei Stunden einplanen.\n\nAn der A19 gibt es laut unserer Quelle zwei Tafeln für „Festspielort Ulrichshusen“: bei Kilometer 55,3 in Fahrtrichtung Norden und bei Kilometer 62,2 in Fahrtrichtung Süden. Von der Autobahn bis Moltzow-Ulrichshusen sind es nach unserer Schätzung rund 27 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 27,
+    "abstecher_min": 30,
+    "abstecher_index": 2,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Ulrichshusen_castle.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Ulrichshusen_castle.jpg",
+      "urheber": "Doris Antony , Berlin",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Schloss Ulrichshusen (Ulrichshusen castle)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Schloss Ulrichshusen",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Ulrichshusen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1430",
+    "slug": "luftkurort-krakow-am-see",
+    "titel": "Luftkurort Krakow am See",
+    "schildtext": "Luftkurort mit Aussichtsturm · Krakow am See",
+    "autobahn": "A19",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 68.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "stadt",
+    "ort": "Krakow am See",
+    "koordinaten_schild": {
+      "lat": 53.65868,
+      "lng": 12.36353,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.65,
+      "lng": 12.2667
+    },
+    "beschreibung": "Krakow am See ist eine kleine Stadt im Süden des Landkreises Rostock und seit 2000 ein staatlich anerkannter Luftkurort. Sie liegt am Ufer des Krakower Sees, eines verzweigten Sees mit Inseln, der zu den schönsten Seen Mecklenburgs gehört.\n\nDie Tafel weist auf einen Aussichtsturm hin, von dem man einen weiten Blick über den See, die Inseln und die umliegenden Wälder hat. In der Stadt gibt es eine Kirche und eine frühere Synagoge, die heute als Kulturhaus genutzt wird und an die jüdische Gemeinde erinnert. Am Seeufer liegen eine Badestelle, ein Hafen und Wege für Spaziergänge.\n\nDer Krakower See ist teilweise Naturschutzgebiet und Lebensraum vieler Wasservögel. Rund um Krakow laden die Wälder des Naturparks Nossentiner/Schwinzer Heide zu Ausflügen ein. Für einen Spaziergang und den Aufstieg zum Aussichtsturm sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Luftkurort Krakow am See“ steht laut unserer Quelle an der A19 bei Kilometer 68,7 in Fahrtrichtung Süden. Von der Autobahn bis Krakow am See sind es nach unserer Schätzung rund 13 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 13,
+    "abstecher_min": 13,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/KrakowAmSeePanorama.JPG/1920px-KrakowAmSeePanorama.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:KrakowAmSeePanorama.JPG",
+      "urheber": "Harke",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Krakow am See (KrakowAmSeePanorama)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Krakow am See",
+        "url": "https://de.wikipedia.org/wiki/Krakow_am_See"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1431",
+    "slug": "der-schwebende-im-guestrower-dom",
+    "titel": "Der Schwebende im Güstrower Dom",
+    "schildtext": "Der Schwebende · im Dom der Barlachstadt Güstrow",
+    "autobahn": "A19",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 74.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "kirche",
+    "ort": "Güstrow",
+    "koordinaten_schild": {
+      "lat": 53.80227,
+      "lng": 12.29847,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.7909,
+      "lng": 12.1733
+    },
+    "beschreibung": "Güstrow im Landkreis Rostock nennt sich Barlachstadt, denn hier lebte und arbeitete der Bildhauer, Zeichner und Dichter Ernst Barlach von 1910 bis zu seinem Tod 1938. Die Tafel weist auf sein bekanntestes Werk hin: den Schwebenden im Güstrower Dom.\n\nDie bronzene Figur hängt unter dem Gewölbe des Doms und schwebt mit geschlossenen Augen über einem Gitter. Barlach schuf sie 1927 als Mahnmal für die Gefallenen des Ersten Weltkriegs; das Gesicht trägt Züge der Künstlerin Käthe Kollwitz. Die Nationalsozialisten erklärten Barlachs Kunst für entartet, entfernten die Figur und schmolzen sie ein. Ein zweiter Guss überstand den Krieg, und von ihm wurde der heutige Schwebende abgegossen.\n\nDer Dom selbst ist ein gotischer Backsteinbau mit bedeutender Ausstattung. In Güstrow zeigen außerdem das Atelierhaus und die Gertrudenkapelle Werke Barlachs. Für Dom und Barlachstätten sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Der Schwebende im Güstrower Dom“ steht laut unserer Quelle an der A19 bei Kilometer 74,9 in Fahrtrichtung Norden. Von der Autobahn bis Güstrow sind es nach unserer Schätzung rund 14 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 14,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Guestrow_Dom.jpg/1920px-Guestrow_Dom.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Guestrow_Dom.jpg",
+      "urheber": "Schiwago",
+      "lizenz": "CC BY 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by/2.5",
+      "alt": "Foto: Güstrower Dom (Guestrow Dom)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Güstrower Dom",
+        "url": "https://de.wikipedia.org/wiki/G%C3%BCstrower_Dom"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1432",
+    "slug": "wildpark-mv-guestrow",
+    "titel": "Wildpark-MV Güstrow",
+    "schildtext": "Wildpark-MV · Das tierisch wilde Abenteuer in Güstrow",
+    "autobahn": "A19",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 75.5
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 79.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "natur",
+    "ort": "Güstrow",
+    "koordinaten_schild": {
+      "lat": 53.79923,
+      "lng": 12.29953,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.7889,
+      "lng": 12.2242
+    },
+    "beschreibung": "Der Wildpark-MV in Güstrow ist ein ganzjährig geöffneter Tierpark mit überwiegend einheimischen Wildtieren. Er liegt am Rand der Stadt am Inselsee, umgeben von Wald.\n\nIn großzügigen, naturnahen Gehegen leben Tiere, die in Mecklenburg-Vorpommern zu Hause sind oder früher heimisch waren: Wölfe, Luchse, Wildschweine, Rothirsche, Elche, Fischotter, Biber und viele Vogelarten. Ein besonderer Bereich ist den Wölfen gewidmet, die man von einem Aussichtspunkt aus beobachten kann. Ein Haus mit Aquarien zeigt die Unterwasserwelt der heimischen Seen und Flüsse. Bei Fütterungen und Schauvorführungen erfährt man viel über die Tiere.\n\nFür Kinder gibt es Spielplätze, Lehrpfade und Mitmachangebote. Der Wildpark ist besonders für Familien ein lohnendes Ziel. Für den Besuch sollte man einen halben Tag einplanen.\n\nAn der A19 gibt es laut unserer Quelle zwei Tafeln für „Wildpark-MV Güstrow“: bei Kilometer 75,5 in Fahrtrichtung Norden und bei Kilometer 79,4 in Fahrtrichtung Süden. Von der Autobahn bis Güstrow sind es nach unserer Schätzung rund 11 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 11,
+    "abstecher_min": 12,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/G%C3%BCstrow_Natur-_und_Umweltpark_Umweltbildungszentrum_%2801-1%29.jpg/1920px-G%C3%BCstrow_Natur-_und_Umweltpark_Umweltbildungszentrum_%2801-1%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:G%C3%BCstrow_Natur-_und_Umweltpark_Umweltbildungszentrum_(01-1).jpg",
+      "urheber": "Norbert Kaiser",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Wildpark-MV (Güstrow Natur  und Umweltpark Umweltbildungszentrum (01 1))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Wildpark-MV",
+        "url": "https://de.wikipedia.org/wiki/Wildpark-MV"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1433",
+    "slug": "renaissanceschloss-guestrow",
+    "titel": "Renaissanceschloss Güstrow",
+    "schildtext": "Renaissance- · Schloss Güstrow",
+    "autobahn": "A19",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 84.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "burg",
+    "ort": "Güstrow",
+    "koordinaten_schild": {
+      "lat": 53.80227,
+      "lng": 12.29847,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.7908,
+      "lng": 12.1778
+    },
+    "beschreibung": "Das Schloss Güstrow war neben dem Schweriner Schloss die zweite Hauptresidenz der Herzöge von Mecklenburg im 16. und 17. Jahrhundert. Es gilt als einer der bedeutendsten Renaissancebauten Norddeutschlands.\n\nDer vierflügelige Bau wurde ab 1558 errichtet und verbindet italienische, französische und niederländische Einflüsse. Die Fassaden sind mit kunstvollen Putzornamenten geschmückt, und Türme und Erker geben dem Schloss ein lebhaftes Aussehen. Im Inneren sind prächtige Säle mit Stuckdecken erhalten, besonders der Festsaal mit Jagdszenen. Heute gehört das Schloss zu den Staatlichen Museen Schwerin und zeigt Kunst und Kunsthandwerk aus mehreren Jahrhunderten.\n\nVor dem Schloss wurde ein Renaissancegarten nach historischem Vorbild angelegt. Die Altstadt von Güstrow mit Marktplatz, Pfarrkirche und dem Dom liegt in der Nähe. Für Schloss und Garten sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Renaissanceschloss Güstrow“ steht laut unserer Quelle an der A19 bei Kilometer 84,4 in Fahrtrichtung Süden. Von der Autobahn bis Güstrow sind es nach unserer Schätzung rund 14 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 14,
+    "abstecher_min": 13,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/G%C3%BCstrowSchloss%26Park.JPG/1920px-G%C3%BCstrowSchloss%26Park.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:G%C3%BCstrowSchloss%26Park.JPG",
+      "urheber": "Harke",
+      "lizenz": "Public domain",
+      "alt": "Foto: Schloss Güstrow (GüstrowSchloss&Park)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Schloss Güstrow",
+        "url": "https://de.wikipedia.org/wiki/Schloss_G%C3%BCstrow"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1434",
+    "slug": "luftfahrtausstellung-rostock-laage",
+    "titel": "Luftfahrtausstellung Rostock-Laage",
+    "schildtext": "Luftfahrtausstellung · Flughafen Rostock-Laage",
+    "autobahn": "A19",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 88.4
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 94.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "museum",
+    "ort": "Laage-Kronskamp",
+    "koordinaten_schild": {
+      "lat": 53.90632,
+      "lng": 12.24436,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.9181,
+      "lng": 12.2793
+    },
+    "beschreibung": "Der Flughafen Rostock-Laage liegt südlich von Rostock im Landkreis Rostock. Er ist ein militärischer Flugplatz, auf dem ein Geschwader der Luftwaffe stationiert ist, und wird zugleich als ziviler Regionalflughafen genutzt, etwa für Urlaubsflüge.\n\nDie Tafel weist auf eine Luftfahrtausstellung am Flughafen hin. Dort sind Flugzeuge und Hubschrauber aus verschiedenen Jahrzehnten zu sehen, darunter Militärmaschinen aus der Zeit der Nationalen Volksarmee der DDR und der Bundeswehr. Infotafeln erzählen die Geschichte des Flugplatzes und der Luftfahrt in Mecklenburg-Vorpommern. Wer Glück hat, kann außerdem den Flugbetrieb beobachten.\n\nDie Ausstellung ist besonders für Luftfahrtbegeisterte und Familien mit Kindern interessant. Öffnungszeiten und Zugang sollte man vorher prüfen. Für den Besuch sollte man ein bis zwei Stunden einplanen.\n\nAn der A19 gibt es laut unserer Quelle zwei Tafeln für „Luftfahrtausstellung Rostock-Laage“: bei Kilometer 88,4 in Fahrtrichtung Norden und bei Kilometer 94,5 in Fahrtrichtung Süden. Von der Autobahn bis Laage-Kronskamp sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 11,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/70/Laage_Flughafen_Eingang.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Laage_Flughafen_Eingang.jpg",
+      "urheber": "Marcus Sümnick",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Flughafen Rostock-Laage (Laage Flughafen Eingang)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Flughafen Rostock-Laage",
+        "url": "https://de.wikipedia.org/wiki/Flughafen_Rostock-Laage"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1435",
+    "slug": "fischland-darss-zingst",
+    "titel": "Fischland-Darß-Zingst",
+    "schildtext": "Fischland-Darß-Zingst",
+    "autobahn": "A19",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 115
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "natur",
+    "ort": "Fischland-Darß-Zingst",
+    "koordinaten_schild": {
+      "lat": 54.05153,
+      "lng": 12.19851,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 54.381,
+      "lng": 12.425
+    },
+    "beschreibung": "Fischland-Darß-Zingst ist eine rund 45 Kilometer lange Halbinsel an der Ostseeküste zwischen Rostock und Stralsund. Sie trennt die Darß-Zingster Boddenkette, flache Lagunen, von der offenen Ostsee und besteht aus drei Teilen, die früher Inseln waren.\n\nDie Landschaft ist vielfältig: breite Sandstrände, Steilküsten, Dünen, Kiefernwälder und auf der Boddenseite Schilf und Wiesen. Der Weststrand des Darß gilt als einer der schönsten Naturstrände Deutschlands, mit vom Wind geformten Bäumen. Große Teile gehören zum Nationalpark Vorpommersche Boddenlandschaft. Im Herbst rasten hier Zehntausende Kraniche.\n\nDie Orte Ahrenshoop, ein früheres Künstlerdorf, Prerow, Wustrow, Born und Zingst haben reetgedeckte Häuser und bunte Haustüren. Für einen Abstecher sollte man mindestens einen ganzen Tag einplanen, etwa für einen Strandbesuch oder eine Radtour.\n\nDie braune Tafel für „Fischland-Darß-Zingst“ steht laut unserer Quelle an der A19 bei Kilometer 115 in Fahrtrichtung Norden. Von der Autobahn bis Fischland-Darß-Zingst sind es nach unserer Schätzung rund 45 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 45,
+    "abstecher_min": 45,
+    "abstecher_index": 1,
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Hohes_Ufer_zwischen_Ahrenshoop_und_Wustrow.jpg/1920px-Hohes_Ufer_zwischen_Ahrenshoop_und_Wustrow.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Hohes_Ufer_zwischen_Ahrenshoop_und_Wustrow.jpg",
+      "urheber": "Jörg Braukmann",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Fischland-Darß-Zingst (Hohes Ufer zwischen Ahrenshoop und Wustrow)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Fischland-Darß-Zingst",
+        "url": "https://de.wikipedia.org/wiki/Fischland-Dar%C3%9F-Zingst"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
   }
 ]
