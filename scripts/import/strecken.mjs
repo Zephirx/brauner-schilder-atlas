@@ -5,6 +5,7 @@ import { holen, lesen, schreiben, distKm } from "./lib.mjs";
 
 /** Wegpunkte [lat, lng] je Autobahnabschnitt – so gewählt, dass die schnellste Route der Autobahn folgt */
 export const WEGPUNKTE = {
+  A24: [[[53.556, 10.10], [52.717, 12.978]]],
   A45: [[[51.47, 7.45], [51.36, 7.45], [51.22, 7.60], [51.03, 7.85], [50.87, 8.03], [50.75, 8.20], [50.57, 8.50], [50.50, 8.68], [50.30, 8.85], [50.13, 8.95], [50.02, 9.05]]],
   A61: [[[51.36, 6.20], [51.18, 6.42], [50.85, 6.75], [50.62, 7.00], [50.38, 7.48], [50.05, 7.62], [49.93, 7.88], [49.75, 8.12], [49.60, 8.30], [49.48, 8.38], [49.32, 8.55]]],
   A73: [[[50.60, 10.72], [50.50, 10.78], [50.43, 10.90], [50.27, 10.95], [50.15, 11.05], [49.92, 10.90], [49.72, 11.03], [49.58, 11.00], [49.45, 11.03], [49.40, 11.10], [49.37, 11.20]]],
@@ -53,9 +54,13 @@ export async function strecke(autobahn) {
     // nur Routenschritte übernehmen, deren Straßennummer die Autobahn enthält (z. B. „A 7“, „A 7;E 45“)
     const nr = autobahn.slice(1);
     const re = new RegExp(`(^|[;, ])A ?${nr}($|[;, ])`);
+    // Schritte ohne Straßennummer zwischen zwei passenden Schritten (Lücken in den OSM-Daten) werden mitgenommen
+    const schritte = r.routes[0].legs.flatMap((leg) => leg.steps);
+    const passt = schritte.map((st) => re.test(st.ref ?? ""));
+    const erster = passt.indexOf(true), letzter = passt.lastIndexOf(true);
     const punkte = [];
-    for (const leg of r.routes[0].legs) for (const st of leg.steps) {
-      if (!re.test(st.ref ?? "")) continue;
+    for (const [i, st] of schritte.entries()) {
+      if (!passt[i] && !(i > erster && i < letzter && !(st.ref ?? "").trim())) continue;
       for (const [lng, lat] of st.geometry.coordinates) punkte.push([Math.round(lat * 1e5) / 1e5, Math.round(lng * 1e5) / 1e5]);
     }
     abschnitte.push(punkte);

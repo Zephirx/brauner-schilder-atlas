@@ -69553,5 +69553,734 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1246",
+    "slug": "garten-der-schmetterlinge-und-bismarck-in-friedrichsruh",
+    "titel": "Garten der Schmetterlinge und Bismarck in Friedrichsruh",
+    "schildtext": "Garten der Schmetterlinge · Friedrichsruh-Sachsenwald",
+    "autobahn": "A24",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 7
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 25
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Schleswig-Holstein",
+    "kategorie": "natur",
+    "ort": "Aumühle-Friedrichsruh",
+    "koordinaten_schild": {
+      "lat": 53.56051,
+      "lng": 10.34958,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.5295,
+      "lng": 10.3403
+    },
+    "beschreibung": "Friedrichsruh ist ein Ortsteil der Gemeinde Aumühle östlich von Hamburg, mitten im Sachsenwald, dem größten Waldgebiet Schleswig-Holsteins. Kaiser Wilhelm I. schenkte den Sachsenwald 1871 dem Reichskanzler Otto von Bismarck, der hier seinen Alterssitz nahm und bis zu seinem Tod 1898 lebte.\n\nIn Friedrichsruh erinnern das Bismarck-Mausoleum, in dem er begraben ist, und ein Museum an den Reichskanzler. Die Otto-von-Bismarck-Stiftung zeigt in einer Ausstellung im alten Bahnhof sein Leben und seine Politik. Das Schloss ist bis heute im Besitz der Familie und nicht zugänglich.\n\nDie Tafel nennt außerdem den Garten der Schmetterlinge. In einem großen Tropenhaus fliegen Hunderte bunte Schmetterlinge aus aller Welt frei zwischen exotischen Pflanzen umher, und man kann ihre Entwicklung von der Raupe bis zum Falter beobachten. Für Schmetterlingsgarten und Bismarck-Stätten sollte man etwa zwei Stunden einplanen.\n\nAn der A24 gibt es laut unserer Quelle zwei Tafeln für „Garten der Schmetterlinge und Bismarck in Friedrichsruh“: bei Kilometer 7 in Fahrtrichtung Osten und bei Kilometer 25 in Fahrtrichtung Westen. Von der Autobahn bis Aumühle-Friedrichsruh sind es nach unserer Schätzung rund 14 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 14,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/BismarckMuseumFriedrichsruh.jpg/1920px-BismarckMuseumFriedrichsruh.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:BismarckMuseumFriedrichsruh.jpg",
+      "urheber": "Kresspahl",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Friedrichsruh (BismarckMuseumFriedrichsruh)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Friedrichsruh",
+        "url": "https://de.wikipedia.org/wiki/Friedrichsruh"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1247",
+    "slug": "schloss-reinbek",
+    "titel": "Schloss Reinbek",
+    "schildtext": "Schloss Reinbek",
+    "autobahn": "A24",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 8.5
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 13
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Schleswig-Holstein",
+    "kategorie": "burg",
+    "ort": "Reinbek",
+    "koordinaten_schild": {
+      "lat": 53.55948,
+      "lng": 10.2314,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.5073,
+      "lng": 10.2539
+    },
+    "beschreibung": "Schloss Reinbek liegt in der Stadt Reinbek im Kreis Stormarn, am östlichen Rand von Hamburg. Es wurde im 16. Jahrhundert als eine der Nebenresidenzen der Herzöge von Schleswig-Holstein-Gottorf errichtet und ist eines der wenigen erhaltenen Renaissanceschlösser in Norddeutschland.\n\nDas Schloss hat drei Flügel um einen Innenhof, mit Backsteinfassaden, Giebeln und einem Treppenturm. Es liegt an der Bille, nahe einem Mühlenteich, in einem kleinen Park. Über die Jahrhunderte diente es unter anderem als Amtssitz, Hotel und Forschungsinstitut. Nach einer gründlichen Restaurierung ist es heute ein Kulturzentrum mit Ausstellungen, Konzerten, Trauungen und einem Café.\n\nRund um das Schloss laden Wege an der Bille und durch den Park zu Spaziergängen ein, und der Sachsenwald beginnt nur wenige Kilometer entfernt. Für einen Besuch sollte man etwa eine Stunde einplanen.\n\nAn der A24 gibt es laut unserer Quelle zwei Tafeln für „Schloss Reinbek“: bei Kilometer 8,5 in Fahrtrichtung Osten und bei Kilometer 13 in Fahrtrichtung Westen. Von der Autobahn bis Reinbek sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 9,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/SchlossReinbek2.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:SchlossReinbek2.jpg",
+      "urheber": "Reinhard Kraasch",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Schloss Reinbek (SchlossReinbek2)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Schloss Reinbek",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Reinbek"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1248",
+    "slug": "gut-basthorst",
+    "titel": "Gut Basthorst",
+    "schildtext": "Kulturdenkmal · Gut Basthorst im Hzgt. Lauenburg",
+    "autobahn": "A24",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 21
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 28
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Schleswig-Holstein",
+    "kategorie": "burg",
+    "ort": "Basthorst",
+    "koordinaten_schild": {
+      "lat": 53.56567,
+      "lng": 10.47619,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.5811,
+      "lng": 10.47
+    },
+    "beschreibung": "Gut Basthorst liegt in der kleinen Gemeinde Basthorst im Kreis Herzogtum Lauenburg, zwischen dem Oberlauf der Bille mit dem Waldgebiet Hahnheide und dem östlichen Rand des Sachsenwalds. Es ist ein typisches holsteinisches Gut mit Herrenhaus, Wirtschaftsgebäuden und einem Park.\n\nDie Gutsanlage steht als Kulturdenkmal unter Schutz. Das Herrenhaus, die großen Scheunen und Stallgebäude bilden ein geschlossenes Ensemble, das zeigt, wie die adligen Güter in Schleswig-Holstein früher wirtschafteten. Heute wird das Gut für Veranstaltungen, Märkte und Feste genutzt, und es gibt Gastronomie und Übernachtungsmöglichkeiten.\n\nDie Umgebung ist ruhig und ländlich, mit Feldern, Wäldern und Seen. Wanderwege führen in die Hahnheide und in den Sachsenwald. Für Reisende auf der A24 ist Gut Basthorst ein entspannter Halt auf dem Land, nur wenige Minuten von der Autobahn entfernt.\n\nAn der A24 gibt es laut unserer Quelle zwei Tafeln für „Gut Basthorst“: bei Kilometer 21 in Fahrtrichtung Osten und bei Kilometer 28 in Fahrtrichtung Westen. Von der Autobahn bis Basthorst sind es nach unserer Schätzung rund 12 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 12,
+    "abstecher_min": 12,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Herrenhaus_Basthorst.JPG/1920px-Herrenhaus_Basthorst.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Herrenhaus_Basthorst.JPG",
+      "urheber": "PodracerHH at de.wikipedia",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Gut Basthorst (Herrenhaus Basthorst)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Gut Basthorst",
+        "url": "https://de.wikipedia.org/wiki/Gut_Basthorst"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1249",
+    "slug": "fliesenstadt-boizenburg-elbe",
+    "titel": "Fliesenstadt Boizenburg/Elbe",
+    "schildtext": "Fliesenstadt Boizenburg/Elbe",
+    "autobahn": "A24",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 54.5
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 61
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "museum",
+    "ort": "Boizenburg/Elbe",
+    "koordinaten_schild": {
+      "lat": 53.51572,
+      "lng": 10.82484,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.3744,
+      "lng": 10.723
+    },
+    "beschreibung": "Boizenburg an der Elbe ist die westlichste Stadt Mecklenburgs, am Dreiländereck mit Niedersachsen und Schleswig-Holstein. Sie liegt im UNESCO-Biosphärenreservat Flusslandschaft Elbe und hat einen gut erhaltenen Stadtkern, der von einem Graben umgeben ist.\n\nDen Beinamen Fliesenstadt verdankt Boizenburg seiner Fliesenfabrik, die seit dem späten 19. Jahrhundert Wand- und Bodenfliesen herstellte und die Stadt prägte. Im Ersten Deutschen Fliesenmuseum erfährt man, wie Fliesen hergestellt wurden und wie vielfältig sie gestaltet sind, mit Exemplaren aus mehreren Jahrhunderten. Auch in der Stadt sind an manchen Häusern schöne Fliesen zu entdecken.\n\nAm Elbufer liegt ein kleiner Hafen, und von hier aus kann man auf dem Elberadweg fahren oder die Auenlandschaft erkunden. Die Altstadt mit Fachwerkhäusern und der Marienkirche lädt zu einem Spaziergang ein. Für einen Besuch sollte man ein bis zwei Stunden einplanen.\n\nAn der A24 gibt es laut unserer Quelle zwei Tafeln für „Fliesenstadt Boizenburg/Elbe“: bei Kilometer 54,5 in Fahrtrichtung Osten und bei Kilometer 61 in Fahrtrichtung Westen. Von der Autobahn bis Boizenburg/Elbe sind es nach unserer Schätzung rund 21 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 21,
+    "abstecher_min": 25,
+    "abstecher_index": 2,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Boizenburger_Altstadt.jpg/1920px-Boizenburger_Altstadt.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Boizenburger_Altstadt.jpg",
+      "urheber": "infestus_969",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Boizenburg/Elbe (Boizenburger Altstadt)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Boizenburg/Elbe",
+        "url": "https://de.wikipedia.org/wiki/Boizenburg%2FElbe"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1250",
+    "slug": "alpincenter-hamburg-wittenburg",
+    "titel": "alpincenter Hamburg-Wittenburg",
+    "schildtext": "ALPINCENTER Wittenburg",
+    "autobahn": "A24",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 65.4
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 73.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "natur",
+    "ort": "Wittenburg",
+    "koordinaten_schild": {
+      "lat": 53.49781,
+      "lng": 11.09481,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.5082,
+      "lng": 11.0938
+    },
+    "beschreibung": "Das alpincenter in Wittenburg im Westen Mecklenburg-Vorpommerns ist eine Skihalle, etwa 80 Kilometer östlich von Hamburg. Sie liegt direkt an der A24 und ist mit ihrem großen, schrägen Hallendach schon von der Autobahn aus zu sehen.\n\nIn der Halle kann man das ganze Jahr Ski und Snowboard fahren, auch mitten im Sommer. Die Piste ist mehrere Hundert Meter lang und wird mit echtem Schnee präpariert. Es gibt Lifte, einen Funpark, Kurse für Anfänger und einen Verleih für Ausrüstung. Für Kinder gibt es einen eigenen Bereich zum Rodeln und Spielen im Schnee. Draußen ergänzen ein Kletterpark und andere Freizeitangebote das Programm.\n\nIn einer Gastronomie im Stil einer Almhütte kann man nach der Abfahrt einkehren. Für einen Besuch mit Skifahren sollte man einen halben Tag einplanen; warme Kleidung ist auch im Sommer nötig.\n\nAn der A24 gibt es laut unserer Quelle zwei Tafeln für „alpincenter Hamburg-Wittenburg“: bei Kilometer 65,4 in Fahrtrichtung Osten und bei Kilometer 73,5 in Fahrtrichtung Westen. Von der Autobahn bis Wittenburg sind es nach unserer Schätzung rund 27 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 27,
+    "abstecher_min": 19,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Snowfunpark_Wittenburg1.jpg/1920px-Snowfunpark_Wittenburg1.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Snowfunpark_Wittenburg1.jpg",
+      "urheber": "Schiwago",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Alpincenter Hamburg-Wittenburg (Snowfunpark Wittenburg1)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Alpincenter Hamburg-Wittenburg",
+        "url": "https://de.wikipedia.org/wiki/Alpincenter_Hamburg-Wittenburg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1251",
+    "slug": "landgestuet-redefin",
+    "titel": "Landgestüt Redefin",
+    "schildtext": "Landgestüt Redefin",
+    "autobahn": "A24",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 66.5
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 99.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "natur",
+    "ort": "Redefin",
+    "koordinaten_schild": {
+      "lat": 53.4856,
+      "lng": 11.20724,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.3421,
+      "lng": 11.1926
+    },
+    "beschreibung": "Das Landgestüt Redefin ist das Landgestüt des Landes Mecklenburg-Vorpommern. Es liegt in der Gemeinde Redefin im Landkreis Ludwigslust-Parchim und wurde 1812 gegründet. Es dient der Zucht von Pferden, besonders von Hengsten, die den Züchtern im Land zur Verfügung gestellt werden.\n\nDie Gestütsanlage aus dem frühen 19. Jahrhundert ist ein bedeutendes Ensemble klassizistischer Architektur. Die Reithalle, die Stallungen und das Landstallmeisterhaus sind um große Plätze angeordnet und stehen unter Denkmalschutz. Auf den Weiden rundherum grasen Pferde.\n\nBekannt sind die Hengstparaden im Spätsommer, bei denen die Hengste in Vorführungen gezeigt werden, und die Konzerte, die in der Reithalle stattfinden, unter anderem im Rahmen der Festspiele Mecklenburg-Vorpommern. Auch außerhalb von Veranstaltungen kann man das Gelände besichtigen. Für den Besuch sollte man ein bis zwei Stunden einplanen.\n\nAn der A24 gibt es laut unserer Quelle zwei Tafeln für „Landgestüt Redefin“: bei Kilometer 66,5 in Fahrtrichtung Osten und bei Kilometer 99,4 in Fahrtrichtung Westen. Von der Autobahn bis Redefin sind es nach unserer Schätzung rund 27 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 27,
+    "abstecher_min": 29,
+    "abstecher_index": 2,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/07/Redefin_Reithalle_abends.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Redefin_Reithalle_abends.jpg",
+      "urheber": "Doris Antony , Berlin",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Landgestüt Redefin (Redefin Reithalle abends)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Landgestüt Redefin",
+        "url": "https://de.wikipedia.org/wiki/Landgest%C3%BCt_Redefin"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1252",
+    "slug": "unesco-biosphaerenreservat-flusslandschaft-elbe",
+    "titel": "UNESCO-Biosphärenreservat Flusslandschaft Elbe",
+    "schildtext": "UNESCO-Biosphärenreservat · Flusslandschaft Elbe",
+    "autobahn": "A24",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 73
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 86
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "natur",
+    "ort": "Elbtal",
+    "koordinaten_schild": {
+      "lat": 53.49928,
+      "lng": 11.06718,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.25,
+      "lng": 11
+    },
+    "beschreibung": "Das UNESCO-Biosphärenreservat Flusslandschaft Elbe erstreckt sich entlang der mittleren Elbe über fünf Bundesländer, von Sachsen-Anhalt bis Schleswig-Holstein. Es wurde 1997 von der UNESCO anerkannt und schützt eine der naturnahesten Flusslandschaften Mitteleuropas. Der mecklenburgische Teil liegt zwischen Boizenburg und Dömitz.\n\nDie Elbe fließt hier noch weitgehend frei, ohne Staustufen, durch weite Auen mit Wiesen, Auwäldern, Altarmen und Binnendünen. Im Frühjahr stehen große Flächen unter Wasser. Weißstörche, Kraniche, Seeadler, Biber und Fischotter leben hier, und im Winter rasten Tausende Gänse und Schwäne. Bis 1990 verlief entlang der Elbe die innerdeutsche Grenze, was manche Bereiche vor Eingriffen bewahrte.\n\nFür einen Abstecher eignen sich eine Radtour auf dem Elberadweg, eine Wanderung durch die Auen oder ein Besuch in Boizenburg oder Dömitz.\n\nAn der A24 gibt es laut unserer Quelle zwei Tafeln für „UNESCO-Biosphärenreservat Flusslandschaft Elbe“: bei Kilometer 73 in Fahrtrichtung Osten und bei Kilometer 86 in Fahrtrichtung Westen. Von der Autobahn bis Elbtal sind es nach unserer Schätzung rund 55 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 55,
+    "abstecher_min": 66,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": true,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Biosphärenreservat Flusslandschaft Elbe",
+        "url": "https://de.wikipedia.org/wiki/Biosph%C3%A4renreservat_Flusslandschaft_Elbe"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1253",
+    "slug": "alte-synagoge-hagenow",
+    "titel": "Alte Synagoge Hagenow",
+    "schildtext": "Kulturzentrum · Alte Synagoge Hagenow",
+    "autobahn": "A24",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 75.7
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 84
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "museum",
+    "ort": "Hagenow",
+    "koordinaten_schild": {
+      "lat": 53.48603,
+      "lng": 11.19979,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.4333,
+      "lng": 11.1867
+    },
+    "beschreibung": "Hagenow ist eine Kleinstadt im Landkreis Ludwigslust-Parchim. Hier ist ein seltenes Ensemble jüdischer Kultur in Mecklenburg erhalten: die Alte Synagoge mit dem früheren Gemeinde- und Schulhaus und einer Mikwe, einem rituellen Tauchbad.\n\nDie jüdische Gemeinde in Hagenow bestand seit dem 18. Jahrhundert. Die Synagoge wurde im 19. Jahrhundert gebaut und überstand die Pogromnacht 1938, weil sie zuvor verkauft worden war und nicht mehr als Gotteshaus galt. Die jüdischen Bürger der Stadt wurden später verfolgt, vertrieben und ermordet. Ab 2004 wurde das Ensemble saniert und als Kulturzentrum eröffnet.\n\nEine Ausstellung erzählt die Geschichte der Juden in Hagenow und in Mecklenburg, vom Alltag bis zur Vernichtung. Die Synagoge dient heute für Lesungen, Konzerte und Begegnungen. Für den Besuch sollte man etwa eine Stunde einplanen.\n\nAn der A24 gibt es laut unserer Quelle zwei Tafeln für „Alte Synagoge Hagenow“: bei Kilometer 75,7 in Fahrtrichtung Osten und bei Kilometer 84 in Fahrtrichtung Westen. Von der Autobahn bis Hagenow sind es nach unserer Schätzung rund 14 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 14,
+    "abstecher_min": 12,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Alte_Synagoge_Hagenow_-_Hanna-Meinungen-Haus_-_Front.jpg/1920px-Alte_Synagoge_Hagenow_-_Hanna-Meinungen-Haus_-_Front.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Alte_Synagoge_Hagenow_-_Hanna-Meinungen-Haus_-_Front.jpg",
+      "urheber": "Daniel Rohde-Kage",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Alte Synagoge (Hagenow) (Alte Synagoge Hagenow   Hanna Meinungen Haus   Front)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Alte Synagoge (Hagenow)",
+        "url": "https://de.wikipedia.org/wiki/Alte_Synagoge_(Hagenow)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1254",
+    "slug": "parchim",
+    "titel": "Parchim",
+    "schildtext": "Parchim",
+    "autobahn": "A24",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 106
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 126
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "stadt",
+    "ort": "Parchim",
+    "koordinaten_schild": {
+      "lat": 53.34795,
+      "lng": 11.8104,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.427,
+      "lng": 11.847
+    },
+    "beschreibung": "Parchim ist die Kreisstadt des Landkreises Ludwigslust-Parchim, rund 40 Kilometer südöstlich von Schwerin an der Elde. Die Stadt wurde im 13. Jahrhundert gegründet und war im Mittelalter eine der bedeutendsten Städte Mecklenburgs.\n\nZwei große Backsteinkirchen prägen das Stadtbild: St. Georgen in der Altstadt und St. Marien in der Neustadt, beide Beispiele der norddeutschen Backsteingotik mit wertvoller Ausstattung. Das Rathaus mit seinem gotischen Giebel steht am Marktplatz, umgeben von Fachwerkhäusern. Die Elde fließt durch die Stadt, und an ihren Ufern liegen alte Speicher und Mühlen.\n\nIn Parchim wurde 1800 Helmuth von Moltke geboren, der spätere preußische Generalfeldmarschall; ein Denkmal erinnert an ihn. Rund um die Stadt laden der Wockersee und die Wälder zu Ausflügen ein. Für einen Stadtrundgang sollte man ein bis zwei Stunden einplanen.\n\nAn der A24 gibt es laut unserer Quelle zwei Tafeln für „Parchim“: bei Kilometer 106 in Fahrtrichtung Osten und bei Kilometer 126 in Fahrtrichtung Westen. Von der Autobahn bis Parchim sind es nach unserer Schätzung rund 13 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 13,
+    "abstecher_min": 15,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Luftbild_Parchim_-_Altstadt_-_Eldearme.jpg/1920px-Luftbild_Parchim_-_Altstadt_-_Eldearme.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Luftbild_Parchim_-_Altstadt_-_Eldearme.jpg",
+      "urheber": "Foxvox89",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Parchim (Luftbild Parchim   Altstadt   Eldearme)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Parchim",
+        "url": "https://de.wikipedia.org/wiki/Parchim"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1255",
+    "slug": "die-lewitz",
+    "titel": "Die Lewitz",
+    "schildtext": "Die Lewitz",
+    "autobahn": "A24",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 115
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "natur",
+    "ort": "Lewitz",
+    "koordinaten_schild": {
+      "lat": 53.4119,
+      "lng": 11.55948,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.4478,
+      "lng": 11.6067
+    },
+    "beschreibung": "Die Lewitz ist eine geschützte Niederungslandschaft im Südwesten Mecklenburg-Vorpommerns, zwischen Schwerin, Neustadt-Glewe und Parchim. Sie wird von weiten, ebenen Wiesen und Feldern, Kanälen, kleinen Wäldern und großen Fischteichen geprägt.\n\nFrüher war die Lewitz ein ausgedehntes Sumpfgebiet, das im 18. Jahrhundert durch Kanäle entwässert wurde. Heute ist sie eines der wichtigsten Vogelgebiete Norddeutschlands. In den Teichen und auf den Wiesen leben Kraniche, Seeadler, Fischadler, Störche und zahlreiche Wasservögel; im Herbst rasten Tausende Gänse. Die Fischteiche werden bis heute bewirtschaftet.\n\nDurch die Lewitz führen Rad- und Wanderwege, oft entlang der Kanäle. Beobachtungstürme ermöglichen einen Blick über die Teiche. Für Naturfreunde ist ein Ausflug besonders im Frühjahr und Herbst lohnend. Man sollte einen halben Tag einplanen und ein Fernglas mitnehmen.\n\nDie braune Tafel für „Die Lewitz“ steht laut unserer Quelle an der A24 bei Kilometer 115 in Fahrtrichtung Westen. Von der Autobahn bis Lewitz sind es nach unserer Schätzung rund 16 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 16,
+    "abstecher_min": 13,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Lewitz",
+        "url": "https://de.wikipedia.org/wiki/Lewitz"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1256",
+    "slug": "ruhner-berge",
+    "titel": "Ruhner Berge",
+    "schildtext": "Ruhner Berge",
+    "autobahn": "A24",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 132.5
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 139
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Mecklenburg-Vorpommern",
+    "kategorie": "natur",
+    "ort": "Ziegendorf",
+    "koordinaten_schild": {
+      "lat": 53.30636,
+      "lng": 11.916,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.2969,
+      "lng": 11.9047
+    },
+    "beschreibung": "Die Ruhner Berge sind eine Endmoräne im Süden Mecklenburgs, bei Ziegendorf an der Grenze zur Prignitz. Mit knapp 177 Metern ist ihr höchster Punkt nach den Helpter Bergen die zweithöchste Erhebung Mecklenburg-Vorpommerns.\n\nDie Hügel entstanden in der Eiszeit, als Gletscher Geröll und Sand vor sich herschoben. Heute sind sie überwiegend mit Wald bedeckt, mit Buchen, Kiefern und Eichen, durchzogen von Wanderwegen. Auf dem höchsten Punkt steht ein Aussichtsturm, von dem man weit über das flache Land Mecklenburgs und der Prignitz blickt. In der Nähe liegt das kleine Dorf Ruhn, nach dem die Berge benannt sind.\n\nDie Ruhner Berge sind ein ruhiges, wenig bekanntes Wandergebiet. Für Reisende auf der A24 ist ein Spaziergang zum Aussichtsturm eine willkommene Abwechslung nach der Fahrt durch die Ebene. Man sollte ein bis zwei Stunden einplanen.\n\nAn der A24 gibt es laut unserer Quelle zwei Tafeln für „Ruhner Berge“: bei Kilometer 132,5 in Fahrtrichtung Osten und bei Kilometer 139 in Fahrtrichtung Westen. Von der Autobahn bis Ziegendorf sind es nach unserer Schätzung rund 13 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 13,
+    "abstecher_min": 15,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Ruhner_Berg_Panorama.jpg/1920px-Ruhner_Berg_Panorama.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Ruhner_Berg_Panorama.jpg",
+      "urheber": "Niteshift",
+      "lizenz": "CC BY 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by/2.5",
+      "alt": "Foto: Ruhner Berge (Ruhner Berg Panorama)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Ruhner Berge",
+        "url": "https://de.wikipedia.org/wiki/Ruhner_Berge"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1257",
+    "slug": "prignitz",
+    "titel": "Prignitz",
+    "schildtext": "Prignitz",
+    "autobahn": "A24",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 138
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 193.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "natur",
+    "ort": "Prignitz",
+    "koordinaten_schild": {
+      "lat": 53.2376,
+      "lng": 12.19347,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.1,
+      "lng": 12
+    },
+    "beschreibung": "Die Prignitz ist eine historische Landschaft im Nordwesten Brandenburgs, zwischen Elbe, Mecklenburg und dem Ruppiner Land. Sie ist dünn besiedelt, ländlich und von weiten Feldern, Alleen, Wäldern und kleinen Flüssen wie Stepenitz und Dosse geprägt.\n\nIn der Prignitz liegen Städte mit historischen Stadtkernen wie Perleberg mit seinem Roland, Pritzwalk, Wittstock und Kyritz. Auf dem Land stehen Gutshäuser, Schlösser und Dorfkirchen aus Feldstein. Die Plattenburg ist die größte erhaltene Wasserburg Norddeutschlands. Im Dorf Rühstädt an der Elbe brüten so viele Weißstörche wie in kaum einem anderen Ort Deutschlands.\n\nFür einen Abstecher eignen sich Radtouren auf ruhigen Straßen und Wegen, ein Besuch einer der Kleinstädte oder ein Ausflug an die Elbe. Die A24 durchquert die Prignitz auf langer Strecke.\n\nAn der A24 gibt es laut unserer Quelle zwei Tafeln für „Prignitz“: bei Kilometer 138 in Fahrtrichtung Osten und bei Kilometer 193,5 in Fahrtrichtung Westen. Von der Autobahn bis Prignitz sind es nach unserer Schätzung rund 28 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 28,
+    "abstecher_min": 27,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Prignitz",
+        "url": "https://de.wikipedia.org/wiki/Prignitz"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1258",
+    "slug": "historischer-stadtkern-perleberg",
+    "titel": "Historischer Stadtkern Perleberg",
+    "schildtext": "Historischer Stadtkern Perleberg",
+    "autobahn": "A24",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 139.5
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 145.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "stadt",
+    "ort": "Perleberg",
+    "koordinaten_schild": {
+      "lat": 53.29861,
+      "lng": 11.94473,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.0769,
+      "lng": 11.8622
+    },
+    "beschreibung": "Perleberg ist die Kreisstadt des Landkreises Prignitz im Nordwesten Brandenburgs. Die Stadt nennt sich Rolandstadt, denn auf dem Großen Markt steht ein steinerner Roland aus dem 16. Jahrhundert, ein Symbol für die Rechte und Freiheiten der Stadt.\n\nDie Altstadt liegt auf einer Insel zwischen zwei Armen der Stepenitz und hat ihren mittelalterlichen Grundriss bewahrt. Rund um den Markt stehen Fachwerkhäuser, das Rathaus mit seinem Treppengiebel und die große Backsteinkirche St. Jakobi. Perleberg gehört zur Arbeitsgemeinschaft der Städte mit historischen Stadtkernen in Brandenburg. Im Stadt- und Regionalmuseum erfährt man mehr über die Geschichte der Prignitz.\n\nDie Stadt ist ruhig und überschaubar, und an der Stepenitz entlang führen Wege. Für Reisende auf der A24 ist ein Bummel über den Markt ein angenehmer Halt. Man sollte ein bis zwei Stunden einplanen.\n\nAn der A24 gibt es laut unserer Quelle zwei Tafeln für „Historischer Stadtkern Perleberg“: bei Kilometer 139,5 in Fahrtrichtung Osten und bei Kilometer 145,5 in Fahrtrichtung Westen. Von der Autobahn bis Perleberg sind es nach unserer Schätzung rund 36 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 36,
+    "abstecher_min": 41,
+    "abstecher_index": 1,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Perleberg_view_to_St_Jakobi_church.jpg/1920px-Perleberg_view_to_St_Jakobi_church.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Perleberg_view_to_St_Jakobi_church.jpg",
+      "urheber": "T.Voekler",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Perleberg (Perleberg view to St Jakobi church)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Perleberg",
+        "url": "https://de.wikipedia.org/wiki/Perleberg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
   }
 ]
