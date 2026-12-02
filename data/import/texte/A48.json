@@ -1,0 +1,171 @@
+[
+  {
+    "kandidaten": [
+      "limesturm-hillscheid-am-welterbe-limes"
+    ],
+    "titel": "Limesturm Hillscheid",
+    "kategorie": "museum",
+    "ort": "Hillscheid",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": true,
+    "beschreibung": "Bei Hillscheid im Westerwald verlief der Obergermanische Limes, die römische Grenzbefestigung zwischen dem Rhein und der Donau. Seit 2005 gehört der Limes zum UNESCO-Welterbe. Die Tafel weist auf einen nachgebauten Wachturm und die Reste eines Kleinkastells hin.\n\nDer Limes bestand aus einer Palisade, Wall und Graben sowie Hunderten Wachtürmen, die in Sichtweite zueinander standen. Von den Türmen aus beobachteten Soldaten das Vorland und konnten Signale weitergeben. Bei Hillscheid wurde ein solcher Turm nach dem Vorbild der Römer rekonstruiert, sodass man sich die Grenzanlage gut vorstellen kann. Die Grundmauern des Kleinkastells, in dem eine kleine Besatzung lag, sind teilweise konserviert.\n\nEin Wanderweg folgt dem Verlauf des Limes durch den Wald, und Informationstafeln erklären die Funde. Die Gegend gehört zum Naturpark Nassau. Für den Turm und einen kurzen Spaziergang am Limes sollte man etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "keramikmuseum-westerwald"
+    ],
+    "titel": "Keramikmuseum Westerwald",
+    "kategorie": "museum",
+    "ort": "Höhr-Grenzhausen",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Das Keramikmuseum Westerwald in Höhr-Grenzhausen versteht sich als Deutsche Sammlung für historische und zeitgenössische Keramik. Es liegt im Kannenbäckerland, einer Region im Westerwald, in der seit Jahrhunderten Ton abgebaut und zu Gefäßen verarbeitet wird.\n\nBerühmt ist das Westerwälder Steinzeug, grau gebranntes Geschirr mit blauer Bemalung aus Kobalt, das über den Rhein in viele Länder verkauft wurde. Krüge, Kannen und Vorratsgefäße aus dem Westerwald findet man in Museen auf der ganzen Welt. Das Museum zeigt die Geschichte dieses Handwerks von den Anfängen bis heute, mit Gefäßen aus vielen Jahrhunderten und Werkzeugen der Töpfer.\n\nEin zweiter Schwerpunkt ist moderne Keramikkunst. In Wechselausstellungen sind Werke von Künstlern aus aller Welt zu sehen. In Höhr-Grenzhausen gibt es zudem Töpfereien und eine Fachschule für Keramik. Für den Besuch sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "gnadenkapelle-vallendar-schoenstatt"
+    ],
+    "titel": "Gnadenkapelle Schönstatt",
+    "kategorie": "kirche",
+    "ort": "Vallendar",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 50.4085,
+      "lng": 7.6315
+    },
+    "bundesland": "Rheinland-Pfalz",
+    "artikel": {
+      "titel": "Urheiligtum",
+      "url": "https://de.wikipedia.org/wiki/Urheiligtum"
+    },
+    "beschreibung": "Schönstatt ist ein Ortsteil von Vallendar am Rhein nördlich von Koblenz. Hier entstand 1914 die Schönstattbewegung, eine internationale katholische Gemeinschaft, die heute in vielen Ländern der Welt verbreitet ist. Gegründet wurde sie von dem Pallottinerpater Josef Kentenich mit einer Gruppe junger Männer.\n\nIhr Ursprungsort ist eine kleine Kapelle, die Gnadenkapelle oder das Urheiligtum. Sie ist schlicht und klein, und doch kommen jedes Jahr zahlreiche Pilger aus aller Welt hierher. In vielen Ländern wurden genaue Nachbildungen der Kapelle gebaut, sodass es heute Hunderte gleich aussehende Schönstatt-Kapellen gibt.\n\nRund um das Urheiligtum entstanden im Tal weitere Kirchen, Bildungshäuser und Gästehäuser der Bewegung, darunter die große Pilgerkirche. Pater Kentenich ist in der Dreifaltigkeitskirche auf dem Berg Schönstatt begraben. Für einen Besuch sollte man etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "schloss-sayn"
+    ],
+    "titel": "Schloss Sayn",
+    "kategorie": "burg",
+    "ort": "Bendorf-Sayn",
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "beschreibung": "Schloss Sayn steht am Fuß des Burgbergs von Sayn, einem Stadtteil von Bendorf nördlich von Koblenz. Es ist der Wohnsitz der Fürsten zu Sayn-Wittgenstein-Sayn. Über dem Schloss erheben sich die Ruinen der mittelalterlichen Burg Sayn, Stammsitz der Grafen von Sayn.\n\nDas Schloss wurde im 19. Jahrhundert im neugotischen Stil umgebaut. Es wurde im Zweiten Weltkrieg schwer beschädigt und in den 1990er-Jahren wieder aufgebaut. Heute zeigt es ein Museum über die Geschichte der Familie und eine Sammlung kunstvoller Eisengüsse aus der nahen Sayner Hütte, einer bedeutenden Eisengießerei des 19. Jahrhunderts.\n\nZum Ensemble gehört der Schlosspark mit dem Garten der Schmetterlinge, einem Tropenhaus, in dem Hunderte bunte Falter frei fliegen. Die Burgruine kann man zu Fuß erwandern. In der Nähe liegt die Abtei Sayn mit ihrem Kreuzgang. Für Schloss und Schmetterlingsgarten sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "maifeld"
+    ],
+    "titel": "Maifeld",
+    "kategorie": "natur",
+    "ort": "Münstermaifeld",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 50.25,
+      "lng": 7.36
+    },
+    "bundesland": "Rheinland-Pfalz",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Das Maifeld ist eine Landschaft südwestlich von Koblenz zwischen der Mosel und dem Rand der Eifel. Es ist eine weite, leicht gewellte Hochfläche mit fruchtbaren Lössböden, auf denen seit Jahrtausenden Ackerbau betrieben wird. Der Name geht vermutlich auf einen fränkischen Gau zurück.\n\nMittelpunkt ist Münstermaifeld mit seiner großen Stiftskirche St. Martin und St. Severus, deren wehrhafter Westbau weithin sichtbar ist. In den Dörfern stehen alte Kirchen und Hofanlagen, und an den Rändern der Hochfläche fallen die Täler steil zur Mosel und zur Elz ab. Dort liegen Burg Eltz und Burg Pyrmont.\n\nDie offene Landschaft mit weiten Blicken bis zu den Höhen von Eifel und Hunsrück eignet sich gut für Radtouren. Für einen Abstecher sollte man einen halben Tag einplanen, etwa für Münstermaifeld und eine der Burgen."
+  },
+  {
+    "kandidaten": [
+      "burg-eltz"
+    ],
+    "titel": "Burg Eltz",
+    "kategorie": "burg",
+    "ort": "Wierschem",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "beschreibung": "Burg Eltz liegt versteckt im Tal der Elz, eines Nebenflusses der Mosel, auf einem Felsen, der vom Bach fast ganz umflossen wird. Sie stammt aus dem 12. Jahrhundert und gehört zu den bekanntesten Burgen Deutschlands. Über 800 Jahre ist sie im Besitz derselben Familie geblieben, der Grafen zu Eltz.\n\nDie Burg wurde nie erobert und nie zerstört. Daher ist sie bis heute weitgehend so erhalten, wie sie im Mittelalter und in der frühen Neuzeit gebaut wurde. Mehrere Linien der Familie wohnten gleichzeitig in eigenen Wohntürmen, die eng aneinander gebaut sind und mit ihren Erkern und Fachwerkspitzen ein märchenhaftes Bild ergeben. Bis 1995 war sie auf dem 500-Mark-Schein abgebildet.\n\nBei Führungen sieht man eingerichtete Räume mit Möbeln, Wandteppichen und Waffen, und in der Schatzkammer liegen Goldschmiedearbeiten. Vom Parkplatz führt ein Fußweg durch den Wald zur Burg; schöner ist die Wanderung von Moselkern aus. Man sollte einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "genovevaburg-mayen"
+    ],
+    "titel": "Genovevaburg Mayen",
+    "kategorie": "burg",
+    "ort": "Mayen",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Die Genovevaburg ist das Wahrzeichen der Stadt Mayen in der Osteifel. Sie erhebt sich an der Südwestseite der Altstadt und ist in die mittelalterliche Stadtbefestigung eingebunden. Ihren Namen hat sie von der Sage um Genoveva von Brabant, einer frommen Pfalzgräfin, die zu Unrecht verstoßen wurde und jahrelang mit ihrem Sohn im Wald lebte.\n\nDie Burg wurde um 1280 vom Trierer Erzbischof errichtet, später mehrfach zerstört und wieder aufgebaut. Markant ist der hohe Goloturm, von dem man einen weiten Blick über die Stadt und die Eifel hat. In der Burg befindet sich das Eifelmuseum, zu dem auch das Deutsche Schieferbergwerk gehört, ein nachgebauter Stollen unter dem Burghof. Dort erfährt man, wie Schiefer und Basalt abgebaut wurden, die die Region prägten.\n\nIm Sommer finden im Burghof Festspiele statt. Die Altstadt mit Stadttoren und Markt lädt zum Bummeln ein. Für den Besuch sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "tempelanlage-martberg-pommern"
+    ],
+    "titel": "Tempelanlage Martberg",
+    "kategorie": "museum",
+    "ort": "Pommern (Mosel)",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "beschreibung": "Der Martberg liegt zwischen Pommern und Karden an der Untermosel, hoch über dem Fluss. In vorrömischer Zeit lag hier ein großes Oppidum, eine befestigte Siedlung der keltischen Treverer. Später entstand auf dem Berg ein bedeutendes gallo-römisches Heiligtum, das bis in das 4. Jahrhundert besucht wurde.\n\nArchäologen haben auf dem Martberg zahlreiche Funde gemacht, darunter Tausende Münzen, Waffen und Weihegaben, die Pilger den Göttern brachten. Einer der verehrten Götter war Lenus Mars, ein Heilgott. Auf dem Plateau wurde ein Teil der Tempelanlage nach den Grabungsergebnissen rekonstruiert, sodass Besucher einen Eindruck vom Heiligtum gewinnen. Informationstafeln erklären die Geschichte.\n\nVom Martberg hat man einen schönen Blick über die Mosel und die Weinberge. Wanderwege führen von Pommern und Karden hinauf, und in Karden steht die romanische Stiftskirche St. Castor. Für einen Besuch mit Aufstieg sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "burg-pyrmont"
+    ],
+    "titel": "Burg Pyrmont",
+    "kategorie": "burg",
+    "ort": "Roes",
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "beschreibung": "Burg Pyrmont liegt in der südlichen Eifel auf einem Schieferfelsen über dem Elzbach, westlich von Münstermaifeld. Direkt unterhalb der Burg stürzt der Bach als Pyrmonter Wasserfall über eine Felsstufe, was dem Ort einen besonderen Reiz gibt.\n\nDie Burg wurde im 13. Jahrhundert gebaut. Von der mittelalterlichen Anlage ist vor allem der runde Bergfried erhalten, der hoch über das Tal ragt. Im 18. Jahrhundert wurde die Burg zu einem barocken Schloss umgebaut, verfiel aber im 19. Jahrhundert. Im 20. Jahrhundert wurde sie wieder hergerichtet und ist heute in Privatbesitz.\n\nIn der Saison ist die Burg an bestimmten Tagen für Besucher geöffnet; man kann den Bergfried besteigen und einige Räume besichtigen. Öffnungszeiten sollte man vorher prüfen. Am Wasserfall liegt eine alte Mühle, und das Elztal eignet sich für Wanderungen, etwa bis zur Burg Eltz. Für den Besuch sollte man ein bis zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "burg-cochem"
+    ],
+    "titel": "Reichsburg Cochem",
+    "kategorie": "burg",
+    "ort": "Cochem",
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "beschreibung": "Die Reichsburg Cochem ist das Wahrzeichen der Stadt Cochem an der Mosel. Sie steht auf einem weithin sichtbaren Bergkegel hoch über der Stadt und dem Fluss und gehört zu den bekanntesten Burgen an der Mosel.\n\nDie Burg geht auf das 11. Jahrhundert zurück und war später im Besitz der Erzbischöfe von Trier. 1689 wurde sie von französischen Truppen zerstört. Im 19. Jahrhundert kaufte ein Berliner Kaufmann die Ruine und ließ sie im Stil der Neugotik wieder aufbauen, mit Türmen, Zinnen und Erkern. Heute gehört sie der Stadt Cochem. Bei Führungen sieht man die prunkvoll eingerichteten Räume mit Möbeln aus Renaissance und Barock.\n\nVon der Burg hat man einen herrlichen Blick über die Moselschleife und die Weinberge. Cochem selbst hat eine hübsche Altstadt mit Fachwerkhäusern und einer Uferpromenade, und eine Sesselbahn führt auf den Pinnerkreuzberg. Für Burg und Stadt sollte man einen halben Tag einplanen."
+  },
+  {
+    "kandidaten": [
+      "ulmener-maar"
+    ],
+    "titel": "Ulmener Maar",
+    "kategorie": "natur",
+    "ort": "Ulmen",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Das Ulmener Maar liegt am Rand der Stadt Ulmen in der Vulkaneifel. Es ist das jüngste Maar in der Eifel; der Vulkanausbruch, der es entstehen ließ, ereignete sich vor rund 11.000 Jahren. Ein Maar ist ein trichterförmiger Krater, der entsteht, wenn aufsteigendes Magma auf Grundwasser trifft und es zu gewaltigen Dampfexplosionen kommt.\n\nDer See ist bis zu 37 Meter tief, aber recht klein, und wird von einem Wall aus Tuff umgeben, den der Ausbruch aufwarf. Seine tiefen Wasserschichten vermischen sich nicht mit den oberen, eine Besonderheit, die Forscher interessiert. Das Maar dient zugleich als Wasserspeicher.\n\nDirekt am Maar erheben sich die Ruinen der Burg Ulmen, von der man über das Wasser blickt. Ein Rundweg führt um den See und hinauf zur Burg. Gleich daneben liegt der größere Jungferweiher. Für einen Spaziergang sollte man etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "wallfahrtskirche-maria-martental"
+    ],
+    "titel": "Wallfahrtskirche Maria Martental",
+    "kategorie": "kirche",
+    "ort": "Leienkaul",
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "beschreibung": "Die Wallfahrtskirche Maria Martental liegt einsam im Wald oberhalb des Endertbachs, etwa anderthalb Kilometer südlich von Leienkaul im Landkreis Cochem-Zell. Der Ort ist seit dem Mittelalter ein Ziel von Wallfahrten zur Gottesmutter Maria.\n\nIm Mittelpunkt steht ein Gnadenbild Mariens, das in der Kirche verehrt wird. Neben der Kirche wurde ein Kloster gegründet, in dem heute Ordensleute leben und Pilger betreuen. Die Kirche wurde im Laufe der Zeit mehrfach umgebaut; in ihrem Inneren schmücken Altäre und Votivgaben den Raum, die von Gläubigen aus Dank gestiftet wurden.\n\nDie Lage im tief eingeschnittenen Tal ist idyllisch. Von Cochem aus führt ein Wanderweg durch das Enderttal hinauf, vorbei an Wasserfällen und alten Mühlen. Für den Besuch der Kirche und einen kurzen Spaziergang sollte man etwa eine Stunde einplanen."
+  },
+  {
+    "kandidaten": [
+      "maare"
+    ],
+    "titel": "Maare der Vulkaneifel",
+    "kategorie": "natur",
+    "ort": "Daun",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 50.185,
+      "lng": 6.85
+    },
+    "bundesland": "Rheinland-Pfalz",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "artikel": {
+      "titel": "Dauner Maare",
+      "url": "https://de.wikipedia.org/wiki/Dauner_Maare"
+    },
+    "beschreibung": "Die Tafel weist auf die Maare der Vulkaneifel hin, die typischen runden Kraterseen dieser Landschaft. Ein Maar ist eine schüsselförmige Mulde vulkanischen Ursprungs. Sie entsteht, wenn aufsteigendes Magma auf Grundwasser trifft; das Wasser verdampft schlagartig, und gewaltige Explosionen sprengen einen Krater in den Boden. Füllt sich der Krater mit Wasser, entsteht ein Maarsee.\n\nDie bekanntesten Maare liegen bei Daun. Das Gemündener Maar, das Weinfelder Maar und das Schalkenmehrener Maar liegen dicht beieinander und werden als Dauner Maare bezeichnet. Das Weinfelder Maar mit einer einsamen Kapelle am Ufer wird auch Totenmaar genannt. Weitere Maare finden sich bei Ulmen, Manderscheid und Gillenfeld, wo das Pulvermaar liegt.\n\nWanderwege wie der Maare-Mosel-Radweg und Rundwege verbinden die Seen, und im Sommer kann man in einigen baden. Für einen Abstecher sollte man einen halben Tag einplanen."
+  }
+]

@@ -82675,5 +82675,707 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1484",
+    "slug": "naturpark-barnim",
+    "titel": "Naturpark Barnim",
+    "schildtext": "Naturpark Barnim · Barnim Panorama",
+    "autobahn": "A11",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 4.9
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 24
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "natur",
+    "ort": "Wandlitz",
+    "koordinaten_schild": {
+      "lat": 52.7366,
+      "lng": 13.54063,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.74,
+      "lng": 13.45
+    },
+    "beschreibung": "Der Naturpark Barnim wurde 1998 gegründet und liegt nördlich von Berlin zwischen Oranienburg, Liebenwalde, Eberswalde und Bernau. Er reicht im Süden bis in das Berliner Stadtgebiet hinein. Die Landschaft wurde von der letzten Eiszeit geformt und besteht aus Wäldern, Seen, Mooren, Feldern und kleinen Dörfern.\n\nBesonders bekannt sind die Seen rund um Wandlitz, etwa der Wandlitzer See und der Liepnitzsee mit seinem klaren Wasser, die im Sommer viele Berliner zum Baden anziehen. Dazu kommen Bachtäler, Fließe und Buchenwälder, in denen Kraniche, Biber und Seeadler leben.\n\nEine der Tafeln weist auf das Barnim Panorama in Wandlitz hin, ein Besucherzentrum, das Naturpark und Agrarmuseum verbindet. Dort erfährt man, wie die Landschaft entstand und wie die Menschen sie über Jahrhunderte bewirtschafteten. Wander- und Radwege führen durch den Park. Für einen Abstecher sollte man einen halben Tag einplanen.\n\nAn der A11 gibt es laut unserer Quelle zwei Tafeln für „Naturpark Barnim“: bei Kilometer 4,9 in Fahrtrichtung Norden und bei Kilometer 24 in Fahrtrichtung Süden. Von der Autobahn bis Wandlitz sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 9,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Blick_vom_Hochsitz_s%C3%BCdlich_des_Hellsees.JPG/1920px-Blick_vom_Hochsitz_s%C3%BCdlich_des_Hellsees.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Blick_vom_Hochsitz_s%C3%BCdlich_des_Hellsees.JPG",
+      "urheber": "Sinuhe20",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Naturpark Barnim (Blick vom Hochsitz südlich des Hellsees)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Naturpark Barnim",
+        "url": "https://de.wikipedia.org/wiki/Naturpark_Barnim"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1485",
+    "slug": "bernauer-stadtmauer",
+    "titel": "Bernauer Stadtmauer",
+    "schildtext": "Bernauer Stadtmauer",
+    "autobahn": "A11",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 5.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "stadt",
+    "ort": "Bernau bei Berlin",
+    "koordinaten_schild": {
+      "lat": 52.67341,
+      "lng": 13.56652,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.6792,
+      "lng": 13.5878
+    },
+    "beschreibung": "Bernau bei Berlin liegt wenige Kilometer nordöstlich der Berliner Stadtgrenze im Landkreis Barnim. Die Stadt wurde im 13. Jahrhundert gegründet und ist vor allem für ihre mittelalterliche Stadtbefestigung bekannt, auf die die Tafel hinweist.\n\nGroße Teile der Stadtmauer aus Feldsteinen sind erhalten, dazu Wall und Graben. Besonders eindrucksvoll ist das Steintor mit dem benachbarten Hungerturm, in dem sich ein Heimatmuseum befindet. Die Bernauer wehrten sich im 15. Jahrhundert erfolgreich gegen die Hussiten, woran ein jährliches Fest erinnert. Ein Spaziergang an der Mauer entlang führt einmal um die Altstadt.\n\nIn der Mitte steht die große Marienkirche, eine gotische Backsteinhalle mit wertvollen Altären aus dem Mittelalter. Bernau hat zudem ein bedeutendes Baudenkmal der Moderne: die Bundesschule des ADGB, die zum UNESCO-Welterbe Bauhaus gehört. Für Stadtmauer und Altstadt sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Bernauer Stadtmauer“ steht laut unserer Quelle an der A11 bei Kilometer 5,5 in Fahrtrichtung Süden. Von der Autobahn bis Bernau bei Berlin sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Bernau_bei_Berlin_Steintor_und_Hungerturm.JPG/1920px-Bernau_bei_Berlin_Steintor_und_Hungerturm.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bernau_bei_Berlin_Steintor_und_Hungerturm.JPG",
+      "urheber": "User:Dabbelju",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Bernau bei Berlin (Bernau bei Berlin Steintor und Hungerturm)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Bernau bei Berlin",
+        "url": "https://de.wikipedia.org/wiki/Bernau_bei_Berlin"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1486",
+    "slug": "bauhaus-denkmal-bernau",
+    "titel": "Bauhaus-Denkmal Bernau",
+    "schildtext": "Bauhaus-Denkmal Bernau",
+    "autobahn": "A11",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 5.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "museum",
+    "ort": "Bernau bei Berlin",
+    "koordinaten_schild": {
+      "lat": 52.70707,
+      "lng": 13.54973,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.7065,
+      "lng": 13.544
+    },
+    "beschreibung": "Die ehemalige Bundesschule des Allgemeinen Deutschen Gewerkschaftsbundes liegt im Wald im Bernauer Ortsteil Waldfrieden. Sie wurde von 1928 bis 1930 nach Plänen von Hannes Meyer, dem zweiten Direktor des Bauhauses, und Hans Wittwer gebaut. Studierende des Bauhauses wirkten an der Gestaltung mit.\n\nDie Gewerkschaften bildeten hier ihre Funktionäre aus. Der Komplex aus Lehrgebäude, Wohntrakten, Speisesaal und Turnhalle ist streng funktional geplant und fügt sich mit verglasten Gängen in das Gelände am Hang ein. Die Wohnhäuser sind gestaffelt, sodass jedes Zimmer Licht und Blick ins Grüne hat. Nach 1933 nutzten die Nationalsozialisten die Anlage, später diente sie in der DDR wieder als Gewerkschaftsschule.\n\nNach einer sorgfältigen Sanierung wurde die Schule 2017 in das UNESCO-Welterbe Bauhaus aufgenommen. Heute wird sie von einer Bildungseinrichtung genutzt; das Gelände kann man bei Führungen kennenlernen. Für den Besuch sollte man etwa eine Stunde einplanen.\n\nDie braune Tafel für „Bauhaus-Denkmal Bernau“ steht laut unserer Quelle an der A11 bei Kilometer 5,8 in Fahrtrichtung Norden. Von der Autobahn bis Bernau bei Berlin sind es nach unserer Schätzung rund 4 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 4,
+    "abstecher_min": 5,
+    "abstecher_index": 5,
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "unesco": true,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Bernau_bei_Berlin_ADGB_Schule_Wohntrakte_vorne.jpg/1920px-Bernau_bei_Berlin_ADGB_Schule_Wohntrakte_vorne.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bernau_bei_Berlin_ADGB_Schule_Wohntrakte_vorne.jpg",
+      "urheber": "User:Dabbelju",
+      "lizenz": "CC BY 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by/2.5",
+      "alt": "Foto: Bundesschule des Allgemeinen Deutschen Gewerkschaftsbundes (Bernau bei Berlin ADGB Schule Wohntrakte vorne)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Bundesschule des Allgemeinen Deutschen Gewerkschaftsbundes",
+        "url": "https://de.wikipedia.org/wiki/Bundesschule_des_Allgemeinen_Deutschen_Gewerkschaftsbundes"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1487",
+    "slug": "biosphaerenreservat-schorfheide-chorin",
+    "titel": "Biosphärenreservat Schorfheide-Chorin",
+    "schildtext": "Biosphärenreservat Schorfheide-Chorin",
+    "autobahn": "A11",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 20.4
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 77.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "natur",
+    "ort": "Schorfheide",
+    "koordinaten_schild": {
+      "lat": 52.94914,
+      "lng": 13.8037,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.95,
+      "lng": 13.8
+    },
+    "beschreibung": "Das Biosphärenreservat Schorfheide-Chorin liegt rund sechzig Kilometer nordöstlich von Berlin. Es wurde 1990 gegründet und gehört mit über 1000 Quadratkilometern zu den größten Schutzgebieten Deutschlands. Die UNESCO hat es als Biosphärenreservat anerkannt, eine Modellregion, in der Mensch und Natur im Einklang leben sollen.\n\nDie Landschaft ist von der Eiszeit geprägt: weite Wälder, über zweihundert Seen, Moore, Hügel und Felder. Die Schorfheide war über Jahrhunderte ein Jagdgebiet der brandenburgischen Herrscher. Hier leben Seeadler, Fischadler, Kraniche, Biber und Fischotter. Ein Teil des Reservats, der Buchenwald Grumsin, gehört zum Weltnaturerbe der alten Buchenwälder Europas.\n\nIm Reservat liegen auch das Kloster Chorin und das Schiffshebewerk Niederfinow. Besucherzentren informieren über die Natur. Für Wanderungen, Radtouren oder eine Kanufahrt sollte man einen ganzen Tag einplanen.\n\nAn der A11 gibt es laut unserer Quelle zwei Tafeln für „Biosphärenreservat Schorfheide-Chorin“: bei Kilometer 20,4 in Fahrtrichtung Norden und bei Kilometer 77,4 in Fahrtrichtung Süden. Von der Autobahn bis Schorfheide sind es nach unserer Schätzung rund 2 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 2,
+    "abstecher_min": 1,
+    "abstecher_index": 4,
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Plagefenn-wp-001.jpg/1920px-Plagefenn-wp-001.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Plagefenn-wp-001.jpg",
+      "urheber": "Ralf Roletschek",
+      "lizenz": "GFDL 1.2",
+      "lizenz_url": "https://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "alt": "Foto: Biosphärenreservat Schorfheide-Chorin (Plagefenn wp 001)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Biosphärenreservat Schorfheide-Chorin",
+        "url": "https://de.wikipedia.org/wiki/Biosph%C3%A4renreservat_Schorfheide-Chorin"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1488",
+    "slug": "zoo-eberswalde",
+    "titel": "Zoo Eberswalde",
+    "schildtext": "Zoo Eberswalde",
+    "autobahn": "A11",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 27.1
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 32.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "natur",
+    "ort": "Eberswalde",
+    "koordinaten_schild": {
+      "lat": 52.87777,
+      "lng": 13.76511,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.8222,
+      "lng": 13.7822
+    },
+    "beschreibung": "Der Zoologische Garten Eberswalde liegt am Südrand der Stadt Eberswalde im Landkreis Barnim. Er wurde 1958 gegründet und ist etwa fünfzehn Hektar groß. Die Anlage ist in einen alten Wald eingebettet, durch den die Wege zwischen den Gehegen führen.\n\nDer Zoo zeigt Tiere aus allen Kontinenten, darunter Löwen, Tiger, Bären, Wölfe, Kängurus, Affen, Erdmännchen und viele Vogelarten. Viele Gehege sind naturnah gestaltet und groß angelegt. Bekannt ist der Zoo für seine liebevoll gestalteten Themenbereiche und eine Abenteuerlandschaft für Kinder mit Spielplätzen und Baumhäusern. Er gilt als einer der beliebtesten Zoos in Brandenburg.\n\nEberswalde selbst ist eine alte Industriestadt am Finowkanal, in der Forstwissenschaft eine lange Tradition hat. Das Schiffshebewerk Niederfinow und das Kloster Chorin liegen in der Nähe. Für den Zoo sollte man einen halben Tag einplanen.\n\nAn der A11 gibt es laut unserer Quelle zwei Tafeln für „Zoo Eberswalde“: bei Kilometer 27,1 in Fahrtrichtung Norden und bei Kilometer 32,2 in Fahrtrichtung Süden. Von der Autobahn bis Eberswalde sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 15,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/2018_04_ZooEberswalde_IMG_1232.JPG/1920px-2018_04_ZooEberswalde_IMG_1232.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:2018_04_ZooEberswalde_IMG_1232.JPG",
+      "urheber": "Daniela Kloth",
+      "lizenz": "GFDL 1.2",
+      "lizenz_url": "https://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "alt": "Foto: Zoologischer Garten Eberswalde (2018 04 ZooEberswalde IMG 1232)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Zoologischer Garten Eberswalde",
+        "url": "https://de.wikipedia.org/wiki/Zoologischer_Garten_Eberswalde"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1489",
+    "slug": "historischer-stadtkern-templin",
+    "titel": "Historischer Stadtkern Templin",
+    "schildtext": "Historischer Stadtkern · Templin",
+    "autobahn": "A11",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 32.1
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 69.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "stadt",
+    "ort": "Templin",
+    "koordinaten_schild": {
+      "lat": 53.08048,
+      "lng": 13.84662,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.1217,
+      "lng": 13.5083
+    },
+    "beschreibung": "Templin ist die flächengrößte Stadt im Landkreis Uckermark und ein Kurort mit einer Therme, die von Thermalsole gespeist wird. Die Stadt liegt inmitten von Seen und Wäldern und wird wegen ihrer Lage auch Perle der Uckermark genannt.\n\nTemplin besitzt eine der besterhaltenen Stadtmauern in Deutschland. Die Mauer aus Feldsteinen umschließt die Altstadt fast vollständig auf rund 1700 Metern Länge, mit drei Stadttoren, dem Berliner, dem Prenzlauer und dem Mühlentor, sowie zahlreichen Wiekhäusern und Türmen. Man kann sie auf einem Spaziergang umrunden. Innerhalb der Mauer stehen das barocke Rathaus, die Maria-Magdalenen-Kirche und gepflegte Bürgerhäuser.\n\nTemplin gehört zur Arbeitsgemeinschaft der Städte mit historischen Stadtkernen in Brandenburg. Rund um die Stadt laden Seen zum Baden und Paddeln ein, und die Naturtherme ist ein Ziel für Regentage. Für die Altstadt sollte man ein bis zwei Stunden einplanen.\n\nAn der A11 gibt es laut unserer Quelle zwei Tafeln für „Historischer Stadtkern Templin“: bei Kilometer 32,1 in Fahrtrichtung Norden und bei Kilometer 69,9 in Fahrtrichtung Süden. Von der Autobahn bis Templin sind es nach unserer Schätzung rund 35 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 35,
+    "abstecher_min": 32,
+    "abstecher_index": 2,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Templin",
+        "url": "https://de.wikipedia.org/wiki/Templin"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1490",
+    "slug": "historischer-stadtkern-angermuende",
+    "titel": "Historischer Stadtkern Angermünde",
+    "schildtext": "Historischer Stadtkern · Angermünde",
+    "autobahn": "A11",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 39.7
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 68
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "stadt",
+    "ort": "Angermünde",
+    "koordinaten_schild": {
+      "lat": 53.03275,
+      "lng": 13.83142,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.0181,
+      "lng": 14.0044
+    },
+    "beschreibung": "Angermünde ist eine Kleinstadt in der Uckermark am Mündesee. Sie entstand im 13. Jahrhundert und gehört zur Arbeitsgemeinschaft der Städte mit historischen Stadtkernen in Brandenburg. Die Kernstadt und einige Ortsteile sind staatlich anerkannte Erholungsorte.\n\nDie Altstadt hat ihren mittelalterlichen Grundriss bewahrt. Am Marktplatz steht das Rathaus, und darüber ragt die große Marienkirche aus Feldstein und Backstein auf, in der eine bedeutende Wagner-Orgel aus dem 18. Jahrhundert erklingt. Weitere Sehenswürdigkeiten sind die Reste der Stadtmauer, der Pulverturm und die Franziskanerklosterkirche. Im Museum erfährt man mehr über die Geschichte der Stadt und der Region.\n\nAngermünde ist ein guter Ausgangspunkt für Ausflüge in das Biosphärenreservat Schorfheide-Chorin und den Nationalpark Unteres Odertal. Rund um die Stadt liegen zahlreiche Seen. Für einen Bummel durch die Altstadt sollte man ein bis zwei Stunden einplanen.\n\nAn der A11 gibt es laut unserer Quelle zwei Tafeln für „Historischer Stadtkern Angermünde“: bei Kilometer 39,7 in Fahrtrichtung Norden und bei Kilometer 68 in Fahrtrichtung Süden. Von der Autobahn bis Angermünde sind es nach unserer Schätzung rund 27 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 27,
+    "abstecher_min": 22,
+    "abstecher_index": 2,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Angermuende_05-2017_img06_MarketSq.jpg/1920px-Angermuende_05-2017_img06_MarketSq.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Angermuende_05-2017_img06_MarketSq.jpg",
+      "urheber": "A.Savin",
+      "lizenz": "FAL",
+      "lizenz_url": "https://artlibre.org/licence/lal/en",
+      "alt": "Foto: Angermünde (Angermuende 05 2017 img06 MarketSq)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Angermünde",
+        "url": "https://de.wikipedia.org/wiki/Angerm%C3%BCnde"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1491",
+    "slug": "weltnaturerbe-buchenwald-grumsin",
+    "titel": "Weltnaturerbe Buchenwald Grumsin",
+    "schildtext": "Weltnaturerbe · Buchenwald Grumsin",
+    "autobahn": "A11",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 51.5
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 55.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "natur",
+    "ort": "Angermünde-Altkünkendorf",
+    "koordinaten_schild": {
+      "lat": 53.02775,
+      "lng": 13.83011,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.0167,
+      "lng": 13.9333
+    },
+    "beschreibung": "Der Buchenwald Grumsin liegt im Biosphärenreservat Schorfheide-Chorin westlich von Angermünde. Seit 2011 gehört er zum UNESCO-Weltnaturerbe der alten Buchenwälder und Buchenurwälder Europas, das Buchenwälder in vielen Ländern umfasst. In Deutschland zählen fünf Gebiete dazu.\n\nDer Grumsin ist ein Tieflandbuchenwald, der sich seit langer Zeit weitgehend ungestört entwickeln kann. Die Landschaft ist hügelig, mit Senken, Mooren und kleinen Seen, die die letzte Eiszeit hinterließ. Viele Bäume sind sehr alt, und totes Holz bleibt liegen, wo es Pilzen, Käfern und Spechten Lebensraum bietet. Die Kernzone darf nicht betreten werden, damit die Natur sich selbst überlassen bleibt.\n\nVom Ort Altkünkendorf aus führen markierte Wanderwege am Rand des Schutzgebiets entlang, und es gibt geführte Wanderungen. Besonders im Frühjahr mit frischem Grün und im Herbst mit buntem Laub ist der Wald schön. Für eine Wanderung sollte man zwei bis drei Stunden einplanen.\n\nAn der A11 gibt es laut unserer Quelle zwei Tafeln für „Weltnaturerbe Buchenwald Grumsin“: bei Kilometer 51,5 in Fahrtrichtung Süden und bei Kilometer 55,7 in Fahrtrichtung Norden. Von der Autobahn bis Angermünde-Altkünkendorf sind es nach unserer Schätzung rund 23 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 23,
+    "abstecher_min": 25,
+    "abstecher_index": 3,
+    "besuchsdauer": "2–3 Std.",
+    "eintritt": false,
+    "unesco": true,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Grumsiner Forst",
+        "url": "https://de.wikipedia.org/wiki/Grumsiner_Forst"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1492",
+    "slug": "barnimer-land",
+    "titel": "Barnimer Land",
+    "schildtext": "Barnimer Land",
+    "autobahn": "A11",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 57.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "natur",
+    "ort": "Eberswalde",
+    "koordinaten_schild": {
+      "lat": 52.83106,
+      "lng": 13.65799,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.8,
+      "lng": 13.75
+    },
+    "beschreibung": "Der Barnim ist eine eiszeitlich geformte Hochfläche und eine historische Landschaft nordöstlich von Berlin. Er liegt etwa zwischen Oranienburg im Westen und der Oder im Osten und reicht von der Spree bis zum Eberswalder Urstromtal. Heute bildet der größte Teil den Landkreis Barnim.\n\nDie Landschaft ist abwechslungsreich: Kiefern- und Buchenwälder, Seen, Moore, Felder und Alleen verbinden kleine Dörfer und Städte. Am Rand der Hochfläche liegen das Oderbruch und das Tal des Finowkanals, eines der ältesten noch befahrenen Kanäle Deutschlands. Sehenswert sind das Schiffshebewerk Niederfinow, das Kloster Chorin, der Zoo Eberswalde, die Stadtmauer von Bernau und die Seen um Wandlitz.\n\nFür Radfahrer gibt es gut ausgebaute Wege, etwa den Radweg Berlin–Usedom. Wassersportler paddeln auf dem Finowkanal. Für einen Abstecher sollte man einen ganzen Tag einplanen.\n\nDie braune Tafel für „Barnimer Land“ steht laut unserer Quelle an der A11 bei Kilometer 57,7 in Fahrtrichtung Süden. Von der Autobahn bis Eberswalde sind es nach unserer Schätzung rund 18 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 18,
+    "abstecher_min": 25,
+    "abstecher_index": 3,
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Barnim",
+        "url": "https://de.wikipedia.org/wiki/Barnim"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1493",
+    "slug": "schloss-boitzenburg",
+    "titel": "Schloss Boitzenburg",
+    "schildtext": "Schloss Boitzenburg",
+    "autobahn": "A11",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 61.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "burg",
+    "ort": "Boitzenburger Land",
+    "koordinaten_schild": {
+      "lat": 53.15532,
+      "lng": 13.90362,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.2604,
+      "lng": 13.6023
+    },
+    "beschreibung": "Schloss Boitzenburg in der Uckermark ist eines der größten Schlösser der Region. Über Jahrhunderte war es Stammsitz der Familie von Arnim, einer der bedeutendsten Adelsfamilien in Brandenburg. Die Arnims bauten eine mittelalterliche Burg zu einem prächtigen Schloss aus, das im 19. Jahrhundert seine heutige Gestalt im Stil der Neorenaissance mit Türmen und Giebeln erhielt.\n\nNach 1945 wurde die Familie enteignet, und das Schloss diente unterschiedlichen Zwecken. Nach der Wende wurde es aufwendig saniert. Heute beherbergt es ein Kinder- und Familienhotel; das Innere ist daher nur eingeschränkt zugänglich, aber Schloss und Park lassen sich von außen gut erleben.\n\nDer große Schlosspark wurde nach Plänen von Peter Joseph Lenné gestaltet. In der Nähe liegen die Ruine des Klosters Marienpforte, eine alte Klostermühle und mehrere Seen mit Wanderwegen. Für Park und Umgebung sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Schloss Boitzenburg“ steht laut unserer Quelle an der A11 bei Kilometer 61,8 in Fahrtrichtung Norden. Von der Autobahn bis Boitzenburger Land sind es nach unserer Schätzung rund 31 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 31,
+    "abstecher_min": 30,
+    "abstecher_index": 2,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Boitzenburg_Schloss_01.jpg/1920px-Boitzenburg_Schloss_01.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Boitzenburg_Schloss_01.jpg",
+      "urheber": "ErwinMeier",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Schloss Boitzenburg (Boitzenburg Schloss 01)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Schloss Boitzenburg",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Boitzenburg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1494",
+    "slug": "schloss-wartin",
+    "titel": "Schloss Wartin",
+    "schildtext": "Schloss Wartin",
+    "autobahn": "A11",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 83.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "burg",
+    "ort": "Casekow-Wartin",
+    "koordinaten_schild": {
+      "lat": 53.29586,
+      "lng": 14.14521,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.2511,
+      "lng": 14.1561
+    },
+    "beschreibung": "Wartin ist ein Ortsteil der Gemeinde Casekow im Landkreis Uckermark, nahe der Grenze zu Polen. Das Dorf hat rund 500 Einwohner und liegt im Tal der Randow. Die Tafel weist auf das Schloss hin, ein früheres Herrenhaus eines Gutes, wie es sie in der Uckermark häufig gibt.\n\nDas Herrenhaus wurde in der Zeit des Barocks gebaut und später verändert. Es liegt in einem kleinen Park mit alten Bäumen. Wie viele Gutshäuser der Region erlebte es nach 1945 einen Wechsel der Nutzung und wurde nach der Wende Schritt für Schritt instand gesetzt. Heute wird es für Kultur und Veranstaltungen genutzt; ob und wann es innen zugänglich ist, sollte man vorher erfragen.\n\nIm Dorf steht außerdem eine Feldsteinkirche aus dem 13. Jahrhundert. Die ruhige Landschaft mit Feldern, Alleen und dem Randowbruch eignet sich für Radtouren. Für einen kurzen Abstecher sollte man etwa eine Stunde einplanen.\n\nDie braune Tafel für „Schloss Wartin“ steht laut unserer Quelle an der A11 bei Kilometer 83,2 in Fahrtrichtung Norden. Von der Autobahn bis Casekow-Wartin sind es nach unserer Schätzung rund 21 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 21,
+    "abstecher_min": 18,
+    "abstecher_index": 2,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/Wartin_05_17_02_jiw.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Wartin_05_17_02_jiw.jpg",
+      "urheber": "Uckermaerker",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Wartin (Wartin 05 17 02 jiw)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Wartin",
+        "url": "https://de.wikipedia.org/wiki/Wartin"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1495",
+    "slug": "randowbruch",
+    "titel": "Randowbruch",
+    "schildtext": "Randow - Bruch",
+    "autobahn": "A11",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 87.2
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 91.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "natur",
+    "ort": "Casekow",
+    "koordinaten_schild": {
+      "lat": 53.27908,
+      "lng": 14.06874,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.3,
+      "lng": 14.05
+    },
+    "beschreibung": "Die Randow ist ein Fluss im Nordosten Deutschlands, der durch eine breite, feuchte Niederung fließt, das Randowbruch. Sie entspringt in der Uckermark und hat eine Besonderheit: Sie mündet an beiden Enden, nach Norden über die Uecker ins Stettiner Haff und nach Süden über die Welse in die Oder.\n\nDas Bruch ist eine flache Landschaft aus Wiesen, Weiden, Gräben und Erlenwäldern, die im Laufe der Jahrhunderte entwässert wurde, um sie landwirtschaftlich nutzen zu können. Trotzdem ist sie bis heute Lebensraum für viele Vögel, etwa Störche, Kraniche, Wiesenbrüter und Greifvögel. Im Frühjahr und Herbst rasten hier Zugvögel.\n\nAm Rand des Bruchs liegen kleine Dörfer mit Feldsteinkirchen und Gutshäusern. Radwege führen durch die Niederung, und es gibt Aussichtspunkte für Vogelbeobachter. Für einen Abstecher sollte man ein bis zwei Stunden einplanen.\n\nAn der A11 gibt es laut unserer Quelle zwei Tafeln für „Randowbruch“: bei Kilometer 87,2 in Fahrtrichtung Norden und bei Kilometer 91,6 in Fahrtrichtung Süden. Von der Autobahn bis Casekow sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Randow",
+        "url": "https://de.wikipedia.org/wiki/Randow"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1496",
+    "slug": "uckermark",
+    "titel": "Uckermark",
+    "schildtext": "Uckermark",
+    "autobahn": "A11",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 88.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "natur",
+    "ort": "Prenzlau",
+    "koordinaten_schild": {
+      "lat": 53.1564,
+      "lng": 13.90484,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.2,
+      "lng": 13.8
+    },
+    "beschreibung": "Die Uckermark ist eine historische Landschaft im Nordosten Brandenburgs, die heute weitgehend den Landkreis Uckermark bildet. Er ist einer der flächengrößten Landkreise in Deutschland und zugleich einer der am dünnsten besiedelten.\n\nDie Landschaft wurde von der letzten Eiszeit geformt: sanfte Hügel, weite Felder, Hunderte Seen, Moore und Wälder. Typisch sind lange Alleen, Feldsteinkirchen in fast jedem Dorf und zahlreiche Guts- und Herrenhäuser. Prenzlau ist die Kreisstadt mit einer großen gotischen Marienkirche. Templin und Angermünde haben gut erhaltene Altstädte, und Schwedt liegt an der Oder.\n\nZur Uckermark gehören der Nationalpark Unteres Odertal, Teile des Biosphärenreservats Schorfheide-Chorin und der Buchenwald Grumsin, der zum Weltnaturerbe zählt. Die ruhige Region ist bei Radfahrern, Wanderern und Paddlern beliebt. Für einen Abstecher sollte man einen ganzen Tag einplanen.\n\nDie braune Tafel für „Uckermark“ steht laut unserer Quelle an der A11 bei Kilometer 88,4 in Fahrtrichtung Süden. Von der Autobahn bis Prenzlau sind es nach unserer Schätzung rund 21 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 21,
+    "abstecher_min": 35,
+    "abstecher_index": 2,
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/2010-06-26-angermuende-by-RalfR-02.jpg/1920px-2010-06-26-angermuende-by-RalfR-02.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:2010-06-26-angermuende-by-RalfR-02.jpg",
+      "urheber": "Ralf Roletschek - Fahrradtechnik auf fahrradmonteur.de",
+      "lizenz": "GFDL 1.2",
+      "lizenz_url": "https://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "alt": "Foto: Uckermark (2010 06 26 angermuende by RalfR 02)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_1xx&oldid=261860781"
+      },
+      {
+        "titel": "Wikipedia: Uckermark",
+        "url": "https://de.wikipedia.org/wiki/Uckermark"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
   }
 ]
