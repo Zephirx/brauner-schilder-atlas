@@ -55,9 +55,21 @@ for (const ab of AUTOBAHNEN) {
     // Kasten um die bekannte Strecke (+0,1°), sonst ganz Deutschland
     const str = lesen(`data/import/cache/strecken/${ab}.json`, null);
     const pkte = (str?.abschnitte ?? []).flat();
-    const k = pkte.reduce((m, [la, lo]) => [Math.min(m[0], la), Math.min(m[1], lo), Math.max(m[2], la), Math.max(m[3], lo)], [90, 180, -90, -180]);
-    const bbox = pkte.length ? `(${(k[0] - 0.1).toFixed(3)},${(k[1] - 0.1).toFixed(3)},${(k[2] + 0.1).toFixed(3)},${(k[3] + 0.1).toFixed(3)})` : BBOX;
-    try { r = await abfrage(asQ(ab.slice(1), bbox)); } catch (e) { console.warn(`  ! ${ab}: ${e.message}`); continue; }
+    const kasten = (pp) => {
+      const k = pp.reduce((m, [la, lo]) => [Math.min(m[0], la), Math.min(m[1], lo), Math.max(m[2], la), Math.max(m[3], lo)], [90, 180, -90, -180]);
+      return `(${(k[0] - 0.05).toFixed(3)},${(k[1] - 0.05).toFixed(3)},${(k[2] + 0.05).toFixed(3)},${(k[3] + 0.05).toFixed(3)})`;
+    };
+    // lange Autobahnen in Stücke teilen (je etwa 1500 Streckenpunkte), damit jede Abfrage klein bleibt
+    const STUECK = 1500;
+    const stuecke = pkte.length ? Array.from({ length: Math.ceil(pkte.length / STUECK) }, (_, j) => pkte.slice(j * STUECK, (j + 1) * STUECK + 1)) : [null];
+    const elemente = new Map();
+    let fehler = null;
+    for (const st of stuecke) {
+      try { for (const e of (await abfrage(asQ(ab.slice(1), st ? kasten(st) : BBOX))).elements) elemente.set(e.id, e); }
+      catch (e) { fehler = e; break; }
+    }
+    if (fehler) { console.warn(`  ! ${ab}: ${fehler.message}`); continue; }
+    r = { elements: [...elemente.values()] };
     schreiben(cache, r);
   }
   for (const e of r.elements) {
