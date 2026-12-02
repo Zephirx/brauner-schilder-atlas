@@ -84700,5 +84700,621 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1521",
+    "slug": "wallfahrtskirche-woerth-an-der-isar",
+    "titel": "Wallfahrtskirche Wörth an der Isar",
+    "schildtext": "Wallfahrtskirche Wörth · Mutter vom Guten Rat",
+    "autobahn": "A92",
+    "richtung": null,
+    "tafeln": [],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "kirche",
+    "ort": "Wörth an der Isar",
+    "koordinaten_schild": {
+      "lat": 48.63237,
+      "lng": 12.33868,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.6239,
+      "lng": 12.3423
+    },
+    "beschreibung": "Wörth an der Isar ist eine Gemeinde im niederbayerischen Landkreis Landshut, im Tal der Isar zwischen Landshut und Dingolfing. Die Pfarrkirche St. Laurentius ist seit 1944 Ziel einer Wallfahrt zur Mutter vom Guten Rat, auf die die Tafel hinweist. Die Pfarrei selbst wurde erst 1935 errichtet.\n\nVerehrt wird eine Nachbildung des Gnadenbildes Maria vom Guten Rat, dessen Original sich im italienischen Genazzano bei Rom befindet. Dieses Marienbild zeigt die Muttergottes mit dem Kind, die zärtlich ihre Wange an das Kind lehnt. Die Wallfahrt entstand während des Zweiten Weltkriegs, als viele Menschen in ihrer Not Trost suchten, und wird bis heute gepflegt.\n\nDie Kirche liegt im Ortskern und ist meist tagsüber geöffnet. Die Isarauen rund um Wörth eignen sich für Spaziergänge und Radtouren auf dem Isarradweg. Für einen kurzen Besuch der Kirche sollte man etwa eine halbe Stunde einplanen.\n\nDie braune Tafel für „Wallfahrtskirche Wörth an der Isar“ steht laut unserer Quelle an der A92; Kilometer und Fahrtrichtung haben wir noch nicht erfasst. Von der Autobahn bis Wörth an der Isar sind es nach unserer Schätzung rund 4 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 4,
+    "abstecher_min": 4,
+    "abstecher_index": 4,
+    "besuchsdauer": "30 Min.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/W%C3%B6rth-an-der-Isar-Kirche-Sankt-Laurentius.jpg/1920px-W%C3%B6rth-an-der-Isar-Kirche-Sankt-Laurentius.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:W%C3%B6rth-an-der-Isar-Kirche-Sankt-Laurentius.jpg",
+      "urheber": "Elcom.stadler",
+      "lizenz": "CC0",
+      "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt": "Foto: St. Laurentius (Wörth) (Wörth an der Isar Kirche Sankt Laurentius)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: St. Laurentius (Wörth)",
+        "url": "https://de.wikipedia.org/wiki/St._Laurentius_(W%C3%B6rth)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1522",
+    "slug": "schlossanlage-schleissheim",
+    "titel": "Schlossanlage Schleißheim",
+    "schildtext": "Schloss Schleißheim",
+    "autobahn": "A92",
+    "richtung": "Richtung Südwesten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Südwesten",
+        "km": 5.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "burg",
+    "ort": "Oberschleißheim",
+    "koordinaten_schild": {
+      "lat": 48.25445,
+      "lng": 11.53312,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.2486,
+      "lng": 11.5683
+    },
+    "beschreibung": "Die Schlossanlage Schleißheim liegt in Oberschleißheim nördlich von München. Von 1726 bis 1918 war sie Sommersitz der bayerischen Kurfürsten und Könige aus dem Haus Wittelsbach. Sie gehört zu den bedeutendsten Barockanlagen in Deutschland und besteht aus drei Schlössern in einem großen Park.\n\nDas Alte Schloss geht auf ein Landhaus Herzog Wilhelms V. zurück und zeigt heute Ausstellungen zur Volksfrömmigkeit und zur Geschichte Preußens. Das Neue Schloss ließ Kurfürst Max Emanuel ab 1701 als prunkvolle Residenz bauen. Es besitzt ein riesiges Treppenhaus, festliche Säle mit Deckengemälden und eine Gemäldegalerie mit Barockbildern. Am anderen Ende des Parks liegt das Jagdschlösschen Lustheim mit einer bedeutenden Sammlung Meißener Porzellans.\n\nDer Hofgarten mit Kanälen, Kaskade und Hecken ist einer der wenigen erhaltenen Barockgärten Deutschlands. Gleich nebenan liegt die Flugwerft Schleißheim des Deutschen Museums. Man sollte einen halben Tag einplanen.\n\nDie braune Tafel für „Schlossanlage Schleißheim“ steht laut unserer Quelle an der A92 bei Kilometer 5,2 in Fahrtrichtung Südwesten. Von der Autobahn bis Oberschleißheim sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Aerial_image_of_the_Schleissheim_Palace.jpg/1920px-Aerial_image_of_the_Schleissheim_Palace.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Schleissheim_Palace.jpg",
+      "urheber": "Carsten Steger",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Schlossanlage Schleißheim (Aerial image of the Schleissheim Palace)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Schlossanlage Schleißheim",
+        "url": "https://de.wikipedia.org/wiki/Schlossanlage_Schlei%C3%9Fheim"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1523",
+    "slug": "besucherpark-flughafen-muenchen",
+    "titel": "Besucherpark Flughafen München",
+    "schildtext": "Besucherpark Flughafen München · Franz Josef Strauß",
+    "autobahn": "A92",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Nordosten",
+        "km": 16.3
+      },
+      {
+        "richtung": "Richtung Südwesten",
+        "km": 36
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "industrie",
+    "ort": "Flughafen München",
+    "koordinaten_schild": {
+      "lat": 48.35389,
+      "lng": 11.73023,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.3445,
+      "lng": 11.77
+    },
+    "beschreibung": "Der Flughafen München Franz Josef Strauß ist der Verkehrsflughafen der bayerischen Landeshauptstadt und einer der größten Flughäfen Deutschlands. Er liegt im Erdinger Moos nordöstlich von München und wurde 1992 eröffnet, als der alte Flughafen in Riem zu klein geworden war. Die Tafel weist auf den Besucherpark hin.\n\nIm Besucherpark kann man den Flugbetrieb aus der Nähe erleben. Vom Besucherhügel blickt man über die Start- und Landebahnen und sieht die Flugzeuge starten und landen. Auf dem Gelände stehen historische Flugzeuge, darunter Verkehrsflugzeuge vergangener Jahrzehnte, die man teilweise von innen besichtigen kann. Ein Informationszentrum erklärt, wie ein großer Flughafen funktioniert.\n\nVon hier aus starten außerdem Rundfahrten über das Flughafengelände. Für Familien gibt es Spielplätze und ein Restaurant. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nAn der A92 gibt es laut unserer Quelle zwei Tafeln für „Besucherpark Flughafen München“: bei Kilometer 16,3 in Fahrtrichtung Nordosten und bei Kilometer 36 in Fahrtrichtung Südwesten. Von der Autobahn bis Flughafen München sind es nach unserer Schätzung rund 11 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 11,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Munich_Airport_Aerial_View_T1_T2_MAC.jpg/1920px-Munich_Airport_Aerial_View_T1_T2_MAC.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Munich_Airport_Aerial_View_T1_T2_MAC.jpg",
+      "urheber": "Thomas Kniess",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Flughafen München (Munich Airport Aerial View T1 T2 MAC)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Flughafen München",
+        "url": "https://de.wikipedia.org/wiki/Flughafen_M%C3%BCnchen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1524",
+    "slug": "historische-altstadt-erding",
+    "titel": "Historische Altstadt Erding",
+    "schildtext": "Erding Historische Altstadt",
+    "autobahn": "A92",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Nordosten",
+        "km": 31.7
+      },
+      {
+        "richtung": "Richtung Südwesten",
+        "km": 36.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Erding",
+    "koordinaten_schild": {
+      "lat": 48.39741,
+      "lng": 11.86019,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.3064,
+      "lng": 11.9076
+    },
+    "beschreibung": "Erding ist eine altbayerische Herzogstadt und Große Kreisstadt nordöstlich von München. Sie wurde im 13. Jahrhundert von den Wittelsbacher Herzögen gegründet und war über Jahrhunderte ein wichtiger Marktort im fruchtbaren Umland.\n\nDie Altstadt hat ihren historischen Grundriss bewahrt. Ihr Wahrzeichen ist der Schöne Turm, ein früherer Stadtturm aus dem Mittelalter mit spitzem Helm. Die Stadtpfarrkirche St. Johannes ist eine große gotische Backsteinkirche mit einem frei stehenden Glockenturm. Am Schrannenplatz und in der Langen Zeile stehen Bürgerhäuser mit barocken und klassizistischen Fassaden, und in der Nähe liegt die Wallfahrtskirche Heilig Blut.\n\nErding ist auch für sein Weißbier bekannt, das hier in großen Mengen gebraut wird, und für die Therme Erding am Stadtrand. Das Museum Erding erzählt von der Geschichte der Stadt und des Landkreises. Für einen Bummel sollte man ein bis zwei Stunden einplanen.\n\nAn der A92 gibt es laut unserer Quelle zwei Tafeln für „Historische Altstadt Erding“: bei Kilometer 31,7 in Fahrtrichtung Nordosten und bei Kilometer 36,2 in Fahrtrichtung Südwesten. Von der Autobahn bis Erding sind es nach unserer Schätzung rund 12 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 12,
+    "abstecher_min": 13,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/109_0994.JPG/1920px-109_0994.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:109_0994.JPG",
+      "urheber": "Matthias 854 in der Wikipedia auf Deutsch",
+      "lizenz": "CC BY-SA 2.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "alt": "Foto: Erding (109 0994)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Erding",
+        "url": "https://de.wikipedia.org/wiki/Erding"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1525",
+    "slug": "therme-erding",
+    "titel": "Therme Erding",
+    "schildtext": "Therme Erding",
+    "autobahn": "A92",
+    "richtung": "Richtung Südwesten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Südwesten",
+        "km": 36.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Erding",
+    "koordinaten_schild": {
+      "lat": 48.39465,
+      "lng": 11.8462,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.2903,
+      "lng": 11.8867
+    },
+    "beschreibung": "Die Therme Erding ist ein Thermalbad am Stadtrand von Erding mit staatlich anerkanntem Thermalheilwasser. Sie gilt als eine der größten Thermen der Welt. Ihr Wasser stammt aus einer Quelle in großer Tiefe, die eigentlich bei einer Bohrung nach Erdöl entdeckt wurde.\n\nDas Bad besteht aus mehreren Bereichen. Im Thermenparadies unter einer großen Glaskuppel gibt es Becken mit warmem Wasser, Palmen und eine Lagune, die an die Südsee erinnert. Im Rutschenparadies Galaxy reihen sich zahlreiche Wasserrutschen aneinander, von gemütlich bis rasant. Dazu kommt ein großer Saunabereich mit vielen verschiedenen Saunen, und ein Wellenbad sorgt für Badespaß.\n\nDie Therme ist an Wochenenden und in den Ferien oft gut besucht. Familien mit Kindern zieht es vor allem in den Rutschenbereich, während Erwachsene die ruhigeren Bereiche nutzen. Für den Besuch sollte man einen ganzen Tag einplanen.\n\nDie braune Tafel für „Therme Erding“ steht laut unserer Quelle an der A92 bei Kilometer 36,7 in Fahrtrichtung Südwesten. Von der Autobahn bis Erding sind es nach unserer Schätzung rund 17 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 17,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "ein Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/49/Therme_Erding_Innen.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Therme_Erding_Innen.jpg",
+      "urheber": "Therme Erding",
+      "lizenz": "CC BY-SA 3.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "alt": "Foto: Therme Erding (Therme Erding Innen)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Therme Erding",
+        "url": "https://de.wikipedia.org/wiki/Therme_Erding"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1526",
+    "slug": "kastulusmuenster-moosburg",
+    "titel": "Kastulusmünster Moosburg",
+    "schildtext": "Kastulusmünster · Moosburg a. d. Isar",
+    "autobahn": "A92",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Nordosten",
+        "km": 39.9
+      },
+      {
+        "richtung": "Richtung Südwesten",
+        "km": 50.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "kirche",
+    "ort": "Moosburg an der Isar",
+    "koordinaten_schild": {
+      "lat": 48.45581,
+      "lng": 11.97122,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.4687,
+      "lng": 11.9369
+    },
+    "beschreibung": "Das Münster St. Kastulus ist die Hauptkirche der Stadt Moosburg an der Isar im Landkreis Freising. Die Kirche geht auf ein Kloster zurück, das schon im 8. Jahrhundert gegründet wurde und die Reliquien des heiligen Kastulus, eines römischen Märtyrers, aufnahm. Später wurde daraus ein Kollegiatstift.\n\nDer heutige Bau ist eine romanische Basilika aus dem 12. Jahrhundert, die später gotisch verändert wurde. Am Westportal sind romanische Steinfiguren erhalten. Herzstück der Ausstattung ist der spätgotische Hochaltar von Hans Leinberger, einem der bedeutendsten Bildschnitzer seiner Zeit. Der Altar zeigt die Muttergottes mit Heiligen und ist ein Meisterwerk der Holzschnitzkunst.\n\nMoosburg selbst ist eine kleine Stadt an Isar und Amper mit einer Altstadt rund um das Münster. Im Zweiten Weltkrieg lag hier ein großes Kriegsgefangenenlager, an das eine Gedenkstätte erinnert. Für das Münster sollte man etwa eine Stunde einplanen.\n\nAn der A92 gibt es laut unserer Quelle zwei Tafeln für „Kastulusmünster Moosburg“: bei Kilometer 39,9 in Fahrtrichtung Nordosten und bei Kilometer 50,6 in Fahrtrichtung Südwesten. Von der Autobahn bis Moosburg an der Isar sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Moosburg%2C_Kastuluskirche%2C_16.jpeg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Moosburg,_Kastuluskirche,_16.jpeg",
+      "urheber": "Aisano",
+      "lizenz": "CC0",
+      "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt": "Foto: St. Kastulus (Moosburg an der Isar) (Moosburg, Kastuluskirche, 16)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: St. Kastulus (Moosburg an der Isar)",
+        "url": "https://de.wikipedia.org/wiki/St._Kastulus_(Moosburg_an_der_Isar)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1527",
+    "slug": "die-gotische-stadt-landshut",
+    "titel": "Die gotische Stadt Landshut",
+    "schildtext": "Die gotische Stadt · Landshut",
+    "autobahn": "A92",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Nordosten",
+        "km": 54.4
+      },
+      {
+        "richtung": "Richtung Südwesten",
+        "km": 70.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Landshut",
+    "koordinaten_schild": {
+      "lat": 48.54687,
+      "lng": 12.1265,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.5372,
+      "lng": 12.1522
+    },
+    "beschreibung": "Landshut ist die Hauptstadt von Niederbayern und liegt an der Isar. Im späten Mittelalter war Landshut Residenz der reichen Herzöge von Bayern-Landshut und eines der wichtigsten politischen und kulturellen Zentren in Süddeutschland. Aus dieser Zeit stammen viele gotische Bauten, weshalb sich Landshut als gotische Stadt bezeichnet.\n\nDie prächtige Altstadt ist eine breite Straße, gesäumt von hohen Bürgerhäusern mit spitzen Giebeln. An ihrem Ende ragt die Martinskirche auf, deren Turm mit rund 130 Metern der höchste Backsteinturm der Welt ist. Die Stadtresidenz ist ein Renaissancepalast nach italienischem Vorbild, und über der Stadt thront die Burg Trausnitz.\n\nAlle vier Jahre feiert die Stadt die Landshuter Hochzeit, eines der größten historischen Feste Europas. Es erinnert an die prunkvolle Hochzeit des Herzogssohns Georg mit der polnischen Königstochter Hedwig im Jahr 1475. Für die Altstadt sollte man einen halben Tag einplanen.\n\nAn der A92 gibt es laut unserer Quelle zwei Tafeln für „Die gotische Stadt Landshut“: bei Kilometer 54,4 in Fahrtrichtung Nordosten und bei Kilometer 70,9 in Fahrtrichtung Südwesten. Von der Autobahn bis Landshut sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Landshut_-_Kirche_St._Martin_14-15._Jh._Sicht_von_der_Burg.jpg/1920px-Landshut_-_Kirche_St._Martin_14-15._Jh._Sicht_von_der_Burg.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Landshut_-_Kirche_St._Martin_14-15._Jh._Sicht_von_der_Burg.jpg",
+      "urheber": "Franzfoto",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Landshut (Landshut   Kirche St. Martin 14 15. Jh. Sicht von der Burg)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Landshut",
+        "url": "https://de.wikipedia.org/wiki/Landshut"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1528",
+    "slug": "burg-trausnitz-landshut",
+    "titel": "Burg Trausnitz Landshut",
+    "schildtext": "Burg Trausnitz",
+    "autobahn": "A92",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Nordosten",
+        "km": 62.5
+      },
+      {
+        "richtung": "Richtung Südwesten",
+        "km": 66
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "burg",
+    "ort": "Landshut",
+    "koordinaten_schild": {
+      "lat": 48.54687,
+      "lng": 12.1265,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.5318,
+      "lng": 12.1522
+    },
+    "beschreibung": "Die Burg Trausnitz thront auf einem Hügel über der Altstadt von Landshut. Sie wurde ab 1204 von den Wittelsbacher Herzögen gegründet, im selben Jahr wie die Stadt, und war über Jahrhunderte ihre Residenz. Von der Burg hat man einen weiten Blick über die Dächer von Landshut und das Isartal.\n\nDie Anlage vereint Bauten aus mehreren Epochen. Aus dem Mittelalter stammen die romanische Burgkapelle mit wertvollen Figuren und die Wehrmauern. In der Renaissance ließ Herzog Wilhelm V. die Burg prächtig umbauen. Berühmt ist die Narrentreppe, deren Wände mit lebensgroßen Figuren der italienischen Commedia dell’Arte bemalt sind, einzigartig nördlich der Alpen.\n\nBei Führungen sieht man die herzoglichen Wohnräume. Außerdem zeigt die Kunst- und Wunderkammer, eine Sammlung des Bayerischen Nationalmuseums, kostbare und seltsame Dinge, wie sie Fürsten im 16. Jahrhundert sammelten. Für den Besuch sollte man ein bis zwei Stunden einplanen.\n\nAn der A92 gibt es laut unserer Quelle zwei Tafeln für „Burg Trausnitz Landshut“: bei Kilometer 62,5 in Fahrtrichtung Nordosten und bei Kilometer 66 in Fahrtrichtung Südwesten. Von der Autobahn bis Landshut sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 13,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/82/Burg_Trausnitz_Landshut.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Burg_Trausnitz_Landshut.jpg",
+      "urheber": "Bertl 85",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Burg Trausnitz (Burg Trausnitz Landshut)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Burg Trausnitz",
+        "url": "https://de.wikipedia.org/wiki/Burg_Trausnitz"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1529",
+    "slug": "dingolfing",
+    "titel": "Dingolfing",
+    "schildtext": "Dingolfing",
+    "autobahn": "A92",
+    "richtung": "Richtung Südwesten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Südwesten",
+        "km": 93.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Dingolfing",
+    "koordinaten_schild": {
+      "lat": 48.63673,
+      "lng": 12.49359,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.6333,
+      "lng": 12.5
+    },
+    "beschreibung": "Dingolfing ist die Kreisstadt des Landkreises Dingolfing-Landau in Niederbayern und liegt an der Isar. Die Stadt ist vor allem als Standort eines großen Werks von BMW bekannt, das zu den größten Automobilwerken Europas gehört und Tausenden Menschen aus der Region Arbeit gibt.\n\nDoch Dingolfing hat auch eine lange Geschichte. Schon im 8. Jahrhundert fanden hier Versammlungen der bayerischen Herzöge und Bischöfe statt. Die Stadt besteht aus der Unteren Stadt an der Isar und der Oberen Stadt auf einer Anhöhe. Dort steht das Herzogsschloss, ein spätgotischer Backsteinbau, in dem heute ein Museum untergebracht ist. Die Pfarrkirche St. Johannes ist eine große gotische Backsteinhalle, und der Storchenturm ist ein Rest der Stadtbefestigung.\n\nDas Museum Dingolfing erzählt von der Geschichte der Stadt und vom Automobilbau bei Glas und BMW. Für einen Rundgang sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Dingolfing“ steht laut unserer Quelle an der A92 bei Kilometer 93,5 in Fahrtrichtung Südwesten. Von der Autobahn bis Dingolfing sind es nach unserer Schätzung rund 1 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 1,
+    "abstecher_min": 2,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/ChurchDingolfing.jpg/1920px-ChurchDingolfing.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:ChurchDingolfing.jpg",
+      "urheber": "Der ursprünglich hochladende Benutzer war Sue107 in der Wikipedia auf Deutsch ( Originaltext: sue107 )",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Dingolfing (ChurchDingolfing)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Dingolfing",
+        "url": "https://de.wikipedia.org/wiki/Dingolfing"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1530",
+    "slug": "landau-an-der-isar-vorgeschichtsmuseum",
+    "titel": "Landau an der Isar: Vorgeschichtsmuseum",
+    "schildtext": "Landau a. d. Isar · Vorgeschichtsmuseum",
+    "autobahn": "A92",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Nordosten",
+        "km": 104.6
+      },
+      {
+        "richtung": "Richtung Südwesten",
+        "km": 109
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "museum",
+    "ort": "Landau an der Isar",
+    "koordinaten_schild": {
+      "lat": 48.69457,
+      "lng": 12.6711,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.6689,
+      "lng": 12.6939
+    },
+    "beschreibung": "Landau an der Isar ist die zweitgrößte Stadt im Landkreis Dingolfing-Landau und mit ihrer Gründung im Jahr 1224 die älteste. Die Altstadt liegt auf einer Anhöhe über dem Isartal und wird von der barocken Stadtpfarrkirche Mariä Himmelfahrt überragt. Die Tafel weist auf das Niederbayerische Archäologiemuseum hin.\n\nDas Museum ist im Kastenhof untergebracht, einem früheren herzoglichen Speicher. Es zeigt die Vorgeschichte des fruchtbaren Isartals und des Gäubodens von der Steinzeit bis zu den Kelten und Römern. Die Region wurde schon sehr früh von Bauern besiedelt, und Ausgrabungen haben zahlreiche Funde zutage gebracht: Werkzeuge, Keramik, Schmuck und Grabbeigaben. Nachbauten und Modelle zeigen, wie die Menschen damals lebten.\n\nIn der Nähe liegt ein steinzeitliches Freilichtgelände. Die Steinfelskirche, in einen Hang gebaut, ist eine weitere Besonderheit Landaus. Für das Museum sollte man ein bis zwei Stunden einplanen.\n\nAn der A92 gibt es laut unserer Quelle zwei Tafeln für „Landau an der Isar: Vorgeschichtsmuseum“: bei Kilometer 104,6 in Fahrtrichtung Nordosten und bei Kilometer 109 in Fahrtrichtung Südwesten. Von der Autobahn bis Landau an der Isar sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 11,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Stadtpfarrkirche_Landau-2.JPG/1920px-Stadtpfarrkirche_Landau-2.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Stadtpfarrkirche_Landau-2.JPG",
+      "urheber": "Konrad Lackerbeck",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Landau an der Isar (Stadtpfarrkirche Landau 2)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Landau an der Isar",
+        "url": "https://de.wikipedia.org/wiki/Landau_an_der_Isar"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1531",
+    "slug": "st-jakob-in-plattling",
+    "titel": "St. Jakob in Plattling",
+    "schildtext": "St. Jakob in Plattling",
+    "autobahn": "A92",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Nordosten",
+        "km": 120.7
+      },
+      {
+        "richtung": "Richtung Südwesten",
+        "km": 125.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "kirche",
+    "ort": "Plattling",
+    "koordinaten_schild": {
+      "lat": 48.79727,
+      "lng": 12.89884,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.7728,
+      "lng": 12.8911
+    },
+    "beschreibung": "St. Jakob ist eine Friedhofskirche in Plattling im Landkreis Deggendorf, nahe der Isar kurz vor ihrer Mündung in die Donau. Sie gehört zur Pfarrei St. Magdalena und ist eines der ältesten Bauwerke der Stadt.\n\nDie Kirche ist eine romanische Basilika aus dem Mittelalter, die in der Gotik umgebaut wurde. Von außen wirkt sie schlicht, doch die Architektur mit ihrem Mittelschiff und den niedrigeren Seitenschiffen zeigt, dass sie einmal eine bedeutende Kirche war. Im Inneren sind Reste mittelalterlicher Ausstattung und Grabmäler erhalten. Rund um die Kirche liegt der Friedhof.\n\nPlattling selbst ist ein Verkehrsknoten mit einem großen Bahnhof, an dem sich mehrere Strecken treffen. Die Isarauen und die nahe Donau eignen sich für Spaziergänge und Radtouren. Öffnungszeiten der Kirche sollte man vorher klären. Für einen Besuch sollte man etwa eine halbe Stunde einplanen.\n\nAn der A92 gibt es laut unserer Quelle zwei Tafeln für „St. Jakob in Plattling“: bei Kilometer 120,7 in Fahrtrichtung Nordosten und bei Kilometer 125,3 in Fahrtrichtung Südwesten. Von der Autobahn bis Plattling sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "30 Min.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Plattling-St-Jakob-aussen.jpg/1920px-Plattling-St-Jakob-aussen.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Plattling-St-Jakob-aussen.jpg",
+      "urheber": "Benutzer:Donaulustig",
+      "lizenz": "Public domain",
+      "alt": "Foto: St. Jakob (Plattling) (Plattling St Jakob aussen)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: St. Jakob (Plattling)",
+        "url": "https://de.wikipedia.org/wiki/St._Jakob_(Plattling)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
   }
 ]
