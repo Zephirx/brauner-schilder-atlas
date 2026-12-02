@@ -4,10 +4,10 @@ export const SITE = {
   claim: "Was steht auf dem braunen Schild?",
   description:
     "Der Atlas der touristischen Unterrichtungstafeln an deutschen Autobahnen: Suche, Karte, Roadtrip-Planer und ehrliche Abstecher-Tipps.",
-  /** Reihenfolge: eigene Domain (NEXT_PUBLIC_SITE_URL) → von Vercel gesetzte Produktions-URL → lokal */
+  /** Reihenfolge: NEXT_PUBLIC_SITE_URL → eigene Domain bei Vercel-Builds → lokal */
   url: (
     process.env.NEXT_PUBLIC_SITE_URL ||
-    (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "") ||
+    (process.env.VERCEL ? "https://www.schilder-atlas.de" : "") ||
     "http://localhost:3000"
   ).replace(/\/$/, ""),
   formEndpoint: process.env.NEXT_PUBLIC_FORM_ENDPOINT || "https://formspree.io/f/xvkaezla",
