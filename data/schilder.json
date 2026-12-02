@@ -4979,7 +4979,14 @@
     "besuchsdauer": "2 Std.",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Marktplatz_Friedrichstadt_03.jpg/1920px-Marktplatz_Friedrichstadt_03.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Marktplatz_Friedrichstadt_03.jpg",
+      "urheber": "Helmlechner",
+      "lizenz": "CC0",
+      "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt": "Foto: Friedrichstadt (Marktplatz Friedrichstadt 03)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
@@ -6999,7 +7006,14 @@
     "besuchsdauer": "1–2 Std.",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Burg_Hardenberg_Noerten_Hardenberg_Vorderhaus_Innenseite_01.jpg/1920px-Burg_Hardenberg_Noerten_Hardenberg_Vorderhaus_Innenseite_01.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Burg_Hardenberg_Noerten_Hardenberg_Vorderhaus_Innenseite_01.jpg",
+      "urheber": "Lumpeseggl",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Burg Hardenberg und Burg Plesse (Burg Hardenberg Noerten Hardenberg Vorderhaus Innenseite 01)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
@@ -7390,7 +7404,14 @@
     "besuchsdauer": "1–2 Std.",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Breitenau_Guxhagen_01.jpg/1920px-Breitenau_Guxhagen_01.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Breitenau_Guxhagen_01.jpg",
+      "urheber": "Mantelmoewe",
+      "lizenz": "CC0",
+      "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt": "Foto: Gedenkstätte Breitenau (Breitenau Guxhagen 01)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
@@ -12191,7 +12212,14 @@
     "besuchsdauer": "1 Std.",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Gro%C3%9Fstra%C3%9Fe_80_Treuenbrietzen.jpg/1920px-Gro%C3%9Fstra%C3%9Fe_80_Treuenbrietzen.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fstra%C3%9Fe_80_Treuenbrietzen.jpg",
+      "urheber": "Clemensfranz",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Treuenbrietzen (Großstraße 80 Treuenbrietzen)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
@@ -26837,7 +26865,14 @@
     "besuchsdauer": "1–2 Std.",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Schloss_H%C3%BCckeswagen-333.jpg/1920px-Schloss_H%C3%BCckeswagen-333.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Schloss_H%C3%BCckeswagen-333.jpg",
+      "urheber": "Velopilger",
+      "lizenz": "CC0",
+      "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt": "Foto: Schloss-Stadt Hückeswagen (Schloss Hückeswagen 333)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
@@ -36571,7 +36606,14 @@
     "besuchsdauer": "1–2 Std.",
     "eintritt": true,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Vista_cheneral%2C_Holzknechtmuseum_Ruhpolding.jpg/1920px-Vista_cheneral%2C_Holzknechtmuseum_Ruhpolding.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Vista_cheneral,_Holzknechtmuseum_Ruhpolding.jpg",
+      "urheber": "Willtron",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Holzknechtmuseum Ruhpolding (Vista cheneral, Holzknechtmuseum Ruhpolding)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 8xx (Version 249323645)",
@@ -37668,7 +37710,14 @@
     "besuchsdauer": "2 Std.",
     "eintritt": null,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Bad_Rappenau_-_Kernstadt_-_Stadtkirche_-_Ansicht_von_S%C3%BCden_mit_Abendlicht.jpg/1920px-Bad_Rappenau_-_Kernstadt_-_Stadtkirche_-_Ansicht_von_S%C3%BCden_mit_Abendlicht.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bad_Rappenau_-_Kernstadt_-_Stadtkirche_-_Ansicht_von_S%C3%BCden_mit_Abendlicht.jpg",
+      "urheber": "Roman Eisele",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Soleheilbad Bad Rappenau (Bad Rappenau   Kernstadt   Stadtkirche   Ansicht von Süden mit Abendlicht)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
@@ -40467,7 +40516,14 @@
     "besuchsdauer": "1 Std.",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Denkmal_Bayern_Waldthurn_D-3-74-165-31_Oberfahrenberg_Wallfahrtskirche_Mari%C3%A4_Heimsuchung_1.JPG/1920px-Denkmal_Bayern_Waldthurn_D-3-74-165-31_Oberfahrenberg_Wallfahrtskirche_Mari%C3%A4_Heimsuchung_1.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Denkmal_Bayern_Waldthurn_D-3-74-165-31_Oberfahrenberg_Wallfahrtskirche_Mari%C3%A4_Heimsuchung_1.JPG",
+      "urheber": "M.B.Kammerer",
+      "lizenz": "CC BY-SA 3.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "alt": "Foto: Wallfahrtskirche Fahrenberg (Denkmal Bayern Waldthurn D 3 74 165 31 Oberfahrenberg Wallfahrtskirche Mariä Heimsuchung 1)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
@@ -40905,7 +40961,14 @@
     "besuchsdauer": "1 Std.",
     "eintritt": null,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Breitenbach_am_Herzberg_Burg_Herzberg_Hochburg.png/1920px-Breitenbach_am_Herzberg_Burg_Herzberg_Hochburg.png",
+      "seite": "https://commons.wikimedia.org/wiki/File:Breitenbach_am_Herzberg_Burg_Herzberg_Hochburg.png",
+      "urheber": "UuMUfQ",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Burg Herzberg (Breitenbach am Herzberg Burg Herzberg Hochburg)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
@@ -48034,7 +48097,14 @@
     "besuchsdauer": "1 Std.",
     "eintritt": null,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Gladbeck-Zeche_Zweckel_DSC1606.jpg/1920px-Gladbeck-Zeche_Zweckel_DSC1606.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Gladbeck-Zeche_Zweckel_DSC1606.jpg",
+      "urheber": "Rainer Halama",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Maschinenhalle Zweckel (Gladbeck Zeche Zweckel DSC1606)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
@@ -57868,7 +57938,14 @@
     "besuchsdauer": "1 Std.",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Calbe_%28Saale%29%2C_der_Hexenturm.jpg/1920px-Calbe_%28Saale%29%2C_der_Hexenturm.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Calbe_(Saale),_der_Hexenturm.jpg",
+      "urheber": "Dguendel",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Rolandstadt Calbe (Calbe (Saale), der Hexenturm)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
@@ -60194,7 +60271,14 @@
     "besuchsdauer": "1–2 Std.",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/M%C3%BCnnerstadt%2C_the_Riemenschneiderstra%C3%9Fe%2C_view_to_the_%22Juliushospital%22.jpg/1920px-M%C3%BCnnerstadt%2C_the_Riemenschneiderstra%C3%9Fe%2C_view_to_the_%22Juliushospital%22.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:M%C3%BCnnerstadt,_the_Riemenschneiderstra%C3%9Fe,_view_to_the_%22Juliushospital%22.jpg",
+      "urheber": "Dguendel",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Münnerstadt und Maria Bildhausen (Münnerstadt, the Riemenschneiderstraße, view to the \"Juliushospital\")"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
@@ -61263,7 +61347,14 @@
     "besuchsdauer": "ein Tag",
     "eintritt": true,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Freizeitpark_Plohn_06.jpg/1920px-Freizeitpark_Plohn_06.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Freizeitpark_Plohn_06.jpg",
+      "urheber": "Dor Jörsch",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Freizeitpark Plohn (Freizeitpark Plohn 06)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 7xx (Version 269432112)",
@@ -78263,7 +78354,14 @@
     "besuchsdauer": "2 Std.",
     "eintritt": true,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Falken%C5%A1teinas_pils_iek%C5%A1pagalms-pl%C4%93s%C4%ABgo_putnu_dres%C4%93%C5%A1anas_demonstr%C4%93jums_-_panoramio.jpg/1920px-Falken%C5%A1teinas_pils_iek%C5%A1pagalms-pl%C4%93s%C4%ABgo_putnu_dres%C4%93%C5%A1anas_demonstr%C4%93jums_-_panoramio.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Falken%C5%A1teinas_pils_iek%C5%A1pagalms-pl%C4%93s%C4%ABgo_putnu_dres%C4%93%C5%A1anas_demonstr%C4%93jums_-_panoramio.jpg",
+      "urheber": "Andris Pienkauss",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Burg Falkenstein (Harz) (Falkenšteinas pils iekšpagalms plēsīgo putnu dresēšanas demonstrējums   panoramio)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 3xx (Version 268658761)",
@@ -85466,7 +85564,14 @@
     "besuchsdauer": "1–2 Std.",
     "eintritt": true,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/11/Freital_burgk02.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Freital_burgk02.jpg",
+      "urheber": "Freital",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Schloss Burgk in Freital (Freital burgk02)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 1xx (Version 261860781)",
@@ -88596,7 +88701,14 @@
     "besuchsdauer": "ein Tag",
     "eintritt": true,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Haltern_am_See%2C_Lavesum%2C_Ketteler_Hof_--_2007_--_3929.jpg/1920px-Haltern_am_See%2C_Lavesum%2C_Ketteler_Hof_--_2007_--_3929.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Haltern_am_See,_Lavesum,_Ketteler_Hof_--_2007_--_3929.jpg",
+      "urheber": "Dietmar Rabich",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Erlebnispark Ketteler Hof (Haltern am See, Lavesum, Ketteler Hof   2007   3929)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
@@ -90328,7 +90440,14 @@
     "besuchsdauer": "2–3 Std.",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Donnersberg_2Sender.jpg/1920px-Donnersberg_2Sender.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Donnersberg_2Sender.jpg",
+      "urheber": "Ikar.us",
+      "lizenz": "CC BY 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt": "Foto: Keltischer Donnersberg (Donnersberg 2Sender)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
@@ -90538,7 +90657,14 @@
     "besuchsdauer": "ein Tag",
     "eintritt": true,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Plopsaland_Deutschland_Splash_Battle.jpg/1920px-Plopsaland_Deutschland_Splash_Battle.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Plopsaland_Deutschland_Splash_Battle.jpg",
+      "urheber": "Freak-Line-Community",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Holiday Park / Plopsaland Haßloch (Plopsaland Deutschland Splash Battle)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
@@ -90589,7 +90715,14 @@
     "besuchsdauer": "2 Std.",
     "eintritt": true,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Hambacher_Schloss_von_S%C3%BCd-West.jpg/1280px-Hambacher_Schloss_von_S%C3%BCd-West.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Hambacher_Schloss_von_S%C3%BCd-West.jpg",
+      "urheber": "Kuroczynski",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Hambacher Schloss (Hambacher Schloss von Süd West)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 6xx (Version 268812351)",
@@ -94849,7 +94982,14 @@
     "besuchsdauer": "1–2 Std.",
     "eintritt": false,
     "unesco": false,
-    "bild": null,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Jahrhunderthalle_Bochum-Historischer_Jahrmarkt_2024-WUS08712.jpg/1920px-Jahrhunderthalle_Bochum-Historischer_Jahrmarkt_2024-WUS08712.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Jahrhunderthalle_Bochum-Historischer_Jahrmarkt_2024-WUS08712.jpg",
+      "urheber": "Rainer Halama",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Jahrhunderthalle Bochum (Jahrhunderthalle Bochum Historischer Jahrmarkt 2024 WUS08712)"
+    },
     "quellen": [
       {
         "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
