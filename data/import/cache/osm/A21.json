@@ -1,0 +1,224 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T11:27:17Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 30939838,
+      "lat": 54.1235108,
+      "lon": 10.2185199,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "44502",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "44503",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "44501",
+        "highway": "motorway_junction",
+        "name": "Wankendorf",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 34013443,
+      "lat": 54.120702,
+      "lon": 10.2181842,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "44502",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "44503",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "44501",
+        "highway": "motorway_junction",
+        "name": "Wankendorf",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 253249858,
+      "lat": 54.0386592,
+      "lon": 10.2400094,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "23342",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "44501",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "44514",
+        "highway": "motorway_junction",
+        "name": "Trappenkamp",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 269893943,
+      "lat": 54.0142432,
+      "lon": 10.2445029,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "44514",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "23342",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "44695",
+        "highway": "motorway_junction",
+        "name": "Daldorf",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 276962343,
+      "lat": 54.2256181,
+      "lon": 10.1461637,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Klein Barkau",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 317319686,
+      "lat": 54.0756083,
+      "lon": 10.2151858,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "44501",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "44502",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "23342",
+        "highway": "motorway_junction",
+        "name": "Bornhöved",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 322146648,
+      "lat": 54.0440064,
+      "lon": 10.2367834,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "23342",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "44501",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "44514",
+        "highway": "motorway_junction",
+        "name": "Trappenkamp",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 429372331,
+      "lat": 54.0172568,
+      "lon": 10.2426476,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "44514",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "23342",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "44695",
+        "highway": "motorway_junction",
+        "name": "Daldorf",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1304685735,
+      "lat": 54.166578,
+      "lon": 10.2046535,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Nettelsee",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1674865406,
+      "lat": 54.1623992,
+      "lon": 10.2036449,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Nettelsee",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1674865429,
+      "lat": 53.9659972,
+      "lon": 10.2531637,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "44695",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "44514",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "44696",
+        "highway": "motorway_junction",
+        "name": "Wahlstedt",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1674865462,
+      "lat": 53.9714922,
+      "lon": 10.2413885,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "44695",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "44514",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "44696",
+        "highway": "motorway_junction",
+        "name": "Wahlstedt",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1679998293,
+      "lat": 54.0693679,
+      "lon": 10.2181426,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "44501",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "44502",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "23342",
+        "highway": "motorway_junction",
+        "name": "Bornhöved",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2354425727,
+      "lat": 54.2215197,
+      "lon": 10.1465081,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Klein Barkau",
+        "ref": "5"
+      }
+    }
+  ]
+}

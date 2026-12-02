@@ -1,0 +1,131 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T11:25:12Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 32846858,
+      "lat": 51.4812256,
+      "lon": 11.8443118,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Halle-Neustadt",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 32851491,
+      "lat": 51.4287028,
+      "lon": 11.8643276,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Holleben",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 192746169,
+      "lat": 51.4059866,
+      "lon": 11.8578919,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43681",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43685",
+        "highway": "motorway_junction",
+        "name": "Dreieck Halle-Süd",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 192756831,
+      "lat": 51.4037417,
+      "lon": 11.8615697,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "43525",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "43527",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12706",
+        "highway": "motorway_junction",
+        "name": "Dreieck Halle-Süd",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 252804026,
+      "lat": 51.4243632,
+      "lon": 11.8639352,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Holleben",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 252956458,
+      "lat": 51.4536909,
+      "lon": 11.8621517,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Teutschenthal",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 252956464,
+      "lat": 51.4497189,
+      "lon": 11.8633026,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Teutschenthal",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 266007162,
+      "lat": 51.4806272,
+      "lon": 11.844802,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Halle-Neustadt",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 271301358,
+      "lat": 51.4671645,
+      "lon": 11.8566728,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Pappelgrund",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 271301662,
+      "lat": 51.4641898,
+      "lon": 11.8584558,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Pappelgrund",
+        "noref": "yes"
+      }
+    }
+  ]
+}
