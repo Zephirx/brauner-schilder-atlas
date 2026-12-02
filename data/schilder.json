@@ -53739,5 +53739,1573 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-962",
+    "slug": "historischer-marktplatz-neubeuern",
+    "titel": "Historischer Marktplatz Neubeuern",
+    "schildtext": "Historischer Marktplatz · Markt Neubeuern",
+    "autobahn": "A93",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 3.6
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 12.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Neubeuern",
+    "koordinaten_schild": {
+      "lat": 47.75883,
+      "lng": 12.10855,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 47.7736,
+      "lng": 12.1397
+    },
+    "beschreibung": "Neubeuern ist ein Markt im bayerischen Inntal südlich von Rosenheim. 1981 wurde der Ort bei einem Bundeswettbewerb zum schönsten Dorf Deutschlands gewählt, und noch heute ist das Ortsbild bemerkenswert geschlossen.\n\nMittelpunkt ist der Marktplatz, der durch einen Torturm betreten wird. Rundherum stehen Häuser mit den typischen alpenländischen Fassaden des Inntals, mit Lüftlmalerei, Erkern und weit vorspringenden Dächern. Über dem Ort thront Schloss Neubeuern, das auf eine mittelalterliche Burg zurückgeht und heute ein Internat beherbergt; es ist nur von außen zu sehen.\n\nNeubeuern liegt am Fuß der Berge, und von verschiedenen Punkten hat man einen Blick ins Inntal und auf das Kaisergebirge. Für Reisende auf der A93 ist ein kurzer Bummel über den Marktplatz ein angenehmer Halt kurz vor oder nach der Grenze zu Österreich.\n\nAn der A93 gibt es laut unserer Quelle zwei Tafeln für „Historischer Marktplatz Neubeuern“: bei Kilometer 3,6 in Fahrtrichtung Süden und bei Kilometer 12,1 in Fahrtrichtung Norden. Von der Autobahn bis Neubeuern sind es nach unserer Schätzung rund 10 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 10,
+    "abstecher_min": 10,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/05/Marktplatz_Neubeuern1.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Marktplatz_Neubeuern1.jpg",
+      "urheber": "Edergritschen",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Neubeuern (Marktplatz Neubeuern1)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Neubeuern",
+        "url": "https://de.wikipedia.org/wiki/Neubeuern"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-963",
+    "slug": "wendelstein",
+    "titel": "Wendelstein",
+    "schildtext": "Wendelstein",
+    "autobahn": "A93",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 7.3
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 11.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "natur",
+    "ort": "Brannenburg",
+    "koordinaten_schild": {
+      "lat": 47.74599,
+      "lng": 12.12129,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 47.7028,
+      "lng": 12.0122
+    },
+    "beschreibung": "Der Wendelstein ist mit 1838 Metern der höchste Gipfel des Wendelsteinmassivs in den Bayerischen Voralpen. Weil er frei steht und nach Norden nichts vor ihm liegt, bietet er eine sehr weite Aussicht über das bayerische Alpenvorland und auf die Gipfel der Alpen.\n\nMan muss nicht zu Fuß hinauf: Von Brannenburg im Inntal fährt seit 1912 die Wendelstein-Zahnradbahn, eine der ältesten Bergbahnen Bayerns, und von Bayrischzell aus eine Seilbahn. Oben gibt es ein Gipfelrestaurant, ein Observatorium der Universität München, eine Schauhöhle und das Wendelsteinkircherl, das als höchstgelegene Kirche Deutschlands gilt. Ein Geopark-Weg erklärt die Entstehung des Berges.\n\nBei klarer Sicht reicht der Blick vom Gipfel bis München und weit über die Alpen. Für einen Ausflug mit Bahnfahrt und Gipfelrundgang sollte man einen halben Tag einplanen; bei schlechtem Wetter lohnt sich die Fahrt kaum.\n\nAn der A93 gibt es laut unserer Quelle zwei Tafeln für „Wendelstein“: bei Kilometer 7,3 in Fahrtrichtung Süden und bei Kilometer 11,8 in Fahrtrichtung Norden. Von der Autobahn bis Brannenburg sind es nach unserer Schätzung rund 18 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 18,
+    "abstecher_min": 46,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Wendelstein_Nov2011.jpg/1920px-Wendelstein_Nov2011.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Wendelstein_Nov2011.jpg",
+      "urheber": "Daniel Coral",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Wendelstein (Berg) (Wendelstein Nov2011)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Wendelstein (Berg)",
+        "url": "https://de.wikipedia.org/wiki/Wendelstein_(Berg)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-964",
+    "slug": "gold-dorf-nussdorf-am-inn",
+    "titel": "Gold-Dorf Nußdorf am Inn",
+    "schildtext": "Gold-Dorf · Nußdorf am Inn",
+    "autobahn": "A93",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 12.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Nußdorf am Inn",
+    "koordinaten_schild": {
+      "lat": 47.7278,
+      "lng": 12.1355,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 47.7333,
+      "lng": 12.15
+    },
+    "beschreibung": "Nußdorf am Inn ist eine kleine Gemeinde im Landkreis Rosenheim am Fuß des Heubergs. Die Tafel nennt es Gold-Dorf, denn der Ort hat beim Wettbewerb Unser Dorf soll schöner werden eine Goldmedaille gewonnen.\n\nDas Dorf liegt zwischen Inn und Bergen und hat sich sein ländliches Bild bewahrt: Bauernhäuser mit Holzbalkonen und Blumenschmuck, eine barocke Pfarrkirche und kleine Gassen. Durch den Ort fließt der Mühlbach, an dem früher mehrere Mühlen standen. Oberhalb liegt die Wallfahrtskirche Kirchwald, die man auf einem Spazierweg durch den Wald erreicht.\n\nNußdorf ist ein Ausgangspunkt für Wanderungen auf den Heuberg und in die Chiemgauer Alpen. Für Reisende auf der A93 ist das Dorf ein ruhiger Halt mit Blick auf die Berge, abseits des Verkehrs im Inntal.\n\nDie braune Tafel für „Gold-Dorf Nußdorf am Inn“ steht laut unserer Quelle an der A93 bei Kilometer 12,3 in Fahrtrichtung Norden. Von der Autobahn bis Nußdorf am Inn sind es nach unserer Schätzung rund 4 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 4,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Nussdorf_vom_Kranzhorn-1.jpg/1920px-Nussdorf_vom_Kranzhorn-1.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Nussdorf_vom_Kranzhorn-1.jpg",
+      "urheber": "Rufus46",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Nußdorf am Inn (Nussdorf vom Kranzhorn 1)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Nußdorf am Inn",
+        "url": "https://de.wikipedia.org/wiki/Nu%C3%9Fdorf_am_Inn"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-965",
+    "slug": "oberaudorf-und-hocheck",
+    "titel": "Oberaudorf und Hocheck",
+    "schildtext": "Oberaudorf-Hocheck",
+    "autobahn": "A93",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 17.2
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 22.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "natur",
+    "ort": "Oberaudorf",
+    "koordinaten_schild": {
+      "lat": 47.6518,
+      "lng": 12.18679,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 47.6475,
+      "lng": 12.1719
+    },
+    "beschreibung": "Oberaudorf ist ein Luftkurort im bayerischen Inntal, kurz vor der Grenze zu Tirol. Der Ort liegt am Fuß des Brünnsteins und hat einen hübschen Ortskern mit bemalten Häusern und einer Pfarrkirche.\n\nDer Hausberg von Oberaudorf ist das Hocheck. Ein Sessellift führt hinauf, und im Sommer saust man auf einer Sommerrodelbahn wieder ins Tal, einer der längsten in Bayern. Im Winter ist das Hocheck ein kleines, familienfreundliches Skigebiet mit Flutlichtabfahrt. Oben gibt es eine Hütte mit Aussicht über das Inntal bis zum Kaisergebirge.\n\nÜber dem Ort stehen außerdem die Reste der Auerburg, und Wanderwege führen zu Almen und zum Luegsteinsee, einem kleinen Badesee. Für Familien mit Kindern ist ein Ausflug zum Hocheck mit Rodelbahn ein schöner Halt auf der Fahrt in den Süden.\n\nAn der A93 gibt es laut unserer Quelle zwei Tafeln für „Oberaudorf und Hocheck“: bei Kilometer 17,2 in Fahrtrichtung Süden und bei Kilometer 22,5 in Fahrtrichtung Norden. Von der Autobahn bis Oberaudorf sind es nach unserer Schätzung rund 2 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 2,
+    "abstecher_min": 3,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/25/OauDorf_PfarrkircheA.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:OauDorf_PfarrkircheA.jpg",
+      "urheber": "Bbb",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Oberaudorf (OauDorf PfarrkircheA)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Oberaudorf",
+        "url": "https://de.wikipedia.org/wiki/Oberaudorf"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-966",
+    "slug": "bruennstein-und-sudelfeld",
+    "titel": "Brünnstein und Sudelfeld",
+    "schildtext": "Brünnstein– · Sudelfeldgebiet",
+    "autobahn": "A93",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 17.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "natur",
+    "ort": "Oberaudorf",
+    "koordinaten_schild": {
+      "lat": 47.67739,
+      "lng": 12.16931,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 47.6492,
+      "lng": 12.0953
+    },
+    "beschreibung": "Der Brünnstein ist ein 1634 Meter hoher Berg in den Bayerischen Voralpen, im Mangfallgebirge oberhalb von Oberaudorf. Er ist ein lang gestrecktes Kalkriff, das nach Süden steil und nach Norden sehr steil abfällt, und gehört zu den beliebtesten Wanderbergen der Region.\n\nUnterhalb des Gipfels liegt das Brünnsteinhaus, eine bewirtschaftete Alpenvereinshütte. Von dort führt ein gesicherter Steig zum Gipfel mit einer kleinen Kapelle; für die Kletterpassagen braucht man Trittsicherheit. Von oben blickt man über das Inntal, das Kaisergebirge und die Chiemgauer Alpen.\n\nWestlich davon liegt das Sudelfeld, ein weites Almgebiet, das im Winter eines der größten Skigebiete Bayerns ist. Im Sommer weiden dort Kühe, und Wanderwege führen über die Almwiesen. Für eine Wanderung auf den Brünnstein sollte man einen ganzen Tag einplanen.\n\nDie braune Tafel für „Brünnstein und Sudelfeld“ steht laut unserer Quelle an der A93 bei Kilometer 17,7 in Fahrtrichtung Süden. Von der Autobahn bis Oberaudorf sind es nach unserer Schätzung rund 12 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 12,
+    "abstecher_min": 27,
+    "abstecher_index": 3,
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Brünnstein",
+        "url": "https://de.wikipedia.org/wiki/Br%C3%BCnnstein"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-967",
+    "slug": "kiefersfelden",
+    "titel": "Kiefersfelden",
+    "schildtext": "Kiefersfelden im · „Kaiser-Reich“",
+    "autobahn": "A93",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 21
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Kiefersfelden",
+    "koordinaten_schild": {
+      "lat": 47.6165,
+      "lng": 12.20239,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 47.6167,
+      "lng": 12.1833
+    },
+    "beschreibung": "Kiefersfelden ist die letzte Gemeinde im bayerischen Inntal vor der Grenze zu Tirol. Gegenüber liegt die österreichische Stadt Kufstein mit ihrer Festung, und im Süden erheben sich die Gipfel des Kaisergebirges. Daher spricht die Tafel vom Kaiser-Reich.\n\nKiefersfelden ist für sein Volkstheater bekannt: Die Ritterschauspiele werden seit dem 17. Jahrhundert aufgeführt und gelten als ältestes Dorftheater Deutschlands. Im Sommer werden in einem eigenen Theaterhaus Ritterstücke mit viel Pathos und Spielfreude gezeigt.\n\nIn der Umgebung gibt es Wanderwege, etwa durch die Gießenbachklamm mit Wasserfällen, und den Hechtsee, einen Badesee auf der Tiroler Seite. Der Ort selbst hat einen gemütlichen Kern mit Gasthäusern. Für Reisende auf der A93 ist Kiefersfelden ein Halt kurz vor der Grenze.\n\nDie braune Tafel für „Kiefersfelden“ steht laut unserer Quelle an der A93 bei Kilometer 21 in Fahrtrichtung Süden. Von der Autobahn bis Kiefersfelden sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 11,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Kiefersfelden.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Kiefersfelden.jpg",
+      "urheber": "Brandauer Werner",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Kiefersfelden (Kiefersfelden)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Kiefersfelden",
+        "url": "https://de.wikipedia.org/wiki/Kiefersfelden"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-968",
+    "slug": "zoo-hof",
+    "titel": "Zoo Hof",
+    "schildtext": "Zoo Hof",
+    "autobahn": "A93",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 24.7
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 27.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "natur",
+    "ort": "Hof",
+    "koordinaten_schild": {
+      "lat": 50.26619,
+      "lng": 12.03672,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.3308,
+      "lng": 11.9247
+    },
+    "beschreibung": "Der Zoologische Garten Hof ist der einzige Zoo in Oberfranken. Er liegt im Nordosten der Stadt am Bürgerpark Theresienstein und zieht jedes Jahr rund 80.000 Besucher an.\n\nDer Zoo ist überschaubar und naturnah gestaltet. Er hält mehrere Hundert Tiere aus aller Welt, darunter Affen, Kattas, Kängurus, Erdmännchen, Pinguine und zahlreiche Vogelarten, sowie bedrohte Arten, für die er sich in Zuchtprogrammen engagiert. Ein Streichelgehege und Spielplätze machen ihn besonders für Familien mit kleinen Kindern attraktiv.\n\nRund um den Zoo liegt der Theresienstein, ein großer Park mit alten Bäumen, Aussichtspunkten und einem botanischen Garten. Hof selbst ist eine Stadt an der Saale mit einem schönen Untreusee in der Nähe. Für den Zoobesuch sollte man etwa zwei Stunden einplanen.\n\nAn der A93 gibt es laut unserer Quelle zwei Tafeln für „Zoo Hof“: bei Kilometer 24,7 in Fahrtrichtung Süden und bei Kilometer 27,1 in Fahrtrichtung Norden. Von der Autobahn bis Hof sind es nach unserer Schätzung rund 16 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 16,
+    "abstecher_min": 11,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Zoologischer_Garten_Hof_Eingang_2017.jpg/1920px-Zoologischer_Garten_Hof_Eingang_2017.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Zoologischer_Garten_Hof_Eingang_2017.jpg",
+      "urheber": "Veliensis",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Zoologischer Garten Hof (Zoologischer Garten Hof Eingang 2017)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Zoologischer Garten Hof",
+        "url": "https://de.wikipedia.org/wiki/Zoologischer_Garten_Hof"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-969",
+    "slug": "rehau",
+    "titel": "Rehau",
+    "schildtext": "Rehau · Modellstadt Bayerns",
+    "autobahn": "A93",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 36.2
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 43.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Rehau",
+    "koordinaten_schild": {
+      "lat": 50.2573,
+      "lng": 12.05023,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.2475,
+      "lng": 12.0322
+    },
+    "beschreibung": "Rehau ist eine Stadt im Landkreis Hof, 15 Kilometer südöstlich von Hof, nahe dem Dreiländereck von Bayern, Sachsen und Böhmen. Sie liegt an der Porzellanstraße und gehört zum bayerischen Vogtland. Die Tafel nennt sie Modellstadt Bayerns.\n\nRehau war lange von der Porzellanindustrie geprägt. Heute ist die Stadt vor allem als Sitz eines international tätigen Kunststoffunternehmens bekannt, das ihren Namen in die Welt trägt. Die Innenstadt wurde in den vergangenen Jahren erneuert, und neue Plätze und Grünflächen verbinden Altes mit Neuem.\n\nIm Kunsthaus Rehau und im Museum werden Kunst und Stadtgeschichte gezeigt. Rund um die Stadt laden das Perlenbachtal und die Wälder am Rand des Fichtelgebirges zu Spaziergängen ein; im Perlenbach lebten einst Flussperlmuscheln. Für Reisende auf der A93 ist Rehau ein ruhiger Halt.\n\nAn der A93 gibt es laut unserer Quelle zwei Tafeln für „Rehau“: bei Kilometer 36,2 in Fahrtrichtung Süden und bei Kilometer 43,8 in Fahrtrichtung Norden. Von der Autobahn bis Rehau sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 4,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Rehau_Pfarrkirche.JPG/1920px-Rehau_Pfarrkirche.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Rehau_Pfarrkirche.JPG",
+      "urheber": "me",
+      "lizenz": "Public domain",
+      "alt": "Foto: Rehau (Rehau Pfarrkirche)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Rehau",
+        "url": "https://de.wikipedia.org/wiki/Rehau"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-970",
+    "slug": "schoenwald-natur-und-porzellan",
+    "titel": "Schönwald – Natur und Porzellan",
+    "schildtext": "Schönwald · Natur und Porzellan",
+    "autobahn": "A93",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 43.9
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 48
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "industrie",
+    "ort": "Schönwald (Oberfranken)",
+    "koordinaten_schild": {
+      "lat": 50.19684,
+      "lng": 12.10083,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.1986,
+      "lng": 12.0883
+    },
+    "beschreibung": "Schönwald ist eine kleine Stadt im Landkreis Wunsiedel im Fichtelgebirge, etwa 20 Kilometer südöstlich von Hof, direkt an der Grenze zu Tschechien. Die Tafel nennt zwei Dinge, für die der Ort steht: Natur und Porzellan.\n\nSeit dem späten 19. Jahrhundert wird in Schönwald Porzellan hergestellt. Die Porzellanfabrik ist besonders für Hotel- und Gastronomieporzellan bekannt, das in Restaurants und Hotels in vielen Ländern verwendet wird. Schönwald liegt an der Porzellanstraße, die die Porzellanorte in Oberfranken und der Oberpfalz verbindet.\n\nDie Natur rund um Schönwald gehört zum Fichtelgebirge, mit Wäldern, Mooren und Granitfelsen. Wanderwege führen über die Grenze nach Böhmen, wo der Kurort Franzensbad nicht weit ist. Für Reisende auf der A93 ist Schönwald ein kurzer Halt, etwa für einen Einkauf im Werksverkauf oder einen Spaziergang.\n\nAn der A93 gibt es laut unserer Quelle zwei Tafeln für „Schönwald – Natur und Porzellan“: bei Kilometer 43,9 in Fahrtrichtung Süden und bei Kilometer 48 in Fahrtrichtung Norden. Von der Autobahn bis Schönwald (Oberfranken) sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Schönwald (Bayern)",
+        "url": "https://de.wikipedia.org/wiki/Sch%C3%B6nwald_(Bayern)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-971",
+    "slug": "porzellanstadt-selb",
+    "titel": "Porzellanstadt Selb",
+    "schildtext": "Selb · Stadt des Porzellans",
+    "autobahn": "A93",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 48.2
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 55.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "industrie",
+    "ort": "Selb",
+    "koordinaten_schild": {
+      "lat": 50.17706,
+      "lng": 12.11951,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.1696,
+      "lng": 12.1311
+    },
+    "beschreibung": "Selb im Landkreis Wunsiedel liegt im Fichtelgebirge direkt an der Grenze zu Tschechien. Die Stadt ist ein Zentrum der deutschen Porzellanindustrie. Hier haben bekannte Hersteller wie Rosenthal und Hutschenreuther ihren Ursprung, und bis heute wird in Selb Porzellan produziert.\n\nDas Porzellan prägt die Stadt auf Schritt und Tritt. In der Innenstadt gibt es einen Porzellanbrunnen, Porzellanfiguren und Kunstwerke aus Porzellan im Stadtbild, und mehrere Werksverkäufe bieten Geschirr zu günstigen Preisen an. Im Porzellanikon, dem großen Porzellanmuseum, lernt man alles über Herstellung und Geschichte. Das Rosenthal-Theater ist ein Veranstaltungsort mit überregionaler Bedeutung.\n\nSeit der Grenzöffnung arbeitet Selb eng mit den tschechischen Nachbarorten zusammen. Für einen Bummel durch die Stadt und einen Einkauf sollte man ein bis zwei Stunden einplanen.\n\nAn der A93 gibt es laut unserer Quelle zwei Tafeln für „Porzellanstadt Selb“: bei Kilometer 48,2 in Fahrtrichtung Süden und bei Kilometer 55,8 in Fahrtrichtung Norden. Von der Autobahn bis Selb sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/St._Andreas_Selb_01.jpg/1920px-St._Andreas_Selb_01.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:St._Andreas_Selb_01.jpg",
+      "urheber": "H.Helmlechner",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Selb (St. Andreas Selb 01)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Selb",
+        "url": "https://de.wikipedia.org/wiki/Selb"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-972",
+    "slug": "porzellanikon-selb",
+    "titel": "Porzellanikon Selb",
+    "schildtext": "Porzellanikon Selb · Die Museen",
+    "autobahn": "A93",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 48.8
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 52.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "museum",
+    "ort": "Selb",
+    "koordinaten_schild": {
+      "lat": 50.17674,
+      "lng": 12.11894,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.1695,
+      "lng": 12.1287
+    },
+    "beschreibung": "Das Porzellanikon ist ein Museumskomplex, der sich der Herstellung und Geschichte von Porzellan und Keramik widmet. Es hat Standorte in Selb und in Hohenberg an der Eger und gilt als größtes Spezialmuseum für Porzellan in Europa.\n\nIn Selb ist das Museum in einer früheren Porzellanfabrik untergebracht. Hier kann man den Weg vom Rohstoff zum fertigen Teller verfolgen: Kaolin, Feldspat und Quarz werden gemischt, geformt, gebrannt und bemalt. Alte Maschinen, Brennöfen und Werkstätten zeigen die Arbeit in den Fabriken. Daneben gibt es Sammlungen zu Porzellandesign, technischer Keramik und dem Rosenthal-Porzellan. In Hohenberg zeigt das Haus die Geschichte des Porzellans in Deutschland.\n\nBei Vorführungen kann man Porzellanmalern und Drehern zusehen. Für das Museum in Selb sollte man etwa zwei Stunden einplanen.\n\nAn der A93 gibt es laut unserer Quelle zwei Tafeln für „Porzellanikon Selb“: bei Kilometer 48,8 in Fahrtrichtung Süden und bei Kilometer 52,9 in Fahrtrichtung Norden. Von der Autobahn bis Selb sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 4,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Selb_Porzellanikon.JPG/1920px-Selb_Porzellanikon.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Selb_Porzellanikon.JPG",
+      "urheber": "Corradox",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Porzellanikon (Selb Porzellanikon)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Porzellanikon",
+        "url": "https://de.wikipedia.org/wiki/Porzellanikon"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-973",
+    "slug": "burgruine-thierstein",
+    "titel": "Burgruine Thierstein",
+    "schildtext": "Burgruine Thierstein",
+    "autobahn": "A93",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 59.4
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 63.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "burg",
+    "ort": "Thierstein",
+    "koordinaten_schild": {
+      "lat": 50.10923,
+      "lng": 12.09563,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.1079,
+      "lng": 12.1032
+    },
+    "beschreibung": "Die Burg Thierstein ist die Ruine einer Spornburg auf einem gut 600 Meter hohen Bergsporn über dem Ort Thierstein im Landkreis Wunsiedel. Sie stammt aus dem Mittelalter und war Sitz verschiedener Adelsfamilien, bevor sie an die Markgrafen von Brandenburg-Kulmbach kam.\n\nErhalten ist vor allem der wuchtige Bergfried, der als Aussichtsturm genutzt wird. Über eine Treppe gelangt man nach oben und hat von dort einen weiten Blick über das Fichtelgebirge, das Egerland in Tschechien und die umliegenden Dörfer. Teile der Mauern sind ebenfalls erhalten. Am Fuß der Burg steht die evangelische Kirche des Ortes.\n\nThierstein ist ein kleines Dorf, und die Ruine ist schnell erreicht. Für Reisende auf der A93 ist der Aufstieg zum Turm ein kurzer Abstecher mit Aussicht.\n\nAn der A93 gibt es laut unserer Quelle zwei Tafeln für „Burgruine Thierstein“: bei Kilometer 59,4 in Fahrtrichtung Süden und bei Kilometer 63,4 in Fahrtrichtung Norden. Von der Autobahn bis Thierstein sind es nach unserer Schätzung rund 2 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 2,
+    "abstecher_min": 3,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Burg Thierstein",
+        "url": "https://de.wikipedia.org/wiki/Burg_Thierstein"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-974",
+    "slug": "luisenburg-felsenlabyrinth",
+    "titel": "Luisenburg-Felsenlabyrinth",
+    "schildtext": "Luisenburg · Felsenlabyrinth",
+    "autobahn": "A93",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 66.9
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 70.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "natur",
+    "ort": "Wunsiedel",
+    "koordinaten_schild": {
+      "lat": 50.00936,
+      "lng": 12.10851,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.0121,
+      "lng": 11.9921
+    },
+    "beschreibung": "Das Luisenburg-Felsenlabyrinth liegt südlich von Wunsiedel im Fichtelgebirge. Es ist ein Felsenmeer aus riesigen Granitblöcken, von denen viele mehrere Meter groß sind. Sie entstanden durch Verwitterung des Granits und liegen kreuz und quer übereinander. Das Gebiet ist Naturschutzgebiet und Nationales Naturmonument.\n\nEin Rundweg führt durch das Labyrinth, über Treppen, durch Spalten, unter überhängenden Felsen hindurch und zu Aussichtspunkten. Er ist abwechslungsreich und für Kinder spannend, verlangt aber etwas Trittsicherheit. Seinen Namen erhielt das Labyrinth nach Königin Luise von Preußen, die es 1805 besuchte.\n\nAm Eingang zum Labyrinth liegt die Naturbühne der Luisenburg-Festspiele, eine der ältesten und schönsten Freilichtbühnen Deutschlands. Hier werden im Sommer Theaterstücke und Musicals vor der Kulisse der Felsen aufgeführt. Für das Labyrinth sollte man etwa zwei Stunden einplanen.\n\nAn der A93 gibt es laut unserer Quelle zwei Tafeln für „Luisenburg-Felsenlabyrinth“: bei Kilometer 66,9 in Fahrtrichtung Süden und bei Kilometer 70,2 in Fahrtrichtung Norden. Von der Autobahn bis Wunsiedel sind es nach unserer Schätzung rund 12 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 12,
+    "abstecher_min": 16,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Luisenburg_2014_11.jpg/1920px-Luisenburg_2014_11.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Luisenburg_2014_11.jpg",
+      "urheber": "Derzno",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Luisenburg-Felsenlabyrinth (Luisenburg 2014 11)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Luisenburg-Felsenlabyrinth",
+        "url": "https://de.wikipedia.org/wiki/Luisenburg-Felsenlabyrinth"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-975",
+    "slug": "naturpark-steinwald",
+    "titel": "Naturpark Steinwald",
+    "schildtext": "Naturpark Steinwald",
+    "autobahn": "A93",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 74.8
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 97.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "natur",
+    "ort": "Steinwald",
+    "koordinaten_schild": {
+      "lat": 49.97785,
+      "lng": 12.13909,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.9099,
+      "lng": 12.0533
+    },
+    "beschreibung": "Der Naturpark Steinwald umfasst den Gebirgszug des Steinwalds, der fast vollständig im Landkreis Tirschenreuth in der Oberpfalz liegt. Der Steinwald ist ein kleines Mittelgebirge zwischen Fichtelgebirge und Oberpfälzer Wald, bedeckt von dichten Wäldern und durchsetzt mit Granitfelsen.\n\nHöchster Punkt ist die Platte mit knapp 950 Metern. Auf ihr steht der Oberpfalzturm, ein Aussichtsturm, von dem man weit über die Oberpfalz, das Fichtelgebirge und nach Böhmen blickt. In den Wäldern liegen bizarre Felsformationen und die Ruinen der Burgen Weißenstein und Schwarzenschwal. Die Burgruine Weißenstein thront auf einem Felsen und ist über Treppen zugänglich.\n\nDer Steinwald ist ein ruhiges Wandergebiet mit gut markierten Wegen. Für einen Abstecher eignen sich eine Wanderung zum Oberpfalzturm oder zur Burgruine Weißenstein.\n\nAn der A93 gibt es laut unserer Quelle zwei Tafeln für „Naturpark Steinwald“: bei Kilometer 74,8 in Fahrtrichtung Süden und bei Kilometer 97,4 in Fahrtrichtung Norden. Von der Autobahn bis Steinwald sind es nach unserer Schätzung rund 23 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 23,
+    "abstecher_min": 80,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Gr%C3%B6tschenreuth.jpg/1920px-Gr%C3%B6tschenreuth.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Gr%C3%B6tschenreuth.jpg",
+      "urheber": "AriStonewood",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Naturpark Steinwald (Grötschenreuth)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Naturpark Steinwald",
+        "url": "https://de.wikipedia.org/wiki/Naturpark_Steinwald"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-976",
+    "slug": "heilquellen-sibyllenbad",
+    "titel": "Heilquellen Sibyllenbad",
+    "schildtext": "Heilquellen Sibyllenbad",
+    "autobahn": "A93",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 82
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 90.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Bad Neualbenreuth",
+    "koordinaten_schild": {
+      "lat": 49.94125,
+      "lng": 12.22325,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.9805,
+      "lng": 12.4211
+    },
+    "beschreibung": "Das Sibyllenbad ist ein Kurort mit Heilquellen und gehört seit 2015 zum Markt Bad Neualbenreuth im Landkreis Tirschenreuth, direkt an der Grenze zu Tschechien. Die Gegend gehört zum Bäderdreieck um Marienbad, Franzensbad und Karlsbad auf der böhmischen Seite.\n\nIm Sibyllenbad werden Heilquellen mit Radon und Kohlensäure genutzt, die bei Erkrankungen von Gelenken, Muskeln und Kreislauf angewandt werden. Die Badelandschaft mit Thermalbecken und Saunen ist auch für Tagesgäste geöffnet. Ein Kurpark und Wanderwege laden zum Spazieren ein.\n\nBad Neualbenreuth ist ein kleiner Ort mit Fachwerkhäusern im Egerländer Stil. In der Umgebung gibt es zahlreiche Mineralquellen, sogenannte Säuerlinge, an denen man kostenlos Wasser probieren kann. Für einen Besuch des Bades sollte man etwa zwei Stunden einplanen.\n\nAn der A93 gibt es laut unserer Quelle zwei Tafeln für „Heilquellen Sibyllenbad“: bei Kilometer 82 in Fahrtrichtung Süden und bei Kilometer 90,8 in Fahrtrichtung Norden. Von der Autobahn bis Bad Neualbenreuth sind es nach unserer Schätzung rund 24 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 24,
+    "abstecher_min": 26,
+    "abstecher_index": 2,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Sibyllenbad_Eingangsbereich.jpg/1920px-Sibyllenbad_Eingangsbereich.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Sibyllenbad_Eingangsbereich.jpg",
+      "urheber": "Richard Huber",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Sibyllenbad (Sibyllenbad Eingangsbereich)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Sibyllenbad",
+        "url": "https://de.wikipedia.org/wiki/Sibyllenbad"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-977",
+    "slug": "klosterstadt-waldsassen",
+    "titel": "Klosterstadt Waldsassen",
+    "schildtext": "Klosterstadt Waldsassen",
+    "autobahn": "A93",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 82.5
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 91.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "kirche",
+    "ort": "Waldsassen",
+    "koordinaten_schild": {
+      "lat": 49.94483,
+      "lng": 12.21963,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.0037,
+      "lng": 12.3095
+    },
+    "beschreibung": "Waldsassen liegt im Stiftland im Norden der Oberpfalz, nahe der Grenze zu Tschechien. Die Stadt entstand um ein Zisterzienserkloster, das im 12. Jahrhundert gegründet wurde und über Jahrhunderte die ganze Region prägte. Heute leben hier Zisterzienserinnen.\n\nDie Stiftsbasilika ist eine der bedeutendsten Barockkirchen in Bayern. Sie ist reich mit Stuck, Fresken und Altären ausgestattet, und in Glasschreinen sind die Gebeine von Katakombenheiligen in prächtigen Gewändern zu sehen. Ein Höhepunkt ist die Stiftsbibliothek, deren Bücherschränke von lebensgroßen geschnitzten Holzfiguren getragen werden, die menschliche Eigenschaften darstellen.\n\nIn der Nähe liegt die Wallfahrtskirche Kappel, eine ungewöhnliche Rundkirche mit drei Türmen, die der Dreifaltigkeit geweiht ist. Für Basilika und Bibliothek sollte man etwa zwei Stunden einplanen.\n\nAn der A93 gibt es laut unserer Quelle zwei Tafeln für „Klosterstadt Waldsassen“: bei Kilometer 82,5 in Fahrtrichtung Süden und bei Kilometer 91,1 in Fahrtrichtung Norden. Von der Autobahn bis Waldsassen sind es nach unserer Schätzung rund 12 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 12,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Kloster_Waldsassen.jpg/1920px-Kloster_Waldsassen.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Kloster_Waldsassen.jpg",
+      "urheber": "Aconcagua",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Kloster Waldsassen (Kloster Waldsassen)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Kloster Waldsassen",
+        "url": "https://de.wikipedia.org/wiki/Kloster_Waldsassen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-978",
+    "slug": "fischhofpark-tirschenreuth",
+    "titel": "Fischhofpark Tirschenreuth",
+    "schildtext": "Tirschenreuth · Fischhofpark",
+    "autobahn": "A93",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 92
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 106.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "natur",
+    "ort": "Tirschenreuth",
+    "koordinaten_schild": {
+      "lat": 49.89785,
+      "lng": 12.22044,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.8825,
+      "lng": 12.3331
+    },
+    "beschreibung": "Tirschenreuth ist die Kreisstadt des gleichnamigen Landkreises in der nördlichen Oberpfalz, nur wenige Kilometer von der Grenze zu Tschechien entfernt. 2013 fand hier die Landesgartenschau statt, und aus ihrem Gelände entstand der Fischhofpark, auf den die Tafel hinweist.\n\nDer Park liegt an der Waldnaab am Rand der Altstadt. Für die Gartenschau wurde ein früherer Stadtteich wieder angelegt, der im Mittelalter die Stadt umgab, und die Waldnaab renaturiert. Heute gibt es Wasserflächen, Spielplätze, Gärten und Wege. Im Mittelpunkt steht das Fischhofschlösschen, ein früherer Wirtschaftshof des Klosters Waldsassen.\n\nÜber den Teich führt die Fischhofbrücke, eine steinerne Bogenbrücke aus dem 18. Jahrhundert. In der Altstadt stehen das Rathaus und die Stadtpfarrkirche. Für einen Spaziergang durch den Park und die Altstadt sollte man ein bis zwei Stunden einplanen.\n\nAn der A93 gibt es laut unserer Quelle zwei Tafeln für „Fischhofpark Tirschenreuth“: bei Kilometer 92 in Fahrtrichtung Süden und bei Kilometer 106,5 in Fahrtrichtung Norden. Von der Autobahn bis Tirschenreuth sind es nach unserer Schätzung rund 16 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 16,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Die_Dreifaltigkeits-S%C3%A4ule_auf_dem_Tirschenreuter_Marktplatz.jpg/1920px-Die_Dreifaltigkeits-S%C3%A4ule_auf_dem_Tirschenreuter_Marktplatz.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Die_Dreifaltigkeits-S%C3%A4ule_auf_dem_Tirschenreuter_Marktplatz.jpg",
+      "urheber": "Tpilz",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Tirschenreuth (Die Dreifaltigkeits Säule auf dem Tirschenreuter Marktplatz)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Tirschenreuth",
+        "url": "https://de.wikipedia.org/wiki/Tirschenreuth"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-979",
+    "slug": "burg-falkenberg",
+    "titel": "Burg Falkenberg",
+    "schildtext": "Burg Falkenberg",
+    "autobahn": "A93",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 93.1
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 100
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "burg",
+    "ort": "Falkenberg (Oberpfalz)",
+    "koordinaten_schild": {
+      "lat": 49.8787,
+      "lng": 12.19957,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.8593,
+      "lng": 12.2249
+    },
+    "beschreibung": "Die Burg Falkenberg steht im gleichnamigen Markt im Landkreis Tirschenreuth auf einem Granitfelsen über dem Tal der Waldnaab. Die mittelalterliche Burg ist schon von Weitem zu sehen und wirkt, als sei sie aus dem Felsen herausgewachsen.\n\nIm 20. Jahrhundert ließ der Diplomat Friedrich-Werner Graf von der Schulenburg die verfallene Burg wieder aufbauen. Er war deutscher Botschafter in Moskau und wurde 1944 als Mitglied des Widerstands gegen Hitler hingerichtet. Heute gehört die Burg dem Markt Falkenberg; es gibt Führungen, ein Museum und Übernachtungsmöglichkeiten.\n\nUnterhalb der Burg beginnt das Waldnaabtal, ein wildromantisches Tal mit Granitblöcken, durch das ein Wanderweg nach Windischeschenbach führt. Für einen Besuch der Burg und einen kurzen Spaziergang sollte man ein bis zwei Stunden einplanen.\n\nAn der A93 gibt es laut unserer Quelle zwei Tafeln für „Burg Falkenberg“: bei Kilometer 93,1 in Fahrtrichtung Süden und bei Kilometer 100 in Fahrtrichtung Norden. Von der Autobahn bis Falkenberg (Oberpfalz) sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Falkenberg-Burg-2.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Falkenberg-Burg-2.jpg",
+      "urheber": "Walter J. Pilsak , Waldsassen",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Burg Falkenberg (Falkenberg Burg 2)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Burg Falkenberg",
+        "url": "https://de.wikipedia.org/wiki/Burg_Falkenberg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-980",
+    "slug": "zoigl-tradition-in-neuhaus",
+    "titel": "Zoigl-Tradition in Neuhaus",
+    "schildtext": "Windischeschenbach-Neuhaus · Zoigl-Brautradition",
+    "autobahn": "A93",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 99.3
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 105
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Windischeschenbach-Neuhaus",
+    "koordinaten_schild": {
+      "lat": 49.79656,
+      "lng": 12.17806,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.8005,
+      "lng": 12.1655
+    },
+    "beschreibung": "Neuhaus ist ein Ortsteil von Windischeschenbach, 15 Kilometer nördlich von Weiden in der Oberpfalz. Der Ort ist eine Hochburg des Zoigl, einer besonderen Brautradition, die es nur in wenigen Orten der nördlichen Oberpfalz gibt.\n\nBeim Zoigl brauen Bürger mit Braurecht ihr Bier gemeinsam in einem Kommunbrauhaus. Danach wird das Jungbier im eigenen Keller gelagert und an bestimmten Wochenenden in der eigenen Stube ausgeschenkt. Ein Stern aus Holz, der Zoiglstern, zeigt an, in welchem Haus gerade ausgeschenkt wird. Die Zoiglstuben wechseln sich nach einem festen Kalender ab; dazu gibt es einfache Brotzeiten.\n\nÜber Neuhaus steht eine Burg mit einem markanten Turm, und unterhalb beginnt das Waldnaabtal. Wer Zoigl probieren möchte, sollte vorher in den Zoiglkalender schauen. Für Autofahrer bleibt es beim Blick in die Stube und einer Brotzeit.\n\nAn der A93 gibt es laut unserer Quelle zwei Tafeln für „Zoigl-Tradition in Neuhaus“: bei Kilometer 99,3 in Fahrtrichtung Süden und bei Kilometer 105 in Fahrtrichtung Norden. Von der Autobahn bis Windischeschenbach-Neuhaus sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 2,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Windischeschenbach_OT_Neuhaus01.jpg/1920px-Windischeschenbach_OT_Neuhaus01.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Windischeschenbach_OT_Neuhaus01.jpg",
+      "urheber": "Ammerseer",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Neuhaus (Windischeschenbach) (Windischeschenbach OT Neuhaus01)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Neuhaus (Windischeschenbach)",
+        "url": "https://de.wikipedia.org/wiki/Neuhaus_(Windischeschenbach)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-981",
+    "slug": "geo-zentrum-an-der-ktb",
+    "titel": "GEO-Zentrum an der KTB",
+    "schildtext": "GEO-Zentrum-KTB · Windischeschenbach",
+    "autobahn": "A93",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 99.5
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 104.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "industrie",
+    "ort": "Windischeschenbach",
+    "koordinaten_schild": {
+      "lat": 49.82263,
+      "lng": 12.16498,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.8165,
+      "lng": 12.1203
+    },
+    "beschreibung": "Bei Windischeschenbach in der Oberpfalz wurde von 1987 bis 1995 eines der größten geowissenschaftlichen Projekte Deutschlands durchgeführt: das Kontinentale Tiefbohrprogramm, kurz KTB. Ziel war es, die Erdkruste unter Mitteleuropa so tief wie möglich zu erforschen.\n\nDie Hauptbohrung erreichte eine Tiefe von über 9100 Metern und gehört damit zu den tiefsten Bohrungen der Welt. In dieser Tiefe herrschen Temperaturen von rund 265 Grad. Die Forscher gewannen dabei viele neue Erkenntnisse über Gesteine, Wärme und Wasser in der Erdkruste. Der 83 Meter hohe Bohrturm steht bis heute und ist das weithin sichtbare Wahrzeichen der Anlage.\n\nIm GEO-Zentrum an der KTB werden das Projekt und die Geologie der Region in einer Ausstellung erklärt. Bei Führungen kann man den Bohrturm aus der Nähe sehen. Für den Besuch sollte man ein bis zwei Stunden einplanen.\n\nAn der A93 gibt es laut unserer Quelle zwei Tafeln für „GEO-Zentrum an der KTB“: bei Kilometer 99,5 in Fahrtrichtung Süden und bei Kilometer 104,3 in Fahrtrichtung Norden. Von der Autobahn bis Windischeschenbach sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Kontinentales Tiefbohrprogramm der Bundesrepublik Deutschland",
+        "url": "https://de.wikipedia.org/wiki/Kontinentales_Tiefbohrprogramm_der_Bundesrepublik_Deutschland"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-982",
+    "slug": "vulkanerlebnis-parkstein",
+    "titel": "Vulkanerlebnis Parkstein",
+    "schildtext": "Vulkanerlebnis Parkstein",
+    "autobahn": "A93",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 110.6
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 113.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "natur",
+    "ort": "Parkstein",
+    "koordinaten_schild": {
+      "lat": 49.72303,
+      "lng": 12.15206,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.7319,
+      "lng": 12.07
+    },
+    "beschreibung": "Der Parkstein ist ein Basaltkegel im Landkreis Neustadt an der Waldnaab und gilt als südlichster erloschener Vulkan in Bayern. Er ragt steil aus der flachen Landschaft heraus, und auf seinem Gipfel steht eine kleine Kirche.\n\nBesonders eindrucksvoll ist die Basaltwand an einer Seite des Berges. Hier kann man hohe, regelmäßige Säulen aus Basalt sehen, die entstanden, als die Lava langsam abkühlte und sich dabei zusammenzog. Die Wand gilt als eine der schönsten ihrer Art in Europa. Ein Weg führt um den Berg herum und hinauf zum Gipfel, von dem man über die Oberpfalz blickt.\n\nIm Ort informiert das Vulkanerlebnis, ein kleines Museum, über die Entstehung des Parksteins und über Vulkanismus in der Region. Für den Rundweg und den Museumsbesuch sollte man ein bis zwei Stunden einplanen.\n\nAn der A93 gibt es laut unserer Quelle zwei Tafeln für „Vulkanerlebnis Parkstein“: bei Kilometer 110,6 in Fahrtrichtung Süden und bei Kilometer 113,6 in Fahrtrichtung Norden. Von der Autobahn bis Parkstein sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/2017_Parkstein_11.jpg/1920px-2017_Parkstein_11.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:2017_Parkstein_11.jpg",
+      "urheber": "Derzno",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Parkstein (Basaltkegel) (2017 Parkstein 11)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Parkstein (Basaltkegel)",
+        "url": "https://de.wikipedia.org/wiki/Parkstein_(Basaltkegel)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-983",
+    "slug": "bleikristallstadt-neustadt-an-der-waldnaab",
+    "titel": "Bleikristallstadt Neustadt an der Waldnaab",
+    "schildtext": "Europas Bleikristallzentrum",
+    "autobahn": "A93",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 111.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "industrie",
+    "ort": "Neustadt an der Waldnaab",
+    "koordinaten_schild": {
+      "lat": 49.73259,
+      "lng": 12.15695,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.7334,
+      "lng": 12.1707
+    },
+    "beschreibung": "Neustadt an der Waldnaab ist die Kreisstadt des gleichnamigen Landkreises in der nördlichen Oberpfalz. Die Tafel nennt sie Europas Bleikristallzentrum, denn die Stadt ist seit Langem für die Herstellung und Veredelung von Glas und Kristall bekannt.\n\nBleikristall ist ein Glas, dem Bleioxid beigemischt wird. Es wird dadurch schwerer, glänzt stärker und lässt sich gut schleifen. In Neustadt entstanden Gläser, Vasen und Schalen, die mit kunstvollen Schliffen verziert und in viele Länder verkauft wurden. Einige Betriebe arbeiten bis heute, und in Werksverkäufen kann man Glas und Kristall kaufen.\n\nDie Altstadt von Neustadt liegt auf einem Hügel über der Waldnaab. Am Stadtplatz stehen das Alte und das Neue Schloss der Fürsten von Lobkowitz, die die Stadt lange besaßen, sowie die Stadtpfarrkirche. Für Reisende auf der A93 ist Neustadt ein kurzer Halt.\n\nDie braune Tafel für „Bleikristallstadt Neustadt an der Waldnaab“ steht laut unserer Quelle an der A93 bei Kilometer 111,5 in Fahrtrichtung Norden. Von der Autobahn bis Neustadt an der Waldnaab sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 4,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Neustadt an der Waldnaab",
+        "url": "https://de.wikipedia.org/wiki/Neustadt_an_der_Waldnaab"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-984",
+    "slug": "historische-altstadt-weiden",
+    "titel": "Historische Altstadt Weiden",
+    "schildtext": "Historische Altstadt Weiden",
+    "autobahn": "A93",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 113.2
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 123.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "Weiden in der Oberpfalz",
+    "koordinaten_schild": {
+      "lat": 49.6507,
+      "lng": 12.14784,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.6753,
+      "lng": 12.1632
+    },
+    "beschreibung": "Weiden in der Oberpfalz ist eine kreisfreie Stadt an der Waldnaab, rund 100 Kilometer östlich von Nürnberg und 35 Kilometer von der tschechischen Grenze entfernt. Im Mittelalter lag sie an einer wichtigen Handelsstraße und wurde dadurch wohlhabend.\n\nDie Altstadt ist gut erhalten. Mittelpunkt ist der lange Marktplatz mit seinen bunten Giebelhäusern und dem Alten Rathaus aus dem 16. Jahrhundert, das mitten auf dem Platz steht. Reste der Stadtmauer, das Obere und das Untere Tor sowie die Kirchen St. Michael und St. Josef, letztere mit einer Jugendstilausstattung, prägen das Stadtbild. Der Komponist Max Reger verbrachte seine Jugend in Weiden.\n\nDas Internationale Keramik-Museum, eine Zweigstelle der Neuen Sammlung München, zeigt Keramik und Porzellan aus vielen Ländern. Für einen Bummel durch die Altstadt sollte man etwa zwei Stunden einplanen.\n\nAn der A93 gibt es laut unserer Quelle zwei Tafeln für „Historische Altstadt Weiden“: bei Kilometer 113,2 in Fahrtrichtung Süden und bei Kilometer 123,4 in Fahrtrichtung Norden. Von der Autobahn bis Weiden in der Oberpfalz sind es nach unserer Schätzung rund 4 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 4,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Altes_Rathaus_Weiden_002.jpg/1920px-Altes_Rathaus_Weiden_002.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Altes_Rathaus_Weiden_002.jpg",
+      "urheber": "btr",
+      "lizenz": "GFDL",
+      "lizenz_url": "https://www.gnu.org/copyleft/fdl.html",
+      "alt": "Foto: Weiden in der Oberpfalz (Altes Rathaus Weiden 002)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Weiden in der Oberpfalz",
+        "url": "https://de.wikipedia.org/wiki/Weiden_in_der_Oberpfalz"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-985",
+    "slug": "barock-in-luhe",
+    "titel": "Barock in Luhe",
+    "schildtext": "Barock in Luhe",
+    "autobahn": "A93",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 124.7
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 132.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "kirche",
+    "ort": "Luhe-Wildenau",
+    "koordinaten_schild": {
+      "lat": 49.59038,
+      "lng": 12.13808,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.5839,
+      "lng": 12.1511
+    },
+    "beschreibung": "Luhe ist der Hauptort des Marktes Luhe-Wildenau im Landkreis Neustadt an der Waldnaab. Er liegt an der Mündung der Luhe in die Naab, südlich von Weiden. Die Tafel weist auf das barocke Erbe des Ortes hin.\n\nDer kleine Markt hat einen Ortskern mit Bürgerhäusern und einem Marktplatz. Prägend sind die katholische Pfarrkirche und weitere Kirchen und Kapellen, die in der Barockzeit errichtet oder umgestaltet wurden und mit Stuck, Altären und Deckengemälden ausgestattet sind. Sie zeigen, wie die Gegenreformation in der Oberpfalz im 17. und 18. Jahrhundert das Bild der Orte veränderte.\n\nRund um Luhe liegen das Naabtal und Wälder, durch die Radwege führen. Für Reisende auf der A93 ist Luhe ein ruhiger Ort für einen kurzen Halt mit Kirchenbesuch.\n\nAn der A93 gibt es laut unserer Quelle zwei Tafeln für „Barock in Luhe“: bei Kilometer 124,7 in Fahrtrichtung Süden und bei Kilometer 132,2 in Fahrtrichtung Norden. Von der Autobahn bis Luhe-Wildenau sind es nach unserer Schätzung rund 2 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 2,
+    "abstecher_min": 3,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/2023_Luhe_02.jpg/1920px-2023_Luhe_02.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:2023_Luhe_02.jpg",
+      "urheber": "Alois Köppl, Gleiritsch",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Luhe-Wildenau (2023 Luhe 02)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Luhe-Wildenau",
+        "url": "https://de.wikipedia.org/wiki/Luhe-Wildenau"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-986",
+    "slug": "burg-trausnitz-im-tal",
+    "titel": "Burg Trausnitz im Tal",
+    "schildtext": "Burg Trausnitz im Tal",
+    "autobahn": "A93",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 138.6
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 142.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "burg",
+    "ort": "Trausnitz",
+    "koordinaten_schild": {
+      "lat": 49.49925,
+      "lng": 12.18634,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.5203,
+      "lng": 12.2649
+    },
+    "beschreibung": "Die Burg Trausnitz im Tal steht auf einer Hügelzunge über der Pfreimd am Rand der Gemeinde Trausnitz im Landkreis Schwandorf. Sie gilt als eine der schönsten und besterhaltenen Burgen in Bayern.\n\nBerühmt wurde die Burg durch einen prominenten Gefangenen: Nach der Schlacht bei Mühldorf 1322 hielt Kaiser Ludwig der Bayer seinen Gegner im Kampf um die Krone, Friedrich den Schönen von Österreich, fast drei Jahre lang hier fest. Später versöhnten sich die beiden und regierten sogar gemeinsam. Diese Geschichte machte Trausnitz bekannt.\n\nHeute ist in der Burg eine Jugendherberge untergebracht. Der Bergfried, die Mauern und der Burghof sind gut erhalten und vermitteln einen lebendigen Eindruck einer mittelalterlichen Burg. Unterhalb liegt der Stausee der Pfreimd. Für einen Besuch sollte man etwa eine Stunde einplanen.\n\nAn der A93 gibt es laut unserer Quelle zwei Tafeln für „Burg Trausnitz im Tal“: bei Kilometer 138,6 in Fahrtrichtung Süden und bei Kilometer 142,5 in Fahrtrichtung Norden. Von der Autobahn bis Trausnitz sind es nach unserer Schätzung rund 11 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 11,
+    "abstecher_min": 13,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Trausnitz_im_Tal_Burg.JPG/1920px-Trausnitz_im_Tal_Burg.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Trausnitz_im_Tal_Burg.JPG",
+      "urheber": "Alois Köppl, Gleiritsch (=Zusatz)",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Burg Trausnitz im Tal (Trausnitz im Tal Burg)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Burg Trausnitz im Tal",
+        "url": "https://de.wikipedia.org/wiki/Burg_Trausnitz_im_Tal"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-987",
+    "slug": "fernwehpark-oberkotzau",
+    "titel": "Fernwehpark Oberkotzau",
+    "schildtext": "Fernwehpark Fernwehpark Oberkotzau",
+    "autobahn": "A93",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 44
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "museum",
+    "ort": "Oberkotzau",
+    "koordinaten_schild": {
+      "lat": 50.26619,
+      "lng": 12.03672,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.2634,
+      "lng": 11.9425
+    },
+    "beschreibung": "Der Fernwehpark in Oberkotzau bei Hof ist eine ungewöhnliche Sammlung: Hier stehen Tausende Ortsschilder, Straßenschilder und Wegweiser aus aller Welt. Unter dem Namen Signs of Fame will der Park ein völkerverbindendes Friedensprojekt sein. Bis 2017 war die Sammlung in Hof zu sehen, dann zog sie nach Oberkotzau um.\n\nDie Schilder stammen aus vielen Ländern und Kontinenten, von großen Städten bis zu kleinen Dörfern, und viele wurden von Reisenden gespendet. Dazu kommen Schilder, die Prominente aus Musik, Film und Sport signiert haben. Zwischen den Schildern kann man auf Wegen spazieren und nach bekannten Orten suchen.\n\nDer Park ist frei zugänglich und lädt dazu ein, ein wenig Fernweh zu bekommen. Für Reisende, die selbst unterwegs sind, ist er ein passender und unterhaltsamer kurzer Halt nahe der A93.\n\nDie braune Tafel für „Fernwehpark Oberkotzau“ steht laut unserer Quelle an der A93 bei Kilometer 44 in Fahrtrichtung Norden. Von der Autobahn bis Oberkotzau sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 11,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Fernwehpark_Oberkotzau_Eingang.jpg/1920px-Fernwehpark_Oberkotzau_Eingang.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Fernwehpark_Oberkotzau_Eingang.jpg",
+      "urheber": "Klaus Beer",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Fernwehpark (Fernwehpark Oberkotzau Eingang)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Fernwehpark",
+        "url": "https://de.wikipedia.org/wiki/Fernwehpark"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-988",
+    "slug": "tirschenreuther-teichpfanne",
+    "titel": "Tirschenreuther Teichpfanne",
+    "schildtext": "Tirschenreuther Teichpfanne",
+    "autobahn": "A93",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 86.7
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 100.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "natur",
+    "ort": "Tirschenreuth",
+    "koordinaten_schild": {
+      "lat": 49.90053,
+      "lng": 12.22105,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.8954,
+      "lng": 12.3067
+    },
+    "beschreibung": "Die Tirschenreuther Teichpfanne ist ein großes Teichgebiet im Dreieck zwischen Tirschenreuth, Mitterteich und Wiesau in der nördlichen Oberpfalz. Die meisten Teiche wurden schon im Mittelalter von den Mönchen des Klosters Waldsassen angelegt, um Fisch für die Fastenzeit zu gewinnen. Die Region wird deshalb auch Land der tausend Teiche genannt.\n\nIn den Teichen werden vor allem Karpfen gezüchtet. Im Herbst werden die Teiche abgelassen und die Fische geerntet; das Abfischen ist ein Ereignis, bei dem man zuschauen kann. Danach kommen die Karpfen in Gasthäusern der Region auf den Tisch, gebacken oder blau. Zwischen den Teichen leben viele Wasservögel, Amphibien und Libellen.\n\nFür einen Abstecher eignen sich ein Spaziergang oder eine Radtour auf den Dämmen zwischen den Teichen, etwa auf einem Teichlehrpfad, oder ein Karpfenessen im Herbst.\n\nAn der A93 gibt es laut unserer Quelle zwei Tafeln für „Tirschenreuther Teichpfanne“: bei Kilometer 86,7 in Fahrtrichtung Süden und bei Kilometer 100,6 in Fahrtrichtung Norden. Von der Autobahn bis Tirschenreuth sind es nach unserer Schätzung rund 13 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 13,
+    "abstecher_min": 10,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Tirschenreuth_Teichpfanne.JPG/1920px-Tirschenreuth_Teichpfanne.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Tirschenreuth_Teichpfanne.JPG",
+      "urheber": "Corradox",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Tirschenreuther Teichpfanne (Tirschenreuth Teichpfanne)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Tirschenreuther Teichpfanne",
+        "url": "https://de.wikipedia.org/wiki/Tirschenreuther_Teichpfanne"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-989",
+    "slug": "klosterdorf-speinshart",
+    "titel": "Klosterdorf Speinshart",
+    "schildtext": "Klosterdorf Speinshart",
+    "autobahn": "A93",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 108
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 123.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "kirche",
+    "ort": "Speinshart",
+    "koordinaten_schild": {
+      "lat": 49.76757,
+      "lng": 12.15186,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 49.7867,
+      "lng": 11.8202
+    },
+    "beschreibung": "Speinshart in der Oberpfalz ist ein kleiner Ort, der um ein Kloster der Prämonstratenser gewachsen ist. Kloster und Dorf bilden zusammen ein Ensemble, das als Klosterdorf bezeichnet wird. Die Abtei wurde im 12. Jahrhundert gegründet und besteht nach Unterbrechungen bis heute.\n\nDie heutige Anlage mit vier Gebäudeflügeln entstand im Barock. Die Klosterkirche Maria Immaculata ist reich mit Stuck und Fresken ausgestattet und gehört zu den schönsten Barockkirchen der Oberpfalz. Rund um den Klosterhof stehen die Häuser des Dorfes, die früher von Handwerkern und Bediensteten des Klosters bewohnt wurden. Das Ensemble wurde in den vergangenen Jahrzehnten aufwendig saniert.\n\nIm Kloster gibt es eine Begegnungsstätte, in der Seminare und Kulturveranstaltungen stattfinden. Vom nahen Barbaraberg hat man einen schönen Blick über die Landschaft. Für einen Besuch sollte man ein bis zwei Stunden einplanen.\n\nAn der A93 gibt es laut unserer Quelle zwei Tafeln für „Klosterdorf Speinshart“: bei Kilometer 108 in Fahrtrichtung Süden und bei Kilometer 123,7 in Fahrtrichtung Norden. Von der Autobahn bis Speinshart sind es nach unserer Schätzung rund 36 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 36,
+    "abstecher_min": 29,
+    "abstecher_index": 1,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Kloster_Speinshart.JPG/1920px-Kloster_Speinshart.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Kloster_Speinshart.JPG",
+      "urheber": "Joshuashearn",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Kloster Speinshart (Kloster Speinshart)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Kloster Speinshart",
+        "url": "https://de.wikipedia.org/wiki/Kloster_Speinshart"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
   }
 ]
