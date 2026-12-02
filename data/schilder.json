@@ -83377,5 +83377,737 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1497",
+    "slug": "limesturm-hillscheid",
+    "titel": "Limesturm Hillscheid",
+    "schildtext": "Limesturm Hillscheid · am Welterbe Limes",
+    "autobahn": "A48",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 5
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 12.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "museum",
+    "ort": "Hillscheid",
+    "koordinaten_schild": {
+      "lat": 50.44417,
+      "lng": 7.66564,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.4109,
+      "lng": 7.7099
+    },
+    "beschreibung": "Bei Hillscheid im Westerwald verlief der Obergermanische Limes, die römische Grenzbefestigung zwischen dem Rhein und der Donau. Seit 2005 gehört der Limes zum UNESCO-Welterbe. Die Tafel weist auf einen nachgebauten Wachturm und die Reste eines Kleinkastells hin.\n\nDer Limes bestand aus einer Palisade, Wall und Graben sowie Hunderten Wachtürmen, die in Sichtweite zueinander standen. Von den Türmen aus beobachteten Soldaten das Vorland und konnten Signale weitergeben. Bei Hillscheid wurde ein solcher Turm nach dem Vorbild der Römer rekonstruiert, sodass man sich die Grenzanlage gut vorstellen kann. Die Grundmauern des Kleinkastells, in dem eine kleine Besatzung lag, sind teilweise konserviert.\n\nEin Wanderweg folgt dem Verlauf des Limes durch den Wald, und Informationstafeln erklären die Funde. Die Gegend gehört zum Naturpark Nassau. Für den Turm und einen kurzen Spaziergang am Limes sollte man etwa eine Stunde einplanen.\n\nAn der A48 gibt es laut unserer Quelle zwei Tafeln für „Limesturm Hillscheid“: bei Kilometer 5 in Fahrtrichtung Osten und bei Kilometer 12,8 in Fahrtrichtung Westen. Von der Autobahn bis Hillscheid sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 14,
+    "abstecher_index": 5,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": true,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Reconstructed_foundations_of_the_Limes_watchtower_WP_1_71_near_Hillscheid_%288118597393%29.jpg/1920px-Reconstructed_foundations_of_the_Limes_watchtower_WP_1_71_near_Hillscheid_%288118597393%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Reconstructed_foundations_of_the_Limes_watchtower_WP_1_71_near_Hillscheid_(8118597393).jpg",
+      "urheber": "Carole Raddato from FRANKFURT, Germany",
+      "lizenz": "CC BY-SA 2.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt": "Foto: Kleinkastell Hillscheid (Reconstructed foundations of the Limes watchtower WP 1 71 near Hillscheid (8118597393))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Kleinkastell Hillscheid",
+        "url": "https://de.wikipedia.org/wiki/Kleinkastell_Hillscheid"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1498",
+    "slug": "keramikmuseum-westerwald",
+    "titel": "Keramikmuseum Westerwald",
+    "schildtext": "Keramikmuseum Westerwald",
+    "autobahn": "A48",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 5.4
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 12.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "museum",
+    "ort": "Höhr-Grenzhausen",
+    "koordinaten_schild": {
+      "lat": 50.44429,
+      "lng": 7.65676,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.4428,
+      "lng": 7.6568
+    },
+    "beschreibung": "Das Keramikmuseum Westerwald in Höhr-Grenzhausen versteht sich als Deutsche Sammlung für historische und zeitgenössische Keramik. Es liegt im Kannenbäckerland, einer Region im Westerwald, in der seit Jahrhunderten Ton abgebaut und zu Gefäßen verarbeitet wird.\n\nBerühmt ist das Westerwälder Steinzeug, grau gebranntes Geschirr mit blauer Bemalung aus Kobalt, das über den Rhein in viele Länder verkauft wurde. Krüge, Kannen und Vorratsgefäße aus dem Westerwald findet man in Museen auf der ganzen Welt. Das Museum zeigt die Geschichte dieses Handwerks von den Anfängen bis heute, mit Gefäßen aus vielen Jahrhunderten und Werkzeugen der Töpfer.\n\nEin zweiter Schwerpunkt ist moderne Keramikkunst. In Wechselausstellungen sind Werke von Künstlern aus aller Welt zu sehen. In Höhr-Grenzhausen gibt es zudem Töpfereien und eine Fachschule für Keramik. Für den Besuch sollte man ein bis zwei Stunden einplanen.\n\nAn der A48 gibt es laut unserer Quelle zwei Tafeln für „Keramikmuseum Westerwald“: bei Kilometer 5,4 in Fahrtrichtung Osten und bei Kilometer 12,1 in Fahrtrichtung Westen. Von der Autobahn bis Höhr-Grenzhausen sind es nach unserer Schätzung rund 2 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 2,
+    "abstecher_min": 2,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HoehrGrenzhausenGrenzhausenKeramikmuseum2.jpg/1920px-HoehrGrenzhausenGrenzhausenKeramikmuseum2.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:HoehrGrenzhausenGrenzhausenKeramikmuseum2.jpg",
+      "urheber": "LigaDue",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Keramikmuseum Westerwald (HoehrGrenzhausenGrenzhausenKeramikmuseum2)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Keramikmuseum Westerwald",
+        "url": "https://de.wikipedia.org/wiki/Keramikmuseum_Westerwald"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1499",
+    "slug": "gnadenkapelle-schoenstatt",
+    "titel": "Gnadenkapelle Schönstatt",
+    "schildtext": "Gnadenkapelle Vallendar-Schönstatt",
+    "autobahn": "A48",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 13.1
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 19.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "kirche",
+    "ort": "Vallendar",
+    "koordinaten_schild": {
+      "lat": 50.41097,
+      "lng": 7.60873,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.4085,
+      "lng": 7.6315
+    },
+    "beschreibung": "Schönstatt ist ein Ortsteil von Vallendar am Rhein nördlich von Koblenz. Hier entstand 1914 die Schönstattbewegung, eine internationale katholische Gemeinschaft, die heute in vielen Ländern der Welt verbreitet ist. Gegründet wurde sie von dem Pallottinerpater Josef Kentenich mit einer Gruppe junger Männer.\n\nIhr Ursprungsort ist eine kleine Kapelle, die Gnadenkapelle oder das Urheiligtum. Sie ist schlicht und klein, und doch kommen jedes Jahr zahlreiche Pilger aus aller Welt hierher. In vielen Ländern wurden genaue Nachbildungen der Kapelle gebaut, sodass es heute Hunderte gleich aussehende Schönstatt-Kapellen gibt.\n\nRund um das Urheiligtum entstanden im Tal weitere Kirchen, Bildungshäuser und Gästehäuser der Bewegung, darunter die große Pilgerkirche. Pater Kentenich ist in der Dreifaltigkeitskirche auf dem Berg Schönstatt begraben. Für einen Besuch sollte man etwa eine Stunde einplanen.\n\nAn der A48 gibt es laut unserer Quelle zwei Tafeln für „Gnadenkapelle Schönstatt“: bei Kilometer 13,1 in Fahrtrichtung Osten und bei Kilometer 19,8 in Fahrtrichtung Westen. Von der Autobahn bis Vallendar sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 10,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Urheiligtum",
+        "url": "https://de.wikipedia.org/wiki/Urheiligtum"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1500",
+    "slug": "schloss-sayn",
+    "titel": "Schloss Sayn",
+    "schildtext": "Schloss Sayn",
+    "autobahn": "A48",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 14
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 19.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "burg",
+    "ort": "Bendorf-Sayn",
+    "koordinaten_schild": {
+      "lat": 50.42156,
+      "lng": 7.56738,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.4384,
+      "lng": 7.5772
+    },
+    "beschreibung": "Schloss Sayn steht am Fuß des Burgbergs von Sayn, einem Stadtteil von Bendorf nördlich von Koblenz. Es ist der Wohnsitz der Fürsten zu Sayn-Wittgenstein-Sayn. Über dem Schloss erheben sich die Ruinen der mittelalterlichen Burg Sayn, Stammsitz der Grafen von Sayn.\n\nDas Schloss wurde im 19. Jahrhundert im neugotischen Stil umgebaut. Es wurde im Zweiten Weltkrieg schwer beschädigt und in den 1990er-Jahren wieder aufgebaut. Heute zeigt es ein Museum über die Geschichte der Familie und eine Sammlung kunstvoller Eisengüsse aus der nahen Sayner Hütte, einer bedeutenden Eisengießerei des 19. Jahrhunderts.\n\nZum Ensemble gehört der Schlosspark mit dem Garten der Schmetterlinge, einem Tropenhaus, in dem Hunderte bunte Falter frei fliegen. Die Burgruine kann man zu Fuß erwandern. In der Nähe liegt die Abtei Sayn mit ihrem Kreuzgang. Für Schloss und Schmetterlingsgarten sollte man etwa zwei Stunden einplanen.\n\nAn der A48 gibt es laut unserer Quelle zwei Tafeln für „Schloss Sayn“: bei Kilometer 14 in Fahrtrichtung Osten und bei Kilometer 19,1 in Fahrtrichtung Westen. Von der Autobahn bis Bendorf-Sayn sind es nach unserer Schätzung rund 2 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 2,
+    "abstecher_min": 4,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/2006-05-05_Schloss_Sayn_01.JPG/1920px-2006-05-05_Schloss_Sayn_01.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:2006-05-05_Schloss_Sayn_01.JPG",
+      "urheber": "Lothar Spurzem",
+      "lizenz": "CC BY-SA 2.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "alt": "Foto: Schloss Sayn (2006 05 05 Schloss Sayn 01)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Schloss Sayn",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Sayn"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1501",
+    "slug": "maifeld",
+    "titel": "Maifeld",
+    "schildtext": "Maifeld",
+    "autobahn": "A48",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 28.3
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 45.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "natur",
+    "ort": "Münstermaifeld",
+    "koordinaten_schild": {
+      "lat": 50.31581,
+      "lng": 7.34472,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.25,
+      "lng": 7.36
+    },
+    "beschreibung": "Das Maifeld ist eine Landschaft südwestlich von Koblenz zwischen der Mosel und dem Rand der Eifel. Es ist eine weite, leicht gewellte Hochfläche mit fruchtbaren Lössböden, auf denen seit Jahrtausenden Ackerbau betrieben wird. Der Name geht vermutlich auf einen fränkischen Gau zurück.\n\nMittelpunkt ist Münstermaifeld mit seiner großen Stiftskirche St. Martin und St. Severus, deren wehrhafter Westbau weithin sichtbar ist. In den Dörfern stehen alte Kirchen und Hofanlagen, und an den Rändern der Hochfläche fallen die Täler steil zur Mosel und zur Elz ab. Dort liegen Burg Eltz und Burg Pyrmont.\n\nDie offene Landschaft mit weiten Blicken bis zu den Höhen von Eifel und Hunsrück eignet sich gut für Radtouren. Für einen Abstecher sollte man einen halben Tag einplanen, etwa für Münstermaifeld und eine der Burgen.\n\nAn der A48 gibt es laut unserer Quelle zwei Tafeln für „Maifeld“: bei Kilometer 28,3 in Fahrtrichtung Osten und bei Kilometer 45,2 in Fahrtrichtung Westen. Von der Autobahn bis Münstermaifeld sind es nach unserer Schätzung rund 12 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 12,
+    "abstecher_min": 13,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Maifeld_bij_M%C3%BCnstermaifeld_-_Afbeelding_481-1.jpg/1920px-Maifeld_bij_M%C3%BCnstermaifeld_-_Afbeelding_481-1.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Maifeld_bij_M%C3%BCnstermaifeld_-_Afbeelding_481-1.jpg",
+      "urheber": "RomkeHoekstra",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Maifeld (Maifeld bij Münstermaifeld   Afbeelding 481 1)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Maifeld",
+        "url": "https://de.wikipedia.org/wiki/Maifeld"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1502",
+    "slug": "burg-eltz",
+    "titel": "Burg Eltz",
+    "schildtext": "Burg Eltz",
+    "autobahn": "A48",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 34.8
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 43.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "burg",
+    "ort": "Wierschem",
+    "koordinaten_schild": {
+      "lat": 50.24062,
+      "lng": 7.21511,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.205,
+      "lng": 7.3367
+    },
+    "beschreibung": "Burg Eltz liegt versteckt im Tal der Elz, eines Nebenflusses der Mosel, auf einem Felsen, der vom Bach fast ganz umflossen wird. Sie stammt aus dem 12. Jahrhundert und gehört zu den bekanntesten Burgen Deutschlands. Über 800 Jahre ist sie im Besitz derselben Familie geblieben, der Grafen zu Eltz.\n\nDie Burg wurde nie erobert und nie zerstört. Daher ist sie bis heute weitgehend so erhalten, wie sie im Mittelalter und in der frühen Neuzeit gebaut wurde. Mehrere Linien der Familie wohnten gleichzeitig in eigenen Wohntürmen, die eng aneinander gebaut sind und mit ihren Erkern und Fachwerkspitzen ein märchenhaftes Bild ergeben. Bis 1995 war sie auf dem 500-Mark-Schein abgebildet.\n\nBei Führungen sieht man eingerichtete Räume mit Möbeln, Wandteppichen und Waffen, und in der Schatzkammer liegen Goldschmiedearbeiten. Vom Parkplatz führt ein Fußweg durch den Wald zur Burg; schöner ist die Wanderung von Moselkern aus. Man sollte einen halben Tag einplanen.\n\nAn der A48 gibt es laut unserer Quelle zwei Tafeln für „Burg Eltz“: bei Kilometer 34,8 in Fahrtrichtung Osten und bei Kilometer 43,6 in Fahrtrichtung Westen. Von der Autobahn bis Wierschem sind es nach unserer Schätzung rund 16 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 16,
+    "abstecher_min": 40,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Burg_Eltz_am_fr%C3%BChen_Morgen.jpg/1920px-Burg_Eltz_am_fr%C3%BChen_Morgen.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Burg_Eltz_am_fr%C3%BChen_Morgen.jpg",
+      "urheber": "Johannes Dörrstock",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Burg Eltz (Burg Eltz am frühen Morgen)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Burg Eltz",
+        "url": "https://de.wikipedia.org/wiki/Burg_Eltz"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1503",
+    "slug": "genovevaburg-mayen",
+    "titel": "Genovevaburg Mayen",
+    "schildtext": "Genovevaburg Mayen",
+    "autobahn": "A48",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 42.8
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 48.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "burg",
+    "ort": "Mayen",
+    "koordinaten_schild": {
+      "lat": 50.3116,
+      "lng": 7.24146,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.3261,
+      "lng": 7.2213
+    },
+    "beschreibung": "Die Genovevaburg ist das Wahrzeichen der Stadt Mayen in der Osteifel. Sie erhebt sich an der Südwestseite der Altstadt und ist in die mittelalterliche Stadtbefestigung eingebunden. Ihren Namen hat sie von der Sage um Genoveva von Brabant, einer frommen Pfalzgräfin, die zu Unrecht verstoßen wurde und jahrelang mit ihrem Sohn im Wald lebte.\n\nDie Burg wurde um 1280 vom Trierer Erzbischof errichtet, später mehrfach zerstört und wieder aufgebaut. Markant ist der hohe Goloturm, von dem man einen weiten Blick über die Stadt und die Eifel hat. In der Burg befindet sich das Eifelmuseum, zu dem auch das Deutsche Schieferbergwerk gehört, ein nachgebauter Stollen unter dem Burghof. Dort erfährt man, wie Schiefer und Basalt abgebaut wurden, die die Region prägten.\n\nIm Sommer finden im Burghof Festspiele statt. Die Altstadt mit Stadttoren und Markt lädt zum Bummeln ein. Für den Besuch sollte man ein bis zwei Stunden einplanen.\n\nAn der A48 gibt es laut unserer Quelle zwei Tafeln für „Genovevaburg Mayen“: bei Kilometer 42,8 in Fahrtrichtung Osten und bei Kilometer 48,5 in Fahrtrichtung Westen. Von der Autobahn bis Mayen sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 4,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Genovevaburg_02.jpg/1920px-Genovevaburg_02.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Genovevaburg_02.jpg",
+      "urheber": "Blueduck4711",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Genovevaburg (Genovevaburg 02)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Genovevaburg",
+        "url": "https://de.wikipedia.org/wiki/Genovevaburg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1504",
+    "slug": "tempelanlage-martberg",
+    "titel": "Tempelanlage Martberg",
+    "schildtext": "Tempelanlage · Martberg/Pommern",
+    "autobahn": "A48",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 47
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 62.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "museum",
+    "ort": "Pommern (Mosel)",
+    "koordinaten_schild": {
+      "lat": 50.23656,
+      "lng": 7.21025,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.1787,
+      "lng": 7.2865
+    },
+    "beschreibung": "Der Martberg liegt zwischen Pommern und Karden an der Untermosel, hoch über dem Fluss. In vorrömischer Zeit lag hier ein großes Oppidum, eine befestigte Siedlung der keltischen Treverer. Später entstand auf dem Berg ein bedeutendes gallo-römisches Heiligtum, das bis in das 4. Jahrhundert besucht wurde.\n\nArchäologen haben auf dem Martberg zahlreiche Funde gemacht, darunter Tausende Münzen, Waffen und Weihegaben, die Pilger den Göttern brachten. Einer der verehrten Götter war Lenus Mars, ein Heilgott. Auf dem Plateau wurde ein Teil der Tempelanlage nach den Grabungsergebnissen rekonstruiert, sodass Besucher einen Eindruck vom Heiligtum gewinnen. Informationstafeln erklären die Geschichte.\n\nVom Martberg hat man einen schönen Blick über die Mosel und die Weinberge. Wanderwege führen von Pommern und Karden hinauf, und in Karden steht die romanische Stiftskirche St. Castor. Für einen Besuch mit Aufstieg sollte man ein bis zwei Stunden einplanen.\n\nAn der A48 gibt es laut unserer Quelle zwei Tafeln für „Tempelanlage Martberg“: bei Kilometer 47 in Fahrtrichtung Osten und bei Kilometer 62,4 in Fahrtrichtung Westen. Von der Autobahn bis Pommern (Mosel) sind es nach unserer Schätzung rund 16 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 16,
+    "abstecher_min": 22,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Martbergtempel.jpg/1920px-Martbergtempel.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Martbergtempel.jpg",
+      "urheber": "D. Herdemerten Hannibal21",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Martberg (Martbergtempel)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Martberg",
+        "url": "https://de.wikipedia.org/wiki/Martberg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1505",
+    "slug": "burg-pyrmont",
+    "titel": "Burg Pyrmont",
+    "schildtext": "Burg Pyrmont",
+    "autobahn": "A48",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 49.6
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 55.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "burg",
+    "ort": "Roes",
+    "koordinaten_schild": {
+      "lat": 50.24365,
+      "lng": 7.2164,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.2374,
+      "lng": 7.2877
+    },
+    "beschreibung": "Burg Pyrmont liegt in der südlichen Eifel auf einem Schieferfelsen über dem Elzbach, westlich von Münstermaifeld. Direkt unterhalb der Burg stürzt der Bach als Pyrmonter Wasserfall über eine Felsstufe, was dem Ort einen besonderen Reiz gibt.\n\nDie Burg wurde im 13. Jahrhundert gebaut. Von der mittelalterlichen Anlage ist vor allem der runde Bergfried erhalten, der hoch über das Tal ragt. Im 18. Jahrhundert wurde die Burg zu einem barocken Schloss umgebaut, verfiel aber im 19. Jahrhundert. Im 20. Jahrhundert wurde sie wieder hergerichtet und ist heute in Privatbesitz.\n\nIn der Saison ist die Burg an bestimmten Tagen für Besucher geöffnet; man kann den Bergfried besteigen und einige Räume besichtigen. Öffnungszeiten sollte man vorher prüfen. Am Wasserfall liegt eine alte Mühle, und das Elztal eignet sich für Wanderungen, etwa bis zur Burg Eltz. Für den Besuch sollte man ein bis zwei Stunden einplanen.\n\nAn der A48 gibt es laut unserer Quelle zwei Tafeln für „Burg Pyrmont“: bei Kilometer 49,6 in Fahrtrichtung Osten und bei Kilometer 55,5 in Fahrtrichtung Westen. Von der Autobahn bis Roes sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Castle_Pyrmont_-_Roes_-_Rheinland-Pfalz_-_Germany_03.JPG/1920px-Castle_Pyrmont_-_Roes_-_Rheinland-Pfalz_-_Germany_03.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Castle_Pyrmont_-_Roes_-_Rheinland-Pfalz_-_Germany_03.JPG",
+      "urheber": "Dickelbers",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Burg Pyrmont (Castle Pyrmont   Roes   Rheinland Pfalz   Germany 03)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Burg Pyrmont",
+        "url": "https://de.wikipedia.org/wiki/Burg_Pyrmont"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1506",
+    "slug": "reichsburg-cochem",
+    "titel": "Reichsburg Cochem",
+    "schildtext": "Burg Cochem",
+    "autobahn": "A48",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 55.6
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 61
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "burg",
+    "ort": "Cochem",
+    "koordinaten_schild": {
+      "lat": 50.21733,
+      "lng": 7.12541,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.1422,
+      "lng": 7.1669
+    },
+    "beschreibung": "Die Reichsburg Cochem ist das Wahrzeichen der Stadt Cochem an der Mosel. Sie steht auf einem weithin sichtbaren Bergkegel hoch über der Stadt und dem Fluss und gehört zu den bekanntesten Burgen an der Mosel.\n\nDie Burg geht auf das 11. Jahrhundert zurück und war später im Besitz der Erzbischöfe von Trier. 1689 wurde sie von französischen Truppen zerstört. Im 19. Jahrhundert kaufte ein Berliner Kaufmann die Ruine und ließ sie im Stil der Neugotik wieder aufbauen, mit Türmen, Zinnen und Erkern. Heute gehört sie der Stadt Cochem. Bei Führungen sieht man die prunkvoll eingerichteten Räume mit Möbeln aus Renaissance und Barock.\n\nVon der Burg hat man einen herrlichen Blick über die Moselschleife und die Weinberge. Cochem selbst hat eine hübsche Altstadt mit Fachwerkhäusern und einer Uferpromenade, und eine Sesselbahn führt auf den Pinnerkreuzberg. Für Burg und Stadt sollte man einen halben Tag einplanen.\n\nAn der A48 gibt es laut unserer Quelle zwei Tafeln für „Reichsburg Cochem“: bei Kilometer 55,6 in Fahrtrichtung Osten und bei Kilometer 61 in Fahrtrichtung Westen. Von der Autobahn bis Cochem sind es nach unserer Schätzung rund 14 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 14,
+    "abstecher_min": 15,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Reichsburg_Cochem.jpg/1920px-Reichsburg_Cochem.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Reichsburg_Cochem.jpg",
+      "urheber": "Holger Weinandt",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Reichsburg Cochem (Reichsburg Cochem)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Reichsburg Cochem",
+        "url": "https://de.wikipedia.org/wiki/Reichsburg_Cochem"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1507",
+    "slug": "ulmener-maar",
+    "titel": "Ulmener Maar",
+    "schildtext": "Ulmener Maar",
+    "autobahn": "A48",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 66.9
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 75.1
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "natur",
+    "ort": "Ulmen",
+    "koordinaten_schild": {
+      "lat": 50.21295,
+      "lng": 6.98207,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.21,
+      "lng": 6.9831
+    },
+    "beschreibung": "Das Ulmener Maar liegt am Rand der Stadt Ulmen in der Vulkaneifel. Es ist das jüngste Maar in der Eifel; der Vulkanausbruch, der es entstehen ließ, ereignete sich vor rund 11.000 Jahren. Ein Maar ist ein trichterförmiger Krater, der entsteht, wenn aufsteigendes Magma auf Grundwasser trifft und es zu gewaltigen Dampfexplosionen kommt.\n\nDer See ist bis zu 37 Meter tief, aber recht klein, und wird von einem Wall aus Tuff umgeben, den der Ausbruch aufwarf. Seine tiefen Wasserschichten vermischen sich nicht mit den oberen, eine Besonderheit, die Forscher interessiert. Das Maar dient zugleich als Wasserspeicher.\n\nDirekt am Maar erheben sich die Ruinen der Burg Ulmen, von der man über das Wasser blickt. Ein Rundweg führt um den See und hinauf zur Burg. Gleich daneben liegt der größere Jungferweiher. Für einen Spaziergang sollte man etwa eine Stunde einplanen.\n\nAn der A48 gibt es laut unserer Quelle zwei Tafeln für „Ulmener Maar“: bei Kilometer 66,9 in Fahrtrichtung Osten und bei Kilometer 75,1 in Fahrtrichtung Westen. Von der Autobahn bis Ulmen sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Ulmenermaar01.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Ulmenermaar01.jpg",
+      "urheber": "A.Savin",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Ulmener Maar (Ulmenermaar01)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Ulmener Maar",
+        "url": "https://de.wikipedia.org/wiki/Ulmener_Maar"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1508",
+    "slug": "wallfahrtskirche-maria-martental",
+    "titel": "Wallfahrtskirche Maria Martental",
+    "schildtext": "Wallfahrtskirche Maria Martental",
+    "autobahn": "A48",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 69.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "kirche",
+    "ort": "Leienkaul",
+    "koordinaten_schild": {
+      "lat": 50.22035,
+      "lng": 7.10933,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.2077,
+      "lng": 7.0887
+    },
+    "beschreibung": "Die Wallfahrtskirche Maria Martental liegt einsam im Wald oberhalb des Endertbachs, etwa anderthalb Kilometer südlich von Leienkaul im Landkreis Cochem-Zell. Der Ort ist seit dem Mittelalter ein Ziel von Wallfahrten zur Gottesmutter Maria.\n\nIm Mittelpunkt steht ein Gnadenbild Mariens, das in der Kirche verehrt wird. Neben der Kirche wurde ein Kloster gegründet, in dem heute Ordensleute leben und Pilger betreuen. Die Kirche wurde im Laufe der Zeit mehrfach umgebaut; in ihrem Inneren schmücken Altäre und Votivgaben den Raum, die von Gläubigen aus Dank gestiftet wurden.\n\nDie Lage im tief eingeschnittenen Tal ist idyllisch. Von Cochem aus führt ein Wanderweg durch das Enderttal hinauf, vorbei an Wasserfällen und alten Mühlen. Für den Besuch der Kirche und einen kurzen Spaziergang sollte man etwa eine Stunde einplanen.\n\nDie braune Tafel für „Wallfahrtskirche Maria Martental“ steht laut unserer Quelle an der A48 bei Kilometer 69,9 in Fahrtrichtung Westen. Von der Autobahn bis Leienkaul sind es nach unserer Schätzung rund 10 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 10,
+    "abstecher_min": 10,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Maria_Martental.jpg/1920px-Maria_Martental.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Maria_Martental.jpg",
+      "urheber": "RomkeHoekstra",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Maria Martental (Maria Martental)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Maria Martental",
+        "url": "https://de.wikipedia.org/wiki/Maria_Martental"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1509",
+    "slug": "maare-der-vulkaneifel",
+    "titel": "Maare der Vulkaneifel",
+    "schildtext": "Maare",
+    "autobahn": "A48",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 74.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Rheinland-Pfalz",
+    "kategorie": "natur",
+    "ort": "Daun",
+    "koordinaten_schild": {
+      "lat": 50.18813,
+      "lng": 6.90759,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.185,
+      "lng": 6.85
+    },
+    "beschreibung": "Die Tafel weist auf die Maare der Vulkaneifel hin, die typischen runden Kraterseen dieser Landschaft. Ein Maar ist eine schüsselförmige Mulde vulkanischen Ursprungs. Sie entsteht, wenn aufsteigendes Magma auf Grundwasser trifft; das Wasser verdampft schlagartig, und gewaltige Explosionen sprengen einen Krater in den Boden. Füllt sich der Krater mit Wasser, entsteht ein Maarsee.\n\nDie bekanntesten Maare liegen bei Daun. Das Gemündener Maar, das Weinfelder Maar und das Schalkenmehrener Maar liegen dicht beieinander und werden als Dauner Maare bezeichnet. Das Weinfelder Maar mit einer einsamen Kapelle am Ufer wird auch Totenmaar genannt. Weitere Maare finden sich bei Ulmen, Manderscheid und Gillenfeld, wo das Pulvermaar liegt.\n\nWanderwege wie der Maare-Mosel-Radweg und Rundwege verbinden die Seen, und im Sommer kann man in einigen baden. Für einen Abstecher sollte man einen halben Tag einplanen.\n\nDie braune Tafel für „Maare der Vulkaneifel“ steht laut unserer Quelle an der A48 bei Kilometer 74,4 in Fahrtrichtung Osten. Von der Autobahn bis Daun sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Dauner Maare",
+        "url": "https://de.wikipedia.org/wiki/Dauner_Maare"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
   }
 ]

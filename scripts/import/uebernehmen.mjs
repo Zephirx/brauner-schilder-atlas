@@ -77,6 +77,7 @@ for (const ab of process.argv.slice(2)) {
     const richtungen = [...new Set(tafeln.map((x) => x.richtung))];
     const zeilen = wp.tafeln.find((x) => x.autobahn === ab && x.text === k.schildtext)?.zeilen ?? [k.schildtext];
     const tafelpunkt = naechsterPunkt(str, ziel);
+    if (!tafelpunkt) { fehler.push(`${ab}/${slug}: keine Strecke (WEGPUNKTE in strecken.mjs ergänzen)`); continue; }
     const weg = await abstecher({ lat: tafelpunkt.lat, lng: tafelpunkt.lng }, ziel);
     const unesco = t.unesco ?? liste.some((x) => x.unesco);
     const km = Math.max(1, Math.round(weg.km)), min = Math.max(1, Math.round(weg.min));
