@@ -71063,5 +71063,720 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1273",
+    "slug": "historische-altstadt-monschau",
+    "titel": "Historische Altstadt Monschau",
+    "schildtext": "Monschau · Historische Altstadt",
+    "autobahn": "A44",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 2.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "stadt",
+    "ort": "Monschau",
+    "koordinaten_schild": {
+      "lat": 50.72344,
+      "lng": 6.12953,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.5547,
+      "lng": 6.2399
+    },
+    "beschreibung": "Monschau liegt im engen Tal der Rur in der Eifel, in der Städteregion Aachen nahe der belgischen Grenze. Die Altstadt mit ihren dicht gedrängten Fachwerk- und Schieferhäusern, die sich an die steilen Hänge schmiegen, gehört zu den schönsten Kleinstädten Deutschlands.\n\nIm 18. Jahrhundert wurde Monschau durch die Tuchmacherei reich. Das prächtigste Zeugnis dieser Zeit ist das Rote Haus, das Wohn- und Geschäftshaus einer Tuchmacherfamilie mit einer berühmten freitragenden Wendeltreppe; es ist heute ein Museum. Über der Stadt thront die Burg Monschau, und gegenüber liegen die Reste einer zweiten Burg, des Haller.\n\nIn den Gassen gibt es Cafés, Läden und eine historische Senfmühle, in der noch heute Senf hergestellt wird. Im Advent ist der Weihnachtsmarkt sehr beliebt. Für einen Bummel durch die Altstadt sollte man einen halben Tag einplanen; die Anfahrt von der A44 dauert etwas länger.\n\nDie braune Tafel für „Historische Altstadt Monschau“ steht laut unserer Quelle an der A44 bei Kilometer 2,2 in Fahrtrichtung Westen. Von der Autobahn bis Monschau sind es nach unserer Schätzung rund 28 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 28,
+    "abstecher_min": 35,
+    "abstecher_index": 2,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Burg_Monschau_2.jpg/1920px-Burg_Monschau_2.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Burg_Monschau_2.jpg",
+      "urheber": "Steffen Heinz Caronna",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Monschau (Burg Monschau 2)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Monschau",
+        "url": "https://de.wikipedia.org/wiki/Monschau"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1274",
+    "slug": "historischer-stadtkern-langenberg",
+    "titel": "Historischer Stadtkern Langenberg",
+    "schildtext": "Historischer Stadtkern Langenberg",
+    "autobahn": "A44",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 8.9
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 14.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "stadt",
+    "ort": "Velbert-Langenberg",
+    "koordinaten_schild": {
+      "lat": 51.32836,
+      "lng": 7.01315,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.3519,
+      "lng": 7.1217
+    },
+    "beschreibung": "Langenberg ist ein Stadtbezirk von Velbert im Kreis Mettmann, im Tal des Deilbachs zwischen Ruhrgebiet und Bergischem Land. Der Ortskern hat sich ein geschlossenes historisches Bild bewahrt, das typisch für die Region ist.\n\nDie Häuser sind meist Fachwerkbauten, deren Fassaden mit grauem Schiefer verkleidet sind, mit weißen Fensterrahmen und grünen Fensterläden. Diese bergische Bauweise gibt den Gassen ein besonderes Aussehen. Mittelpunkt ist die Alte Kirche, die heute als Bürgerhaus und Veranstaltungsort dient. Langenberg war früher ein Zentrum der Seidenweberei, und einige stattliche Häuser erinnern an wohlhabende Fabrikanten.\n\nÜber dem Ort steht der Sender Langenberg, dessen hoher Mast weithin zu sehen ist. Rund um Langenberg laden Wanderwege durch Wälder und Täler ein. Für einen Spaziergang durch den Ortskern sollte man etwa eine Stunde einplanen.\n\nAn der A44 gibt es laut unserer Quelle zwei Tafeln für „Historischer Stadtkern Langenberg“: bei Kilometer 8,9 in Fahrtrichtung Osten und bei Kilometer 14,2 in Fahrtrichtung Westen. Von der Autobahn bis Velbert-Langenberg sind es nach unserer Schätzung rund 11 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 11,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/43/Langenberg_%28Rheinland%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Langenberg_(Rheinland).jpg",
+      "urheber": "Simplicius - 2004 - GFDL",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Langenberg (Rheinland) (Langenberg (Rheinland))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Langenberg (Rheinland)",
+        "url": "https://de.wikipedia.org/wiki/Langenberg_(Rheinland)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1275",
+    "slug": "energeticon-alsdorf",
+    "titel": "Energeticon Alsdorf",
+    "schildtext": "Energeticon",
+    "autobahn": "A44",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 16.8
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 21.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "industrie",
+    "ort": "Alsdorf",
+    "koordinaten_schild": {
+      "lat": 50.85484,
+      "lng": 6.20274,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.8751,
+      "lng": 6.1463
+    },
+    "beschreibung": "Das Energeticon in Alsdorf bei Aachen ist ein Erlebnismuseum rund um das Thema Energie. Es wurde im September 2014 eröffnet und liegt auf dem Gelände der früheren Grube Anna II, eines Steinkohlenbergwerks im Wurmrevier, das bis in die 1980er-Jahre förderte.\n\nDie Ausstellung führt durch die Geschichte der Energie, von der Entstehung der Kohle vor Millionen Jahren über die harte Arbeit der Bergleute bis zu Sonne, Wind und anderen erneuerbaren Energien. In der früheren Maschinenhalle sind die großen Fördermaschinen erhalten. Viele Mitmachstationen laden dazu ein, selbst Strom zu erzeugen oder Energieformen zu vergleichen.\n\nÜber dem Gelände ragt der Förderturm der Grube Anna auf, ein Wahrzeichen der Stadt. Im Bergbaumuseum Grube Anna nebenan erzählen frühere Bergleute von ihrer Arbeit. Für das Energeticon sollte man etwa zwei Stunden einplanen.\n\nAn der A44 gibt es laut unserer Quelle zwei Tafeln für „Energeticon Alsdorf“: bei Kilometer 16,8 in Fahrtrichtung Osten und bei Kilometer 21,4 in Fahrtrichtung Westen. Von der Autobahn bis Alsdorf sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 11,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Grube_Anna%2C_Schmiede_%283%29.jpg/1920px-Grube_Anna%2C_Schmiede_%283%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Grube_Anna,_Schmiede_(3).jpg",
+      "urheber": "ArthurMcGill",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Energeticon (Grube Anna, Schmiede (3))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Energeticon",
+        "url": "https://de.wikipedia.org/wiki/Energeticon"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1276",
+    "slug": "zitadelle-juelich",
+    "titel": "Zitadelle Jülich",
+    "schildtext": "Zitadelle Jülich",
+    "autobahn": "A44",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 25.7
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 36.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "burg",
+    "ort": "Jülich",
+    "koordinaten_schild": {
+      "lat": 50.9308,
+      "lng": 6.33914,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.9256,
+      "lng": 6.3601
+    },
+    "beschreibung": "Die Zitadelle Jülich war einst das Herzstück der Festung Jülich und ist heute das wichtigste erhaltene Baudenkmal der Stadt. Sie gilt als eine der am besten erhaltenen Festungen im Bastionärsystem in Deutschland.\n\nIm 16. Jahrhundert ließ Herzog Wilhelm V. von Jülich-Kleve-Berg die Stadt nach einem Brand als Idealstadt der Renaissance neu planen. Der italienische Baumeister Alessandro Pasqualini entwarf dafür die Zitadelle mit vier spitzen Bastionen und einem Schloss im Inneren. Die mächtigen Wälle, Gräben und Kasematten sind weitgehend erhalten. Im Inneren befindet sich heute ein Gymnasium.\n\nIm Museum Zitadelle erfährt man mehr über die Geschichte der Festung und der Stadt, und bei Führungen geht es auch in die unterirdischen Gänge. Rund um die Zitadelle liegt der Brückenkopf-Park, ein Freizeitpark auf einem früheren Festungsgelände. Für den Besuch sollte man ein bis zwei Stunden einplanen.\n\nAn der A44 gibt es laut unserer Quelle zwei Tafeln für „Zitadelle Jülich“: bei Kilometer 25,7 in Fahrtrichtung Osten und bei Kilometer 36,9 in Fahrtrichtung Westen. Von der Autobahn bis Jülich sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 10,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Aerial_image_of_Zitadelle_J%C3%BClich_%28view_from_the_west%29.jpg/1920px-Aerial_image_of_Zitadelle_J%C3%BClich_%28view_from_the_west%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Zitadelle_J%C3%BClich_(view_from_the_west).jpg",
+      "urheber": "Carsten Steger",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Zitadelle Jülich (Aerial image of Zitadelle Jülich (view from the west))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Zitadelle Jülich",
+        "url": "https://de.wikipedia.org/wiki/Zitadelle_J%C3%BClich"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1277",
+    "slug": "maerchenland-der-dorothea-viehmann",
+    "titel": "Märchenland der Dorothea Viehmann",
+    "schildtext": "Märchenland der Dorothea Viehmann · Baunatal Schauenburg",
+    "autobahn": "A44",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 15.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "natur",
+    "ort": "Baunatal",
+    "koordinaten_schild": {
+      "lat": 51.321,
+      "lng": 9.28412,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.2534,
+      "lng": 9.4123
+    },
+    "beschreibung": "Baunatal und Schauenburg südwestlich von Kassel nennen sich Märchenland der Dorothea Viehmann. Dorothea Viehmann war eine Frau aus der Gegend, die um 1810 den Brüdern Jacob und Wilhelm Grimm zahlreiche Märchen erzählte. Die Grimms schätzten sie sehr und nahmen viele ihrer Geschichten in die Kinder- und Hausmärchen auf. Ihr Bild ist sogar in späteren Ausgaben der Märchensammlung abgedruckt.\n\nIn Baunatal erinnern ein Denkmal, ein Märchenpfad und Veranstaltungen an die Märchenerzählerin. Baunatal entstand 1964 aus mehreren Dörfern und ist heute vor allem durch ein großes Volkswagenwerk bekannt. Die Nachbargemeinde Schauenburg liegt am Rand des Habichtswalds, mit Wanderwegen und der Ruine der Schauenburg.\n\nDie Region gehört zur Deutschen Märchenstraße, die von Hanau bis Bremen führt. Für einen Spaziergang auf den Spuren der Märchen sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Märchenland der Dorothea Viehmann“ steht laut unserer Quelle an der A44 bei Kilometer 15,7 in Fahrtrichtung Osten. Von der Autobahn bis Baunatal sind es nach unserer Schätzung rund 19 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 19,
+    "abstecher_min": 13,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Kirche%2C_3%2C_Unter_den_Linden_1%2C_Gro%C3%9Fenritte%2C_Baunatal%2C_Landkreis_Kassel.jpg/1920px-Kirche%2C_3%2C_Unter_den_Linden_1%2C_Gro%C3%9Fenritte%2C_Baunatal%2C_Landkreis_Kassel.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Kirche,_3,_Unter_den_Linden_1,_Gro%C3%9Fenritte,_Baunatal,_Landkreis_Kassel.jpg",
+      "urheber": "GeorgDerReisende",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Baunatal (Kirche, 3, Unter den Linden 1, Großenritte, Baunatal, Landkreis Kassel)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Baunatal",
+        "url": "https://de.wikipedia.org/wiki/Baunatal"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1278",
+    "slug": "wolfhager-land-maerchenland-der-brueder-grimm",
+    "titel": "Wolfhager Land – Märchenland der Brüder Grimm",
+    "schildtext": "Wolfhager Land · Märchenland der Brüder Grimm",
+    "autobahn": "A44",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 15.8
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 26
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "stadt",
+    "ort": "Wolfhagen",
+    "koordinaten_schild": {
+      "lat": 51.38448,
+      "lng": 9.22609,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.3255,
+      "lng": 9.1705
+    },
+    "beschreibung": "Wolfhagen ist eine Kleinstadt im Landkreis Kassel mit einem historischen Fachwerkkern. Seit 2019 trägt sie den Beinamen Hans-Staden-Stadt, nach dem Landsknecht Hans Staden, der im 16. Jahrhundert nach Brasilien reiste, dort in Gefangenschaft geriet und darüber ein berühmtes Buch schrieb. Das Wolfhager Land rundherum gehört zum Märchenland der Brüder Grimm.\n\nDie Altstadt hat ein schönes Rathaus, die Stadtkirche St. Anna und zahlreiche Fachwerkhäuser. Im Regionalmuseum erfährt man mehr über die Geschichte der Stadt und über Hans Staden. Rund um Wolfhagen liegen kleine Dörfer, Wälder und Burgruinen wie die Weidelsburg, in einer Landschaft, die an die Kulisse der Grimmschen Märchen erinnert.\n\nFür einen Abstecher eignen sich ein Bummel durch die Altstadt oder eine Wanderung auf einem der Märchenwege der Region. Man sollte ein bis zwei Stunden einplanen.\n\nAn der A44 gibt es laut unserer Quelle zwei Tafeln für „Wolfhager Land – Märchenland der Brüder Grimm“: bei Kilometer 15,8 in Fahrtrichtung Westen und bei Kilometer 26 in Fahrtrichtung Osten. Von der Autobahn bis Wolfhagen sind es nach unserer Schätzung rund 14 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 14,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Wolfhagen_marktplatz_ds_07_2009.JPG/1920px-Wolfhagen_marktplatz_ds_07_2009.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Wolfhagen_marktplatz_ds_07_2009.JPG",
+      "urheber": "Dirk Schmidt (Celsius auf Wikivoyage)",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Wolfhagen (Wolfhagen marktplatz ds 07 2009)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Wolfhagen",
+        "url": "https://de.wikipedia.org/wiki/Wolfhagen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1279",
+    "slug": "nationalpark-kellerwald-edersee",
+    "titel": "Nationalpark Kellerwald-Edersee",
+    "schildtext": "Nationalpark Kellerwald-Edersee",
+    "autobahn": "A44",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 20.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "natur",
+    "ort": "Vöhl-Herzhausen",
+    "koordinaten_schild": {
+      "lat": 51.321,
+      "lng": 9.28412,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.1667,
+      "lng": 9
+    },
+    "beschreibung": "Der Nationalpark Kellerwald-Edersee liegt im Landkreis Waldeck-Frankenberg in Nordhessen, am Südufer des Edersees. Er wurde 2004 gegründet und schützt eines der größten zusammenhängenden Buchenwaldgebiete Mitteleuropas. Seit 2011 gehören seine alten Buchenwälder zum UNESCO-Welterbe.\n\nIm Nationalpark darf sich der Wald ungestört entwickeln. Uralte Buchen und Eichen, knorrige Bäume an steilen Felshängen und urwaldartige Bereiche prägen das Bild. Hier leben Rothirsche, Wildkatzen, Schwarzstörche und viele Fledermausarten. Im Nationalparkzentrum in Herzhausen erfährt man mehr über die Natur, und der Wildtierpark Edersee zeigt heimische Tiere.\n\nDer Edersee, ein großer Stausee, lädt zum Baden, Segeln und zu Schiffsfahrten ein. Über dem See thront Schloss Waldeck. Für einen Abstecher eignen sich Wanderungen auf dem Urwaldsteig. Man sollte einen ganzen Tag einplanen.\n\nDie braune Tafel für „Nationalpark Kellerwald-Edersee“ steht laut unserer Quelle an der A44 bei Kilometer 20,5 in Fahrtrichtung Osten. Von der Autobahn bis Vöhl-Herzhausen sind es nach unserer Schätzung rund 38 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 38,
+    "abstecher_min": 40,
+    "abstecher_index": 2,
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "unesco": true,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Kellerwald_Ringelsberg_001.JPG/1920px-Kellerwald_Ringelsberg_001.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Kellerwald_Ringelsberg_001.JPG",
+      "urheber": "Antiope05411",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Nationalpark Kellerwald-Edersee (Kellerwald Ringelsberg 001)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Nationalpark Kellerwald-Edersee",
+        "url": "https://de.wikipedia.org/wiki/Nationalpark_Kellerwald-Edersee"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1280",
+    "slug": "residenzschloss-arolsen",
+    "titel": "Residenzschloss Arolsen",
+    "schildtext": "Residenzschloss Arolsen",
+    "autobahn": "A44",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 28.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "burg",
+    "ort": "Bad Arolsen",
+    "koordinaten_schild": {
+      "lat": 51.41616,
+      "lng": 9.1604,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.3808,
+      "lng": 9.0219
+    },
+    "beschreibung": "Das Residenzschloss Arolsen in Bad Arolsen war die Residenz der Fürsten von Waldeck und Pyrmont. Die barocke Dreiflügelanlage wurde im frühen 18. Jahrhundert nach dem Vorbild von Versailles erbaut, und rund um das Schloss entstand eine planmäßig angelegte Residenzstadt mit breiten Alleen.\n\nBei Führungen sieht man prächtige Räume aus Barock und Klassizismus, darunter den Steinernen Saal und Wohnräume der fürstlichen Familie, die das Schloss bis heute bewohnt. Zum Schloss gehören ein Park und lange Alleen. In der Stadt erinnern Museen an den Bildhauer Christian Daniel Rauch und den Maler Wilhelm von Kaulbach, die beide aus Arolsen stammen.\n\nBad Arolsen ist außerdem Sitz der Arolsen Archives, des weltweit umfassendsten Archivs zu den Opfern der nationalsozialistischen Verfolgung. Für das Schloss sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Residenzschloss Arolsen“ steht laut unserer Quelle an der A44 bei Kilometer 28,5 in Fahrtrichtung Westen. Von der Autobahn bis Bad Arolsen sind es nach unserer Schätzung rund 18 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 18,
+    "abstecher_min": 19,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Bad_Arolsen%2C_Residenzschloss.jpg/1920px-Bad_Arolsen%2C_Residenzschloss.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bad_Arolsen,_Residenzschloss.jpg",
+      "urheber": "Varus111",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Residenzschloss Arolsen (Bad Arolsen, Residenzschloss)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Residenzschloss Arolsen",
+        "url": "https://de.wikipedia.org/wiki/Residenzschloss_Arolsen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1281",
+    "slug": "naturpark-habichtswald",
+    "titel": "Naturpark Habichtswald",
+    "schildtext": "Naturpark Habichtswald",
+    "autobahn": "A44",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 34.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "natur",
+    "ort": "Habichtswald",
+    "koordinaten_schild": {
+      "lat": 51.321,
+      "lng": 9.28412,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.2,
+      "lng": 9.25
+    },
+    "beschreibung": "Der Naturpark Habichtswald liegt im Landkreis Kassel, in der Stadt Kassel und im Schwalm-Eder-Kreis. Er wurde 1962 gegründet und umfasst gut 470 Quadratkilometer. Seinen Namen hat er vom Habichtswald, einem bewaldeten Bergland westlich von Kassel.\n\nDie Landschaft ist vulkanischen Ursprungs. Basaltkuppen, Wälder, Wiesen und kleine Seen prägen das Bild. Am Osthang des Habichtswalds liegt der Bergpark Wilhelmshöhe mit dem Herkules, der zum UNESCO-Welterbe gehört. Im Naturpark gibt es außerdem Burgruinen, Aussichtstürme, zahlreiche kleine Dörfer und viele Wanderwege.\n\nFür einen Abstecher eignen sich Wanderungen auf dem Habichtswaldsteig, einem Premiumwanderweg, oder ein Besuch des Bergparks. Von vielen Kuppen hat man einen weiten Blick über das Kasseler Becken. Man sollte einen halben Tag einplanen.\n\nDie braune Tafel für „Naturpark Habichtswald“ steht laut unserer Quelle an der A44 bei Kilometer 34,2 in Fahrtrichtung Osten. Von der Autobahn bis Habichtswald sind es nach unserer Schätzung rund 18 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 18,
+    "abstecher_min": 22,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Ruine_schauenburg_landschaftsthrone_ds_01_10_2011.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Ruine_schauenburg_landschaftsthrone_ds_01_10_2011.jpg",
+      "urheber": "Dirk Schmidt (Celsius auf Wikivoyage)",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Naturpark Habichtswald (Ruine schauenburg landschaftsthrone ds 01 10 2011)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Naturpark Habichtswald",
+        "url": "https://de.wikipedia.org/wiki/Naturpark_Habichtswald"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1282",
+    "slug": "tierpark-sababurg",
+    "titel": "Tierpark Sababurg",
+    "schildtext": "Tierpark Sababurg",
+    "autobahn": "A44",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 36.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "natur",
+    "ort": "Hofgeismar-Sababurg",
+    "koordinaten_schild": {
+      "lat": 51.37568,
+      "lng": 9.27383,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.5453,
+      "lng": 9.5353
+    },
+    "beschreibung": "Der Tierpark Sababurg liegt an der Sababurg im Reinhardswald im Landkreis Kassel. Er wurde 1571 als Tiergarten der Landgrafen von Hessen-Kassel angelegt und gilt als einer der ältesten Tiergärten Europas.\n\nAuf einem weitläufigen Gelände leben vor allem Tiere, die in Europa heimisch sind oder früher heimisch waren, darunter Wisente, Wildpferde, Elche, Wölfe, Luchse und alte Haustierrassen. Die Gehege sind großzügig und in die Landschaft eingebettet. Für Kinder gibt es einen Streichelzoo und Spielplätze.\n\nÜber dem Tierpark steht die Sababurg, die als Dornröschenschloss bekannt ist. Die Burg aus dem 14. Jahrhundert soll die Brüder Grimm zum Märchen Dornröschen inspiriert haben und beherbergt heute ein Hotel. Ganz in der Nähe liegt der Urwald Sababurg mit uralten Eichen und Buchen. Für Tierpark und Burg sollte man einen halben Tag einplanen.\n\nDie braune Tafel für „Tierpark Sababurg“ steht laut unserer Quelle an der A44 bei Kilometer 36,8 in Fahrtrichtung Osten. Von der Autobahn bis Hofgeismar-Sababurg sind es nach unserer Schätzung rund 41 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 41,
+    "abstecher_min": 36,
+    "abstecher_index": 1,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Tierpark_Sababurg_Wildpark.jpg/1920px-Tierpark_Sababurg_Wildpark.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Tierpark_Sababurg_Wildpark.jpg",
+      "urheber": "Presse03",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Tierpark Sababurg (Tierpark Sababurg Wildpark)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Tierpark Sababurg",
+        "url": "https://de.wikipedia.org/wiki/Tierpark_Sababurg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1283",
+    "slug": "kloster-germerode-und-bergwildpark-meissner",
+    "titel": "Kloster Germerode und Bergwildpark Meißner",
+    "schildtext": "Bergwildpark/Kloster · Meißner-Germerode",
+    "autobahn": "A44",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 233.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "kirche",
+    "ort": "Meißner-Germerode",
+    "koordinaten_schild": {
+      "lat": 51.20054,
+      "lng": 9.74392,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.1936,
+      "lng": 9.9024
+    },
+    "beschreibung": "Germerode ist ein Ortsteil der Gemeinde Meißner im Werra-Meißner-Kreis, am Fuß des Hohen Meißners. Hier steht das frühere Kloster Germerode, ein Stift der Prämonstratenserinnen, das im 12. Jahrhundert gegründet wurde. Die romanische Klosterkirche ist gut erhalten und gehört zu den bedeutendsten romanischen Bauten in Nordhessen.\n\nDie Kirche ist eine dreischiffige Basilika mit Emporen, schlicht und eindrucksvoll. Heute wird sie von der evangelischen Gemeinde genutzt, und im Sommer finden Konzerte statt. Von den übrigen Klostergebäuden ist nur wenig erhalten.\n\nGleich in der Nähe liegt der Bergwildpark Meißner. In großen Gehegen am Hang leben heimische Tiere wie Rot- und Damwild, Wildschweine, Luchse und Wölfe. Wege führen durch den Park und weiter auf den Hohen Meißner. Für Kirche und Wildpark sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Kloster Germerode und Bergwildpark Meißner“ steht laut unserer Quelle an der A44 bei Kilometer 233,5 in Fahrtrichtung Osten. Von der Autobahn bis Meißner-Germerode sind es nach unserer Schätzung rund 16 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 16,
+    "abstecher_min": 15,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/KlosterGermerodeKonvent.JPG/1920px-KlosterGermerodeKonvent.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:KlosterGermerodeKonvent.JPG",
+      "urheber": "YPS",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Kloster Germerode (KlosterGermerodeKonvent)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Kloster Germerode",
+        "url": "https://de.wikipedia.org/wiki/Kloster_Germerode"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1284",
+    "slug": "hoher-meissner-heimat-der-frau-holle",
+    "titel": "Hoher Meißner – Heimat der Frau Holle",
+    "schildtext": "Hoher Meißner · Heimat der Frau Holle",
+    "autobahn": "A44",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 239.9
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 245.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "natur",
+    "ort": "Berkatal",
+    "koordinaten_schild": {
+      "lat": 51.20054,
+      "lng": 9.74392,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.2282,
+      "lng": 9.8633
+    },
+    "beschreibung": "Der Hohe Meißner ist ein Bergmassiv im Werra-Meißner-Kreis in Nordhessen, mit gut 750 Metern Höhe. Er gilt als Heimat der Frau Holle aus dem Märchen der Brüder Grimm. Auf dem Plateau liegt der Frau-Holle-Teich, und der Sage nach schüttelt die Frau Holle hier ihre Betten aus, wenn es schneit.\n\nDer Meißner ist ein Basaltberg mit einer weiten Hochfläche, auf der Wiesen, Moore und Wälder liegen. Früher wurde hier Braunkohle abgebaut, und an einigen Stellen ist die Erde noch warm, weil Kohle im Untergrund schwelt. Die Kitzkammer, eine Felswand aus säulenförmigem Basalt, ist ein besonderes Naturdenkmal. Im Winter wird auf dem Meißner Ski gefahren.\n\n1913 trafen sich hier Tausende junge Menschen zum Ersten Freideutschen Jugendtag, ein bedeutendes Ereignis der Jugendbewegung. Für Wanderungen auf dem Plateau sollte man einen halben Tag einplanen.\n\nAn der A44 gibt es laut unserer Quelle zwei Tafeln für „Hoher Meißner – Heimat der Frau Holle“: bei Kilometer 239,9 in Fahrtrichtung Westen und bei Kilometer 245,4 in Fahrtrichtung Osten. Von der Autobahn bis Berkatal sind es nach unserer Schätzung rund 18 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 18,
+    "abstecher_min": 23,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Der_Hohe_Mei%C3%9Fner_vom_Bilstein_von_NNW.jpg/1920px-Der_Hohe_Mei%C3%9Fner_vom_Bilstein_von_NNW.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Der_Hohe_Mei%C3%9Fner_vom_Bilstein_von_NNW.jpg",
+      "urheber": "Heinrich Stürzl",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Hoher Meißner (Der Hohe Meißner vom Bilstein von NNW)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Hoher Meißner",
+        "url": "https://de.wikipedia.org/wiki/Hoher_Mei%C3%9Fner"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1285",
+    "slug": "waldecker-land",
+    "titel": "Waldecker Land",
+    "schildtext": "Waldecker Land",
+    "autobahn": "A44",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 50.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "natur",
+    "ort": "Waldecker Land",
+    "koordinaten_schild": {
+      "lat": 51.40813,
+      "lng": 9.16884,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.25,
+      "lng": 8.9
+    },
+    "beschreibung": "Das Waldecker Land ist eine Region im westlichen Nordhessen. Sie umfasst im Wesentlichen das Gebiet des früheren Fürstentums Waldeck, das bis 1929 ein eigenständiger Staat war. Hauptorte sind Korbach, Bad Arolsen und Bad Wildungen.\n\nDie Landschaft ist abwechslungsreich, mit bewaldeten Höhen, Tälern, Fachwerkdörfern und Seen. Mittelpunkt ist der Edersee, einer der größten Stauseen Deutschlands, über dem das Schloss Waldeck thront, die Stammburg der Fürsten. Am Südufer liegt der Nationalpark Kellerwald-Edersee. Bad Wildungen ist ein bekannter Kurort, und im Westen schließt das Hochsauerland mit Willingen an.\n\nFür einen Abstecher eignen sich eine Schifffahrt auf dem Edersee, ein Besuch von Schloss Waldeck, eine Wanderung im Nationalpark oder ein Bummel durch Korbach mit seiner Altstadt. Man sollte mindestens einen Tag einplanen.\n\nDie braune Tafel für „Waldecker Land“ steht laut unserer Quelle an der A44 bei Kilometer 50,2 in Fahrtrichtung Osten. Von der Autobahn bis Waldecker Land sind es nach unserer Schätzung rund 43 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 43,
+    "abstecher_min": 37,
+    "abstecher_index": 1,
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Waldecker Land",
+        "url": "https://de.wikipedia.org/wiki/Waldecker_Land"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
   }
 ]
