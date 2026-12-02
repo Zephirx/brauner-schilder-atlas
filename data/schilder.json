@@ -70282,5 +70282,786 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1259",
+    "slug": "modemuseum-schloss-meyenburg",
+    "titel": "Modemuseum Schloss Meyenburg",
+    "schildtext": "Modemuseum Schloss Meyenburg",
+    "autobahn": "A24",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 148
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 156.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "museum",
+    "ort": "Meyenburg",
+    "koordinaten_schild": {
+      "lat": 53.25522,
+      "lng": 12.16517,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.3163,
+      "lng": 12.2428
+    },
+    "beschreibung": "Schloss Meyenburg steht in der kleinen Landstadt Meyenburg im Norden der Prignitz. Es war über Jahrhunderte Sitz der Adelsfamilie von Rohr und wurde im 19. Jahrhundert im Stil der Neorenaissance umgebaut. Rund um das Schloss liegt ein Park mit alten Bäumen.\n\nHeute beherbergt das Schloss vor allem ein Modemuseum. Grundlage ist eine große private Sammlung von Kleidern, Accessoires und Schmuck aus dem 20. Jahrhundert. Gezeigt wird, wie sich die Mode von der Zeit um 1900 über die Zwanzigerjahre und die Nachkriegszeit bis in die Siebzigerjahre veränderte: Abendkleider, Kostüme, Hüte, Schuhe und Handtaschen. In wechselnden Ausstellungen werden einzelne Themen vertieft.\n\nDaneben gibt es Räume zur Geschichte des Schlosses und der Familie von Rohr. Für Modeinteressierte ist Meyenburg ein ungewöhnliches Ziel abseits der großen Städte. Für den Besuch sollte man ein bis zwei Stunden einplanen.\n\nAn der A24 gibt es laut unserer Quelle zwei Tafeln für „Modemuseum Schloss Meyenburg“: bei Kilometer 148 in Fahrtrichtung Osten und bei Kilometer 156,5 in Fahrtrichtung Westen. Von der Autobahn bis Meyenburg sind es nach unserer Schätzung rund 14 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 14,
+    "abstecher_min": 12,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Meyenburg.jpg/1920px-Meyenburg.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Meyenburg.jpg",
+      "urheber": "User:Kolossos",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Schloss Meyenburg (Meyenburg)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Schloss Meyenburg",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Meyenburg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1260",
+    "slug": "schloss-wolfshagen",
+    "titel": "Schloss Wolfshagen",
+    "schildtext": "Schloss Wolfshagen",
+    "autobahn": "A24",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 149
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "burg",
+    "ort": "Groß Pankow-Wolfshagen",
+    "koordinaten_schild": {
+      "lat": 53.27411,
+      "lng": 12.09993,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.149,
+      "lng": 12.0093
+    },
+    "beschreibung": "Schloss Wolfshagen steht im gleichnamigen Ortsteil der Gemeinde Groß Pankow, etwa acht Kilometer westlich von Pritzwalk. Es liegt an der Stepenitz, einem der naturnahesten Flüsse Brandenburgs, umgeben von einem Landschaftspark.\n\nDas Schloss war lange Sitz der Familie von Blumenthal und wurde im 18. und 19. Jahrhundert umgebaut. Heute ist darin ein Museum untergebracht, das die Wohnkultur des Landadels zeigt, mit Möbeln, Gemälden und Gebrauchsgegenständen. Ein Schwerpunkt ist eine Sammlung von Porzellan und Fayencen. Wechselnde Ausstellungen und Konzerte ergänzen das Angebot.\n\nDer Park lädt zu einem Spaziergang an der Stepenitz ein, und Rad- und Wanderwege führen durch die ruhige Landschaft der Prignitz. Für Reisende auf der A24 ist Wolfshagen ein angenehmer Halt, für den man ein bis zwei Stunden einplanen sollte.\n\nDie braune Tafel für „Schloss Wolfshagen“ steht laut unserer Quelle an der A24 bei Kilometer 149 in Fahrtrichtung Westen. Von der Autobahn bis Groß Pankow-Wolfshagen sind es nach unserer Schätzung rund 19 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 19,
+    "abstecher_min": 23,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Prignitz_07-13_img03_Schloss_Wolfshagen.jpg/1920px-Prignitz_07-13_img03_Schloss_Wolfshagen.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Prignitz_07-13_img03_Schloss_Wolfshagen.jpg",
+      "urheber": "A.Savin",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Schloss Wolfshagen (Prignitz) (Prignitz 07 13 img03 Schloss Wolfshagen)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Schloss Wolfshagen (Prignitz)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Wolfshagen_(Prignitz)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1261",
+    "slug": "naturpark-stechlin-ruppiner-land",
+    "titel": "Naturpark Stechlin-Ruppiner Land",
+    "schildtext": "Naturpark Stechlin-Ruppiner Land",
+    "autobahn": "A24",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 149.5
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 223
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "natur",
+    "ort": "Ruppiner Land",
+    "koordinaten_schild": {
+      "lat": 52.9279,
+      "lng": 12.70795,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.1037,
+      "lng": 13.0501
+    },
+    "beschreibung": "Der Naturpark Stechlin-Ruppiner Land ist ein Großschutzgebiet im Norden Brandenburgs. Er ist nach dem Großen Stechlinsee und der historischen Landschaft Ruppiner Land benannt und gehört zu den seenreichsten Gegenden Deutschlands.\n\nDer Große Stechlinsee ist für sein besonders klares Wasser bekannt. Theodor Fontane machte ihn mit seinem Roman Der Stechlin berühmt. Ringsum liegen zahlreiche weitere Seen, verbunden durch Flüsse und Kanäle, dazu große Buchen- und Kiefernwälder, Moore und kleine Dörfer. Am Rand des Naturparks stehen Schloss Rheinsberg, in dem der junge Friedrich der Große lebte, und die Fontanestadt Neuruppin.\n\nFür einen Abstecher eignen sich Kanutouren auf den Seen, Radtouren, Wanderungen durch die Wälder oder ein Bad im klaren Wasser. Für den Naturpark sollte man mindestens einen ganzen Tag einplanen.\n\nAn der A24 gibt es laut unserer Quelle zwei Tafeln für „Naturpark Stechlin-Ruppiner Land“: bei Kilometer 149,5 in Fahrtrichtung Osten und bei Kilometer 223 in Fahrtrichtung Westen. Von der Autobahn bis Ruppiner Land sind es nach unserer Schätzung rund 47 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 47,
+    "abstecher_min": 48,
+    "abstecher_index": 1,
+    "besuchsdauer": "ein Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Peetschsee_2021-06-17_48.jpg/1920px-Peetschsee_2021-06-17_48.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Peetschsee_2021-06-17_48.jpg",
+      "urheber": "Leonhard Lenz",
+      "lizenz": "CC0",
+      "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt": "Foto: Naturpark Stechlin-Ruppiner Land (Peetschsee 2021 06 17 48)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Naturpark Stechlin-Ruppiner Land",
+        "url": "https://de.wikipedia.org/wiki/Naturpark_Stechlin-Ruppiner_Land"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1262",
+    "slug": "archaeologischer-park-freyenstein",
+    "titel": "Archäologischer Park Freyenstein",
+    "schildtext": "Freyenstein Archäologischer Park",
+    "autobahn": "A24",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 158
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "museum",
+    "ort": "Wittstock-Freyenstein",
+    "koordinaten_schild": {
+      "lat": 53.21585,
+      "lng": 12.24147,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.2872,
+      "lng": 12.3539
+    },
+    "beschreibung": "Freyenstein ist ein kleiner Ort im Norden der Prignitz und gehört seit 2003 zur Stadt Wittstock. Vor den Toren des heutigen Ortes liegt eine archäologische Besonderheit: eine mittelalterliche Stadt, die im 13. Jahrhundert gegründet und schon bald wieder aufgegeben wurde.\n\nDie Bewohner zogen an eine andere Stelle, und die alte Stadt verschwand unter Feldern und Wiesen. Weil sie danach nicht überbaut wurde, blieben ihre Spuren im Boden erhalten. Archäologen haben Straßen, Hausgrundrisse, Brunnen und die Stadtmauer ausgegraben. Im Archäologischen Park sind Teile davon sichtbar gemacht, und rekonstruierte Häuser zeigen, wie die Menschen damals lebten.\n\nIm heutigen Freyenstein stehen außerdem ein Altes und ein Neues Schloss, ein Renaissancebau mit Park. Für den Archäologischen Park und einen Rundgang sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Archäologischer Park Freyenstein“ steht laut unserer Quelle an der A24 bei Kilometer 158 in Fahrtrichtung Westen. Von der Autobahn bis Wittstock-Freyenstein sind es nach unserer Schätzung rund 19 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 19,
+    "abstecher_min": 20,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Freyenstein",
+        "url": "https://de.wikipedia.org/wiki/Freyenstein"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1263",
+    "slug": "museumsfabrik-pritzwalk",
+    "titel": "Museumsfabrik Pritzwalk",
+    "schildtext": "Museumsfabrik Pritzwalk",
+    "autobahn": "A24",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 161.3
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 164.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "museum",
+    "ort": "Pritzwalk",
+    "koordinaten_schild": {
+      "lat": 53.204,
+      "lng": 12.26403,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.1524,
+      "lng": 12.1799
+    },
+    "beschreibung": "Die Museumsfabrik in Pritzwalk ist das stadt- und kulturhistorische Museum der Stadt. Bis 2017 hieß sie Stadt- und Brauereimuseum, denn sie ist in den Gebäuden einer früheren Brauerei untergebracht. Pritzwalk liegt im Landkreis Prignitz im Nordwesten Brandenburgs.\n\nDie Ausstellung erzählt die Geschichte der Stadt und der Prignitz, von der Ur- und Frühgeschichte bis in die jüngere Vergangenheit. Ein Schwerpunkt liegt auf dem Handwerk und der Industrie, die Pritzwalk geprägt haben, etwa der Tuchmacherei und dem Bierbrauen. In den alten Brauereiräumen sieht man Geräte und Maschinen, und Mitmachstationen machen den Besuch auch für Kinder interessant.\n\nPritzwalk selbst hat eine kleine Altstadt mit der Marienkirche, einer großen Backsteinkirche. Kloster Heiligengrabe und Schloss Wolfshagen liegen in der Nähe. Für das Museum sollte man ein bis zwei Stunden einplanen.\n\nAn der A24 gibt es laut unserer Quelle zwei Tafeln für „Museumsfabrik Pritzwalk“: bei Kilometer 161,3 in Fahrtrichtung Osten und bei Kilometer 164,5 in Fahrtrichtung Westen. Von der Autobahn bis Pritzwalk sind es nach unserer Schätzung rund 15 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 15,
+    "abstecher_min": 14,
+    "abstecher_index": 3,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Pritzwalk_Stadt-_und_Brauereimuseum.JPG/1920px-Pritzwalk_Stadt-_und_Brauereimuseum.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Pritzwalk_Stadt-_und_Brauereimuseum.JPG",
+      "urheber": "Kvikk",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Museumsfabrik Pritzwalk (Pritzwalk Stadt  und Brauereimuseum)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Museumsfabrik Pritzwalk",
+        "url": "https://de.wikipedia.org/wiki/Museumsfabrik_Pritzwalk"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1264",
+    "slug": "kloster-stift-zum-heiligengrabe",
+    "titel": "Kloster Stift zum Heiligengrabe",
+    "schildtext": "Kloster Stift zum Heiligengrabe",
+    "autobahn": "A24",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 165.5
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 171.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "kirche",
+    "ort": "Heiligengrabe",
+    "koordinaten_schild": {
+      "lat": 53.16741,
+      "lng": 12.36844,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.1415,
+      "lng": 12.3512
+    },
+    "beschreibung": "Das Kloster Stift zum Heiligengrabe liegt im gleichnamigen Ort im Landkreis Ostprignitz-Ruppin, direkt an der A24. Es wurde Ende des 13. Jahrhunderts gegründet und war ursprünglich ein Kloster der Zisterzienserinnen. Nach der Reformation wurde es ein evangelisches Damenstift, und bis heute lebt hier eine Gemeinschaft von Frauen.\n\nDie Anlage ist eine der am besten erhaltenen mittelalterlichen Klosteranlagen in Brandenburg. Zu ihr gehören die Klosterkirche, der Kreuzgang, Wohngebäude und die Heiliggrabkapelle, die dem Kloster seinen Namen gab. Sie war Ziel einer Wallfahrt und ist ein besonders schöner Bau der Backsteingotik. Ein Museum erzählt die Geschichte des Klosters und des Stifts.\n\nRund um das Kloster liegen Gärten und ein Park. Heute gibt es hier auch Tagungen, Konzerte und Übernachtungsmöglichkeiten. Für einen Besuch sollte man ein bis zwei Stunden einplanen.\n\nAn der A24 gibt es laut unserer Quelle zwei Tafeln für „Kloster Stift zum Heiligengrabe“: bei Kilometer 165,5 in Fahrtrichtung Osten und bei Kilometer 171,5 in Fahrtrichtung Westen. Von der Autobahn bis Heiligengrabe sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Heiligengrabe%2C_Kloster_Stift_zum_Heiligengrabe%2C_Abtei_--_2017_--_0110.jpg/1920px-Heiligengrabe%2C_Kloster_Stift_zum_Heiligengrabe%2C_Abtei_--_2017_--_0110.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Heiligengrabe,_Kloster_Stift_zum_Heiligengrabe,_Abtei_--_2017_--_0110.jpg",
+      "urheber": "Dietmar Rabich",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Kloster Stift zum Heiligengrabe (Heiligengrabe, Kloster Stift zum Heiligengrabe, Abtei   2017   0110)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Kloster Stift zum Heiligengrabe",
+        "url": "https://de.wikipedia.org/wiki/Kloster_Stift_zum_Heiligengrabe"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1265",
+    "slug": "neustaedter-gestuete",
+    "titel": "Neustädter Gestüte",
+    "schildtext": "Neustädter Gestüte",
+    "autobahn": "A24",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 177
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "natur",
+    "ort": "Neustadt (Dosse)",
+    "koordinaten_schild": {
+      "lat": 52.96792,
+      "lng": 12.63455,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.8615,
+      "lng": 12.4191
+    },
+    "beschreibung": "Neustadt an der Dosse im Landkreis Ostprignitz-Ruppin ist seit Jahrhunderten ein Zentrum der Pferdezucht. Hier liegt das Brandenburgische Haupt- und Landgestüt, das auf ein Gestüt zurückgeht, das König Friedrich Wilhelm II. im späten 18. Jahrhundert gründete. Es gehört zu den größten und ältesten Gestüten Deutschlands.\n\nDie Anlage umfasst das Hauptgestüt, in dem Stuten und Fohlen gezüchtet werden, und das Landgestüt mit den Hengsten. Die klassizistischen Stallungen, Reithallen und Wohnhäuser bilden ein eindrucksvolles Ensemble inmitten weiter Weiden. Auf dem Gelände kann man spazieren gehen und die Pferde auf den Koppeln beobachten.\n\nBekannt sind die Hengstparaden im Herbst, bei denen Hengste und Gespanne in Vorführungen gezeigt werden, sowie Reitturniere und Feste. Für einen Besuch des Gestüts sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Neustädter Gestüte“ steht laut unserer Quelle an der A24 bei Kilometer 177 in Fahrtrichtung Osten. Von der Autobahn bis Neustadt (Dosse) sind es nach unserer Schätzung rund 34 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 34,
+    "abstecher_min": 31,
+    "abstecher_index": 2,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Brandenburgisches_Haupt-_und_Landgest%C3%BCt.jpg/1920px-Brandenburgisches_Haupt-_und_Landgest%C3%BCt.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Brandenburgisches_Haupt-_und_Landgest%C3%BCt.jpg",
+      "urheber": "Valeriya Baltieri",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Brandenburgisches Haupt- und Landgestüt Neustadt/Dosse (Brandenburgisches Haupt  und Landgestüt)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Brandenburgisches Haupt- und Landgestüt Neustadt/Dosse",
+        "url": "https://de.wikipedia.org/wiki/Brandenburgisches_Haupt-_und_Landgest%C3%BCt_Neustadt%2FDosse"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1266",
+    "slug": "historischer-stadtkern-kyritz",
+    "titel": "Historischer Stadtkern Kyritz",
+    "schildtext": "Historischer Stadtkern Kyritz",
+    "autobahn": "A24",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 178
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 194.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "stadt",
+    "ort": "Kyritz",
+    "koordinaten_schild": {
+      "lat": 53.01431,
+      "lng": 12.58289,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.9422,
+      "lng": 12.3972
+    },
+    "beschreibung": "Kyritz ist eine Kleinstadt im Landkreis Ostprignitz-Ruppin mit etwa 9000 Einwohnern. Scherzhaft wird sie Kyritz an der Knatter genannt, nach dem Geräusch der Mühlen, die früher am Fluss Jäglitz klapperten. Die Stadt geht auf slawische Wurzeln zurück und wurde ab dem 12. Jahrhundert zur deutschen Stadt.\n\nKyritz gehört zur Arbeitsgemeinschaft der Städte mit historischen Stadtkernen in Brandenburg. Rund um den Marktplatz stehen Fachwerkhäuser und Bürgerhäuser aus mehreren Jahrhunderten, dazu das Rathaus und die große Marienkirche. Teile der Stadtmauer sind erhalten. Der mittelalterliche Grundriss ist noch gut zu erkennen.\n\nNördlich der Stadt liegen die Kyritzer Seen, eine Kette von Seen mit Badestellen und Wegen am Ufer. Für Reisende auf der A24 ist ein Bummel durch die Altstadt ein kurzer, angenehmer Halt. Man sollte etwa eine Stunde einplanen.\n\nAn der A24 gibt es laut unserer Quelle zwei Tafeln für „Historischer Stadtkern Kyritz“: bei Kilometer 178 in Fahrtrichtung Osten und bei Kilometer 194,5 in Fahrtrichtung Westen. Von der Autobahn bis Kyritz sind es nach unserer Schätzung rund 28 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 28,
+    "abstecher_min": 24,
+    "abstecher_index": 2,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/00_3909_Kyritz_-_Marktplatz.jpg/1920px-00_3909_Kyritz_-_Marktplatz.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:00_3909_Kyritz_-_Marktplatz.jpg",
+      "urheber": "W. Bulach",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Kyritz (00 3909 Kyritz   Marktplatz)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Kyritz",
+        "url": "https://de.wikipedia.org/wiki/Kyritz"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1267",
+    "slug": "museum-des-dreissigjaehrigen-krieges-wittstock",
+    "titel": "Museum des Dreißigjährigen Krieges Wittstock",
+    "schildtext": "Museum Dreißigjähriger Krieg · Wittstock/Dosse",
+    "autobahn": "A24",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 180
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "museum",
+    "ort": "Wittstock/Dosse",
+    "koordinaten_schild": {
+      "lat": 53.13408,
+      "lng": 12.45548,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.1593,
+      "lng": 12.4857
+    },
+    "beschreibung": "Wittstock an der Dosse ist eine Stadt im Landkreis Ostprignitz-Ruppin. Im Turm der Alten Bischofsburg, einer spätmittelalterlichen Burg der Bischöfe von Havelberg, befindet sich das Museum des Dreißigjährigen Krieges. Es erstreckt sich über sieben Stockwerke.\n\n1636 fand bei Wittstock eine der großen Schlachten des Dreißigjährigen Krieges statt, in der schwedische Truppen ein kaiserlich-sächsisches Heer besiegten. Das Museum zeigt, wie dieser Krieg Deutschland verwüstete und das Leben der Menschen veränderte. 2007 wurde in der Nähe ein Massengrab mit gefallenen Soldaten der Schlacht entdeckt; die Funde haben viel über das Leben und Sterben der Söldner verraten.\n\nDie Altstadt von Wittstock ist fast vollständig von einer mittelalterlichen Stadtmauer umgeben, einer der am besten erhaltenen in Norddeutschland. Die Marienkirche ist ein großer Backsteinbau. Für Museum und Stadt sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Museum des Dreißigjährigen Krieges Wittstock“ steht laut unserer Quelle an der A24 bei Kilometer 180 in Fahrtrichtung Westen. Von der Autobahn bis Wittstock/Dosse sind es nach unserer Schätzung rund 11 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 11,
+    "abstecher_min": 12,
+    "abstecher_index": 3,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Alte_Bischofsburg_-_panoramio_%285%29.jpg/1920px-Alte_Bischofsburg_-_panoramio_%285%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Alte_Bischofsburg_-_panoramio_(5).jpg",
+      "urheber": "Thomas Tunsch",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Museum des Dreißigjährigen Krieges (Alte Bischofsburg   panoramio (5))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Museum des Dreißigjährigen Krieges",
+        "url": "https://de.wikipedia.org/wiki/Museum_des_Drei%C3%9Figj%C3%A4hrigen_Krieges"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1268",
+    "slug": "ruppiner-land",
+    "titel": "Ruppiner Land",
+    "schildtext": "Ruppiner Land",
+    "autobahn": "A24",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 188
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "natur",
+    "ort": "Ruppiner Land",
+    "koordinaten_schild": {
+      "lat": 52.90328,
+      "lng": 12.74157,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.95,
+      "lng": 12.85
+    },
+    "beschreibung": "Das Ruppiner Land ist eine historische Landschaft im Nordwesten Brandenburgs rund um die Städte Neuruppin, Rheinsberg und Gransee. Es geht auf die frühere Grafschaft Ruppin zurück, deren Grafen hier bis ins 16. Jahrhundert herrschten.\n\nDie Landschaft ist von Seen, Wäldern, Feldern und kleinen Dörfern geprägt. Der Ruppiner See zieht sich in einer langen Rinne von Neuruppin bis Altfriesack, und im Norden liegen die Rheinsberger Seen und der Große Stechlinsee. Theodor Fontane, der in Neuruppin geboren wurde, beschrieb die Gegend in seinen Wanderungen durch die Mark Brandenburg. Schloss Rheinsberg, wo der junge Friedrich der Große lebte, ist ein Höhepunkt.\n\nFür einen Abstecher eignen sich eine Schifffahrt auf dem Ruppiner See, eine Radtour, ein Besuch in Neuruppin oder in Rheinsberg. Die Region ist ruhig und eignet sich gut zum Erholen.\n\nDie braune Tafel für „Ruppiner Land“ steht laut unserer Quelle an der A24 bei Kilometer 188 in Fahrtrichtung Osten. Von der Autobahn bis Ruppiner Land sind es nach unserer Schätzung rund 12 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 12,
+    "abstecher_min": 18,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/30/UTafel_A24_Ruppiner_Land.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:UTafel_A24_Ruppiner_Land.jpg",
+      "urheber": "Doris Antony , Berlin",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Ruppiner Land (UTafel A24 Ruppiner Land)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Ruppiner Land",
+        "url": "https://de.wikipedia.org/wiki/Ruppiner_Land"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1269",
+    "slug": "fontanestadt-neuruppin",
+    "titel": "Fontanestadt Neuruppin",
+    "schildtext": "Historischer Stadtkern Neuruppin",
+    "autobahn": "A24",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 200.5
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 215
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "stadt",
+    "ort": "Neuruppin",
+    "koordinaten_schild": {
+      "lat": 52.90079,
+      "lng": 12.74435,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.9249,
+      "lng": 12.8053
+    },
+    "beschreibung": "Neuruppin ist die Kreisstadt des Landkreises Ostprignitz-Ruppin und liegt am Ufer des Ruppiner Sees. Hier wurden zwei berühmte Söhne Preußens geboren: der Baumeister Karl Friedrich Schinkel 1781 und der Schriftsteller Theodor Fontane 1819. Die Stadt nennt sich deshalb Fontanestadt.\n\nNach einem großen Brand im Jahr 1787 wurde Neuruppin planmäßig neu aufgebaut, mit breiten, geraden Straßen, großen Plätzen und einheitlichen klassizistischen Häusern. Diese Anlage ist bis heute erhalten und macht die Stadt zu einem besonderen Beispiel preußischer Stadtplanung. Die Klosterkirche aus dem 13. Jahrhundert steht direkt am See, und Denkmäler erinnern an Fontane und Schinkel.\n\nIm Museum Neuruppin erfährt man mehr über die Stadtgeschichte und die berühmten Neuruppiner Bilderbogen. Am Seeufer lädt eine Promenade zum Spazieren ein. Für einen Rundgang sollte man etwa zwei Stunden einplanen.\n\nAn der A24 gibt es laut unserer Quelle zwei Tafeln für „Fontanestadt Neuruppin“: bei Kilometer 200,5 in Fahrtrichtung Osten und bei Kilometer 215 in Fahrtrichtung Westen. Von der Autobahn bis Neuruppin sind es nach unserer Schätzung rund 7 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 7,
+    "abstecher_min": 12,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Neuruppin_Anleger_und_Parzival_asv2023-11.jpg/1920px-Neuruppin_Anleger_und_Parzival_asv2023-11.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Neuruppin_Anleger_und_Parzival_asv2023-11.jpg",
+      "urheber": "A.Savin",
+      "lizenz": "FAL",
+      "lizenz_url": "https://artlibre.org/licence/lal/en",
+      "alt": "Foto: Neuruppin (Neuruppin Anleger und Parzival asv2023 11)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Neuruppin",
+        "url": "https://de.wikipedia.org/wiki/Neuruppin"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1270",
+    "slug": "brandenburg-preussen-museum-wustrau",
+    "titel": "Brandenburg-Preußen Museum Wustrau",
+    "schildtext": "Brandenburg-Preußen Museum Wustrau",
+    "autobahn": "A24",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 209
+      },
+      {
+        "richtung": "Richtung Westen",
+        "km": 231
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "museum",
+    "ort": "Fehrbellin-Wustrau",
+    "koordinaten_schild": {
+      "lat": 52.83411,
+      "lng": 12.79141,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.8479,
+      "lng": 12.864
+    },
+    "beschreibung": "Das Brandenburg-Preußen Museum in Wustrau am Südende des Ruppiner Sees ist ein privates Museum zur brandenburgisch-preußischen Geschichte. Es wurde im September 2000 eröffnet.\n\nDie Ausstellung führt durch rund 500 Jahre Geschichte, von den Anfängen der Hohenzollern in der Mark Brandenburg über das Königreich Preußen bis zu dessen Ende im 20. Jahrhundert. Mit Gemälden, Dokumenten, Uniformen, Möbeln und Modellen werden Herrscher, Kriege, Reformen und das Leben der Menschen anschaulich dargestellt. Wechselnde Sonderausstellungen vertiefen einzelne Themen.\n\nWustrau selbst ist ein kleines Dorf, das mit dem preußischen Reitergeneral Hans Joachim von Zieten verbunden ist, der hier lebte und begraben ist. Am Ufer des Ruppiner Sees kann man spazieren gehen. Für das Museum sollte man ein bis zwei Stunden einplanen.\n\nAn der A24 gibt es laut unserer Quelle zwei Tafeln für „Brandenburg-Preußen Museum Wustrau“: bei Kilometer 209 in Fahrtrichtung Osten und bei Kilometer 231 in Fahrtrichtung Westen. Von der Autobahn bis Fehrbellin-Wustrau sind es nach unserer Schätzung rund 9 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 9,
+    "abstecher_min": 10,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/BrandenburgPreussenMuseum.jpg/1920px-BrandenburgPreussenMuseum.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:BrandenburgPreussenMuseum.jpg",
+      "urheber": "MrsMyer in der Wikipedia auf Deutsch",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Brandenburg-Preußen Museum (BrandenburgPreussenMuseum)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Brandenburg-Preußen Museum",
+        "url": "https://de.wikipedia.org/wiki/Brandenburg-Preu%C3%9Fen_Museum"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1271",
+    "slug": "historischer-stadtkern-wusterhausen-dosse",
+    "titel": "Historischer Stadtkern Wusterhausen/Dosse",
+    "schildtext": "Historischer Stadtkern Wusterhausen/Dosse",
+    "autobahn": "A24",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 209
+      },
+      {
+        "richtung": "Richtung Osten",
+        "km": 210
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "stadt",
+    "ort": "Wusterhausen/Dosse",
+    "koordinaten_schild": {
+      "lat": 52.96901,
+      "lng": 12.63308,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.8907,
+      "lng": 12.4618
+    },
+    "beschreibung": "Wusterhausen an der Dosse ist eine kleine Gemeinde im Landkreis Ostprignitz-Ruppin. 1233 erhielt der Ort das Stadtrecht, und sein historischer Stadtkern ist bis heute erhalten. Er gehört zur Arbeitsgemeinschaft der Städte mit historischen Stadtkernen in Brandenburg.\n\nWahrzeichen ist die Kirche St. Peter und Paul, eine große Backsteinkirche, die zu den bedeutendsten Kirchen der Region gehört und eine wertvolle Ausstattung besitzt. Rund um die Kirche und den Marktplatz stehen Fachwerk- und Bürgerhäuser. Ein kleines Museum erzählt die Geschichte des Ortes. Am Ufer des Klempowsees, der direkt an den Ort grenzt, kann man spazieren gehen.\n\nWusterhausen ist ruhig und überschaubar. Die Neustädter Gestüte und das Ruppiner Land liegen in der Nähe. Für Reisende auf der A24 ist ein kurzer Rundgang eine angenehme Pause.\n\nAn der A24 gibt es laut unserer Quelle zwei Tafeln für „Historischer Stadtkern Wusterhausen/Dosse“: bei Kilometer 209 in Fahrtrichtung Westen und bei Kilometer 210 in Fahrtrichtung Osten. Von der Autobahn bis Wusterhausen/Dosse sind es nach unserer Schätzung rund 32 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 32,
+    "abstecher_min": 29,
+    "abstecher_index": 2,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/62/Wusterhausen-Dosse-Marktensemble_2007.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Wusterhausen-Dosse-Marktensemble_2007.jpg",
+      "urheber": "M.Schimpke at de.wikipedia",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Wusterhausen/Dosse (Wusterhausen Dosse Marktensemble 2007)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Wusterhausen/Dosse",
+        "url": "https://de.wikipedia.org/wiki/Wusterhausen%2FDosse"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1272",
+    "slug": "historischer-stadtkern-kremmen",
+    "titel": "Historischer Stadtkern Kremmen",
+    "schildtext": "Historischer Stadtkern Kremmen",
+    "autobahn": "A24",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 227.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Brandenburg",
+    "kategorie": "stadt",
+    "ort": "Kremmen",
+    "koordinaten_schild": {
+      "lat": 52.71728,
+      "lng": 12.97828,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 52.7605,
+      "lng": 13.0241
+    },
+    "beschreibung": "Kremmen ist eine Kleinstadt im Landkreis Oberhavel, nordwestlich von Berlin. Die Altstadt hat ihren mittelalterlichen Grundriss bewahrt und gehört zur Arbeitsgemeinschaft der Städte mit historischen Stadtkernen in Brandenburg. Die Nikolaikirche und der Marktplatz bilden ihren Mittelpunkt.\n\nEinzigartig ist das Scheunenviertel am Rand der Altstadt. Hier stehen Dutzende alte Scheunen aus Fachwerk und Backstein in Reihen nebeneinander. Sie wurden außerhalb der Stadt gebaut, damit ein Brand in den Scheunen nicht auf die Wohnhäuser übergreifen konnte. Heute sind viele Scheunen restauriert und beherbergen Gaststätten, Werkstätten, Galerien und Läden.\n\nIn der Nähe liegt der Kremmener Damm, an dem 1412 eine Schlacht zwischen Brandenburg und Pommern stattfand. Rund um Kremmen laden das Rhinluch und Seen zu Ausflügen ein. Für einen Bummel durch Altstadt und Scheunenviertel sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Historischer Stadtkern Kremmen“ steht laut unserer Quelle an der A24 bei Kilometer 227,4 in Fahrtrichtung Osten. Von der Autobahn bis Kremmen sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Kremmen-Markt-Rathaus-1.jpg/1920px-Kremmen-Markt-Rathaus-1.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Kremmen-Markt-Rathaus-1.jpg",
+      "urheber": "SchiDD",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Kremmen (Kremmen Markt Rathaus 1)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Kremmen",
+        "url": "https://de.wikipedia.org/wiki/Kremmen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
   }
 ]
