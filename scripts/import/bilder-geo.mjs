@@ -3,13 +3,16 @@
 // kennzeichnendes Wort aus Titel oder Ort enthält. Urheber und Lizenz kommen wie in bilder.mjs
 // aus den Commons-Metadaten; nur freie Lizenzen und Fotos ab 800 px Breite.
 // Regionen (Hinweis „Ziel ist eine Region“) werden übersprungen – ein Punktfoto wäre dort Zufall.
-// Aufruf: NODE_USE_ENV_PROXY=1 node scripts/import/bilder-geo.mjs [--radius 600] [--trocken]
+// Aufruf: NODE_USE_ENV_PROXY=1 node scripts/import/bilder-geo.mjs [--radius 600] [--trocken] [--nur bsa-1,bsa-2]
+// Empfehlung: erst --trocken, die Vorschläge sichten und dann nur die passenden mit --nur übernehmen.
 import { holen, lesen, schreiben } from "./lib.mjs";
 
 const i = process.argv.indexOf("--radius");
 const RADIUS = i > 0 ? Number(process.argv[i + 1]) : 600;
 const TROCKEN = process.argv.includes("--trocken");
 const schilder = lesen("data/schilder.json");
+const n = process.argv.indexOf("--nur");
+const NUR = n > 0 ? new Set(process.argv[n + 1].split(",")) : null;
 
 const FREI = /^(CC0|Public domain|PD|CC BY(-SA)? \d\.\d( [a-z]{2})?|FAL|GFDL( \d\.\d)?|Attribution|Copyrighted free use)$/i;
 const KEIN_FOTO = /wappen|coat[ _]of[ _]arms|logo|karte|\bmap\b|locator|lageplan|flagge|flag[ _]of|siegel|plan\b|grundriss|schild|sign/i;
@@ -18,7 +21,7 @@ const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").rep
 const STOPP = new Set(["historische", "historischer", "historisches", "altstadt", "stadtkern", "ortskern", "museum", "kirche", "schloss", "burg", "kloster", "naturpark", "park", "stadt", "der", "die", "das", "und", "am", "an", "im", "in", "zu", "zum", "zur", "von", "bad", "sankt", "kurort", "anerkannter", "welterbe", "unesco", "weltkulturerbe", "deutsches", "deutsche"]);
 const woerter = (s) => norm(s).split(/[^a-z0-9]+/).filter((w) => w.length >= 5 && !STOPP.has(w));
 
-const offen = schilder.filter((s) => !s.bild && !/Region/.test(s.hinweis ?? ""));
+const offen = schilder.filter((s) => !s.bild && !/Region/.test(s.hinweis ?? "") && (!NUR || NUR.has(s.id)));
 console.log(`${offen.length} Einträge ohne Bild (ohne Regionen)`);
 
 let gesetzt = 0;

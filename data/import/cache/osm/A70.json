@@ -1,0 +1,784 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T11:55:55Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 12454218,
+      "lat": 50.0009747,
+      "lon": 10.0816687,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12412",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12413",
+        "highway": "motorway_junction",
+        "name": "Kreuz Schweinfurt/Werneck",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12454243,
+      "lat": 50.0018854,
+      "lon": 10.1192292,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12413",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "36150",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12412",
+        "highway": "motorway_junction",
+        "name": "Werneck",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12454966,
+      "lat": 50.0204036,
+      "lon": 10.1662148,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "36150",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12414",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12413",
+        "highway": "motorway_junction",
+        "name": "Dreieck Werntal",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12454974,
+      "lat": 50.0225644,
+      "lon": 10.2216419,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "20113",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12415",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12414",
+        "highway": "motorway_junction",
+        "name": "Schweinfurt-Hafen",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12455138,
+      "lat": 49.9781897,
+      "lon": 10.5609189,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12419",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "60526",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12418",
+        "highway": "motorway_junction",
+        "name": "Knetzgau",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 16538721,
+      "lat": 50.0161444,
+      "lon": 11.3917557,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12430",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12431",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12429",
+        "highway": "motorway_junction",
+        "name": "Thurnau-West",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 16539158,
+      "lat": 50.0012876,
+      "lon": 11.2115678,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "11.0",
+        "TMC:cid_58:tabcd_1:LocationCode": "12428",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12429",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "7615",
+        "highway": "motorway_junction",
+        "name": "Stadelhofen",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 20238442,
+      "lat": 50.0024235,
+      "lon": 10.0766065,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Schweinfurt/Werneck",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21370352,
+      "lat": 50.0160112,
+      "lon": 11.3907631,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12430",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12431",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12429",
+        "highway": "motorway_junction",
+        "name": "Thurnau-West",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21388146,
+      "lat": 50.0244408,
+      "lon": 10.2373224,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Schweinfurt-Zentrum",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21543826,
+      "lat": 49.9184302,
+      "lon": 10.8636249,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12422",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12423",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12421",
+        "highway": "motorway_junction",
+        "name": "Bamberg-Hafen",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 21610275,
+      "lat": 50.0393323,
+      "lon": 11.4946122,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12432",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12433",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "60530",
+        "highway": "motorway_junction",
+        "name": "Kulmbach/Neudrossenfeld",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25966534,
+      "lat": 49.9204747,
+      "lon": 10.8731252,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12423",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12424",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12422",
+        "highway": "motorway_junction",
+        "name": "Hallstadt",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26559447,
+      "lat": 50.0145296,
+      "lon": 10.1589444,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "36150",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12414",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12413",
+        "highway": "motorway_junction",
+        "name": "Dreieck Werntal",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 31949788,
+      "lat": 49.9305344,
+      "lon": 10.7826757,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12421",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12422",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12420",
+        "highway": "motorway_junction",
+        "name": "Viereth-Trunstadt",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 31997357,
+      "lat": 49.9793205,
+      "lon": 10.555294,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12419",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "60526",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12418",
+        "highway": "motorway_junction",
+        "name": "Knetzgau",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 33248193,
+      "lat": 50.0299588,
+      "lon": 10.2660368,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12416",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12417",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12415",
+        "highway": "motorway_junction",
+        "name": "Gochsheim",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 33249237,
+      "lat": 50.0252615,
+      "lon": 10.2410518,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12415",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12416",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "20113",
+        "highway": "motorway_junction",
+        "name": "Schweinfurt-Zentrum",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 60647126,
+      "lat": 50.0211091,
+      "lon": 10.1920306,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12414",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "20113",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "36150",
+        "highway": "motorway_junction",
+        "name": "Schweinfurt/Bergrheinfeld",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 71218420,
+      "lat": 49.9897475,
+      "lon": 11.1239152,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "11.0",
+        "TMC:cid_58:tabcd_1:LocationCode": "12427",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "7615",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12426",
+        "highway": "motorway_junction",
+        "name": "Roßdorf am Berg",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 90476733,
+      "lat": 49.9779599,
+      "lon": 10.6752508,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12420",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12421",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "20114",
+        "highway": "motorway_junction",
+        "name": "Eltmann",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 128341467,
+      "lat": 50.0391339,
+      "lon": 11.4916947,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12432",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12433",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "60530",
+        "highway": "motorway_junction",
+        "name": "Kulmbach/Neudrossenfeld",
+        "ref": "24"
+      }
+    },
+    {
+      "type": "node",
+      "id": 196423996,
+      "lat": 50.0116131,
+      "lon": 11.3193866,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12429",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12430",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12428",
+        "highway": "motorway_junction",
+        "name": "Schirradorf",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 197422642,
+      "lat": 49.9887142,
+      "lon": 11.1199003,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "11.0",
+        "TMC:cid_58:tabcd_1:LocationCode": "12427",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "7615",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12426",
+        "highway": "motorway_junction",
+        "name": "Roßdorf am Berg",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 197470623,
+      "lat": 49.9234206,
+      "lon": 10.9017617,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12424",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12425",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12423",
+        "highway": "motorway_junction",
+        "name": "Bamberg-Zentrum",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 197470661,
+      "lat": 49.9224745,
+      "lon": 10.896401,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12424",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12425",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12423",
+        "highway": "motorway_junction",
+        "name": "Bamberg-Zentrum",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 197507391,
+      "lat": 49.9777314,
+      "lon": 10.6668818,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12420",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12421",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "20114",
+        "highway": "motorway_junction",
+        "name": "Eltmann",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 197646433,
+      "lat": 50.0212926,
+      "lon": 10.3249299,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12417",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "60525",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12416",
+        "highway": "motorway_junction",
+        "name": "Schonungen",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 197756756,
+      "lat": 50.0300824,
+      "lon": 10.266184,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12416",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12417",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12415",
+        "highway": "motorway_junction",
+        "name": "Gochsheim",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 198237825,
+      "lat": 50.0226112,
+      "lon": 10.2187721,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "20113",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12415",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12414",
+        "highway": "motorway_junction",
+        "name": "Schweinfurt-Hafen",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 198316650,
+      "lat": 50.0007168,
+      "lon": 11.2093819,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "11.0",
+        "TMC:cid_58:tabcd_1:LocationCode": "12428",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12429",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "7615",
+        "highway": "motorway_junction",
+        "name": "Stadelhofen",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 223631670,
+      "lat": 50.0032944,
+      "lon": 10.4346867,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12418",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12419",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "60525",
+        "highway": "motorway_junction",
+        "name": "Haßfurt",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 250558316,
+      "lat": 50.0209624,
+      "lon": 10.3254336,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12417",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "60525",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12416",
+        "highway": "motorway_junction",
+        "name": "Schonungen",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 250564715,
+      "lat": 50.0209873,
+      "lon": 10.1928773,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12414",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "20113",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "36150",
+        "highway": "motorway_junction",
+        "name": "Schweinfurt/Bergrheinfeld",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 250564742,
+      "lat": 50.0018365,
+      "lon": 10.1175689,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12413",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "36150",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12412",
+        "highway": "motorway_junction",
+        "name": "Werneck",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 262500625,
+      "lat": 50.0032105,
+      "lon": 10.4362986,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12418",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12419",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "60525",
+        "highway": "motorway_junction",
+        "name": "Haßfurt",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 280183416,
+      "lat": 49.9826292,
+      "lon": 11.0454606,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12426",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12427",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "60528",
+        "highway": "motorway_junction",
+        "name": "Scheßlitz",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 280188836,
+      "lat": 49.98251,
+      "lon": 11.0421373,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12426",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12427",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "60528",
+        "highway": "motorway_junction",
+        "name": "Scheßlitz",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 331099957,
+      "lat": 49.921528,
+      "lon": 10.8780191,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12423",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12424",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12422",
+        "highway": "motorway_junction",
+        "name": "Hallstadt",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 331443455,
+      "lat": 49.9178564,
+      "lon": 10.8604197,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12422",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12423",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12421",
+        "highway": "motorway_junction",
+        "name": "Bamberg-Hafen",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 331830885,
+      "lat": 49.9304506,
+      "lon": 10.9214167,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12425",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "60528",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12424",
+        "highway": "motorway_junction",
+        "name": "Kreuz Bamberg",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 331836438,
+      "lat": 49.9270298,
+      "lon": 10.9126121,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12425",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "60528",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12424",
+        "highway": "motorway_junction",
+        "name": "Kreuz Bamberg",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 343458140,
+      "lat": 50.0116822,
+      "lon": 11.3235306,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12429",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12430",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12428",
+        "highway": "motorway_junction",
+        "name": "Schirradorf",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 349907078,
+      "lat": 49.9336537,
+      "lon": 10.7766504,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12421",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12422",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "12420",
+        "highway": "motorway_junction",
+        "name": "Viereth-Trunstadt",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 515634743,
+      "lat": 50.0229661,
+      "lon": 10.2303666,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "12415",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "12416",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "20113",
+        "highway": "motorway_junction",
+        "name": "Schweinfurt-Zentrum",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7755873291,
+      "lat": 50.0220009,
+      "lon": 11.4144108,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Thurnau-Ost",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9473336565,
+      "lat": 50.020637,
+      "lon": 11.4079294,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Thurnau-Ost",
+        "ref": "23"
+      }
+    }
+  ]
+}

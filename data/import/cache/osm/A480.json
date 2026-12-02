@@ -1,0 +1,112 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T11:58:58Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 20911231,
+      "lat": 50.6084506,
+      "lon": 8.6572896,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11525",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59685",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "36583",
+        "highway": "motorway_junction",
+        "name": "Wettenberg",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 20911234,
+      "lat": 50.6210742,
+      "lon": 8.6738687,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "59686",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11526",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59685",
+        "highway": "motorway_junction",
+        "name": "Parkplatz Gleiberger Land",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25440106,
+      "lat": 50.6237815,
+      "lon": 8.6934691,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11526",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11527",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59686",
+        "highway": "motorway_junction",
+        "name": "Gießener Nordkreuz",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 28062010,
+      "lat": 50.6180982,
+      "lon": 8.6689146,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "59685",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59686",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11525",
+        "highway": "motorway_junction",
+        "name": "Parkplatz Silbersee",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29527499,
+      "lat": 50.6054176,
+      "lon": 8.6470174,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11525",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "59685",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "36583",
+        "highway": "motorway_junction",
+        "name": "Wettenberg",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 153103683,
+      "lat": 50.6240927,
+      "lon": 8.6960197,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11526",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11527",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "59686",
+        "highway": "motorway_junction",
+        "name": "Gießener Nordkreuz",
+        "ref": "4"
+      }
+    }
+  ]
+}

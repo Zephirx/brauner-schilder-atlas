@@ -1,0 +1,831 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T11:56:58Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 160247,
+      "lat": 51.3144879,
+      "lon": 7.2660749,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Kreuz Wuppertal-Nord",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 165385,
+      "lat": 51.3169894,
+      "lon": 7.2668039,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11284",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39947",
+        "highway": "motorway_junction",
+        "name": "Wuppertal-Nord",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 165474,
+      "lat": 51.4146037,
+      "lon": 7.2618341,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11286",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11287",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39949",
+        "highway": "motorway_junction",
+        "name": "Witten-Herbede",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 477608,
+      "lat": 51.5051764,
+      "lon": 7.2528273,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Bochum-Gerthe",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 478033,
+      "lat": 51.6483776,
+      "lon": 7.1716078,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11299",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39490",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39489",
+        "highway": "motorway_junction",
+        "name": "Marl-Sinsen",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 478111,
+      "lat": 51.70105,
+      "lon": 7.1473025,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11300",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11301",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39491",
+        "highway": "motorway_junction",
+        "name": "Kreuz Marl-Nord",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 478396,
+      "lat": 51.9011877,
+      "lon": 7.4922287,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11307",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11308",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11306",
+        "highway": "motorway_junction",
+        "name": "Senden",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 478427,
+      "lat": 51.9145268,
+      "lon": 7.5498044,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11308",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11309",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11307",
+        "highway": "motorway_junction",
+        "name": "Kreuz Münster-Süd",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 479068,
+      "lat": 51.7315248,
+      "lon": 7.149234,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11301",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11302",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11300",
+        "highway": "motorway_junction",
+        "name": "Haltern",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 18627172,
+      "lat": 51.5359268,
+      "lon": 7.2067116,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11294",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11295",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11293",
+        "highway": "motorway_junction",
+        "name": "Herne-Eickel",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 18627210,
+      "lat": 51.5473054,
+      "lon": 7.1980697,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11295",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11296",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11294",
+        "highway": "motorway_junction",
+        "name": "Kreuz Herne",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25298649,
+      "lat": 51.5144115,
+      "lon": 7.2156473,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11293",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11294",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11292",
+        "highway": "motorway_junction",
+        "name": "Bochum-Riemke",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25524415,
+      "lat": 51.5890837,
+      "lon": 7.1874259,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11297",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11298",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11296",
+        "highway": "motorway_junction",
+        "name": "Kreuz Recklinghausen",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25525476,
+      "lat": 51.4519018,
+      "lon": 7.2911254,
+      "tags": {
+        "highway": "motorway_junction",
+        "lit": "yes",
+        "name": "Bochum-Querenburg;Kreuz Bochum/Witten",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 25525576,
+      "lat": 51.465868,
+      "lon": 7.2879016,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11289",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11290",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11288",
+        "highway": "motorway_junction",
+        "name": "Kreuz Bochum/Witten",
+        "ref": "19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26854593,
+      "lat": 51.6404628,
+      "lon": 7.1710751,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Speckhorn",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 26854682,
+      "lat": 51.6045981,
+      "lon": 7.1809128,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11298",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "40074",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11297",
+        "highway": "motorway_junction",
+        "name": "Recklinghausen / Herten",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 27502002,
+      "lat": 51.4356702,
+      "lon": 7.2888576,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11287",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11288",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11286",
+        "highway": "motorway_junction",
+        "lit": "yes",
+        "name": "Witten-Heven",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 28032177,
+      "lat": 51.6574078,
+      "lon": 7.163924,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11299",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39490",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39489",
+        "highway": "motorway_junction",
+        "name": "Marl-Sinsen",
+        "ref": "10"
+      }
+    },
+    {
+      "type": "node",
+      "id": 29147875,
+      "lat": 51.4916507,
+      "lon": 7.2760339,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11291",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11292",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11290",
+        "highway": "motorway_junction",
+        "name": "Kreuz Bochum;Bochum-Gerthe",
+        "ref": "17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 34575049,
+      "lat": 51.8441945,
+      "lon": 7.2571613,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11304",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11305",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11303",
+        "highway": "motorway_junction",
+        "name": "Dülmen",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 34939552,
+      "lat": 51.9157985,
+      "lon": 7.5693438,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11308",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11309",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11307",
+        "highway": "motorway_junction",
+        "name": "Kreuz Münster-Süd",
+        "ref": "2",
+        "wikidata": "Q785855"
+      }
+    },
+    {
+      "type": "node",
+      "id": 49653352,
+      "lat": 51.8539536,
+      "lon": 7.2917768,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11305",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39492",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11304",
+        "highway": "motorway_junction",
+        "name": "Dülmen-Nord",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 51064339,
+      "lat": 51.9012657,
+      "lon": 7.4919667,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11307",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11308",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11306",
+        "highway": "motorway_junction",
+        "name": "Senden",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 51445773,
+      "lat": 51.7095269,
+      "lon": 7.149535,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11300",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11301",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39491",
+        "highway": "motorway_junction",
+        "name": "Kreuz Marl-Nord",
+        "ref": "9"
+      }
+    },
+    {
+      "type": "node",
+      "id": 243237159,
+      "lat": 51.4347423,
+      "lon": 7.2879184,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11287",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11288",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11286",
+        "highway": "motorway_junction",
+        "lit": "yes",
+        "name": "Witten-Heven",
+        "ref": "20"
+      }
+    },
+    {
+      "type": "node",
+      "id": 246838188,
+      "lat": 51.7371577,
+      "lon": 7.1510031,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11301",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11302",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11300",
+        "highway": "motorway_junction",
+        "name": "Haltern",
+        "ref": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 250052151,
+      "lat": 51.7801923,
+      "lon": 7.177341,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11303",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11304",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11302",
+        "highway": "motorway_junction",
+        "name": "Lavesum",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 251824480,
+      "lat": 51.6244921,
+      "lon": 7.1664414,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "40074",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39489",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11298",
+        "highway": "motorway_junction",
+        "name": "Recklinghausen / Herten",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "node",
+      "id": 265565332,
+      "lat": 51.4145416,
+      "lon": 7.2619889,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11286",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11287",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39949",
+        "highway": "motorway_junction",
+        "name": "Witten-Herbede",
+        "ref": "21"
+      }
+    },
+    {
+      "type": "node",
+      "id": 278145838,
+      "lat": 51.8499522,
+      "lon": 7.2787742,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11305",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39492",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11304",
+        "highway": "motorway_junction",
+        "name": "Dülmen-Nord",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 283289564,
+      "lat": 51.7855195,
+      "lon": 7.1780991,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11303",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11304",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11302",
+        "highway": "motorway_junction",
+        "name": "Lavesum",
+        "ref": "7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 320673264,
+      "lat": 51.7693841,
+      "lon": 7.1757397,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11302",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11303",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11301",
+        "highway": "motorway_junction",
+        "name": "Raststätte Hohe Mark-Ost",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 320676405,
+      "lat": 51.773645,
+      "lon": 7.1762772,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11302",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11303",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11301",
+        "highway": "motorway_junction",
+        "name": "Raststätte Hohe Mark-West",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1085451206,
+      "lat": 51.906263,
+      "lon": 7.4016451,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11306",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11307",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39493",
+        "highway": "motorway_junction",
+        "name": "Nottuln",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1236462226,
+      "lat": 51.8681045,
+      "lon": 7.3203598,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Rödder",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1320644966,
+      "lat": 51.4783293,
+      "lon": 7.2801289,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11290",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11291",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11289",
+        "highway": "motorway_junction",
+        "name": "Bochum-Laer",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1582922625,
+      "lat": 51.354104,
+      "lon": 7.2739598,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Sprockhövel",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1678368303,
+      "lat": 51.3576466,
+      "lon": 7.2740698,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11285",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "39949",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39948",
+        "highway": "motorway_junction",
+        "name": "Sprockhövel",
+        "ref": "22"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2255716266,
+      "lat": 51.5779535,
+      "lon": 7.191058,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11297",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11298",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11296",
+        "highway": "motorway_junction",
+        "name": "Kreuz Recklinghausen",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2323344892,
+      "lat": 51.5677417,
+      "lon": 7.1932915,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Recklinghausen-Hochlarmark",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2330878205,
+      "lat": 51.5182085,
+      "lon": 7.2116464,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11293",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11294",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11292",
+        "highway": "motorway_junction",
+        "name": "Bochum-Riemke",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2526464338,
+      "lat": 51.5381155,
+      "lon": 7.2058268,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11295",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11296",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11294",
+        "highway": "motorway_junction",
+        "name": "Kreuz Herne",
+        "ref": "14"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3331740536,
+      "lat": 51.6877258,
+      "lon": 7.1519059,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Brinkfortsheide",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3335949396,
+      "lat": 51.6367793,
+      "lon": 7.1695354,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Speckhorn",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3336046494,
+      "lat": 51.6795463,
+      "lon": 7.1566816,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Brinkfortsheide",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3336228557,
+      "lat": 51.8421055,
+      "lon": 7.2528613,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11304",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11305",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11303",
+        "highway": "motorway_junction",
+        "name": "Dülmen",
+        "ref": "6"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3336228558,
+      "lat": 51.9067591,
+      "lon": 7.4100088,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11306",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11307",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "39493",
+        "highway": "motorway_junction",
+        "name": "Nottuln",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3336358195,
+      "lat": 51.8820439,
+      "lon": 7.3519339,
+      "tags": {
+        "highway": "motorway_junction",
+        "name": "Rastplatz Karthaus",
+        "noref": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3869869090,
+      "lat": 51.5289443,
+      "lon": 7.207628,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "positive",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11294",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11295",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11293",
+        "highway": "motorway_junction",
+        "name": "Herne-Eickel",
+        "ref": "15"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3869904659,
+      "lat": 51.4815154,
+      "lon": 7.2787029,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11290",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11291",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11289",
+        "highway": "motorway_junction",
+        "name": "Bochum-Laer",
+        "ref": "18"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7878498916,
+      "lat": 51.5734415,
+      "lon": 7.1921961,
+      "tags": {
+        "TMC:cid_58:tabcd_1:Class": "Point",
+        "TMC:cid_58:tabcd_1:Direction": "negative",
+        "TMC:cid_58:tabcd_1:LCLversion": "9.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11296",
+        "TMC:cid_58:tabcd_1:NextLocationCode": "11297",
+        "TMC:cid_58:tabcd_1:PrevLocationCode": "11295",
+        "highway": "motorway_junction",
+        "name": "Recklinghausen-Hochlarmark",
+        "ref": "13"
+      }
+    }
+  ]
+}
