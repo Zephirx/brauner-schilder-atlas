@@ -1,0 +1,22 @@
+[
+  {
+    "kandidaten": [
+      "universitaetsstadt-giessen"
+    ],
+    "titel": "Universitätsstadt Gießen",
+    "kategorie": "stadt",
+    "ort": "Gießen",
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "koordinaten_ziel": {
+      "lat": 50.5841,
+      "lng": 8.6784
+    },
+    "bundesland": "Hessen",
+    "artikel": {
+      "titel": "Gießen",
+      "url": "https://de.wikipedia.org/wiki/Gie%C3%9Fen"
+    },
+    "beschreibung": "Gießen in Mittelhessen ist eine Universitätsstadt an der Lahn. Die Justus-Liebig-Universität wurde 1607 gegründet und ist nach dem Chemiker Justus von Liebig benannt, der hier im 19. Jahrhundert lehrte und die Chemie zu einer modernen Wissenschaft machte. Mit der Technischen Hochschule Mittelhessen leben in Gießen sehr viele Studierende, was die Stadt jung und lebendig macht.\n\nIm Liebig-Museum ist das historische Labor des Chemikers erhalten, in dem er forschte und Studenten ausbildete. Das Mathematikum ist ein Mitmachmuseum, in dem man an über hundert Experimenten spielerisch Mathematik erleben kann; es ist besonders bei Familien beliebt. Der Botanische Garten ist einer der ältesten in Deutschland.\n\nDie Innenstadt wurde im Zweiten Weltkrieg stark zerstört, doch einige historische Bauten wie das Alte Schloss und das Zeughaus sind erhalten. An der Lahn gibt es Wege für Spaziergänger und Radfahrer. Für einen Besuch sollte man etwa zwei Stunden einplanen."
+  }
+]

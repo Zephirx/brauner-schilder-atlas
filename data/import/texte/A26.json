@@ -1,0 +1,30 @@
+[
+  {
+    "kandidaten": [
+      "hansestadt-stade"
+    ],
+    "titel": "Hansestadt Stade",
+    "kategorie": "stadt",
+    "ort": "Stade",
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "beschreibung": "Stade ist die Kreisstadt des gleichnamigen Landkreises in Niedersachsen und liegt an der Schwinge kurz vor ihrer Mündung in die Elbe. Sie ist eine der ältesten Städte Norddeutschlands und war im Mittelalter Mitglied der Hanse. Später gehörte sie lange Zeit zu Schweden, was man an manchen Bauten noch sieht.\n\nDie Altstadt ist von Wasser umgeben und gilt als eine der schönsten in Norddeutschland. Am Alten Hansehafen reihen sich Fachwerk- und Backsteinhäuser mit prächtigen Giebeln, und der hölzerne Tretkran ist ein Wahrzeichen der Stadt. Das Schwedenspeicher-Museum erzählt von der Geschichte Stades, und die Kirchen St. Cosmae et Damiani und St. Wilhadi prägen das Stadtbild.\n\nIn den Gassen gibt es Cafés, Restaurants und Geschäfte. Vom Hafen fahren im Sommer Schiffe auf der Schwinge und der Elbe. Das Alte Land mit seinen Obstplantagen beginnt direkt vor der Stadt. Für einen Rundgang sollte man etwa zwei Stunden einplanen."
+  },
+  {
+    "kandidaten": [
+      "altes-land"
+    ],
+    "titel": "Altes Land",
+    "kategorie": "natur",
+    "ort": "Jork",
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "koordinaten_ziel": {
+      "lat": 53.53,
+      "lng": 9.68
+    },
+    "bundesland": "Niedersachsen",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft.",
+    "beschreibung": "Das Alte Land ist ein Teil der Elbmarsch südwestlich der Elbe, teils in Hamburg, überwiegend im niedersächsischen Landkreis Stade. Es ist das größte zusammenhängende Obstanbaugebiet Nordeuropas. Vor allem Äpfel und Kirschen werden hier angebaut.\n\nDie Landschaft wurde im Mittelalter von holländischen Siedlern eingedeicht und entwässert. Typisch sind die prächtigen Fachwerkhöfe mit Reetdach und kunstvoll gestalteten Prunkpforten, die zeigen, wie wohlhabend die Obstbauern waren. Entlang der Deiche reihen sich die Höfe aneinander, dazwischen Obstplantagen, Gräben und kleine Häfen an der Elbe.\n\nBesonders schön ist das Alte Land im Frühjahr, wenn Millionen Bäume blühen. Zur Erntezeit verkaufen Hofläden frisches Obst, Säfte und Kuchen. Sehenswert sind Jork mit seinen Höfen, die Kirche in Steinkirchen und die Lühe-Mündung. Radwege führen durch die Plantagen. Für einen Abstecher sollte man einen halben Tag einplanen."
+  }
+]

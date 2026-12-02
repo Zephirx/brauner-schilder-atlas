@@ -94180,5 +94180,850 @@
     ],
     "status": "ungeprüft",
     "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1694",
+    "slug": "erlebniswald-trappenkamp",
+    "titel": "ErlebnisWald Trappenkamp",
+    "schildtext": "Erlebniswald Trappenkamp · in Daldorf",
+    "autobahn": "A21",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 30.2
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 36
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Schleswig-Holstein",
+    "kategorie": "natur",
+    "ort": "Daldorf",
+    "koordinaten_schild": {
+      "lat": 54.04401,
+      "lng": 10.23678,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 54.0225,
+      "lng": 10.2348
+    },
+    "beschreibung": "Der ErlebnisWald Trappenkamp liegt bei Daldorf und Trappenkamp im Kreis Segeberg in Schleswig-Holstein. Er ist ein Natur- und Wildpark in einem großen Waldgebiet, der von den Schleswig-Holsteinischen Landesforsten betrieben wird. Hier geht es weniger um Fahrgeschäfte als um Natur zum Anfassen.\n\nAuf weitläufigen Wegen kommt man an Gehegen mit heimischen Tieren vorbei, darunter Rothirsche, Damwild, Wildschweine, Wölfe, Luchse, Elche und Wisente. Viele Gehege sind sehr groß und naturnah gestaltet. Dazu gibt es Aussichtstürme, einen Baumwipfelpfad, Erlebnispfade, auf denen man die Sinne schult, und große Spielplätze aus Holz. Bei Führungen erfährt man Wissenswertes über Wald und Tiere.\n\nDer Park eignet sich besonders für Familien, die gern draußen unterwegs sind. Festes Schuhwerk ist empfehlenswert. Für den Besuch sollte man einen halben Tag einplanen.\n\nAn der A21 gibt es laut unserer Quelle zwei Tafeln für „ErlebnisWald Trappenkamp“: bei Kilometer 30,2 in Fahrtrichtung Süden und bei Kilometer 36 in Fahrtrichtung Norden. Von der Autobahn bis Daldorf sind es nach unserer Schätzung rund 4 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 4,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Erlebniswald Trappenkamp",
+        "url": "https://de.wikipedia.org/wiki/Erlebniswald_Trappenkamp"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1695",
+    "slug": "kalkberg-bad-segeberg",
+    "titel": "Kalkberg Bad Segeberg",
+    "schildtext": "Kalkberg Bad Segeberg",
+    "autobahn": "A21",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 43.3
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 48
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Schleswig-Holstein",
+    "kategorie": "natur",
+    "ort": "Bad Segeberg",
+    "koordinaten_schild": {
+      "lat": 54.04401,
+      "lng": 10.23678,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.9355,
+      "lng": 10.3168
+    },
+    "beschreibung": "Der Kalkberg ist ein 91 Meter hoher Felsen mitten in Bad Segeberg. Trotz seines Namens besteht er nicht aus Kalk, sondern aus Gips. Er ist der Rest eines Salzstocks, der aus großer Tiefe nach oben gedrückt wurde. Im Mittelalter stand auf ihm eine Burg, und später wurde das Gestein lange Zeit abgebaut, wodurch der Berg deutlich kleiner wurde.\n\nVom Gipfel hat man einen schönen Blick über die Stadt und den Segeberger See. Im Inneren des Berges liegt die Segeberger Kalkberghöhle, die größte natürliche Höhle Schleswig-Holsteins. Sie ist Winterquartier für viele Tausend Fledermäuse und kann im Sommer bei Führungen besichtigt werden. Das Noctalis, ein Fledermauszentrum am Fuß des Berges, informiert über die Tiere.\n\nBerühmt ist der Kalkberg vor allem für die Karl-May-Spiele. Im Freilichttheater, das in den ehemaligen Steinbruch gebaut wurde, werden seit 1952 jeden Sommer Abenteuer von Winnetou und Old Shatterhand aufgeführt. Für Höhle und Berg sollte man einen halben Tag einplanen.\n\nAn der A21 gibt es laut unserer Quelle zwei Tafeln für „Kalkberg Bad Segeberg“: bei Kilometer 43,3 in Fahrtrichtung Süden und bei Kilometer 48 in Fahrtrichtung Norden. Von der Autobahn bis Bad Segeberg sind es nach unserer Schätzung rund 18 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 18,
+    "abstecher_min": 15,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Kalkberg_Segeberg.jpg/1920px-Kalkberg_Segeberg.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Kalkberg_Segeberg.jpg",
+      "urheber": "Wusel007",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Segeberger Kalkberg (Kalkberg Segeberg)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Segeberger Kalkberg",
+        "url": "https://de.wikipedia.org/wiki/Segeberger_Kalkberg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1696",
+    "slug": "vier-und-marschlande",
+    "titel": "Vier- und Marschlande",
+    "schildtext": "Kulturlandschaft · Vier- und Marschlande",
+    "autobahn": "A25",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 2.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hamburg",
+    "kategorie": "natur",
+    "ort": "Hamburg-Bergedorf",
+    "koordinaten_schild": {
+      "lat": 53.47657,
+      "lng": 10.16302,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.46,
+      "lng": 10.15
+    },
+    "beschreibung": "Die Vier- und Marschlande sind eine ländlich geprägte Kulturlandschaft im Südosten Hamburgs, im Bezirk Bergedorf. Sie umfassen gut 130 Quadratkilometer Marschland an der Elbe und sind damit das größte zusammenhängende landwirtschaftliche Gebiet der Stadt. Die Vierlande bestehen aus vier alten Kirchspielen, dazu kommen die Marschlande.\n\nDie Landschaft ist flach und von Deichen, Gräben und Wasserläufen durchzogen. Seit Jahrhunderten wird hier Gemüse und Obst angebaut, heute vor allem in Gewächshäusern Blumen und Gemüse für den Hamburger Markt. Typisch sind lange Höfe mit Reetdach entlang der Deiche, Fachwerkkirchen und Windmühlen.\n\nSehenswert sind das Freilichtmuseum Rieck Haus, ein alter Vierländer Bauernhof, die Kirchen in Curslack und Kirchwerder und die Riepenburger Mühle. Radwege führen auf den Deichen durch die Landschaft, und an der Elbe gibt es Badestellen. Für einen Abstecher sollte man einen halben Tag einplanen.\n\nDie braune Tafel für „Vier- und Marschlande“ steht laut unserer Quelle an der A25 bei Kilometer 2,2 in Fahrtrichtung Osten. Von der Autobahn bis Hamburg-Bergedorf sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 9,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/21/Pincerno_-_Vier-_und_Marschlande_11-2008.PNG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Pincerno_-_Vier-_und_Marschlande_11-2008.PNG",
+      "urheber": "Der ursprünglich hochladende Benutzer war Pincerno in der Wikipedia auf Deutsch",
+      "lizenz": "CC BY-SA 3.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "alt": "Foto: Vier- und Marschlande (Pincerno   Vier  und Marschlande 11 2008)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Vier- und Marschlande",
+        "url": "https://de.wikipedia.org/wiki/Vier-_und_Marschlande"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1697",
+    "slug": "hansestadt-stade",
+    "titel": "Hansestadt Stade",
+    "schildtext": "Hansestadt Stade",
+    "autobahn": "A26",
+    "richtung": "Richtung Westen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Westen",
+        "km": 4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "stadt",
+    "ort": "Stade",
+    "koordinaten_schild": {
+      "lat": 53.5815,
+      "lng": 9.5024,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.599,
+      "lng": 9.4737
+    },
+    "beschreibung": "Stade ist die Kreisstadt des gleichnamigen Landkreises in Niedersachsen und liegt an der Schwinge kurz vor ihrer Mündung in die Elbe. Sie ist eine der ältesten Städte Norddeutschlands und war im Mittelalter Mitglied der Hanse. Später gehörte sie lange Zeit zu Schweden, was man an manchen Bauten noch sieht.\n\nDie Altstadt ist von Wasser umgeben und gilt als eine der schönsten in Norddeutschland. Am Alten Hansehafen reihen sich Fachwerk- und Backsteinhäuser mit prächtigen Giebeln, und der hölzerne Tretkran ist ein Wahrzeichen der Stadt. Das Schwedenspeicher-Museum erzählt von der Geschichte Stades, und die Kirchen St. Cosmae et Damiani und St. Wilhadi prägen das Stadtbild.\n\nIn den Gassen gibt es Cafés, Restaurants und Geschäfte. Vom Hafen fahren im Sommer Schiffe auf der Schwinge und der Elbe. Das Alte Land mit seinen Obstplantagen beginnt direkt vor der Stadt. Für einen Rundgang sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Hansestadt Stade“ steht laut unserer Quelle an der A26 bei Kilometer 4 in Fahrtrichtung Westen. Von der Autobahn bis Stade sind es nach unserer Schätzung rund 4 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 4,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/00/Stade-Hansehafen.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Stade-Hansehafen.jpg",
+      "urheber": "Jürgen Howaldt",
+      "lizenz": "CC BY-SA 2.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "alt": "Foto: Stade (Stade Hansehafen)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Stade",
+        "url": "https://de.wikipedia.org/wiki/Stade"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1698",
+    "slug": "altes-land",
+    "titel": "Altes Land",
+    "schildtext": "Altes Land",
+    "autobahn": "A26",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 6.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Niedersachsen",
+    "kategorie": "natur",
+    "ort": "Jork",
+    "koordinaten_schild": {
+      "lat": 53.50161,
+      "lng": 9.65678,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 53.53,
+      "lng": 9.68
+    },
+    "beschreibung": "Das Alte Land ist ein Teil der Elbmarsch südwestlich der Elbe, teils in Hamburg, überwiegend im niedersächsischen Landkreis Stade. Es ist das größte zusammenhängende Obstanbaugebiet Nordeuropas. Vor allem Äpfel und Kirschen werden hier angebaut.\n\nDie Landschaft wurde im Mittelalter von holländischen Siedlern eingedeicht und entwässert. Typisch sind die prächtigen Fachwerkhöfe mit Reetdach und kunstvoll gestalteten Prunkpforten, die zeigen, wie wohlhabend die Obstbauern waren. Entlang der Deiche reihen sich die Höfe aneinander, dazwischen Obstplantagen, Gräben und kleine Häfen an der Elbe.\n\nBesonders schön ist das Alte Land im Frühjahr, wenn Millionen Bäume blühen. Zur Erntezeit verkaufen Hofläden frisches Obst, Säfte und Kuchen. Sehenswert sind Jork mit seinen Höfen, die Kirche in Steinkirchen und die Lühe-Mündung. Radwege führen durch die Plantagen. Für einen Abstecher sollte man einen halben Tag einplanen.\n\nDie braune Tafel für „Altes Land“ steht laut unserer Quelle an der A26 bei Kilometer 6,5 in Fahrtrichtung Osten. Von der Autobahn bis Jork sind es nach unserer Schätzung rund 13 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 13,
+    "abstecher_min": 11,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Altes_Land_Apfelbl%C3%BCte_2011.jpg/1920px-Altes_Land_Apfelbl%C3%BCte_2011.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Altes_Land_Apfelbl%C3%BCte_2011.jpg",
+      "urheber": "Holger.Ellgaard",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Altes Land (Altes Land Apfelblüte 2011)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Altes Land",
+        "url": "https://de.wikipedia.org/wiki/Altes_Land"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1699",
+    "slug": "freilichtmuseum-molfsee",
+    "titel": "Freilichtmuseum Molfsee",
+    "schildtext": "Freilichtmuseum Molfsee",
+    "autobahn": "A215",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 6.4
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Schleswig-Holstein",
+    "kategorie": "museum",
+    "ort": "Molfsee",
+    "koordinaten_schild": {
+      "lat": 54.27636,
+      "lng": 10.04691,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 54.2752,
+      "lng": 10.079
+    },
+    "beschreibung": "Das Freilichtmuseum Molfsee liegt vor den Toren Kiels und ist das Landesmuseum für Volkskunde in Schleswig-Holstein. Auf einem weitläufigen Gelände stehen rund siebzig historische Gebäude aus allen Landesteilen, die an ihrem ursprünglichen Ort abgebaut und hier wieder aufgebaut wurden.\n\nZu sehen sind Bauernhäuser aus den Marschen und von der Geest, Katen von Landarbeitern, Windmühlen und Wassermühlen, eine Schmiede, eine Bäckerei, eine Töpferei und eine Apotheke. Die Häuser sind eingerichtet und zeigen, wie die Menschen in den vergangenen Jahrhunderten lebten und arbeiteten. In mehreren Werkstätten wird altes Handwerk vorgeführt, und Tiere alter Haustierrassen leben auf den Weiden.\n\nEin modernes Ausstellungsgebäude, das Jahr100Haus, erzählt von Alltag und Wandel im 20. Jahrhundert. Das Gelände ist hügelig und mit Teichen und Gärten durchzogen. Für den Besuch sollte man einen halben Tag einplanen.\n\nDie braune Tafel für „Freilichtmuseum Molfsee“ steht laut unserer Quelle an der A215 bei Kilometer 6,4 in Fahrtrichtung Norden. Von der Autobahn bis Molfsee sind es nach unserer Schätzung rund 13 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 13,
+    "abstecher_min": 11,
+    "abstecher_index": 3,
+    "besuchsdauer": "halber Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Torhaus_K%C3%BCrbis.JPG/1920px-Torhaus_K%C3%BCrbis.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Torhaus_K%C3%BCrbis.JPG",
+      "urheber": "Agnete",
+      "lizenz": "CC BY 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Foto: Freilichtmuseum Molfsee – Landesmuseum für Volkskunde (Torhaus Kürbis)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Freilichtmuseum Molfsee – Landesmuseum für Volkskunde",
+        "url": "https://de.wikipedia.org/wiki/Freilichtmuseum_Molfsee_%E2%80%93_Landesmuseum_f%C3%BCr_Volkskunde"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1700",
+    "slug": "marine-ehrenmal-laboe",
+    "titel": "Marine-Ehrenmal Laboe",
+    "schildtext": "Marine-Ehrenmal in Laboe",
+    "autobahn": "A215",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 22
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Schleswig-Holstein",
+    "kategorie": "museum",
+    "ort": "Laboe",
+    "koordinaten_schild": {
+      "lat": 54.31516,
+      "lng": 10.09974,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 54.4122,
+      "lng": 10.2306
+    },
+    "beschreibung": "Das Marine-Ehrenmal in Laboe an der Kieler Förde ist eine Gedenkstätte für die auf See gebliebenen Seeleute aller Nationen. Es wurde ab 1927 errichtet und 1936 eingeweiht. Heute ist es ein Mahnmal für eine friedliche Seefahrt. Der Turm ist rund 72 Meter hoch und erinnert an ein Schiffsheck oder einen Steven.\n\nVon der Aussichtsplattform auf dem Turm hat man einen weiten Blick über die Kieler Förde, die Ostsee und bei klarer Sicht bis nach Dänemark. In der unterirdischen Gedenkhalle und der historischen Halle erzählen Ausstellungen von der Geschichte der Seefahrt und der Marine, von Kriegen auf See und von der Entstehung des Ehrenmals.\n\nAm Strand vor dem Ehrenmal liegt das U-Boot U 995 aus dem Zweiten Weltkrieg, das als technisches Museum besichtigt werden kann. Wer hineingeht, bekommt einen Eindruck von der Enge an Bord. Laboe ist ein Ostseebad mit Strand und Promenade. Für den Besuch sollte man etwa zwei Stunden einplanen.\n\nDie braune Tafel für „Marine-Ehrenmal Laboe“ steht laut unserer Quelle an der A215 bei Kilometer 22 in Fahrtrichtung Norden. Von der Autobahn bis Laboe sind es nach unserer Schätzung rund 21 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 21,
+    "abstecher_min": 24,
+    "abstecher_index": 2,
+    "besuchsdauer": "2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Marine_-_Ehrenmal_Laboe.jpg/1920px-Marine_-_Ehrenmal_Laboe.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Marine_-_Ehrenmal_Laboe.jpg",
+      "urheber": "MonaLisa1998",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Foto: Marine-Ehrenmal Laboe (Marine   Ehrenmal Laboe)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 2xx (Version 269105517)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_2xx&oldid=269105517"
+      },
+      {
+        "titel": "Wikipedia: Marine-Ehrenmal Laboe",
+        "url": "https://de.wikipedia.org/wiki/Marine-Ehrenmal_Laboe"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1701",
+    "slug": "gleiberger-land",
+    "titel": "Gleiberger Land",
+    "schildtext": "Gleiberger Land",
+    "autobahn": "A480",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 86
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "natur",
+    "ort": "Wettenberg",
+    "koordinaten_schild": {
+      "lat": 50.60542,
+      "lng": 8.64702,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.62,
+      "lng": 8.63
+    },
+    "beschreibung": "Das Gleiberger Land ist ein Landstrich nordwestlich von Gießen in Mittelhessen und zugleich eine Kooperation der vier Gemeinden Biebertal, Heuchelheim, Lahnau und Wettenberg. Benannt ist es nach der Burg Gleiberg, die auf einem Basaltkegel über dem Lahntal thront.\n\nDie Burg Gleiberg geht auf das 11. Jahrhundert zurück und war Sitz der Grafen von Gleiberg. Heute ist sie teils Ruine, teils bewohnt. Vom Bergfried hat man einen weiten Blick über Gießen, das Lahntal und den Vogelsberg. Gegenüber erhebt sich auf einem weiteren Kegel die Burg Vetzberg. Eine Burgschänke lädt zur Einkehr ein.\n\nDie Landschaft ist hügelig, mit Wäldern, Wiesen, Streuobst und kleinen Dörfern mit Fachwerkhäusern. Im Lahntal liegen Badeseen, und Rad- und Wanderwege verbinden die Orte. Für einen Ausflug mit Burgbesuch sollte man einen halben Tag einplanen.\n\nDie braune Tafel für „Gleiberger Land“ steht laut unserer Quelle an der A480 bei Kilometer 86 in Fahrtrichtung Norden. Von der Autobahn bis Wettenberg sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 3,
+    "abstecher_index": 4,
+    "besuchsdauer": "halber Tag",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Gleiberger Land",
+        "url": "https://de.wikipedia.org/wiki/Gleiberger_Land"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Ziel ist eine Region; der Kartenpunkt ist nur ein ungefährer Mittelpunkt. Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen, nicht vor Ort geprüft."
+  },
+  {
+    "id": "bsa-1702",
+    "slug": "burg-staufenberg-hessen",
+    "titel": "Burg Staufenberg (Hessen)",
+    "schildtext": "Burg Staufenberg",
+    "autobahn": "A480",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 91.6
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "burg",
+    "ort": "Staufenberg",
+    "koordinaten_schild": {
+      "lat": 50.62985,
+      "lng": 8.7149,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.665,
+      "lng": 8.7283
+    },
+    "beschreibung": "Die Burg Staufenberg ist die Ruine einer Höhenburg in der Stadt Staufenberg im Landkreis Gießen. Sie liegt auf einem Basaltkegel über dem Lahntal nordöstlich von Gießen und ist weithin sichtbar. Die Burg wurde im 12. Jahrhundert gegründet und gehörte später den Landgrafen von Hessen.\n\nDie Anlage besteht aus einer Oberburg mit Resten von Mauern und Türmen und einer Unterburg, die im 16. Jahrhundert ausgebaut wurde. In der Unterburg befindet sich heute ein Hotel mit Restaurant, während die Oberburg frei zugänglich ist. Von dort genießt man einen schönen Blick über das Lahntal, die Stadt Gießen und die umliegenden Höhen.\n\nUnterhalb der Burg liegt das kleine Städtchen Staufenberg mit Fachwerkhäusern. Wanderwege führen hinauf und durch die Wälder der Umgebung. Für einen Spaziergang zur Burg sollte man etwa eine Stunde einplanen.\n\nDie braune Tafel für „Burg Staufenberg (Hessen)“ steht laut unserer Quelle an der A480 bei Kilometer 91,6 in Fahrtrichtung Norden. Von der Autobahn bis Staufenberg sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 4,
+    "abstecher_index": 4,
+    "besuchsdauer": "1 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/2010-05-08_Burg_Staufenberg_02.jpg/1920px-2010-05-08_Burg_Staufenberg_02.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:2010-05-08_Burg_Staufenberg_02.jpg",
+      "urheber": "Wo st 01 (Derzeit befinden sich 682 Bilder in meiner Kategorie ) See also Toolserver",
+      "lizenz": "CC BY-SA 3.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "alt": "Foto: Burg Staufenberg (Hessen) (2010 05 08 Burg Staufenberg 02)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Burg Staufenberg (Hessen)",
+        "url": "https://de.wikipedia.org/wiki/Burg_Staufenberg_(Hessen)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1703",
+    "slug": "beethoven-haus-bonn",
+    "titel": "Beethoven-Haus Bonn",
+    "schildtext": "Beethoven-Haus Bonn",
+    "autobahn": "A565",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 2.5
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "museum",
+    "ort": "Bonn",
+    "koordinaten_schild": {
+      "lat": 50.72748,
+      "lng": 7.08122,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.7369,
+      "lng": 7.1014
+    },
+    "beschreibung": "Das Beethoven-Haus in der Bonner Altstadt ist das Geburtshaus des Komponisten Ludwig van Beethoven, der hier 1770 zur Welt kam. Heute ist es zugleich Gedenkstätte, Museum und Kulturinstitut mit der weltweit größten Beethoven-Sammlung.\n\nDas Haus in der Bonngasse ist ein bürgerliches Wohnhaus aus dem 18. Jahrhundert. Im Museum sind Handschriften, Noten, Briefe, Bilder und persönliche Gegenstände Beethovens zu sehen, darunter Instrumente, auf denen er spielte, und die Hörrohre, mit denen er seine zunehmende Taubheit auszugleichen versuchte. Man erfährt, wie er als junger Musiker am kurfürstlichen Hof in Bonn begann, bevor er nach Wien ging.\n\nZum Beethoven-Haus gehören ein Kammermusiksaal, in dem Konzerte stattfinden, und ein Forschungsarchiv. In der Bonner Altstadt erinnert auch das Beethoven-Denkmal auf dem Münsterplatz an ihn. Für den Besuch sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Beethoven-Haus Bonn“ steht laut unserer Quelle an der A565 bei Kilometer 2,5 in Fahrtrichtung Süden. Von der Autobahn bis Bonn sind es nach unserer Schätzung rund 5 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 5,
+    "abstecher_min": 8,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": true,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Beethoven-Haus.jpg/1920px-Beethoven-Haus.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Beethoven-Haus.jpg",
+      "urheber": "Thomas Wolf , www.foto-tw.de",
+      "lizenz": "CC BY-SA 3.0 de",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "alt": "Foto: Beethoven-Haus (Beethoven Haus)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Beethoven-Haus",
+        "url": "https://de.wikipedia.org/wiki/Beethoven-Haus"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1704",
+    "slug": "museumsmeile-bonn",
+    "titel": "Museumsmeile Bonn",
+    "schildtext": "Museumsmeile Bonn",
+    "autobahn": "A565",
+    "richtung": "Richtung Norden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 9.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "museum",
+    "ort": "Bonn",
+    "koordinaten_schild": {
+      "lat": 50.72394,
+      "lng": 7.08225,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.716,
+      "lng": 7.1225
+    },
+    "beschreibung": "Die Museumsmeile in Bonn liegt an der Bundesstraße 9 im früheren Regierungsviertel und ist eine Reihe bedeutender Museen. Als Bonn Hauptstadt der Bundesrepublik war, wurden hier große Museen gebaut, die bis heute viele Besucher anziehen.\n\nDas Haus der Geschichte der Bundesrepublik Deutschland erzählt die deutsche Zeitgeschichte von 1945 bis heute mit Originalstücken, vom Dienstwagen Konrad Adenauers bis zu Gegenständen aus dem Alltag in Ost und West. Die Bundeskunsthalle zeigt große Wechselausstellungen zu Kunst, Kultur und Wissenschaft. Das Kunstmuseum Bonn ist für seine Sammlung des rheinischen Expressionismus und zeitgenössischer Kunst bekannt. Dazu kommen das Museum Koenig für Naturkunde und das Deutsche Museum Bonn für Technik.\n\nGanz in der Nähe liegen der frühere Bundestag, der Lange Eugen und das Kanzleramt. Für mehrere Museen sollte man einen ganzen Tag einplanen.\n\nDie braune Tafel für „Museumsmeile Bonn“ steht laut unserer Quelle an der A565 bei Kilometer 9,2 in Fahrtrichtung Norden. Von der Autobahn bis Bonn sind es nach unserer Schätzung rund 4 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 4,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "ein Tag",
+    "eintritt": true,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Museumsmeile Bonn",
+        "url": "https://de.wikipedia.org/wiki/Museumsmeile_Bonn"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1705",
+    "slug": "allianz-arena-muenchen",
+    "titel": "Allianz Arena München",
+    "schildtext": "Allianz Arena München",
+    "autobahn": "A99",
+    "richtung": "gegen den Uhrzeigersinn",
+    "tafeln": [
+      {
+        "richtung": "gegen den Uhrzeigersinn",
+        "km": 29.2
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Bayern",
+    "kategorie": "stadt",
+    "ort": "München-Fröttmaning",
+    "koordinaten_schild": {
+      "lat": 48.22345,
+      "lng": 11.62412,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 48.2188,
+      "lng": 11.6247
+    },
+    "beschreibung": "Die Allianz Arena ist ein Fußballstadion im Norden von München im Stadtteil Fröttmaning. Sie wurde 2005 eröffnet und ist das Heimstadion des FC Bayern München. Mit Platz für rund 75.000 Zuschauer gehört sie zu den größten Stadien in Deutschland.\n\nDas Stadion wurde von den Schweizer Architekten Herzog & de Meuron entworfen. Seine Hülle besteht aus Kissen aus Kunststofffolie, die von innen beleuchtet werden können. Bei Heimspielen des FC Bayern leuchtet die Arena rot, und sie ist dann weithin sichtbar, auch von der Autobahn A9. Wegen ihrer Form wird sie auch Schlauchboot genannt.\n\nBei Stadionführungen kann man die Kabinen, den Spielertunnel und die Pressetribüne besichtigen. Im FC Bayern Museum erfährt man alles über die Geschichte des Vereins, mit Pokalen und Trikots. Für Führung und Museum sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Allianz Arena München“ steht laut unserer Quelle an der A99 bei Kilometer 29,2 gegen den Uhrzeigersinn. Von der Autobahn bis München-Fröttmaning sind es nach unserer Schätzung rund 8 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 8,
+    "abstecher_min": 7,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/12/M%C3%BCnchen_-_Allianz-Arena_%28Luftbild%29.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_-_Allianz-Arena_(Luftbild).jpg",
+      "urheber": "Maximilian Dörrbecker ( Chumwa )",
+      "lizenz": "CC BY-SA 2.5",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt": "Foto: Allianz Arena (München   Allianz Arena (Luftbild))"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 9xx (Version 266253995)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_9xx&oldid=266253995"
+      },
+      {
+        "titel": "Wikipedia: Allianz Arena",
+        "url": "https://de.wikipedia.org/wiki/Allianz_Arena"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1706",
+    "slug": "jahrhunderthalle-bochum",
+    "titel": "Jahrhunderthalle Bochum",
+    "schildtext": "Industriekultur · Jahrhunderthalle",
+    "autobahn": "A448",
+    "richtung": "Richtung Süden",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 0.9
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "industrie",
+    "ort": "Bochum-Stahlhausen",
+    "koordinaten_schild": {
+      "lat": 51.454,
+      "lng": 7.21505,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.4814,
+      "lng": 7.1986
+    },
+    "beschreibung": "Die Jahrhunderthalle in Bochum ist eine Veranstaltungshalle im Stadtteil Stahlhausen. Sie wurde 1902 als Ausstellungshalle des Bochumer Vereins für die Gewerbe- und Industrieausstellung in Düsseldorf gebaut und danach in Bochum wieder aufgebaut, wo sie als Gaskraftzentrale für das Stahlwerk diente.\n\nDie Halle ist eine Konstruktion aus Stahl und Glas, deren Fachwerk aus Trägern und Stützen den Innenraum überspannt. Nach dem Ende der Stahlproduktion wurde sie umgebaut und ist heute einer der wichtigsten Spielorte der Ruhrtriennale, eines großen Kulturfestivals. Hier finden Theater, Konzerte, Ausstellungen und Feste statt.\n\nRund um die Halle liegt der Westpark, ein Landschaftspark auf dem früheren Gelände des Stahlwerks, mit Wegen, Wasserflächen, Brücken und Resten der Industrieanlagen. Der Park ist frei zugänglich und lädt zum Spazieren ein. Für Halle und Park sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Jahrhunderthalle Bochum“ steht laut unserer Quelle an der A448 bei Kilometer 0,9 in Fahrtrichtung Süden. Von der Autobahn bis Bochum-Stahlhausen sind es nach unserer Schätzung rund 4 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 4,
+    "abstecher_min": 6,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Wikipedia: Jahrhunderthalle (Bochum)",
+        "url": "https://de.wikipedia.org/wiki/Jahrhunderthalle_(Bochum)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1707",
+    "slug": "universitaetsstadt-giessen",
+    "titel": "Universitätsstadt Gießen",
+    "schildtext": "Universitätsstadt Gießen",
+    "autobahn": "A485",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Norden",
+        "km": 17.5
+      },
+      {
+        "richtung": "Richtung Süden",
+        "km": 19.8
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Hessen",
+    "kategorie": "stadt",
+    "ort": "Gießen",
+    "koordinaten_schild": {
+      "lat": 50.57442,
+      "lng": 8.7057,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.5841,
+      "lng": 8.6784
+    },
+    "beschreibung": "Gießen in Mittelhessen ist eine Universitätsstadt an der Lahn. Die Justus-Liebig-Universität wurde 1607 gegründet und ist nach dem Chemiker Justus von Liebig benannt, der hier im 19. Jahrhundert lehrte und die Chemie zu einer modernen Wissenschaft machte. Mit der Technischen Hochschule Mittelhessen leben in Gießen sehr viele Studierende, was die Stadt jung und lebendig macht.\n\nIm Liebig-Museum ist das historische Labor des Chemikers erhalten, in dem er forschte und Studenten ausbildete. Das Mathematikum ist ein Mitmachmuseum, in dem man an über hundert Experimenten spielerisch Mathematik erleben kann; es ist besonders bei Familien beliebt. Der Botanische Garten ist einer der ältesten in Deutschland.\n\nDie Innenstadt wurde im Zweiten Weltkrieg stark zerstört, doch einige historische Bauten wie das Alte Schloss und das Zeughaus sind erhalten. An der Lahn gibt es Wege für Spaziergänger und Radfahrer. Für einen Besuch sollte man etwa zwei Stunden einplanen.\n\nAn der A485 gibt es laut unserer Quelle zwei Tafeln für „Universitätsstadt Gießen“: bei Kilometer 17,5 in Fahrtrichtung Norden und bei Kilometer 19,8 in Fahrtrichtung Süden. Von der Autobahn bis Gießen sind es nach unserer Schätzung rund 4 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 4,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "2 Std.",
+    "eintritt": null,
+    "unesco": false,
+    "bild": null,
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 4xx (Version 261861019)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_4xx&oldid=261861019"
+      },
+      {
+        "titel": "Gießen",
+        "url": "https://de.wikipedia.org/wiki/Gie%C3%9Fen"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1708",
+    "slug": "stadt-blankenberg",
+    "titel": "Stadt Blankenberg",
+    "schildtext": "Historischer Ortskern · Stadt Blankenberg",
+    "autobahn": "A560",
+    "richtung": "Richtung Osten",
+    "tafeln": [
+      {
+        "richtung": "Richtung Osten",
+        "km": 12.3
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "stadt",
+    "ort": "Hennef-Stadt Blankenberg",
+    "koordinaten_schild": {
+      "lat": 50.77639,
+      "lng": 7.29885,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 50.7617,
+      "lng": 7.3636
+    },
+    "beschreibung": "Stadt Blankenberg ist ein Ortsteil von Hennef im Rhein-Sieg-Kreis. Das Wort Stadt ist Teil des Namens, denn der kleine Ort erhielt schon im Mittelalter Stadtrechte, blieb aber immer winzig. Er liegt auf einem Bergsporn hoch über dem Tal der Sieg.\n\nDer historische Ortskern ist von einer mittelalterlichen Mauer mit Türmen und Toren umgeben. Innerhalb der Mauern stehen Fachwerkhäuser, die Kirche St. Katharina und schmale Gassen. Am Ende des Sporns liegt die Ruine der Burg Blankenberg, die die Grafen von Sayn im 12. Jahrhundert erbauten. Von dort hat man einen schönen Blick in das Siegtal.\n\nEin Rundgang mit Informationstafeln führt durch den Ort und erzählt von seiner Geschichte. Im Turmmuseum ist eine Ausstellung untergebracht. Unten an der Sieg verläuft der Siegtal-Radweg, und Wanderwege führen durch die Wälder. Für einen Spaziergang sollte man ein bis zwei Stunden einplanen.\n\nDie braune Tafel für „Stadt Blankenberg“ steht laut unserer Quelle an der A560 bei Kilometer 12,3 in Fahrtrichtung Osten. Von der Autobahn bis Hennef-Stadt Blankenberg sind es nach unserer Schätzung rund 6 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 6,
+    "abstecher_min": 9,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Blankenberg-217.JPG/1920px-Blankenberg-217.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Blankenberg-217.JPG",
+      "urheber": "Wolkenkratzer",
+      "lizenz": "CC BY-SA 4.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Foto: Stadt Blankenberg (Blankenberg 217)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Stadt Blankenberg",
+        "url": "https://de.wikipedia.org/wiki/Stadt_Blankenberg"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
+  },
+  {
+    "id": "bsa-1709",
+    "slug": "schloss-hardenberg-und-mariendom-neviges",
+    "titel": "Schloss Hardenberg und Mariendom Neviges",
+    "schildtext": "Schloss Hardenberg · Mariendom Neviges",
+    "autobahn": "A535",
+    "richtung": "beide Richtungen",
+    "tafeln": [
+      {
+        "richtung": "Richtung Süden",
+        "km": 2.7
+      },
+      {
+        "richtung": "Richtung Norden",
+        "km": 5.7
+      }
+    ],
+    "anschlussstellen": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "kategorie": "kirche",
+    "ort": "Velbert-Neviges",
+    "koordinaten_schild": {
+      "lat": 51.316,
+      "lng": 7.07222,
+      "genauigkeit": "ungefähr"
+    },
+    "koordinaten_ziel": {
+      "lat": 51.3174,
+      "lng": 7.0854
+    },
+    "beschreibung": "Neviges ist ein Stadtteil von Velbert im Bergischen Land. Die Tafel nennt zwei Sehenswürdigkeiten. Schloss Hardenberg ist ein barockes ehemaliges Wasserschloss, das aus einer mittelalterlichen Burg hervorging. Es liegt in einem kleinen Tal, ist von Wassergräben umgeben und wird heute für Kultur und Veranstaltungen genutzt.\n\nBekannter ist der Mariendom Neviges, eine Wallfahrtskirche, die 1968 nach Plänen des Architekten Gottfried Böhm fertiggestellt wurde. Der Bau aus Beton wirkt mit seinen gefalteten, kantigen Dachformen wie ein Gebirge oder ein Zelt und gilt als Meisterwerk der Nachkriegsarchitektur. Im Inneren entfaltet sich ein großer, höhlenartiger Raum mit farbigen Glasfenstern. Neviges ist seit dem 17. Jahrhundert ein Marienwallfahrtsort.\n\nDer Ortskern von Neviges hat schieferverkleidete Fachwerkhäuser im bergischen Stil. Für beide Ziele sollte man ein bis zwei Stunden einplanen.\n\nAn der A535 gibt es laut unserer Quelle zwei Tafeln für „Schloss Hardenberg und Mariendom Neviges“: bei Kilometer 2,7 in Fahrtrichtung Süden und bei Kilometer 5,7 in Fahrtrichtung Norden. Von der Autobahn bis Velbert-Neviges sind es nach unserer Schätzung rund 3 Kilometer Fahrstrecke – je nach Ausfahrt und Verkehr kann das abweichen. Einige Angaben zu diesem Schild sind noch ungeprüft; Hinweise und Fotos nehmen wir gern entgegen.",
+    "abstecher_km": 3,
+    "abstecher_min": 5,
+    "abstecher_index": 4,
+    "besuchsdauer": "1–2 Std.",
+    "eintritt": false,
+    "unesco": false,
+    "bild": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/SchlossHardenberg2.jpg/1920px-SchlossHardenberg2.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:SchlossHardenberg2.jpg",
+      "urheber": "User:Erbsensuppe",
+      "lizenz": "CC BY-SA 3.0",
+      "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Foto: Schloss Hardenberg (Velbert) (SchlossHardenberg2)"
+    },
+    "quellen": [
+      {
+        "titel": "Wikipedia: Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A 5xx (Version 265563649)",
+        "url": "https://de.wikipedia.org/w/index.php?title=Liste_der_Unterrichtungstafeln_in_Deutschland_an_den_Autobahnen_A_5xx&oldid=265563649"
+      },
+      {
+        "titel": "Wikipedia: Schloss Hardenberg (Velbert)",
+        "url": "https://de.wikipedia.org/wiki/Schloss_Hardenberg_(Velbert)"
+      }
+    ],
+    "status": "ungeprüft",
+    "hinweis": "Aus der Wikipedia-Liste der Unterrichtungstafeln übernommen; Kilometer und Fahrtrichtung laut Liste, nicht vor Ort geprüft. Tafelposition und Abstecher sind aus einer Routenberechnung geschätzt."
   }
 ]
