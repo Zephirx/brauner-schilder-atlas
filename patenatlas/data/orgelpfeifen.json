@@ -1,0 +1,1427 @@
+[
+  {
+    "id": "stuttgart-schlosskirche-koenigin-katharina-orgel",
+    "slug": "stuttgart-schlosskirche-koenigin-katharina-orgel",
+    "kirche": "Schlosskirche",
+    "gemeinde_traeger": null,
+    "ort": "Stuttgart",
+    "plz": null,
+    "bundesland": "Baden-Württemberg",
+    "land": "DE",
+    "orgel": {
+      "name": "Königin-Katharina-Orgel",
+      "erbauer": null
+    },
+    "projekt_art": "Neubau",
+    "pfeifen_gesamt": null,
+    "preis_min": 25,
+    "preis_max": 2500,
+    "preisstufen": [
+      25,
+      50,
+      100,
+      250,
+      500,
+      1000,
+      2500
+    ],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "Patenbuch",
+      "Website"
+    ],
+    "urkunde": true,
+    "spendenbescheinigung": true,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": "https://www.koenigin-katharina-orgel.de/",
+    "kontakt_email": null,
+    "status": "unklar",
+    "projektende_oder_einweihung": "2026-08",
+    "quellen": [
+      {
+        "url": "https://orgel-information.de/Downloads/Stuttgart_Patenschaftsflyer.pdf",
+        "typ": "drittseite",
+        "datum": null,
+        "titel": "Patenschaftsflyer (PDF)"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Werden nach der Einweihung im August 2026 noch Patenschaften vergeben?",
+      "Wie viele Pfeifen sind noch frei?"
+    ],
+    "hinweis": "Online werden laut Flyer nur Initialen der Paten genannt. Freie Pfeifen laut Flyer auf koenigin-katharina-orgel.de. Seed-Recherche vom 04.12.2026, Quelle noch nicht automatisch gegengeprüft.",
+    "koordinaten": null
+  },
+  {
+    "id": "bad-waldsee-kloster-reute-franziskuskapelle",
+    "slug": "bad-waldsee-kloster-reute-franziskuskapelle",
+    "kirche": "Franziskuskapelle Kloster Reute",
+    "gemeinde_traeger": null,
+    "ort": "Bad Waldsee",
+    "plz": null,
+    "bundesland": "Baden-Württemberg",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": "Rieger"
+    },
+    "projekt_art": "Neubau",
+    "pfeifen_gesamt": 960,
+    "preis_min": 50,
+    "preis_max": 2000,
+    "preisstufen": [],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": true,
+    "spendenbescheinigung": null,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": null,
+    "kontakt_email": null,
+    "status": "unklar",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://www.schwaebische.de/regional/oberschwaben/bad-waldsee/koenigin-der-instrumente-jeder-kann-sich-ein-stueck-sichern-4666414",
+        "typ": "presse",
+        "datum": "2026-07",
+        "titel": "Schwäbische Zeitung"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Gibt es eine offizielle Seite des Klosters zur Patenschaft?",
+      "Läuft die Aktion noch?",
+      "Wo werden Paten genannt?"
+    ],
+    "hinweis": "Laut Presse ist eine persönliche Widmung möglich. Orgel im Juli 2026 im Bau. Seed-Recherche vom 04.12.2026, Quelle noch nicht automatisch gegengeprüft.",
+    "koordinaten": null
+  },
+  {
+    "id": "bingen-basilika-st-martin-hildegardis-orgel",
+    "slug": "bingen-basilika-st-martin-hildegardis-orgel",
+    "kirche": "Basilika St. Martin",
+    "gemeinde_traeger": null,
+    "ort": "Bingen am Rhein",
+    "plz": null,
+    "bundesland": "Rheinland-Pfalz",
+    "land": "DE",
+    "orgel": {
+      "name": "Hildegardis-Orgel",
+      "erbauer": null
+    },
+    "projekt_art": "Neubau",
+    "pfeifen_gesamt": null,
+    "preis_min": 25,
+    "preis_max": 500,
+    "preisstufen": [],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": null,
+    "spendenbescheinigung": null,
+    "als_geschenk": null,
+    "melodien_moeglich": true,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": null,
+    "kontakt_email": null,
+    "status": "vermutlich_beendet",
+    "projektende_oder_einweihung": "2026-11-15",
+    "quellen": [
+      {
+        "url": "https://bistummainz.de/pdflink/de/d6a236ad-4558-4628-b211-bcc7cff695b5/Die-neue-Hildegardis-Orgel-Vielen-Dank-fuer-Ihre-Unterstuetzung/Die-neue-Hildegardis-Orgel-Vielen-Dank-fuer-Ihre-Unterstuetzung.pdf",
+        "typ": "offiziell",
+        "datum": "2025-12-23",
+        "titel": "Dankesschreiben Hildegardis-Orgel (PDF)"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Werden nach der Segnung noch Pfeifen vergeben?"
+    ],
+    "hinweis": "Melodien können verschenkt werden. 80 Pfeifen vergeben (Stand 23.12.2025). Orgel am 15.11.2026 gesegnet. Seed-Recherche vom 04.12.2026, Quelle noch nicht automatisch gegengeprüft.",
+    "koordinaten": null
+  },
+  {
+    "id": "bad-nauheim-dankeskirche",
+    "slug": "bad-nauheim-dankeskirche",
+    "kirche": "Dankeskirche",
+    "gemeinde_traeger": null,
+    "ort": "Bad Nauheim",
+    "plz": null,
+    "bundesland": "Hessen",
+    "land": "DE",
+    "orgel": {
+      "name": "Große Orgel Dankeskirche",
+      "erbauer": "Klais"
+    },
+    "projekt_art": "Neubau",
+    "pfeifen_gesamt": null,
+    "preis_min": 25,
+    "preis_max": 1000,
+    "preisstufen": [
+      25,
+      50,
+      100,
+      200,
+      300,
+      500,
+      1000
+    ],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "Patenbuch",
+      "Website"
+    ],
+    "urkunde": true,
+    "spendenbescheinigung": null,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": true,
+    "kontakt_url": "https://www.orgel-dankeskirche.de/spenden-patenschaften/orgelpfeifenpatenschaften/",
+    "kontakt_email": null,
+    "status": "aktiv_offiziell",
+    "projektende_oder_einweihung": "2025-04",
+    "quellen": [
+      {
+        "url": "https://www.orgel-dankeskirche.de/spenden-patenschaften/orgelpfeifenpatenschaften/",
+        "typ": "offiziell",
+        "datum": null,
+        "titel": "Orgelpfeifenpatenschaften"
+      },
+      {
+        "url": "https://www.orgel-dankeskirche.de/die-neue-orgel/gro%C3%9Fe-orgel-dankeskirche",
+        "typ": "offiziell",
+        "datum": null,
+        "titel": "Große Orgel Dankeskirche"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [],
+    "hinweis": "Urkunde nennt Register und Ton. Paten werden im Spenderbuch, in der Festschrift und auf der Homepage genannt. Online-Übersicht zeigt freie und vergebene Pfeifen. Einweihung Ostern 2025 (laut Projektseite). Seed-Recherche vom 04.12.2026, Quelle noch nicht automatisch gegengeprüft.",
+    "koordinaten": null
+  },
+  {
+    "id": "muenchen-herz-jesu-woehl-orgel",
+    "slug": "muenchen-herz-jesu-woehl-orgel",
+    "kirche": "Herz Jesu",
+    "gemeinde_traeger": null,
+    "ort": "München",
+    "plz": null,
+    "bundesland": "Bayern",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": "Woehl"
+    },
+    "projekt_art": "Sanierung",
+    "pfeifen_gesamt": null,
+    "preis_min": 100,
+    "preis_max": 7600,
+    "preisstufen": [],
+    "preis_hinweis": "Tasten 100 €, Registerpfeifen 200–500 €, Prospektpfeifen 800–7.600 €",
+    "waehrung": "EUR",
+    "namensnennung": [
+      "Orgeltüren"
+    ],
+    "urkunde": null,
+    "spendenbescheinigung": null,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": null,
+    "kontakt_email": null,
+    "status": "unklar",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://www2.erzbistum-muenchen.de/cms-media/media-76203220.pdf",
+        "typ": "offiziell",
+        "datum": null,
+        "titel": "Spendenflyer (PDF, undatiert)"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Läuft die Aktion noch? Der Flyer ist undatiert.",
+      "Gibt es Urkunde und Spendenbescheinigung?"
+    ],
+    "hinweis": "Prospektpaten werden auf Wunsch namentlich auf den Orgeltüren genannt. Spendenziel ca. 600.000 €. Seed-Recherche vom 04.12.2026, Quelle noch nicht automatisch gegengeprüft.",
+    "koordinaten": null
+  },
+  {
+    "id": "langenargen-ev-friedenskirche",
+    "slug": "langenargen-ev-friedenskirche",
+    "kirche": "Ev. Friedenskirche",
+    "gemeinde_traeger": null,
+    "ort": "Langenargen",
+    "plz": null,
+    "bundesland": "Baden-Württemberg",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": null
+    },
+    "projekt_art": "Sanierung",
+    "pfeifen_gesamt": null,
+    "preis_min": 25,
+    "preis_max": 500,
+    "preisstufen": [],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "Tafel"
+    ],
+    "urkunde": null,
+    "spendenbescheinigung": null,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": null,
+    "kontakt_email": null,
+    "status": "unklar",
+    "projektende_oder_einweihung": "2024",
+    "quellen": [
+      {
+        "url": "https://www.schwaebische.de/regional/bodensee/langenargen/hohe-kosten-fuer-renovierte-orgel-in-der-friedenskirche-3129740",
+        "typ": "presse",
+        "datum": "2024-12",
+        "titel": "Schwäbische Zeitung"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Werden nach Abschluss der Sanierung noch Patenschaften vergeben?",
+      "Gibt es eine offizielle Seite der Gemeinde dazu?"
+    ],
+    "hinweis": "Sanierung 2024 abgeschlossen. Paten werden auf einer Tafel genannt. Seed-Recherche vom 04.12.2026, Quelle noch nicht automatisch gegengeprüft.",
+    "koordinaten": null
+  },
+  {
+    "id": "bonn-oberkassel-grosse-ev-kirche-walcker-orgel",
+    "slug": "bonn-oberkassel-grosse-ev-kirche-walcker-orgel",
+    "kirche": "Große Ev. Kirche Oberkassel",
+    "gemeinde_traeger": null,
+    "ort": "Bonn",
+    "plz": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": "Walcker"
+    },
+    "projekt_art": null,
+    "pfeifen_gesamt": 1404,
+    "preis_min": 20,
+    "preis_max": 2000,
+    "preisstufen": [
+      20,
+      50,
+      100,
+      200,
+      500,
+      1000,
+      2000
+    ],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": true,
+    "spendenbescheinigung": true,
+    "als_geschenk": true,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": true,
+    "kontakt_url": null,
+    "kontakt_email": null,
+    "status": "unklar",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://www.orgel-information.de/Orgeln/b/bk-bo/bonn/ev_b-oberkassel/flyer.pdf",
+        "typ": "drittseite",
+        "datum": null,
+        "titel": "Patenschaftsflyer (PDF)"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Läuft die Aktion noch?",
+      "Genaue Seite auf kirche-ok.de, auf die wir verlinken dürfen?",
+      "Neubau, Restaurierung oder Sanierung?"
+    ],
+    "hinweis": "Übersicht der Pfeifen auf kirche-ok.de. Als Geschenk beworben. Seed-Recherche vom 04.12.2026, Quelle noch nicht automatisch gegengeprüft.",
+    "koordinaten": null
+  },
+  {
+    "id": "bremen-unser-lieben-frauen",
+    "slug": "bremen-unser-lieben-frauen",
+    "kirche": "Unser Lieben Frauen",
+    "gemeinde_traeger": null,
+    "ort": "Bremen",
+    "plz": null,
+    "bundesland": "Bremen",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": null
+    },
+    "projekt_art": "Neubau",
+    "pfeifen_gesamt": null,
+    "preis_min": null,
+    "preis_max": null,
+    "preisstufen": [],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": null,
+    "spendenbescheinigung": null,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": null,
+    "kontakt_email": null,
+    "status": "unklar",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://www.kirche-bremen.de/fileadmin/user_upload/veranstaltungen/37695-1779892314-Broschuere_Neue_Orgel_fuer_Liebfrauen_Mai_2026_WEB.pdf",
+        "typ": "offiziell",
+        "datum": "2026-05",
+        "titel": "Broschüre „Neue Orgel für Liebfrauen“ (PDF)"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Preisspanne?",
+      "Welche Seite steckt hinter dem QR-Code, und dürfen wir darauf verlinken?",
+      "Urkunde und Spendenbescheinigung?"
+    ],
+    "hinweis": "Patenschaften laut Broschüre per QR-Code. Preise nicht bekannt. Seed-Recherche vom 04.12.2026, Quelle noch nicht automatisch gegengeprüft.",
+    "koordinaten": null
+  },
+  {
+    "id": "hamburg-stellingen-winterhalter-orgel",
+    "slug": "hamburg-stellingen-winterhalter-orgel",
+    "kirche": "Kirche Stellingen",
+    "gemeinde_traeger": "Kirchengemeinde Stellingen",
+    "ort": "Hamburg",
+    "plz": null,
+    "bundesland": "Hamburg",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": "Winterhalter"
+    },
+    "projekt_art": null,
+    "pfeifen_gesamt": 1424,
+    "preis_min": null,
+    "preis_max": null,
+    "preisstufen": [],
+    "preis_hinweis": "Preise nach Pfeifengröße (im Faltblatt nicht beziffert)",
+    "waehrung": "EUR",
+    "namensnennung": [
+      "Tafel",
+      "Website"
+    ],
+    "urkunde": true,
+    "spendenbescheinigung": null,
+    "als_geschenk": true,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": null,
+    "kontakt_email": null,
+    "status": "unklar",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://serviceportal.kirche-hamburg.de/fileadmin/gemeinden/kirchengemeinde-stellingen/fotos/Orgel/Faltblatt_Orgel_Stellingen.pdf",
+        "typ": "offiziell",
+        "datum": null,
+        "titel": "Faltblatt Orgel (PDF)"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Preisspanne?",
+      "Läuft die Aktion noch?",
+      "Name der Kirche für das Verzeichnis?"
+    ],
+    "hinweis": "Paten werden auf einer Patentafel und online genannt. Paten-Konzert. Als Geschenk beworben. Seed-Recherche vom 04.12.2026, Quelle noch nicht automatisch gegengeprüft.",
+    "koordinaten": null
+  },
+  {
+    "id": "dresden-frauenkirche",
+    "slug": "dresden-frauenkirche",
+    "kirche": "Frauenkirche",
+    "gemeinde_traeger": null,
+    "ort": "Dresden",
+    "plz": null,
+    "bundesland": "Sachsen",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": null
+    },
+    "projekt_art": null,
+    "pfeifen_gesamt": 4876,
+    "preis_min": null,
+    "preis_max": null,
+    "preisstufen": [],
+    "preis_hinweis": "Preis auf Anfrage",
+    "waehrung": "EUR",
+    "namensnennung": [
+      "Patenbuch"
+    ],
+    "urkunde": null,
+    "spendenbescheinigung": null,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": "https://www.frauenkirche-dresden.de/patronages",
+    "kontakt_email": null,
+    "status": "aktiv_offiziell",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://www.frauenkirche-dresden.de/patronages",
+        "typ": "offiziell",
+        "datum": null,
+        "titel": "Patenschaften"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [],
+    "hinweis": "Mit Widmungsbrief und Lageplan der Pfeife. Eintrag im Stifterbuch. Seed-Recherche vom 04.12.2026, Quelle noch nicht automatisch gegengeprüft.",
+    "koordinaten": null
+  },
+  {
+    "id": "bad-mergentheim-muenster-st-johannes",
+    "slug": "bad-mergentheim-muenster-st-johannes",
+    "kirche": "Münster St. Johannes",
+    "gemeinde_traeger": "Stiftung Musica Ecclesia",
+    "ort": "Bad Mergentheim",
+    "plz": null,
+    "bundesland": "Baden-Württemberg",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": "Ehrlich"
+    },
+    "projekt_art": "Neubau",
+    "pfeifen_gesamt": null,
+    "preis_min": 50,
+    "preis_max": 500,
+    "preisstufen": [],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "Patenbuch"
+    ],
+    "urkunde": true,
+    "spendenbescheinigung": true,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": "https://st-johannes-mgh.drs.de/kirchenmusik/stiftung-musica-ecclesia/orgelpfeifenpatenschaften.html",
+    "kontakt_email": null,
+    "status": "unklar",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://st-johannes-mgh.drs.de/kirchenmusik/stiftung-musica-ecclesia/orgelpfeifenpatenschaften.html",
+        "typ": "offiziell",
+        "datum": null,
+        "titel": "Orgelpfeifenpatenschaften"
+      },
+      {
+        "url": "https://st-johannes-mgh.drs.de/fileadmin/user_files/52/Dokumente/Kirchenmusik/Stiftung_Musica_Ecclesia/Flyer_-_Orgelpfeifenpatenschaft_2020.pdf",
+        "typ": "offiziell",
+        "datum": "2020",
+        "titel": "Flyer Orgelpfeifenpatenschaft 2020 (PDF)"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Läuft die Aktion noch? Der Flyer stammt von 2020.",
+      "Ist die neue Orgel schon eingeweiht?"
+    ],
+    "hinweis": "Paten werden im Orgelpatenbuch eingetragen. Seed-Recherche vom 04.12.2026, Quelle noch nicht automatisch gegengeprüft.",
+    "koordinaten": null
+  },
+  {
+    "id": "allmendingen-neue-orgel",
+    "slug": "allmendingen-neue-orgel",
+    "kirche": "Kirche (Name noch offen)",
+    "gemeinde_traeger": null,
+    "ort": "Allmendingen",
+    "plz": null,
+    "bundesland": "Baden-Württemberg",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": null
+    },
+    "projekt_art": "Neubau",
+    "pfeifen_gesamt": null,
+    "preis_min": 25,
+    "preis_max": 1000,
+    "preisstufen": [],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": null,
+    "spendenbescheinigung": null,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": null,
+    "kontakt_email": null,
+    "status": "vermutlich_beendet",
+    "projektende_oder_einweihung": "2025",
+    "quellen": [
+      {
+        "url": "https://www.schwaebische.de/regional/ulm-alb-donau/allmendingen/diese-kirchengemeinde-vergibt-patenschaften-fuer-ihre-orgelpfeifen-2957542",
+        "typ": "presse",
+        "datum": null,
+        "titel": "Schwäbische Zeitung"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Name der Kirche und Konfession?",
+      "Ist die Orgel eingebaut, läuft die Aktion noch?",
+      "Offizielle Seite der Gemeinde?"
+    ],
+    "hinweis": "Einbau war laut Presse für Ende 2025 geplant. Name der Kirche in der Seed-Recherche nicht notiert. Seed-Recherche vom 04.12.2026, Quelle noch nicht automatisch gegengeprüft.",
+    "koordinaten": null
+  },
+  {
+    "id": "gersfeld-hettenhausen-st-georg",
+    "slug": "gersfeld-hettenhausen-st-georg",
+    "kirche": "St. Georg Hettenhausen",
+    "gemeinde_traeger": null,
+    "ort": "Gersfeld (Rhön)",
+    "plz": null,
+    "bundesland": "Hessen",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": null
+    },
+    "projekt_art": "Restaurierung",
+    "pfeifen_gesamt": null,
+    "preis_min": 300,
+    "preis_max": 1000,
+    "preisstufen": [],
+    "preis_hinweis": "Prospektpfeifen 300–1.000 €",
+    "waehrung": "EUR",
+    "namensnennung": [
+      "Gravur"
+    ],
+    "urkunde": null,
+    "spendenbescheinigung": null,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": "https://www.kirche-hettenhausen.de/site/unsere-kirchen/kirche-st-georg-hettenhausen/orgel-renovierung/pfeifenpatenschaften/",
+    "kontakt_email": null,
+    "status": "unklar",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://www.kirche-hettenhausen.de/site/unsere-kirchen/kirche-st-georg-hettenhausen/orgel-renovierung/pfeifenpatenschaften/",
+        "typ": "offiziell",
+        "datum": "2019",
+        "titel": "Pfeifenpatenschaften"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Läuft die Aktion noch? Die Seite stammt von 2019.",
+      "Ist die Restaurierung abgeschlossen?"
+    ],
+    "hinweis": "Der Name kann in die Pfeife eingraviert werden. Seed-Recherche vom 04.12.2026, Quelle noch nicht automatisch gegengeprüft.",
+    "koordinaten": null
+  },
+  {
+    "id": "heuchelheim-klingen-historische-orgel",
+    "slug": "heuchelheim-klingen-historische-orgel",
+    "kirche": "Ev. Kirche Klingen",
+    "gemeinde_traeger": null,
+    "ort": "Heuchelheim-Klingen",
+    "plz": null,
+    "bundesland": "Rheinland-Pfalz",
+    "land": "DE",
+    "orgel": {
+      "name": "Historische Orgel Klingen",
+      "erbauer": null
+    },
+    "projekt_art": "Restaurierung",
+    "pfeifen_gesamt": 582,
+    "preis_min": 10,
+    "preis_max": 100,
+    "preisstufen": [],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": true,
+    "spendenbescheinigung": null,
+    "als_geschenk": true,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": "https://evkirche-heuchelheim-landau.de/kg-klingenmuenster/spenden/kirchengemeinde",
+    "kontakt_email": null,
+    "status": "unklar",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://evkirche-heuchelheim-landau.de/kg-klingenmuenster/spenden/kirchengemeinde",
+        "typ": "offiziell",
+        "datum": null,
+        "titel": "Spenden"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Läuft die Aktion noch?",
+      "Wo werden Paten genannt?",
+      "Restaurierung oder Sanierung?"
+    ],
+    "hinweis": "Die Urkunde kann auf Beschenkte ausgestellt werden. Seed-Recherche vom 04.12.2026, Quelle noch nicht automatisch gegengeprüft.",
+    "koordinaten": null
+  },
+  {
+    "id": "bockenheim-mehrgenerationenorgel",
+    "slug": "bockenheim-mehrgenerationenorgel",
+    "kirche": "Ev. Gemeinde Bockenheim – Mehrgenerationenorgel",
+    "gemeinde_traeger": "Ev. Gemeinde Bockenheim",
+    "ort": "Bockenheim",
+    "plz": null,
+    "bundesland": null,
+    "land": "DE",
+    "orgel": {
+      "name": "Mehrgenerationenorgel",
+      "erbauer": null
+    },
+    "projekt_art": null,
+    "pfeifen_gesamt": 491,
+    "preis_min": 25,
+    "preis_max": 1000,
+    "preisstufen": [],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "Tafel"
+    ],
+    "urkunde": null,
+    "spendenbescheinigung": null,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": "https://orgel.evgemeindebockenheim.de/spenden-patenschaften/",
+    "kontakt_email": null,
+    "status": "unklar",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://orgel.evgemeindebockenheim.de/spenden-patenschaften/",
+        "typ": "offiziell",
+        "datum": null,
+        "titel": "Spenden & Patenschaften"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Ort klären: Frankfurt-Bockenheim oder Bockenheim an der Weinstraße?",
+      "Läuft die Aktion noch?"
+    ],
+    "hinweis": "Paten werden auf einer Schautafel in der Kirche genannt. Ort und Bundesland noch ungeklärt. Seed-Recherche vom 04.12.2026, Quelle noch nicht automatisch gegengeprüft.",
+    "koordinaten": null
+  },
+  {
+    "id": "heidelberg-st-joseph",
+    "slug": "heidelberg-st-joseph",
+    "kirche": "St. Joseph",
+    "gemeinde_traeger": null,
+    "ort": "Heidelberg",
+    "plz": null,
+    "bundesland": "Baden-Württemberg",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": "Göckel"
+    },
+    "projekt_art": "Neubau",
+    "pfeifen_gesamt": null,
+    "preis_min": null,
+    "preis_max": null,
+    "preisstufen": [],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": null,
+    "spendenbescheinigung": null,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": "https://www.stadtkirche-heidelberg.de/st-joseph/unsere-gemeinde/orgelpfeifen-patenschaft/",
+    "kontakt_email": null,
+    "status": "unklar",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://www.stadtkirche-heidelberg.de/st-joseph/unsere-gemeinde/orgelpfeifen-patenschaft/",
+        "typ": "offiziell",
+        "datum": null,
+        "titel": "Orgelpfeifen-Patenschaft"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Preisspanne?",
+      "Läuft die Aktion noch?",
+      "Urkunde und Spendenbescheinigung?"
+    ],
+    "hinweis": "Seed-Recherche vom 04.12.2026, Quelle noch nicht automatisch gegengeprüft.",
+    "koordinaten": null
+  },
+  {
+    "id": "halle-saale-pauluskirche",
+    "slug": "halle-saale-pauluskirche",
+    "kirche": "Pauluskirche",
+    "gemeinde_traeger": null,
+    "ort": "Halle (Saale)",
+    "plz": null,
+    "bundesland": "Sachsen-Anhalt",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": null
+    },
+    "projekt_art": null,
+    "pfeifen_gesamt": null,
+    "preis_min": 50,
+    "preis_max": 1000,
+    "preisstufen": [
+      50,
+      100,
+      250,
+      500,
+      1000
+    ],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": null,
+    "spendenbescheinigung": null,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": "https://paulusgemeinde-halle.de/musik/orgelpfeifenpaten/",
+    "kontakt_email": null,
+    "status": "vermutlich_beendet",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://paulusgemeinde-halle.de/musik/orgelpfeifenpaten/",
+        "typ": "offiziell",
+        "datum": null,
+        "titel": "Orgelpfeifenpaten"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [],
+    "hinweis": "2.798 Pfeifen vergeben, Spendenziel laut Gemeinde erreicht. Seed-Recherche vom 04.12.2026, Quelle noch nicht automatisch gegengeprüft.",
+    "koordinaten": null
+  },
+  {
+    "id": "muenchen-st-willibald",
+    "slug": "muenchen-st-willibald",
+    "kirche": "St. Willibald",
+    "gemeinde_traeger": "Pfarrverband Salvator Mundi",
+    "ort": "München",
+    "plz": null,
+    "bundesland": "Bayern",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": null
+    },
+    "projekt_art": null,
+    "pfeifen_gesamt": null,
+    "preis_min": 10,
+    "preis_max": 50,
+    "preisstufen": [],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "Tafel"
+    ],
+    "urkunde": true,
+    "spendenbescheinigung": null,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": "https://www.pfarrverband-salvator-mundi.de/st-willibald/",
+    "kontakt_email": null,
+    "status": "unklar",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://www.pfarrverband-salvator-mundi.de/st-willibald/wp-content/uploads/sites/4/2025/07/DinA5-q-Flyer-Orgelspende_web.pdf",
+        "typ": "offiziell",
+        "datum": "2025-07",
+        "titel": "Flyer Orgelspende (PDF)"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Läuft die Aktion noch?",
+      "Neubau, Restaurierung oder Sanierung?"
+    ],
+    "hinweis": "Patenverzeichnis auf der Empore. Spendenstand wird online veröffentlicht. Seed-Recherche vom 04.12.2026, Quelle noch nicht automatisch gegengeprüft.",
+    "koordinaten": null
+  },
+  {
+    "id": "mainz-st-stephan",
+    "slug": "mainz-st-stephan",
+    "kirche": "St. Stephan",
+    "gemeinde_traeger": "Orgelbauverein St. Stephan",
+    "ort": "Mainz",
+    "plz": null,
+    "bundesland": "Rheinland-Pfalz",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": null
+    },
+    "projekt_art": "Neubau",
+    "pfeifen_gesamt": null,
+    "preis_min": null,
+    "preis_max": null,
+    "preisstufen": [],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": true,
+    "spendenbescheinigung": true,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": null,
+    "kontakt_email": null,
+    "status": "vermutlich_beendet",
+    "projektende_oder_einweihung": "2012",
+    "quellen": [
+      {
+        "url": "https://bistummainz.de/export/sites/bistum/pfarrei/mainz-st-stephan/orgelbauverein/.galleries/downloads/Flyer-Patenschaften-pdf-1-MB.pdf",
+        "typ": "offiziell",
+        "datum": null,
+        "titel": "Flyer Patenschaften (PDF)"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [],
+    "hinweis": "Neue Orgel mit Ziel 2012. Laut Flyer wird der Name zusammen mit der Pfeife veröffentlicht. Seed-Recherche vom 04.12.2026, Quelle noch nicht automatisch gegengeprüft.",
+    "koordinaten": null
+  },
+  {
+    "id": "darmstadt-kranichstein-philippuskirche",
+    "slug": "darmstadt-kranichstein-philippuskirche",
+    "kirche": "Philippuskirche Kranichstein",
+    "gemeinde_traeger": null,
+    "ort": "Darmstadt",
+    "plz": null,
+    "bundesland": "Hessen",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": "Schuke"
+    },
+    "projekt_art": "Restaurierung",
+    "pfeifen_gesamt": null,
+    "preis_min": null,
+    "preis_max": null,
+    "preisstufen": [],
+    "preis_hinweis": "Betrag frei wählbar",
+    "waehrung": "EUR",
+    "namensnennung": [
+      "Tafel"
+    ],
+    "urkunde": null,
+    "spendenbescheinigung": null,
+    "als_geschenk": true,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": null,
+    "kontakt_email": null,
+    "status": "unklar",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://www.orgel-information.de/Orgeln/d/da-de/Darmstadt/Philippus/restaurierung1.pdf",
+        "typ": "drittseite",
+        "datum": null,
+        "titel": "Info zur Restaurierung (PDF)"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Läuft die Aktion noch?",
+      "Offizielle Seite der Gemeinde?"
+    ],
+    "hinweis": "Spendentafel im Foyer. Patenschaft verschenkbar. Seed-Recherche vom 04.12.2026, Quelle noch nicht automatisch gegengeprüft.",
+    "koordinaten": null
+  },
+  {
+    "id": "straubenhardt-conweiler-martinskirche",
+    "slug": "straubenhardt-conweiler-martinskirche",
+    "kirche": "Martinskirche Conweiler",
+    "gemeinde_traeger": null,
+    "ort": "Straubenhardt",
+    "plz": null,
+    "bundesland": "Baden-Württemberg",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": "Weigle"
+    },
+    "projekt_art": "Sanierung",
+    "pfeifen_gesamt": null,
+    "preis_min": null,
+    "preis_max": null,
+    "preisstufen": [],
+    "preis_hinweis": "Aktion: 3 Töne + 1 gratis",
+    "waehrung": "EUR",
+    "namensnennung": [
+      "Patenbuch"
+    ],
+    "urkunde": null,
+    "spendenbescheinigung": null,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": null,
+    "kontakt_email": null,
+    "status": "vermutlich_beendet",
+    "projektende_oder_einweihung": "2019",
+    "quellen": [
+      {
+        "url": "https://www.orgel-information.de/Orgeln/s/sp-st/straubenhardt/martinskirche_s-conweiler/Orgelflyer_final.pdf",
+        "typ": "drittseite",
+        "datum": null,
+        "titel": "Orgelflyer (PDF)"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [],
+    "hinweis": "Sanierung 2019. Paten im Orgelpatenbuch. Seed-Recherche vom 04.12.2026, Quelle noch nicht automatisch gegengeprüft.",
+    "koordinaten": null
+  },
+  {
+    "id": "friedberg-hessen-stadtkirche",
+    "slug": "friedberg-hessen-stadtkirche",
+    "kirche": "Stadtkirche",
+    "gemeinde_traeger": null,
+    "ort": "Friedberg (Hessen)",
+    "plz": null,
+    "bundesland": "Hessen",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": null
+    },
+    "projekt_art": "Restaurierung",
+    "pfeifen_gesamt": null,
+    "preis_min": null,
+    "preis_max": null,
+    "preisstufen": [],
+    "preis_hinweis": "Pfeifen- und Registerpatenschaften",
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": null,
+    "spendenbescheinigung": null,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": null,
+    "kontakt_email": null,
+    "status": "unklar",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://bkcdn.ekhn.de/data/9829-kg-fauerbach/Kirchenmusik/Klangpatenschaft_2021_Infokarte.pdf",
+        "typ": "offiziell",
+        "datum": "2021",
+        "titel": "Infokarte Klangpatenschaft 2021 (PDF)"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Preisspanne?",
+      "Läuft die Aktion noch? Infokarte von 2021.",
+      "Offizielle Seite zum Verlinken?"
+    ],
+    "hinweis": "Für 11 Register mit über 700 neuen Pfeifen werden Paten gesucht. Seed-Recherche vom 04.12.2026, Quelle noch nicht automatisch gegengeprüft.",
+    "koordinaten": null
+  },
+  {
+    "id": "marisfeld-st-mauritius-seeber-orgel",
+    "slug": "marisfeld-st-mauritius-seeber-orgel",
+    "kirche": "St. Mauritius",
+    "gemeinde_traeger": null,
+    "ort": "Marisfeld",
+    "plz": null,
+    "bundesland": "Thüringen",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": "Seeber (1719)"
+    },
+    "projekt_art": "Restaurierung",
+    "pfeifen_gesamt": null,
+    "preis_min": null,
+    "preis_max": null,
+    "preisstufen": [],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": null,
+    "spendenbescheinigung": null,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": null,
+    "kontakt_email": null,
+    "status": "unklar",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://www.evangelisch.de/inhalte/239213/10-02-2025/ein-neuer-ton-vom-bischof-friedrich-kramer-wird-orgelpate",
+        "typ": "presse",
+        "datum": "2025-02-10",
+        "titel": "evangelisch.de"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Können auch Privatpersonen Pate werden?",
+      "Offizielle Seite der Gemeinde?",
+      "Preisspanne?"
+    ],
+    "hinweis": "Laut Presse werden bis 2030 Patenschaften an prominente Förderer vergeben. Seed-Recherche vom 04.12.2026, Quelle noch nicht automatisch gegengeprüft.",
+    "koordinaten": null
+  },
+  {
+    "id": "schelklingen-herz-jesu-kirche",
+    "slug": "schelklingen-herz-jesu-kirche",
+    "kirche": "Herz-Jesu-Kirche",
+    "gemeinde_traeger": null,
+    "ort": "Schelklingen",
+    "plz": null,
+    "bundesland": "Baden-Württemberg",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": null
+    },
+    "projekt_art": null,
+    "pfeifen_gesamt": 2376,
+    "preis_min": 10,
+    "preis_max": 10,
+    "preisstufen": [],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": null,
+    "spendenbescheinigung": null,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": null,
+    "kontakt_email": null,
+    "status": "vermutlich_beendet",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://www.schwaebische.de/regional/ulm-alb-donau/schelklingen/2376-orgelpfeifen-suchen-einen-paten-558670",
+        "typ": "presse",
+        "datum": null,
+        "titel": "Schwäbische Zeitung"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [],
+    "hinweis": "10 € pro Pfeife. Presseartikel ist älter. Seed-Recherche vom 04.12.2026, Quelle noch nicht automatisch gegengeprüft.",
+    "koordinaten": null
+  },
+  {
+    "id": "erlangen-matthaeuskirche",
+    "slug": "erlangen-matthaeuskirche",
+    "kirche": "Matthäuskirche",
+    "gemeinde_traeger": null,
+    "ort": "Erlangen",
+    "plz": null,
+    "bundesland": "Bayern",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": null
+    },
+    "projekt_art": "Neubau",
+    "pfeifen_gesamt": null,
+    "preis_min": 10,
+    "preis_max": 1000,
+    "preisstufen": [],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": null,
+    "spendenbescheinigung": null,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": null,
+    "kontakt_email": null,
+    "status": "vermutlich_beendet",
+    "projektende_oder_einweihung": "2021",
+    "quellen": [
+      {
+        "url": "https://www.sonntagsblatt.de/pfeifenpaten-spenden-orgel-matthaeuskirche-erlangen",
+        "typ": "presse",
+        "datum": null,
+        "titel": "Sonntagsblatt"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [],
+    "hinweis": "Neue Orgel 2021. Seed-Recherche vom 04.12.2026, Quelle noch nicht automatisch gegengeprüft.",
+    "koordinaten": null
+  },
+  {
+    "id": "wernigerode-liebfrauenkirche-sauer-orgel",
+    "slug": "wernigerode-liebfrauenkirche-sauer-orgel",
+    "kirche": "Liebfrauenkirche",
+    "gemeinde_traeger": null,
+    "ort": "Wernigerode",
+    "plz": null,
+    "bundesland": "Sachsen-Anhalt",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": "Sauer"
+    },
+    "projekt_art": null,
+    "pfeifen_gesamt": null,
+    "preis_min": 15,
+    "preis_max": null,
+    "preisstufen": [],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": null,
+    "spendenbescheinigung": null,
+    "als_geschenk": null,
+    "melodien_moeglich": true,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": null,
+    "kontakt_email": null,
+    "status": "unklar",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://www.volksstimme.de/lokal/wernigerode/c-a-f-e-fur-die-konigin-der-musik-1879929",
+        "typ": "presse",
+        "datum": null,
+        "titel": "Volksstimme"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Läuft die Aktion noch? Presseartikel ist älter.",
+      "Offizielle Seite der Gemeinde?"
+    ],
+    "hinweis": "Ab 15 €. Töne lassen sich zu Melodien kombinieren. Seed-Recherche vom 04.12.2026, Quelle noch nicht automatisch gegengeprüft.",
+    "koordinaten": null
+  },
+  {
+    "id": "mannheim-st-sebastian",
+    "slug": "mannheim-st-sebastian",
+    "kirche": "St. Sebastian",
+    "gemeinde_traeger": null,
+    "ort": "Mannheim",
+    "plz": null,
+    "bundesland": "Baden-Württemberg",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": null
+    },
+    "projekt_art": "Sanierung",
+    "pfeifen_gesamt": null,
+    "preis_min": null,
+    "preis_max": null,
+    "preisstufen": [],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": null,
+    "spendenbescheinigung": null,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": null,
+    "kontakt_email": null,
+    "status": "unklar",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://www.rheinpfalz.de/lokal/ludwigshafen_artikel,-die-%C3%A4lteste-orgel-der-stadt-schweigt-_arid,5564692.html",
+        "typ": "presse",
+        "datum": null,
+        "titel": "Die Rheinpfalz"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Preisspanne?",
+      "Offizielle Seite zur Patenschaft?",
+      "Läuft die Aktion noch?"
+    ],
+    "hinweis": "Pfeifenpatenschaften zur Sanierung. Demontage ab 2025. Seed-Recherche vom 04.12.2026, Quelle noch nicht automatisch gegengeprüft.",
+    "koordinaten": null
+  },
+  {
+    "id": "magdeburg-dom-paradiesorgel",
+    "slug": "magdeburg-dom-paradiesorgel",
+    "kirche": "Magdeburger Dom",
+    "gemeinde_traeger": null,
+    "ort": "Magdeburg",
+    "plz": null,
+    "bundesland": "Sachsen-Anhalt",
+    "land": "DE",
+    "orgel": {
+      "name": "Paradiesorgel",
+      "erbauer": null
+    },
+    "projekt_art": null,
+    "pfeifen_gesamt": null,
+    "preis_min": null,
+    "preis_max": null,
+    "preisstufen": [],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": null,
+    "spendenbescheinigung": null,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": null,
+    "kontakt_email": null,
+    "status": "unklar",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://www.volksstimme.de/lokal/magdeburg/paradiesorgel-im-magdeburger-dom-die-grossten-pfeifen-sind-schon-weg-4147025",
+        "typ": "presse",
+        "datum": "2025-11",
+        "titel": "Volksstimme"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Preisspanne?",
+      "Offizielle Seite zur Pfeifenspende?",
+      "Wie viele Pfeifen sind noch frei?"
+    ],
+    "hinweis": "Laut Presse (Nov. 2025) sind die größten Pfeifen schon vergeben. Seed-Recherche vom 04.12.2026, Quelle noch nicht automatisch gegengeprüft.",
+    "koordinaten": null
+  },
+  {
+    "id": "emmaus-kirche-2002",
+    "slug": "emmaus-kirche-2002",
+    "kirche": "Emmaus-Kirche",
+    "gemeinde_traeger": null,
+    "ort": "Ort ungeklärt",
+    "plz": null,
+    "bundesland": null,
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": null
+    },
+    "projekt_art": null,
+    "pfeifen_gesamt": null,
+    "preis_min": 5,
+    "preis_max": 250,
+    "preisstufen": [],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": null,
+    "spendenbescheinigung": null,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": null,
+    "kontakt_email": null,
+    "status": "beendet",
+    "projektende_oder_einweihung": "2002",
+    "quellen": [
+      {
+        "url": "https://emmaus.de/paternoster/paternoster3_2002/3_2002_9.pdf",
+        "typ": "offiziell",
+        "datum": "2002",
+        "titel": "Gemeindebrief „Paternoster“ 3/2002 (PDF)"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Ort der Emmaus-Gemeinde klären."
+    ],
+    "hinweis": "Historisches Beispiel: Ein Duplikat der Patenkarte wird in der Orgel eingelagert. Orgel 2002 eingeweiht. Seed-Recherche vom 04.12.2026, Quelle noch nicht automatisch gegengeprüft.",
+    "koordinaten": null
+  }
+]
