@@ -1,0 +1,895 @@
+{
+  "datum": "2026-12-04",
+  "ergebnisse": [
+    {
+      "url": "https://www.königin-katharina-orgel.de/seiten/orgelpfeifen-patenschaften.html",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 935
+    },
+    {
+      "url": "https://www.königin-katharina-orgel.de/start/index.html",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 852
+    },
+    {
+      "url": "https://orgel-information.de/Downloads/Stuttgart_Patenschaftsflyer.pdf",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 761
+    },
+    {
+      "url": "https://www.schwaebische.de/regional/oberschwaben/bad-waldsee/koenigin-der-instrumente-jeder-kann-sich-ein-stueck-sichern-4666414",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 419
+    },
+    {
+      "url": "https://bistummainz.de/pdflink/de/d6a236ad-4558-4628-b211-bcc7cff695b5/Die-neue-Hildegardis-Orgel-Vielen-Dank-fuer-Ihre-Unterstuetzung/Die-neue-Hildegardis-Orgel-Vielen-Dank-fuer-Ihre-Unterstuetzung.pdf",
+      "art": "fehler",
+      "status": 500,
+      "ziel": null,
+      "fehler": "HTTP 500",
+      "ms": 1638
+    },
+    {
+      "url": "https://bistummainz.de/pdflink/de/d6a236ad-4558-4628-b211-bcc7cff695b5/Ein-bedeutendes-Instrument-kehrt-ins-kirchliche-Leben-zurueck/Ein-bedeutendes-Instrument-kehrt-ins-kirchliche-Leben-zurueck.pdf",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 829
+    },
+    {
+      "url": "https://www.orgel-dankeskirche.de/spenden-patenschaften/orgelpfeifenpatenschaften/",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 340
+    },
+    {
+      "url": "https://www.orgel-dankeskirche.de/die-neue-orgel/gro%C3%9Fe-orgel-dankeskirche",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 512
+    },
+    {
+      "url": "https://www.orgel-dankeskirche.de/kontakt/",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 327
+    },
+    {
+      "url": "https://www2.erzbistum-muenchen.de/cms-media/media-76203220.pdf",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 901
+    },
+    {
+      "url": "https://www.schwaebische.de/regional/bodensee/langenargen/hohe-kosten-fuer-renovierte-orgel-in-der-friedenskirche-3129740",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 232
+    },
+    {
+      "url": "https://kirche-ok.de/spenden-patenschaften/der-weg-zur-pfeifenpatenschaft",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 1079
+    },
+    {
+      "url": "https://kirche-ok.de/spenden-patenschaften/spendenstand",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 1170
+    },
+    {
+      "url": "https://www.orgel-information.de/Orgeln/b/bk-bo/bonn/ev_b-oberkassel/flyer.pdf",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 483
+    },
+    {
+      "url": "https://liebfrauen-orgel.de/",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 1026
+    },
+    {
+      "url": "https://www.kirche-bremen.de/fileadmin/user_upload/veranstaltungen/37695-1779892314-Broschuere_Neue_Orgel_fuer_Liebfrauen_Mai_2026_WEB.pdf",
+      "art": "fehler",
+      "status": 404,
+      "ziel": null,
+      "fehler": "HTTP 404",
+      "ms": 1656
+    },
+    {
+      "url": "https://serviceportal.kirche-hamburg.de/fileadmin/gemeinden/kirchengemeinde-stellingen/fotos/Orgel/Faltblatt_Orgel_Stellingen.pdf",
+      "art": "fehler",
+      "status": 404,
+      "ziel": null,
+      "fehler": "HTTP 404",
+      "ms": 1126
+    },
+    {
+      "url": "https://www.frauenkirche-dresden.de/patenschaften",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 602
+    },
+    {
+      "url": "https://www.frauenkirche-dresden.de/patronages",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 891
+    },
+    {
+      "url": "https://gutes-tun.frauenkirche-dresden.de/orgelpatenschaft",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 634
+    },
+    {
+      "url": "https://st-johannes-mgh.drs.de/kirchenmusik/stiftung-musica-ecclesia/orgelpfeifenpatenschaften.html",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 1790
+    },
+    {
+      "url": "https://st-johannes-mgh.drs.de/fileadmin/user_files/52/Dokumente/Kirchenmusik/Stiftung_Musica_Ecclesia/Flyer_-_Orgelpfeifenpatenschaft_2020.pdf",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 822
+    },
+    {
+      "url": "https://se-allmendingen.de/pfeifenpatenschaft/",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 1460
+    },
+    {
+      "url": "https://www.schwaebische.de/regional/ulm-alb-donau/allmendingen/diese-kirchengemeinde-vergibt-patenschaften-fuer-ihre-orgelpfeifen-2957542",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 133
+    },
+    {
+      "url": "https://www.kirche-hettenhausen.de/site/unsere-kirchen/kirche-st-georg-hettenhausen/orgel-renovierung/pfeifenpatenschaften/",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 945
+    },
+    {
+      "url": "https://evkirche-heuchelheim-landau.de/kg-klingenmuenster/spenden/kirchengemeinde",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 1889
+    },
+    {
+      "url": "https://orgel.evgemeindebockenheim.de/spenden-patenschaften/",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 2190
+    },
+    {
+      "url": "https://orgel.evgemeindebockenheim.de/kontakt/",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 1274
+    },
+    {
+      "url": "https://www.stadtkirche-heidelberg.de/st-joseph/unsere-gemeinde/orgelpfeifen-patenschaft/",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 863
+    },
+    {
+      "url": "https://paulusgemeinde-halle.de/musik/orgelpfeifenpaten/",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 831
+    },
+    {
+      "url": "https://www.pfarrverband-salvator-mundi.de/st-willibald/kirchenmusik/orgelrenovierung/",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 1030
+    },
+    {
+      "url": "https://www.pfarrverband-salvator-mundi.de/st-willibald/wp-content/uploads/sites/4/2025/07/DinA5-q-Flyer-Orgelspende_web.pdf",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 672
+    },
+    {
+      "url": "https://bistummainz.de/export/sites/bistum/pfarrei/mainz-st-stephan/orgelbauverein/.galleries/downloads/Flyer-Patenschaften-pdf-1-MB.pdf",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 594
+    },
+    {
+      "url": "https://www.orgel-information.de/Orgeln/d/da-de/Darmstadt/Philippus/restaurierung1.pdf",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 483
+    },
+    {
+      "url": "https://www.orgel-information.de/Orgeln/s/sp-st/straubenhardt/martinskirche_s-conweiler/Orgelflyer_final.pdf",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 537
+    },
+    {
+      "url": "https://bkcdn.ekhn.de/data/9829-kg-fauerbach/Kirchenmusik/Klangpatenschaft_2021_Infokarte.pdf",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 632
+    },
+    {
+      "url": "https://www.evangelisch.de/inhalte/239213/10-02-2025/ein-neuer-ton-vom-bischof-friedrich-kramer-wird-orgelpate",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 463
+    },
+    {
+      "url": "https://www.schwaebische.de/regional/ulm-alb-donau/schelklingen/2376-orgelpfeifen-suchen-einen-paten-558670",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 124
+    },
+    {
+      "url": "https://www.sonntagsblatt.de/pfeifenpaten-spenden-orgel-matthaeuskirche-erlangen",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 1775
+    },
+    {
+      "url": "https://www.evangelisch.de/inhalte/169654/04-05-2020/kreative-pfeifenpaten-beim-spendensammeln-fuer-erlanger-orgel",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 1299
+    },
+    {
+      "url": "https://www.volksstimme.de/lokal/wernigerode/c-a-f-e-fur-die-konigin-der-musik-1879929",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 5239
+    },
+    {
+      "url": "https://www.rheinpfalz.de/lokal/ludwigshafen_artikel,-die-%C3%A4lteste-orgel-der-stadt-schweigt-_arid,5564692.html",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 474
+    },
+    {
+      "url": "https://www.magdeburgerdom.de/content/startseite/2026/DOM_MD_Aktion_Paradiesorgel.pdf",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 446
+    },
+    {
+      "url": "https://www.volksstimme.de/lokal/magdeburg/paradiesorgel-im-magdeburger-dom-die-grossten-pfeifen-sind-schon-weg-4147025",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 895
+    },
+    {
+      "url": "https://emmaus.de/paternoster/paternoster3_2002/3_2002_9.pdf",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 538
+    },
+    {
+      "url": "https://emmaus.de/",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 563
+    },
+    {
+      "url": "https://stadtkirche-gross-gerau.ekhn.de/startseite/kirchenmusik/orgelerweiterung",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 726
+    },
+    {
+      "url": "https://evangelisch-traunreut.de/category/spenden/",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 671
+    },
+    {
+      "url": "https://lorenzkirche.de/orgelpatenschaft/",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 800
+    },
+    {
+      "url": "https://evangelisch-in-koeln-dellbrueck-holweide.de/orgelnachrichten/",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 1189
+    },
+    {
+      "url": "https://www.kirche-niendorf-ostsee.de/orgelprojekt/pfeifenpatenschaft",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 1450
+    },
+    {
+      "url": "https://www.meinbezirk.at/tennengau/c-ungelistet/aus-alter-klanggeschichte-wird-zukunftsmusik_a7716433",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 691
+    },
+    {
+      "url": "https://www.meinbezirk.at/waehring/c-lokales/eine-patenschaft-rettet-die-orgel-der-kirche-weinhaus_a5631100",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 634
+    },
+    {
+      "url": "https://orgel.wvkirche.at/public/",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 1276
+    },
+    {
+      "url": "https://orgel.wvkirche.at/public/impressum",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 726
+    },
+    {
+      "url": "https://www.orgel-lenzburg.ch/",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 2078
+    },
+    {
+      "url": "https://www.orgel-plaffeien.ch/",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 1169
+    },
+    {
+      "url": "https://www.ref-hinwil.ch/fileadmin/user_upload/Dokumente/Ueber_uns/Geschichte/Broschuere_fuer_Digitalversand_deutsch.pdf",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 733
+    },
+    {
+      "url": "https://meilitz.de/orte/kospoda/kirche/orgel",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 786
+    },
+    {
+      "url": "https://www.pz-news.de/pforzheim_artikel,-Orgelpaten-gesucht-Stadtkirche-braucht-520000-Euro-fuer-Sanierung-des-Instruments-_arid,1289559.html",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 879
+    },
+    {
+      "url": "https://www.orgel-sparrieshoop.de/ihr-beitrag-spenden-patenschaften-mitgliedschaft/pfeifenpatenschaften/",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 500
+    },
+    {
+      "url": "https://www.pfarrei-steinach.de/pfarreileben/neue-orgel",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 1444
+    },
+    {
+      "url": "https://schlosskirchen-orgel.de/helfen-sie-mit/pfeifen-patenschaft/",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 1234
+    },
+    {
+      "url": "http://klang-raum-zion.de/startseite/unterstuetzen/patenschaft-orgelpfeife",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 1206
+    },
+    {
+      "url": "https://www.kath-freiburg-mitte.de/media/download/variant/767536/flyer_klangpaten_st_martin.pdf",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 512
+    },
+    {
+      "url": "https://www.orgel-oeffnet-herzen.de/klangpate-werden/",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 717
+    },
+    {
+      "url": "https://luisenorgel.de/pfeifenpatenschaft",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 686
+    },
+    {
+      "url": "https://www.kirchenmusik-blaubeuren.de/",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 1886
+    },
+    {
+      "url": "https://www.orgelinitiative.de/pate-werden/",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 4661
+    },
+    {
+      "url": "https://www.markuskirche-muenchen.de/artikel/pfeifen-patenschaften/",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 1011
+    },
+    {
+      "url": "https://orgelbauverein-moelln.de/?page_id=651",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 792
+    },
+    {
+      "url": "https://nikolai-pfeifenpatenschaft.de/",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 479
+    },
+    {
+      "url": "https://www.kreisbote.de/lokales/landsberg/pfarrer-verzichtet-auf-geschenke-und-sammelt-13-000-euro-fuer-diessener-orgel-94586669.html",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 719
+    },
+    {
+      "url": "http://www.pfarreiengemeinschaft-morbach.de/orgelrenovierung-st-anna/orgelpfeifen-patenschaft.html",
+      "art": "weiterleitung",
+      "status": 200,
+      "ziel": "https://www.vierzehnheilige-morbach.de/aktuelles/orgelrenovierung-st-anna.html",
+      "fehler": null,
+      "ms": 2131
+    },
+    {
+      "url": "https://www.vierzehnheilige-morbach.de/aktuelles/orgelrenovierung-st-anna.html",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 951
+    },
+    {
+      "url": "https://www.erloeserkirche-bamberg.de/pfeifenpatenschaft",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 733
+    },
+    {
+      "url": "https://www.stumm-orgel-baerstadt.de/patenschaften/",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 617
+    },
+    {
+      "url": "https://kleinekirchegrosserklang.wordpress.com/orgelpfeifen-patenschaft/",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 526
+    },
+    {
+      "url": "https://www.erzdioezese-wien.at/pages/pfarren/9100/gruppen/kirchenmusik/orgelbaufoerderverein",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 983
+    },
+    {
+      "url": "https://meissner.orts.app/dem-orgelklang-auf-die-spruenge-helfen-patinnen-und-paten-fuer-orgelpfeifen-gesucht_0YgI",
+      "art": "ok",
+      "status": 200,
+      "ziel": null,
+      "fehler": null,
+      "ms": 534
+    }
+  ],
+  "eintraege": [
+    {
+      "slug": "stuttgart-schlosskirche-koenigin-katharina-orgel",
+      "auffaellig": []
+    },
+    {
+      "slug": "bad-waldsee-kloster-reute-franziskuskapelle",
+      "auffaellig": []
+    },
+    {
+      "slug": "bingen-basilika-st-martin-hildegardis-orgel",
+      "auffaellig": [
+        "einzelne Quellen nicht erreichbar"
+      ]
+    },
+    {
+      "slug": "bad-nauheim-dankeskirche",
+      "auffaellig": []
+    },
+    {
+      "slug": "muenchen-herz-jesu-woehl-orgel",
+      "auffaellig": []
+    },
+    {
+      "slug": "langenargen-ev-friedenskirche",
+      "auffaellig": []
+    },
+    {
+      "slug": "bonn-oberkassel-grosse-ev-kirche-walcker-orgel",
+      "auffaellig": []
+    },
+    {
+      "slug": "bremen-unser-lieben-frauen",
+      "auffaellig": [
+        "einzelne Quellen nicht erreichbar"
+      ]
+    },
+    {
+      "slug": "hamburg-stellingen-winterhalter-orgel",
+      "auffaellig": [
+        "alle Quellen nicht erreichbar"
+      ]
+    },
+    {
+      "slug": "dresden-frauenkirche",
+      "auffaellig": []
+    },
+    {
+      "slug": "bad-mergentheim-muenster-st-johannes",
+      "auffaellig": []
+    },
+    {
+      "slug": "allmendingen-neue-orgel",
+      "auffaellig": []
+    },
+    {
+      "slug": "gersfeld-hettenhausen-st-georg",
+      "auffaellig": []
+    },
+    {
+      "slug": "heuchelheim-klingen-historische-orgel",
+      "auffaellig": []
+    },
+    {
+      "slug": "frankfurt-bockenheim-mehrgenerationenorgel",
+      "auffaellig": []
+    },
+    {
+      "slug": "heidelberg-st-joseph",
+      "auffaellig": []
+    },
+    {
+      "slug": "halle-saale-pauluskirche",
+      "auffaellig": []
+    },
+    {
+      "slug": "muenchen-st-willibald",
+      "auffaellig": []
+    },
+    {
+      "slug": "mainz-st-stephan",
+      "auffaellig": []
+    },
+    {
+      "slug": "darmstadt-kranichstein-philippuskirche",
+      "auffaellig": []
+    },
+    {
+      "slug": "straubenhardt-conweiler-martinskirche",
+      "auffaellig": []
+    },
+    {
+      "slug": "friedberg-hessen-stadtkirche",
+      "auffaellig": []
+    },
+    {
+      "slug": "marisfeld-st-mauritius-seeber-orgel",
+      "auffaellig": []
+    },
+    {
+      "slug": "schelklingen-herz-jesu-kirche",
+      "auffaellig": []
+    },
+    {
+      "slug": "erlangen-matthaeuskirche",
+      "auffaellig": []
+    },
+    {
+      "slug": "wernigerode-liebfrauenkirche-sauer-orgel",
+      "auffaellig": []
+    },
+    {
+      "slug": "mannheim-st-sebastian",
+      "auffaellig": []
+    },
+    {
+      "slug": "magdeburg-dom-paradiesorgel",
+      "auffaellig": []
+    },
+    {
+      "slug": "berlin-kreuzberg-emmaus-kirche",
+      "auffaellig": []
+    },
+    {
+      "slug": "gross-gerau-stadtkirche",
+      "auffaellig": []
+    },
+    {
+      "slug": "traunreut-pauluskirche",
+      "auffaellig": []
+    },
+    {
+      "slug": "nuernberg-st-lorenz",
+      "auffaellig": []
+    },
+    {
+      "slug": "koeln-dellbrueck-christuskirche",
+      "auffaellig": []
+    },
+    {
+      "slug": "niendorf-ostsee-neue-orgel",
+      "auffaellig": []
+    },
+    {
+      "slug": "kuchl-pfarrkirche",
+      "auffaellig": []
+    },
+    {
+      "slug": "wien-waehring-weinhaus-mauracher-orgel",
+      "auffaellig": []
+    },
+    {
+      "slug": "schoenbach-hradetzky-orgel",
+      "auffaellig": []
+    },
+    {
+      "slug": "lenzburg-herz-jesu",
+      "auffaellig": []
+    },
+    {
+      "slug": "plaffeien-orgelrevision",
+      "auffaellig": []
+    },
+    {
+      "slug": "kospoda-dorfkirche",
+      "auffaellig": []
+    },
+    {
+      "slug": "pforzheim-stadtkirche",
+      "auffaellig": []
+    },
+    {
+      "slug": "sparrieshoop-neue-orgel",
+      "auffaellig": []
+    },
+    {
+      "slug": "steinach-st-michael",
+      "auffaellig": []
+    },
+    {
+      "slug": "friedrichshafen-schlosskirche",
+      "auffaellig": []
+    },
+    {
+      "slug": "berlin-zionskirche",
+      "auffaellig": []
+    },
+    {
+      "slug": "freiburg-st-martin",
+      "auffaellig": []
+    },
+    {
+      "slug": "offenburg-stadtkirche-steinmeyer-orgel",
+      "auffaellig": []
+    },
+    {
+      "slug": "berlin-luisenkirche-reil-orgel",
+      "auffaellig": []
+    },
+    {
+      "slug": "blaubeuren-stadtkirche-link-orgel",
+      "auffaellig": []
+    },
+    {
+      "slug": "bonn-heilig-kreuz-binns-schulte-orgel",
+      "auffaellig": []
+    },
+    {
+      "slug": "muenchen-st-markus-steinmeyer-orgel",
+      "auffaellig": []
+    },
+    {
+      "slug": "moelln-st-nicolai",
+      "auffaellig": []
+    },
+    {
+      "slug": "elmshorn-st-nikolai",
+      "auffaellig": []
+    },
+    {
+      "slug": "diessen-marienmuenster-koenig-orgel",
+      "auffaellig": []
+    },
+    {
+      "slug": "morbach-st-anna",
+      "auffaellig": [
+        "Weiterleitung, Link ggf. aktualisieren"
+      ]
+    },
+    {
+      "slug": "bamberg-erloeserkirche",
+      "auffaellig": []
+    },
+    {
+      "slug": "baerstadt-stumm-orgel",
+      "auffaellig": []
+    },
+    {
+      "slug": "karlsruhe-kleine-kirche-lenter-orgel",
+      "auffaellig": []
+    },
+    {
+      "slug": "wien-meidling-st-johannes-nepomuk",
+      "auffaellig": []
+    },
+    {
+      "slug": "germerode-allstaetter-orgel",
+      "auffaellig": []
+    }
+  ]
+}

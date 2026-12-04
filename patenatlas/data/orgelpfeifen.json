@@ -1504,5 +1504,1548 @@
     "nachfragen": [],
     "hinweis": "Historisches Beispiel aus Kreuzberg (Lausitzer Platz): Bis 2002 übernahmen 104 Paten 280 Pfeifenpatenschaften (12.765 €). Jeder Pate bekam eine Karte zu seiner Pfeife, ein Duplikat liegt in der Orgel. Preise je nach Pfeifenlänge (laut Seed-Recherche 5–250 €).",
     "koordinaten": null
+  },
+  {
+    "id": "gross-gerau-stadtkirche",
+    "slug": "gross-gerau-stadtkirche",
+    "kirche": "Stadtkirche",
+    "gemeinde_traeger": "Ev. Stadtkirchengemeinde Groß-Gerau",
+    "ort": "Groß-Gerau",
+    "plz": null,
+    "bundesland": "Hessen",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": null
+    },
+    "projekt_art": null,
+    "pfeifen_gesamt": null,
+    "preis_min": null,
+    "preis_max": null,
+    "preisstufen": [],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": true,
+    "spendenbescheinigung": true,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": true,
+    "kontakt_url": "https://stadtkirche-gross-gerau.ekhn.de/startseite/kirchenmusik/orgelerweiterung",
+    "kontakt_email": null,
+    "status": "aktiv_offiziell",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://stadtkirche-gross-gerau.ekhn.de/startseite/kirchenmusik/orgelerweiterung",
+        "typ": "offiziell",
+        "datum": null,
+        "titel": "Orgelerweiterung"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Preisspanne der Pfeifen?",
+      "Wo werden Paten genannt?"
+    ],
+    "hinweis": "Patenschaften für neue Pfeifen der Orgelerweiterung; rund 60.000 € sind noch aufzubringen. Lieblingspfeife in der Pfeifen-Übersicht aussuchen, Patenurkunde und auf Wunsch Spendenbescheinigung.",
+    "koordinaten": null
+  },
+  {
+    "id": "traunreut-pauluskirche",
+    "slug": "traunreut-pauluskirche",
+    "kirche": "Pauluskirche",
+    "gemeinde_traeger": "Ev. Paulusgemeinde Traunreut",
+    "ort": "Traunreut",
+    "plz": null,
+    "bundesland": "Bayern",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": null
+    },
+    "projekt_art": "Sanierung",
+    "pfeifen_gesamt": null,
+    "preis_min": 100,
+    "preis_max": 2000,
+    "preisstufen": [],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "Tafel"
+    ],
+    "urkunde": true,
+    "spendenbescheinigung": true,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": "https://evangelisch-traunreut.de/category/spenden/",
+    "kontakt_email": null,
+    "status": "aktiv_offiziell",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://evangelisch-traunreut.de/category/spenden/",
+        "typ": "offiziell",
+        "datum": null,
+        "titel": "Spenden – Orgelrenovierung"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [],
+    "hinweis": "Generalüberholung der Orgel von 1964 für 45.000 €. Patenschafts-Zertifikat (Schmuck-Urkunde A4); Beiträge je nach Pfeifenlänge 100–2.000 €, auch als Gruppenpatenschaft. Ab 1.000 € auf Wunsch Nennung im Gemeindebrief und ein Jahr auf einer Dankestafel im Kirchenfoyer.",
+    "koordinaten": null
+  },
+  {
+    "id": "nuernberg-st-lorenz",
+    "slug": "nuernberg-st-lorenz",
+    "kirche": "St. Lorenz",
+    "gemeinde_traeger": "Ev.-Luth. Kirchengemeinde St. Lorenz",
+    "ort": "Nürnberg",
+    "plz": null,
+    "bundesland": "Bayern",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": null
+    },
+    "projekt_art": "Sanierung",
+    "pfeifen_gesamt": 12156,
+    "preis_min": null,
+    "preis_max": null,
+    "preisstufen": [],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": null,
+    "spendenbescheinigung": null,
+    "als_geschenk": true,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": "https://lorenzkirche.de/orgelpatenschaft/",
+    "kontakt_email": null,
+    "status": "aktiv_offiziell",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://lorenzkirche.de/orgelpatenschaft/",
+        "typ": "offiziell",
+        "datum": null,
+        "titel": "Orgelpatenschaft"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Preisspanne (laut Flyer)?",
+      "Urkunde und Spendenbescheinigung?"
+    ],
+    "hinweis": "Die Orgelanlage hat 165 Register und 12.156 Pfeifen. Sanierung für gut 500.000 €: Stephanusorgel 2023, Laurentiusorgel 2024, Hauptorgel 2026/27. Name per E-Mail mitteilen.",
+    "koordinaten": null
+  },
+  {
+    "id": "koeln-dellbrueck-christuskirche",
+    "slug": "koeln-dellbrueck-christuskirche",
+    "kirche": "Christuskirche Dellbrück",
+    "gemeinde_traeger": "Ev. Kirchengemeinde Köln-Dellbrück/Holweide",
+    "ort": "Köln",
+    "plz": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": null
+    },
+    "projekt_art": "Sanierung",
+    "pfeifen_gesamt": null,
+    "preis_min": null,
+    "preis_max": null,
+    "preisstufen": [],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "Tafel"
+    ],
+    "urkunde": null,
+    "spendenbescheinigung": null,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": "https://evangelisch-in-koeln-dellbrueck-holweide.de/orgelnachrichten/",
+    "kontakt_email": null,
+    "status": "aktiv_offiziell",
+    "projektende_oder_einweihung": "2026-05-25",
+    "quellen": [
+      {
+        "url": "https://evangelisch-in-koeln-dellbrueck-holweide.de/orgelnachrichten/",
+        "typ": "offiziell",
+        "datum": "2026-10-01",
+        "titel": "Orgelnachrichten"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Preisspanne?",
+      "Urkunde und Spendenbescheinigung?"
+    ],
+    "hinweis": "Die sanierte Orgel wurde an Pfingstmontag 2026 eingeweiht; Pfeifenpatenschaften sind laut Gemeinde (Okt. 2026) weiter möglich. Rund 140.000 € gespendet. Namen auf einer Dankestafel in der Kirche.",
+    "koordinaten": null
+  },
+  {
+    "id": "niendorf-ostsee-neue-orgel",
+    "slug": "niendorf-ostsee-neue-orgel",
+    "kirche": "Kirche Niendorf",
+    "gemeinde_traeger": "Ev.-Luth. Kirchengemeinde Niendorf/Ostsee",
+    "ort": "Timmendorfer Strand-Niendorf",
+    "plz": null,
+    "bundesland": "Schleswig-Holstein",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": null
+    },
+    "projekt_art": "Neubau",
+    "pfeifen_gesamt": null,
+    "preis_min": 25,
+    "preis_max": 500,
+    "preisstufen": [],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": true,
+    "spendenbescheinigung": true,
+    "als_geschenk": true,
+    "melodien_moeglich": true,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": "https://www.kirche-niendorf-ostsee.de/orgelprojekt/pfeifenpatenschaft",
+    "kontakt_email": null,
+    "status": "aktiv_offiziell",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://www.kirche-niendorf-ostsee.de/orgelprojekt/pfeifenpatenschaft",
+        "typ": "offiziell",
+        "datum": null,
+        "titel": "Pfeifenpatenschaft"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Wo werden Paten genannt?"
+    ],
+    "hinweis": "Pfeifen der neuen Orgel in Kategorien von 25 bis 500 €. Auch Töne für Initialen, Wörter, Daten oder Melodien. Urkunde für Paten oder Beschenkte; Spendenbescheinigung ab 300 €.",
+    "koordinaten": null
+  },
+  {
+    "id": "kuchl-pfarrkirche",
+    "slug": "kuchl-pfarrkirche",
+    "kirche": "Pfarrkirche Kuchl",
+    "gemeinde_traeger": "Pfarre Kuchl",
+    "ort": "Kuchl",
+    "plz": null,
+    "bundesland": "Salzburg",
+    "land": "AT",
+    "orgel": {
+      "name": null,
+      "erbauer": "Kögler"
+    },
+    "projekt_art": "Neubau",
+    "pfeifen_gesamt": null,
+    "preis_min": null,
+    "preis_max": null,
+    "preisstufen": [],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": null,
+    "spendenbescheinigung": null,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": null,
+    "kontakt_email": null,
+    "status": "unklar",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://www.meinbezirk.at/tennengau/c-ungelistet/aus-alter-klanggeschichte-wird-zukunftsmusik_a7716433",
+        "typ": "presse",
+        "datum": "2025-10-09",
+        "titel": "MeinBezirk Tennengau"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Offizielle Seite der Pfarre zur Patenschaft?",
+      "Preisspanne?",
+      "Urkunde, Spendenbestätigung?"
+    ],
+    "hinweis": "Neue Orgel von Kögler ersetzt die Mauracher-Orgel (1901, 1979 umgebaut). Patenschaften für einzelne Pfeifen, Oktaven oder ganze Register; Start beim Erntedankfest 2025.",
+    "koordinaten": null
+  },
+  {
+    "id": "wien-waehring-weinhaus-mauracher-orgel",
+    "slug": "wien-waehring-weinhaus-mauracher-orgel",
+    "kirche": "Pfarrkirche Weinhaus",
+    "gemeinde_traeger": "Pfarre Weinhaus",
+    "ort": "Wien",
+    "plz": null,
+    "bundesland": "Wien",
+    "land": "AT",
+    "orgel": {
+      "name": null,
+      "erbauer": "Gebrüder Mauracher (1892)"
+    },
+    "projekt_art": "Sanierung",
+    "pfeifen_gesamt": 2098,
+    "preis_min": 50,
+    "preis_max": 200,
+    "preisstufen": [
+      50,
+      100,
+      200
+    ],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": null,
+    "spendenbescheinigung": null,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": null,
+    "kontakt_email": null,
+    "status": "unklar",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://www.meinbezirk.at/waehring/c-lokales/eine-patenschaft-rettet-die-orgel-der-kirche-weinhaus_a5631100",
+        "typ": "presse",
+        "datum": "2022-10-12",
+        "titel": "MeinBezirk Währing"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Läuft die Aktion noch? Artikel von 2022.",
+      "Offizielle Seite der Pfarre?"
+    ],
+    "hinweis": "Kleine Pfeife 50 €, mittlere 100 €, große 200 €. Der Name wird im Pfeifenschema verewigt. Sanierung für 150.000 €.",
+    "koordinaten": null
+  },
+  {
+    "id": "schoenbach-hradetzky-orgel",
+    "slug": "schoenbach-hradetzky-orgel",
+    "kirche": "Pfarrkirche Schönbach",
+    "gemeinde_traeger": "Verein zur Förderung der Kirchenmusik in Schönbach",
+    "ort": "Schönbach",
+    "plz": "3633",
+    "bundesland": "Niederösterreich",
+    "land": "AT",
+    "orgel": {
+      "name": null,
+      "erbauer": "Gregor Hradetzky (1965)"
+    },
+    "projekt_art": "Sanierung",
+    "pfeifen_gesamt": 1054,
+    "preis_min": null,
+    "preis_max": null,
+    "preisstufen": [],
+    "preis_hinweis": "1 € pro Zentimeter theoretischer Pfeifenlänge",
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": null,
+    "spendenbescheinigung": null,
+    "als_geschenk": true,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": true,
+    "kontakt_url": "https://orgel.wvkirche.at/public/",
+    "kontakt_email": null,
+    "status": "aktiv_offiziell",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://orgel.wvkirche.at/public/",
+        "typ": "offiziell",
+        "datum": null,
+        "titel": "Pfeifenpatenschaften"
+      },
+      {
+        "url": "https://orgel.wvkirche.at/public/impressum",
+        "typ": "offiziell",
+        "datum": null,
+        "titel": "Impressum"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Urkunde? Wo werden Paten genannt?"
+    ],
+    "hinweis": "Initiative zum 60. Geburtstag der Orgel (2025) für die Sanierung von Orgel, Gehäuse (1777) und Empore. Pfeifen online auswählbar; auch als Geschenk oder Widmung.",
+    "koordinaten": null
+  },
+  {
+    "id": "lenzburg-herz-jesu",
+    "slug": "lenzburg-herz-jesu",
+    "kirche": "Herz Jesu",
+    "gemeinde_traeger": "Kath. Kirchgemeinde Lenzburg",
+    "ort": "Lenzburg",
+    "plz": null,
+    "bundesland": "Aargau",
+    "land": "CH",
+    "orgel": {
+      "name": null,
+      "erbauer": "Rieger"
+    },
+    "projekt_art": "Neubau",
+    "pfeifen_gesamt": null,
+    "preis_min": null,
+    "preis_max": null,
+    "preisstufen": [],
+    "preis_hinweis": null,
+    "waehrung": "CHF",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": null,
+    "spendenbescheinigung": null,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": "https://www.orgel-lenzburg.ch/",
+    "kontakt_email": null,
+    "status": "unklar",
+    "projektende_oder_einweihung": "2025-06-29",
+    "quellen": [
+      {
+        "url": "https://www.orgel-lenzburg.ch/",
+        "typ": "offiziell",
+        "datum": null,
+        "titel": "Orgel Patenschaften"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Werden nach der Einweihung noch Patenschaften vergeben?",
+      "Preisspanne?"
+    ],
+    "hinweis": "Neue Rieger-Orgel, eingeweiht am 29. Juni 2025. Patenschaften für Pfeifen, ganze Register oder Besonderheiten; laut Kirchgemeinde steuerlich absetzbar.",
+    "koordinaten": null
+  },
+  {
+    "id": "plaffeien-orgelrevision",
+    "slug": "plaffeien-orgelrevision",
+    "kirche": "Pfarrkirche Plaffeien",
+    "gemeinde_traeger": "Pfarrei Plaffeien",
+    "ort": "Plaffeien",
+    "plz": null,
+    "bundesland": "Freiburg",
+    "land": "CH",
+    "orgel": {
+      "name": null,
+      "erbauer": null
+    },
+    "projekt_art": "Sanierung",
+    "pfeifen_gesamt": null,
+    "preis_min": 50,
+    "preis_max": 1000,
+    "preisstufen": [],
+    "preis_hinweis": "Für eine der 128 sichtbaren Pfeifen",
+    "waehrung": "CHF",
+    "namensnennung": [
+      "Tafel",
+      "Website"
+    ],
+    "urkunde": true,
+    "spendenbescheinigung": null,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": true,
+    "kontakt_url": "https://www.orgel-plaffeien.ch/",
+    "kontakt_email": null,
+    "status": "aktiv_offiziell",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://www.orgel-plaffeien.ch/",
+        "typ": "offiziell",
+        "datum": null,
+        "titel": "Revision der Orgel Plaffeien"
+      },
+      {
+        "url": "https://www.ref-hinwil.ch/fileadmin/user_upload/Dokumente/Ueber_uns/Geschichte/Broschuere_fuer_Digitalversand_deutsch.pdf",
+        "typ": "drittseite",
+        "datum": null,
+        "titel": "Broschüre Revision der Orgel (PDF)"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [],
+    "hinweis": "Reinigung und Revision der Orgel. Urkunde mit den gewählten Pfeifen, Nennung auf einer Patenschaftstafel und auf Wunsch auf der Website; Einladung zum Orgelkonzert. Pfeife direkt auf der Website wählen.",
+    "koordinaten": null
+  },
+  {
+    "id": "kospoda-dorfkirche",
+    "slug": "kospoda-dorfkirche",
+    "kirche": "Dorfkirche Kospoda",
+    "gemeinde_traeger": null,
+    "ort": "Kospoda",
+    "plz": null,
+    "bundesland": "Thüringen",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": null
+    },
+    "projekt_art": "Restaurierung",
+    "pfeifen_gesamt": null,
+    "preis_min": 25,
+    "preis_max": null,
+    "preisstufen": [],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "Tafel",
+      "Patenbuch"
+    ],
+    "urkunde": true,
+    "spendenbescheinigung": true,
+    "als_geschenk": true,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": "https://meilitz.de/orte/kospoda/kirche/orgel",
+    "kontakt_email": null,
+    "status": "unklar",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://meilitz.de/orte/kospoda/kirche/orgel",
+        "typ": "offiziell",
+        "datum": null,
+        "titel": "Die Orgel der Kirche zu Kospoda"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Läuft die Aktion noch? Die Seite ist undatiert.",
+      "Kontakt der Kirchengemeinde?"
+    ],
+    "hinweis": "Generalrestaurierung für ca. 10.000 €; Spende ab 25 €. Ton mit Namen auf einer Schautafel und im Patenschaftsbuch; Urkunde auch auf andere Person ausstellbar.",
+    "koordinaten": null
+  },
+  {
+    "id": "pforzheim-stadtkirche",
+    "slug": "pforzheim-stadtkirche",
+    "kirche": "Stadtkirche",
+    "gemeinde_traeger": "Ev. Kirche Pforzheim",
+    "ort": "Pforzheim",
+    "plz": null,
+    "bundesland": "Baden-Württemberg",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": "Steinmeyer"
+    },
+    "projekt_art": "Sanierung",
+    "pfeifen_gesamt": null,
+    "preis_min": null,
+    "preis_max": null,
+    "preisstufen": [],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": null,
+    "spendenbescheinigung": null,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": null,
+    "kontakt_email": null,
+    "status": "vermutlich_beendet",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://www.pz-news.de/pforzheim_artikel,-Orgelpaten-gesucht-Stadtkirche-braucht-520000-Euro-fuer-Sanierung-des-Instruments-_arid,1289559.html",
+        "typ": "presse",
+        "datum": "2019-04-14",
+        "titel": "Pforzheimer Zeitung"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Ist die Sanierung abgeschlossen?",
+      "Offizielle Seite?"
+    ],
+    "hinweis": "2019 wurden Orgelpaten für die Sanierung (520.000 €) gesucht.",
+    "koordinaten": null
+  },
+  {
+    "id": "sparrieshoop-neue-orgel",
+    "slug": "sparrieshoop-neue-orgel",
+    "kirche": "Kirche Klein Offenseth-Sparrieshoop",
+    "gemeinde_traeger": "Förderverein Orgel in der Kirche Klein Offenseth-Sparrieshoop e. V.",
+    "ort": "Klein Offenseth-Sparrieshoop",
+    "plz": null,
+    "bundesland": "Schleswig-Holstein",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": null
+    },
+    "projekt_art": "Neubau",
+    "pfeifen_gesamt": null,
+    "preis_min": 16,
+    "preis_max": 512,
+    "preisstufen": [],
+    "preis_hinweis": "32 € pro Fuß Pfeifenlänge",
+    "waehrung": "EUR",
+    "namensnennung": [
+      "Patenbuch"
+    ],
+    "urkunde": true,
+    "spendenbescheinigung": true,
+    "als_geschenk": true,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": true,
+    "kontakt_url": "https://www.orgel-sparrieshoop.de/ihr-beitrag-spenden-patenschaften-mitgliedschaft/pfeifenpatenschaften/",
+    "kontakt_email": null,
+    "status": "aktiv_offiziell",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://www.orgel-sparrieshoop.de/ihr-beitrag-spenden-patenschaften-mitgliedschaft/pfeifenpatenschaften/",
+        "typ": "offiziell",
+        "datum": "2026-01-10",
+        "titel": "Pfeifenpatenschaften"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [],
+    "hinweis": "Über 300 Pfeifen haben Paten (Liste freier Pfeifen, Stand 10.01.2026). Urkunde, Spendenbescheinigung und auf Wunsch namentlich im Patenverzeichnis.",
+    "koordinaten": null
+  },
+  {
+    "id": "steinach-st-michael",
+    "slug": "steinach-st-michael",
+    "kirche": "St. Michael",
+    "gemeinde_traeger": "Kath. Pfarrgemeinde St. Michael",
+    "ort": "Steinach",
+    "plz": null,
+    "bundesland": "Bayern",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": null
+    },
+    "projekt_art": "Neubau",
+    "pfeifen_gesamt": null,
+    "preis_min": 25,
+    "preis_max": 200,
+    "preisstufen": [
+      25,
+      50,
+      100,
+      200
+    ],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": null,
+    "spendenbescheinigung": null,
+    "als_geschenk": true,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": "https://www.pfarrei-steinach.de/pfarreileben/neue-orgel",
+    "kontakt_email": null,
+    "status": "aktiv_offiziell",
+    "projektende_oder_einweihung": "2024-10-20",
+    "quellen": [
+      {
+        "url": "https://www.pfarrei-steinach.de/pfarreileben/neue-orgel",
+        "typ": "offiziell",
+        "datum": null,
+        "titel": "Die neue Orgel"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Urkunde und Spendenbescheinigung?",
+      "Wo werden Paten genannt?"
+    ],
+    "hinweis": "Die neue Orgel wurde am 20. Oktober 2024 geweiht; die Pfeifenpatenschaft wird laut Pfarrei weitergeführt.",
+    "koordinaten": null
+  },
+  {
+    "id": "friedrichshafen-schlosskirche",
+    "slug": "friedrichshafen-schlosskirche",
+    "kirche": "Schlosskirche",
+    "gemeinde_traeger": null,
+    "ort": "Friedrichshafen",
+    "plz": null,
+    "bundesland": "Baden-Württemberg",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": null
+    },
+    "projekt_art": null,
+    "pfeifen_gesamt": null,
+    "preis_min": 50,
+    "preis_max": 500,
+    "preisstufen": [
+      50,
+      150,
+      250,
+      500
+    ],
+    "preis_hinweis": "Registerpatenschaften 400–9.999 €",
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": true,
+    "spendenbescheinigung": true,
+    "als_geschenk": true,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": "https://schlosskirchen-orgel.de/helfen-sie-mit/pfeifen-patenschaft/",
+    "kontakt_email": null,
+    "status": "aktiv_offiziell",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://schlosskirchen-orgel.de/helfen-sie-mit/pfeifen-patenschaft/",
+        "typ": "offiziell",
+        "datum": null,
+        "titel": "Pfeifen- und Registerpatenschaft"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Neubau, Restaurierung oder Sanierung?",
+      "Wo werden Paten genannt?"
+    ],
+    "hinweis": "Kleine Pfeifen 50 €, kleinere 150 €, mittelgroße 250 €, große 500 €. Patenschafts-Urkunde und Spendenbescheinigung.",
+    "koordinaten": null
+  },
+  {
+    "id": "berlin-zionskirche",
+    "slug": "berlin-zionskirche",
+    "kirche": "Zionskirche",
+    "gemeinde_traeger": "KlangRaumZion",
+    "ort": "Berlin",
+    "plz": null,
+    "bundesland": "Berlin",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": null
+    },
+    "projekt_art": null,
+    "pfeifen_gesamt": null,
+    "preis_min": 50,
+    "preis_max": 5000,
+    "preisstufen": [
+      50,
+      100,
+      200,
+      500,
+      1000,
+      2000,
+      5000
+    ],
+    "preis_hinweis": "Registerpatenschaft 10.000 €",
+    "waehrung": "EUR",
+    "namensnennung": [
+      "Tafel"
+    ],
+    "urkunde": true,
+    "spendenbescheinigung": true,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": "http://klang-raum-zion.de/startseite/unterstuetzen/patenschaft-orgelpfeife",
+    "kontakt_email": null,
+    "status": "unklar",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "http://klang-raum-zion.de/startseite/unterstuetzen/patenschaft-orgelpfeife",
+        "typ": "offiziell",
+        "datum": null,
+        "titel": "Patenschaft Orgelpfeife"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Läuft die Aktion noch? Formular von 2023.",
+      "Neubau oder Restaurierung?"
+    ],
+    "hinweis": "Sieben Preiskategorien von 50 bis 5.000 €. Urkunde, Spendenbescheinigung, Namen auf Wunsch auf einer Tafel in der Kirche.",
+    "koordinaten": null
+  },
+  {
+    "id": "freiburg-st-martin",
+    "slug": "freiburg-st-martin",
+    "kirche": "St. Martin",
+    "gemeinde_traeger": "Kath. Seelsorgeeinheit Freiburg-Mitte",
+    "ort": "Freiburg im Breisgau",
+    "plz": null,
+    "bundesland": "Baden-Württemberg",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": "Klais und Thomas"
+    },
+    "projekt_art": "Neubau",
+    "pfeifen_gesamt": null,
+    "preis_min": 50,
+    "preis_max": 1500,
+    "preisstufen": [],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": true,
+    "spendenbescheinigung": true,
+    "als_geschenk": true,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": null,
+    "kontakt_email": null,
+    "status": "vermutlich_beendet",
+    "projektende_oder_einweihung": "2020",
+    "quellen": [
+      {
+        "url": "https://www.kath-freiburg-mitte.de/media/download/variant/767536/flyer_klangpaten_st_martin.pdf",
+        "typ": "offiziell",
+        "datum": null,
+        "titel": "Flyer Klangpaten St. Martin (PDF)"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Werden nach Fertigstellung noch Klangpatenschaften vergeben?"
+    ],
+    "hinweis": "Klangpatenschaften für den Orgelneubau (ca. 1,2 Mio. €), Fertigstellung war für Herbst 2020 geplant.",
+    "koordinaten": null
+  },
+  {
+    "id": "offenburg-stadtkirche-steinmeyer-orgel",
+    "slug": "offenburg-stadtkirche-steinmeyer-orgel",
+    "kirche": "Ev. Stadtkirche",
+    "gemeinde_traeger": null,
+    "ort": "Offenburg",
+    "plz": null,
+    "bundesland": "Baden-Württemberg",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": "Steinmeyer (1902)"
+    },
+    "projekt_art": "Restaurierung",
+    "pfeifen_gesamt": null,
+    "preis_min": null,
+    "preis_max": null,
+    "preisstufen": [],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "Website"
+    ],
+    "urkunde": true,
+    "spendenbescheinigung": true,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": "https://www.orgel-oeffnet-herzen.de/klangpate-werden/",
+    "kontakt_email": null,
+    "status": "aktiv_offiziell",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://www.orgel-oeffnet-herzen.de/klangpate-werden/",
+        "typ": "offiziell",
+        "datum": null,
+        "titel": "Klangpate werden"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Preisspanne?"
+    ],
+    "hinweis": "Restaurierung der Steinmeyer-Orgel (1902, erweitert 1962 und 2001). Urkunde über die Klangpatenschaft, Spendenbescheinigung, auf Wunsch Nennung im Patenverzeichnis auf der Homepage.",
+    "koordinaten": null
+  },
+  {
+    "id": "berlin-luisenkirche-reil-orgel",
+    "slug": "berlin-luisenkirche-reil-orgel",
+    "kirche": "Luisenkirche",
+    "gemeinde_traeger": null,
+    "ort": "Berlin",
+    "plz": null,
+    "bundesland": "Berlin",
+    "land": "DE",
+    "orgel": {
+      "name": "Luisenorgel",
+      "erbauer": "Reil"
+    },
+    "projekt_art": null,
+    "pfeifen_gesamt": null,
+    "preis_min": 75,
+    "preis_max": 1000,
+    "preisstufen": [],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": true,
+    "spendenbescheinigung": true,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": true,
+    "kontakt_url": "https://luisenorgel.de/pfeifenpatenschaft",
+    "kontakt_email": null,
+    "status": "aktiv_offiziell",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://luisenorgel.de/pfeifenpatenschaft",
+        "typ": "offiziell",
+        "datum": "2025-04-28",
+        "titel": "Pfeifenpatenschaft für die Reil-Orgel"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Wo werden Paten genannt?",
+      "Neubau oder Restaurierung?"
+    ],
+    "hinweis": "Übersicht freier Pfeifen als PDF (Stand 28.04.2025). Patenschaftsurkunde; Spendenbescheinigung bei Beträgen über 300 €.",
+    "koordinaten": null
+  },
+  {
+    "id": "blaubeuren-stadtkirche-link-orgel",
+    "slug": "blaubeuren-stadtkirche-link-orgel",
+    "kirche": "Ev. Stadtkirche",
+    "gemeinde_traeger": "Ev. Bezirkskantorat Blaubeuren",
+    "ort": "Blaubeuren",
+    "plz": null,
+    "bundesland": "Baden-Württemberg",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": "Link (op. 889)"
+    },
+    "projekt_art": "Sanierung",
+    "pfeifen_gesamt": null,
+    "preis_min": null,
+    "preis_max": null,
+    "preisstufen": [],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": true,
+    "spendenbescheinigung": true,
+    "als_geschenk": true,
+    "melodien_moeglich": true,
+    "online_pfeifenuebersicht": true,
+    "kontakt_url": "https://www.kirchenmusik-blaubeuren.de/",
+    "kontakt_email": null,
+    "status": "aktiv_offiziell",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://www.kirchenmusik-blaubeuren.de/",
+        "typ": "offiziell",
+        "datum": null,
+        "titel": "Kirchenmusik Blaubeuren"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Preisspanne?",
+      "Wo werden Paten genannt?"
+    ],
+    "hinweis": "Technische und klangliche Renovierung für 175.000 € (Gutachten Sommer 2026). Einzelne Pfeife, Dreiklang oder Tonleiter wählbar. Urkunde; Spendenbescheinigung (bis 300 € genügt der Kontoauszug).",
+    "koordinaten": null
+  },
+  {
+    "id": "bonn-heilig-kreuz-binns-schulte-orgel",
+    "slug": "bonn-heilig-kreuz-binns-schulte-orgel",
+    "kirche": "Heilig Kreuz",
+    "gemeinde_traeger": "Kath. Kirchengemeindeverband Bonn – Zwischen Rhein und Ennert",
+    "ort": "Bonn",
+    "plz": null,
+    "bundesland": "Nordrhein-Westfalen",
+    "land": "DE",
+    "orgel": {
+      "name": "Binns-Schulte-Orgel",
+      "erbauer": "Binns / Schulte"
+    },
+    "projekt_art": null,
+    "pfeifen_gesamt": null,
+    "preis_min": null,
+    "preis_max": null,
+    "preisstufen": [],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": true,
+    "spendenbescheinigung": true,
+    "als_geschenk": true,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": "https://www.orgelinitiative.de/pate-werden/",
+    "kontakt_email": null,
+    "status": "aktiv_offiziell",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://www.orgelinitiative.de/pate-werden/",
+        "typ": "offiziell",
+        "datum": null,
+        "titel": "Pate werden – Orgelinitiative Heilig Kreuz"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Preisspanne (laut Pfeifentabelle)?",
+      "Wo werden Paten genannt?"
+    ],
+    "hinweis": "Patenschaften helfen bei Instandhaltung und weiteren Projekten rund um die Orgel (38 Register). Preis je nach Größe und Bedeutung des Tons; Spendenbescheinigung und Patenschaftsurkunde.",
+    "koordinaten": null
+  },
+  {
+    "id": "muenchen-st-markus-steinmeyer-orgel",
+    "slug": "muenchen-st-markus-steinmeyer-orgel",
+    "kirche": "St. Markus",
+    "gemeinde_traeger": "Ev.-Luth. Kirchengemeinde St. Markus",
+    "ort": "München",
+    "plz": null,
+    "bundesland": "Bayern",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": "Steinmeyer"
+    },
+    "projekt_art": "Sanierung",
+    "pfeifen_gesamt": null,
+    "preis_min": null,
+    "preis_max": null,
+    "preisstufen": [],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": null,
+    "spendenbescheinigung": null,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": "https://www.markuskirche-muenchen.de/artikel/pfeifen-patenschaften/",
+    "kontakt_email": null,
+    "status": "unklar",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://www.markuskirche-muenchen.de/artikel/pfeifen-patenschaften/",
+        "typ": "offiziell",
+        "datum": null,
+        "titel": "Pfeifen-Patenschaften für unsere Orgel"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Läuft die Aktion noch?",
+      "Preisspanne?",
+      "Urkunde und Spendenbescheinigung?"
+    ],
+    "hinweis": "Patenschaften für die Pfeifen zweier neuer Register im Zuge der Generalsanierung. Paten werden auf Wunsch genannt; eine Gravur ist nicht vorgesehen.",
+    "koordinaten": null
+  },
+  {
+    "id": "moelln-st-nicolai",
+    "slug": "moelln-st-nicolai",
+    "kirche": "St. Nicolai",
+    "gemeinde_traeger": "Orgelbauverein St. Nicolai zu Mölln e.V.",
+    "ort": "Mölln",
+    "plz": null,
+    "bundesland": "Schleswig-Holstein",
+    "land": "DE",
+    "orgel": {
+      "name": "Scherer-Bünting-Orgel",
+      "erbauer": "Scherer / Christoph Julius Bünting"
+    },
+    "projekt_art": "Restaurierung",
+    "pfeifen_gesamt": null,
+    "preis_min": 20,
+    "preis_max": 2500,
+    "preisstufen": [
+      20,
+      50,
+      100,
+      250,
+      500,
+      1000,
+      1500,
+      2000,
+      2500
+    ],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": true,
+    "spendenbescheinigung": null,
+    "als_geschenk": true,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": "https://orgelbauverein-moelln.de/?page_id=651",
+    "kontakt_email": null,
+    "status": "aktiv_offiziell",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://orgelbauverein-moelln.de/?page_id=651",
+        "typ": "offiziell",
+        "datum": null,
+        "titel": "Pfeifenpatenschaften"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Spendenbescheinigung?",
+      "Wo werden Paten genannt?"
+    ],
+    "hinweis": "Restaurierung der historischen Orgel (Prospekt von Bünting, 1754–66) beginnt, sobald genug Geld beisammen ist. Persönliche Urkunde.",
+    "koordinaten": null
+  },
+  {
+    "id": "elmshorn-st-nikolai",
+    "slug": "elmshorn-st-nikolai",
+    "kirche": "St. Nikolai",
+    "gemeinde_traeger": null,
+    "ort": "Elmshorn",
+    "plz": null,
+    "bundesland": "Schleswig-Holstein",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": "Joachim Richborn (1684)"
+    },
+    "projekt_art": "Restaurierung",
+    "pfeifen_gesamt": null,
+    "preis_min": 10,
+    "preis_max": 1000,
+    "preisstufen": [
+      10,
+      25,
+      50,
+      100,
+      250,
+      500,
+      1000
+    ],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": null,
+    "spendenbescheinigung": null,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": true,
+    "kontakt_url": "https://nikolai-pfeifenpatenschaft.de/",
+    "kontakt_email": null,
+    "status": "aktiv_offiziell",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://nikolai-pfeifenpatenschaft.de/",
+        "typ": "offiziell",
+        "datum": null,
+        "titel": "Pfeifenpatenschaft St. Nikolai"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Urkunde und Spendenbescheinigung?",
+      "Wo werden Paten genannt?"
+    ],
+    "hinweis": "Restaurierung der Richborn-Orgel, Kosten 850.000 € (inkl. Umbaumaßnahmen). Alle Pfeifen online einsehbar.",
+    "koordinaten": null
+  },
+  {
+    "id": "diessen-marienmuenster-koenig-orgel",
+    "slug": "diessen-marienmuenster-koenig-orgel",
+    "kirche": "Marienmünster",
+    "gemeinde_traeger": null,
+    "ort": "Dießen am Ammersee",
+    "plz": null,
+    "bundesland": "Bayern",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": "König"
+    },
+    "projekt_art": "Sanierung",
+    "pfeifen_gesamt": null,
+    "preis_min": 200,
+    "preis_max": 1000,
+    "preisstufen": [
+      200,
+      500,
+      1000
+    ],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": true,
+    "spendenbescheinigung": null,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": null,
+    "kontakt_email": null,
+    "status": "unklar",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://www.kreisbote.de/lokales/landsberg/pfarrer-verzichtet-auf-geschenke-und-sammelt-13-000-euro-fuer-diessener-orgel-94586669.html",
+        "typ": "presse",
+        "datum": "2026-11-12",
+        "titel": "Kreisbote"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Offizielle Seite der Pfarrei zur Patenschaft?",
+      "Spendenbescheinigung?"
+    ],
+    "hinweis": "Neue Aktion (Nov. 2026) für die über 600.000 € teure Sanierung: kleine Pfeife 200 €, mittlere 500 €, große 1.000 €. Laut Presse Urkunde und ein Holzmodell; rund 2.800 Pfeifen.",
+    "koordinaten": null
+  },
+  {
+    "id": "morbach-st-anna",
+    "slug": "morbach-st-anna",
+    "kirche": "St. Anna",
+    "gemeinde_traeger": "Pfarrei Vierzehnheilige Morbach",
+    "ort": "Morbach",
+    "plz": null,
+    "bundesland": "Rheinland-Pfalz",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": "Rudolf Oehms (1988)"
+    },
+    "projekt_art": "Sanierung",
+    "pfeifen_gesamt": null,
+    "preis_min": null,
+    "preis_max": null,
+    "preisstufen": [],
+    "preis_hinweis": "Je nach Register, z. B. 50 €, 100 € oder 150 € pro Pfeife",
+    "waehrung": "EUR",
+    "namensnennung": [
+      "Patenbuch"
+    ],
+    "urkunde": true,
+    "spendenbescheinigung": null,
+    "als_geschenk": true,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": true,
+    "kontakt_url": "https://www.vierzehnheilige-morbach.de/aktuelles/orgelrenovierung-st-anna.html",
+    "kontakt_email": null,
+    "status": "aktiv_offiziell",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://www.vierzehnheilige-morbach.de/aktuelles/orgelrenovierung-st-anna.html",
+        "typ": "offiziell",
+        "datum": "2024-04-04",
+        "titel": "Orgelrenovierung St. Anna – Orgelpfeifen-Patenschaft"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [],
+    "hinweis": "Sanierung für ca. 120.000 € aus Eigenmitteln. Urkunde; Eintrag im Patenschaftsbuch, das in der Orgel aufbewahrt wird. Vergebene Pfeifen sind in der Kirche und online markiert.",
+    "koordinaten": null
+  },
+  {
+    "id": "bamberg-erloeserkirche",
+    "slug": "bamberg-erloeserkirche",
+    "kirche": "Erlöserkirche",
+    "gemeinde_traeger": "Ev.-Luth. Erlöserkirche Bamberg",
+    "ort": "Bamberg",
+    "plz": null,
+    "bundesland": "Bayern",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": null
+    },
+    "projekt_art": "Sanierung",
+    "pfeifen_gesamt": null,
+    "preis_min": 100,
+    "preis_max": 500,
+    "preisstufen": [
+      100,
+      150,
+      200,
+      300,
+      500
+    ],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": true,
+    "spendenbescheinigung": null,
+    "als_geschenk": true,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": "https://www.erloeserkirche-bamberg.de/pfeifenpatenschaft",
+    "kontakt_email": null,
+    "status": "aktiv_offiziell",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://www.erloeserkirche-bamberg.de/pfeifenpatenschaft",
+        "typ": "offiziell",
+        "datum": null,
+        "titel": "Pfeifenpatenschaft"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Spendenbescheinigung?",
+      "Wo werden Paten genannt?"
+    ],
+    "hinweis": "Patenschaften für neue Pfeifen im Rahmen der Sanierung der 50 Jahre alten Orgel. Urkunde nach Zahlungseingang, auch als Geschenk.",
+    "koordinaten": null
+  },
+  {
+    "id": "baerstadt-stumm-orgel",
+    "slug": "baerstadt-stumm-orgel",
+    "kirche": "Ev. Kirche Bärstadt",
+    "gemeinde_traeger": null,
+    "ort": "Schlangenbad-Bärstadt",
+    "plz": null,
+    "bundesland": "Hessen",
+    "land": "DE",
+    "orgel": {
+      "name": "Stumm-Orgel",
+      "erbauer": "Stumm"
+    },
+    "projekt_art": "Sanierung",
+    "pfeifen_gesamt": null,
+    "preis_min": 15,
+    "preis_max": 250,
+    "preisstufen": [],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": true,
+    "spendenbescheinigung": null,
+    "als_geschenk": true,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": true,
+    "kontakt_url": "https://www.stumm-orgel-baerstadt.de/patenschaften/",
+    "kontakt_email": null,
+    "status": "vermutlich_beendet",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://www.stumm-orgel-baerstadt.de/patenschaften/",
+        "typ": "offiziell",
+        "datum": "2015-10-01",
+        "titel": "Stumm-Orgel in Bärstadt – Patenschaften"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Ist die Sanierung abgeschlossen? Seite von 2015."
+    ],
+    "hinweis": "Aktion seit dem 1. Advent 2014; Stand der Seite Oktober 2015.",
+    "koordinaten": null
+  },
+  {
+    "id": "karlsruhe-kleine-kirche-lenter-orgel",
+    "slug": "karlsruhe-kleine-kirche-lenter-orgel",
+    "kirche": "Kleine Kirche",
+    "gemeinde_traeger": "Kantorat der Stadtkirche / Alt- und Mittelstadtgemeinde Karlsruhe",
+    "ort": "Karlsruhe",
+    "plz": "76133",
+    "bundesland": "Baden-Württemberg",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": "Lenter"
+    },
+    "projekt_art": "Neubau",
+    "pfeifen_gesamt": null,
+    "preis_min": 25,
+    "preis_max": 5000,
+    "preisstufen": [
+      25,
+      50,
+      100,
+      500,
+      1000,
+      2500,
+      5000
+    ],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": null,
+    "spendenbescheinigung": null,
+    "als_geschenk": true,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": true,
+    "kontakt_url": "https://kleinekirchegrosserklang.wordpress.com/orgelpfeifen-patenschaft/",
+    "kontakt_email": null,
+    "status": "vermutlich_beendet",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://kleinekirchegrosserklang.wordpress.com/orgelpfeifen-patenschaft/",
+        "typ": "offiziell",
+        "datum": null,
+        "titel": "Orgelpfeifen-Patenschaft"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [],
+    "hinweis": "Patenschaften für die neue Lenter-Orgel; die Orgel ist fertig (erste CD 2020).",
+    "koordinaten": null
+  },
+  {
+    "id": "wien-meidling-st-johannes-nepomuk",
+    "slug": "wien-meidling-st-johannes-nepomuk",
+    "kirche": "Pfarrkirche Meidling (St. Johannes Nepomuk)",
+    "gemeinde_traeger": "Orgelbauförderverein Wien-Meidling",
+    "ort": "Wien",
+    "plz": null,
+    "bundesland": "Wien",
+    "land": "AT",
+    "orgel": {
+      "name": null,
+      "erbauer": null
+    },
+    "projekt_art": "Sanierung",
+    "pfeifen_gesamt": null,
+    "preis_min": null,
+    "preis_max": null,
+    "preisstufen": [],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": null,
+    "spendenbescheinigung": null,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": "https://www.erzdioezese-wien.at/pages/pfarren/9100/gruppen/kirchenmusik/orgelbaufoerderverein",
+    "kontakt_email": null,
+    "status": "aktiv_offiziell",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://www.erzdioezese-wien.at/pages/pfarren/9100/gruppen/kirchenmusik/orgelbaufoerderverein",
+        "typ": "offiziell",
+        "datum": null,
+        "titel": "Orgelbauförderverein"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Preisspanne?",
+      "Urkunde? Wo werden Paten genannt?"
+    ],
+    "hinweis": "Patenschaft für eine der über 3.000 Pfeifen; die große Orgel braucht eine Generalsanierung. Seit 30.11.2024 sind Spenden an den Verein in Österreich steuerlich absetzbar.",
+    "koordinaten": null
+  },
+  {
+    "id": "germerode-allstaetter-orgel",
+    "slug": "germerode-allstaetter-orgel",
+    "kirche": "Ev. Kirche Germerode",
+    "gemeinde_traeger": "Ev. Kirchengemeinde Germerode",
+    "ort": "Meißner-Germerode",
+    "plz": null,
+    "bundesland": "Hessen",
+    "land": "DE",
+    "orgel": {
+      "name": null,
+      "erbauer": "Allstätter (1700)"
+    },
+    "projekt_art": "Restaurierung",
+    "pfeifen_gesamt": null,
+    "preis_min": null,
+    "preis_max": null,
+    "preisstufen": [],
+    "preis_hinweis": null,
+    "waehrung": "EUR",
+    "namensnennung": [
+      "unbekannt"
+    ],
+    "urkunde": null,
+    "spendenbescheinigung": null,
+    "als_geschenk": null,
+    "melodien_moeglich": null,
+    "online_pfeifenuebersicht": null,
+    "kontakt_url": null,
+    "kontakt_email": null,
+    "status": "unklar",
+    "projektende_oder_einweihung": null,
+    "quellen": [
+      {
+        "url": "https://meissner.orts.app/dem-orgelklang-auf-die-spruenge-helfen-patinnen-und-paten-fuer-orgelpfeifen-gesucht_0YgI",
+        "typ": "presse",
+        "datum": "2026-10-02",
+        "titel": "Meißner Ortsnachrichten"
+      }
+    ],
+    "geprueft_am": "2026-12-04",
+    "nachfragen": [
+      "Preisspanne?",
+      "Offizielle Seite der Gemeinde?",
+      "Urkunde, Spendenbescheinigung?"
+    ],
+    "hinweis": "Paten für Pfeifen der historischen Orgel gesucht; Beträge nach Pfeifengröße gestaffelt.",
+    "koordinaten": null
   }
 ]
