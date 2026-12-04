@@ -9,6 +9,9 @@ import { StatusBadge } from "@/components/StatusBadge";
 import { Pfeifen } from "@/components/Pfeifen";
 import { JsonLd } from "@/components/JsonLd";
 
+// Domain so anzeigen, wie sie gespeichert ist (Umlaute statt Punycode)
+const domain = (u: string) => u.replace(/^https?:\/\//, "").split(/[/?#]/)[0].replace(/^www\./, "");
+
 export const dynamicParams = false;
 export function generateStaticParams() {
   return alleEintraege().map((e) => ({ slug: e.slug }));
@@ -132,9 +135,9 @@ export default async function EintragSeite({ params }: Props) {
           <ul className="mt-4 space-y-3 text-[15px]">
             {e.quellen.map((q) => (
               <li key={q.url} className="leading-relaxed">
-                <a href={q.url} target="_blank" rel="noopener noreferrer" className="break-words text-wald underline">{q.titel ?? new URL(q.url).hostname}</a>
+                <a href={q.url} target="_blank" rel="noopener noreferrer" className="break-words text-wald underline">{q.titel ?? domain(q.url)}</a>
                 <span className="block text-sm text-anthrazit-2">
-                  {TYP[q.typ]}{q.datum ? ` · Stand ${datumDE(q.datum)}` : " · Datum unbekannt"} · {new URL(q.url).hostname.replace(/^www\./, "")}
+                  {TYP[q.typ]}{q.datum ? ` · Stand ${datumDE(q.datum)}` : " · Datum unbekannt"} · {domain(q.url)}
                 </span>
               </li>
             ))}
