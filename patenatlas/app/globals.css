@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+/* ───────────── PatenAtlas: ruhig, warm, kirchenmusikalisch ───────────── */
+@theme {
+  --color-wald: #173c35;
+  --color-wald-2: #24524a;
+  --color-creme: #f7f4ed;
+  --color-creme-2: #efeadf;
+  --color-messing: #c0a16b;
+  --color-messing-dunkel: #8a6d3b; /* Messington mit ausreichend Kontrast für Text */
+  --color-anthrazit: #222825;
+  --color-anthrazit-2: #4d5550;
+  --color-salbei: #dce7de;
+  --color-linie: #ddd6c6;
+
+  --font-serif: var(--font-fraunces), ui-serif, Georgia, serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: 5rem;
+  }
+  body {
+    background: var(--color-creme);
+    color: var(--color-anthrazit);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1, h2, h3 {
+    font-family: var(--font-serif);
+    font-weight: 500;
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+  }
+  ::selection { background: color-mix(in oklab, var(--color-messing) 40%, transparent); }
+  :focus-visible { outline: 2px solid var(--color-messing); outline-offset: 3px; border-radius: 4px; }
+  a { text-underline-offset: 3px; text-decoration-thickness: 1px; }
+}
+
+@layer components {
+  /* kleine Versalien-Zeile über Überschriften */
+  .kicker {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--color-messing-dunkel);
+  }
+  .prosa p { margin-top: 1rem; line-height: 1.75; }
+  .prosa h2 { margin-top: 2.75rem; font-size: 1.75rem; line-height: 1.2; color: var(--color-wald); }
+  .prosa h3 { margin-top: 2rem; font-size: 1.25rem; color: var(--color-wald); }
+  .prosa ul { margin-top: 1rem; padding-left: 1.25rem; list-style: disc; }
+  .prosa ol { margin-top: 1rem; padding-left: 1.25rem; list-style: decimal; }
+  .prosa li { margin-top: 0.4rem; line-height: 1.7; }
+  .prosa li::marker { color: var(--color-messing); }
+  .prosa a { color: var(--color-wald); text-decoration: underline; }
+  .prosa strong { font-weight: 600; color: var(--color-anthrazit); }
+}

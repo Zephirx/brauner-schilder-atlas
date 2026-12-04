@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "headers": [
+    { "source": "/opengraph-image", "headers": [{ "key": "Content-Type", "value": "image/png" }] }
+  ],
+  "git": { "deploymentEnabled": { "claude/*": false } }
+}
