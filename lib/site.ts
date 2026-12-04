@@ -20,8 +20,8 @@ export const SITE = {
     /** Öffentliche Kontakt-E-Mail (Pflichtangabe nach § 5 DDG) – per NEXT_PUBLIC_KONTAKT_EMAIL überschreibbar */
     email: process.env.NEXT_PUBLIC_KONTAKT_EMAIL || "ebersbach.pascal@gmail.com",
   },
-  /** Werbung: Google-AdSense-Publisher-ID (ca-pub-…). Leer = nur Platzhalter, kein Banner. */
-  adsenseClient: process.env.NEXT_PUBLIC_ADSENSE_CLIENT || "",
+  /** Werbung: Google-AdSense-Publisher-ID (ca-pub-…). Banner erscheinen erst mit Anzeigenblock (adsenseSlot) und Einwilligung. */
+  adsenseClient: process.env.NEXT_PUBLIC_ADSENSE_CLIENT || "ca-pub-9453281218636554",
   /** Standard-Anzeigenblock (data-ad-slot), falls eine Fläche keinen eigenen hat */
   adsenseSlot: process.env.NEXT_PUBLIC_ADSENSE_SLOT || "",
   /** Affiliate: Booking.com-Partner-ID (aid). Leer = Platzhalter-Box. */

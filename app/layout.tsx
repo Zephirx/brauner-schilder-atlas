@@ -21,6 +21,8 @@ export const metadata: Metadata = {
   openGraph: { type: "website", locale: "de_DE", siteName: SITE.name, url: "/" },
   twitter: { card: "summary_large_image" },
   formatDetection: { telephone: false },
+  // Bestätigung der Website-Inhaberschaft für Google AdSense (lädt selbst keine Werbung)
+  ...(SITE.adsenseClient ? { other: { "google-adsense-account": SITE.adsenseClient } } : {}),
 };
 
 export const viewport: Viewport = {
