@@ -20,6 +20,8 @@ Link-Format für Deeplinks:
 | Ferienwohnungen DE | Ferienwohnungen | bewerben |
 | tourist-online.de | Ferienwohnungen in Deutschland | bewerben |
 | Jochen Schweizer | Erlebnisse, Tickets | merken, bewerben |
+| Sixt | Mietwagen (Roadtrip-Planer) | beworben |
+| Check24 | Mietwagen bzw. Vergleich | beworben |
 | Fun-sport-vision | SUP/Wassersport (Badeseen-Atlas) | merken |
 | Eurocamp | Camping (Badeseen-Atlas) | merken |
 
