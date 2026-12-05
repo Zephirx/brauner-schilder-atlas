@@ -10,7 +10,7 @@ import { QuizTeaser } from "@/components/QuizTeaser";
 import { Roadtrip } from "@/components/Roadtrip";
 import { SchildDesTages } from "@/components/SchildDesTages";
 import { Suche } from "@/components/Suche";
-import { AdSlot } from "@/components/Werbung";
+import { AdSlot, MietwagenBox } from "@/components/Werbung";
 import { alleSchilder, autobahnen, bundeslaender, kurzListe, schildDesTagesIndex } from "@/lib/data";
 
 export default function Start() {
@@ -78,6 +78,7 @@ export default function Start() {
         <AbschnittKopf id="roadtrip-titel" nr="01" kicker="Mein Roadtrip" titel={<>Was liegt auf <span className="gold-strich">deiner</span> Strecke?</>}
           text="Start und Ziel eingeben – wir zeigen dir alle braunen Schilder entlang der Route, in der Reihenfolge, in der sie auftauchen." />
         <Reveal><Roadtrip schilder={kurz} /></Reveal>
+        <MietwagenBox className="mx-auto mt-8 max-w-xl" text="Ohne eigenes Auto unterwegs? Mietwagen für deinen Roadtrip bei vielen Anbietern vergleichen." />
       </section>
 
       {/* ───────── 4 · Schild des Tages ───────── */}

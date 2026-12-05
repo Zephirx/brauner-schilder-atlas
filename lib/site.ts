@@ -24,6 +24,13 @@ export const SITE = {
   adsenseClient: process.env.NEXT_PUBLIC_ADSENSE_CLIENT || "ca-pub-9453281218636554",
   /** Standard-Anzeigenblock (data-ad-slot), falls eine Fläche keinen eigenen hat */
   adsenseSlot: process.env.NEXT_PUBLIC_ADSENSE_SLOT || "",
+  /** Affiliate-Netzwerk Awin: eigene Publisher-ID und Advertiser-IDs (awinmid) der freigeschalteten Programme */
+  awin: {
+    publisher: process.env.NEXT_PUBLIC_AWIN_PUBLISHER || "3176951",
+    programme: {
+      check24: "9364",
+    } as Record<string, string>,
+  },
   /** Affiliate: Booking.com-Partner-ID (aid). Leer = Platzhalter-Box. */
   bookingAid: process.env.NEXT_PUBLIC_BOOKING_AID || "",
   /** Stand der Datenschutzerklärung */
@@ -38,6 +45,13 @@ export const SITE = {
     hell: "https://tiles.openfreemap.org/styles/positron",
     dunkel: "https://tiles.openfreemap.org/styles/dark",
   },
+};
+
+/** Awin-Deeplink: leitet über Awin auf `ziel` weiter, damit Buchungen der Partnerkennung zugeordnet werden */
+export const awinLink = (programm: string, ziel: string) => {
+  const mid = SITE.awin.programme[programm];
+  if (!mid || !SITE.awin.publisher) return null;
+  return `https://www.awin1.com/cread.php?awinmid=${mid}&awinaffid=${SITE.awin.publisher}&ued=${encodeURIComponent(ziel)}`;
 };
 
 export const absUrl = (path: string) => `${SITE.url}${path.startsWith("/") ? path : `/${path}`}`;

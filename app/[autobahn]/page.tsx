@@ -7,7 +7,7 @@ import { KategorieIcon } from "@/components/Icons";
 import { JsonLd } from "@/components/JsonLd";
 import { Reveal } from "@/components/Motion";
 import { UngeprueftBadge } from "@/components/StatusBadge";
-import { AdSlot } from "@/components/Werbung";
+import { AdSlot, MietwagenBox } from "@/components/Werbung";
 import { autobahnen, landPfad, schildPfad, schilderAnAutobahn } from "@/lib/data";
 import { KATEGORIE_INFO } from "@/lib/kategorien";
 import { absUrl } from "@/lib/site";
@@ -87,7 +87,8 @@ export default async function AutobahnSeite({ params }: Params) {
           </ul>
         </section>
       )}
-      <AdSlot id={`autobahn-${a.slug}`} className="mt-16" />
+      <MietwagenBox className="mt-16" text={`Mit dem Mietwagen über die ${a.name}? Angebote vieler Anbieter vergleichen.`} />
+      <AdSlot id={`autobahn-${a.slug}`} className="mt-6" />
       <JsonLd data={{
         "@context": "https://schema.org", "@type": "ItemList", name: `Braune Schilder an der ${a.name}`,
         itemListElement: liste.map((s, i) => ({ "@type": "ListItem", position: i + 1, url: absUrl(schildPfad(s)), name: s.titel })),

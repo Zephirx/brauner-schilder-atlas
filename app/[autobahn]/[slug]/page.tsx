@@ -11,7 +11,7 @@ import { SchildBild } from "@/components/SchildBild";
 import { SchildCard } from "@/components/SchildCard";
 import { UngeprueftBadge, VerifiziertBadge, WelterbeBadge } from "@/components/StatusBadge";
 import { TeilenButton } from "@/components/Teilen";
-import { AdSlot, UebernachtenBox } from "@/components/Werbung";
+import { AdSlot, MietwagenBox, UebernachtenBox } from "@/components/Werbung";
 import { alleSchilder, anriss, autobahnPfad, findeSchild, inDerNaehe, kurzListe, landPfad, schildPfad, streckenNachbarn } from "@/lib/data";
 import { KATEGORIE_INFO } from "@/lib/kategorien";
 import type { Schild } from "@/lib/schema";
@@ -205,6 +205,7 @@ export default async function SchildSeite({ params }: Params) {
                 className="inline-flex flex-1 items-center justify-center gap-2 rounded-full border border-line px-5 py-3 text-sm font-semibold text-fg no-underline">Route ↗</a>
             </div>
             <UebernachtenBox ort={s.ort} lat={s.koordinaten_ziel.lat} lng={s.koordinaten_ziel.lng} />
+            <MietwagenBox />
             <AdSlot id="schild-seite" format="rechteck" />
           </aside>
         </div>
