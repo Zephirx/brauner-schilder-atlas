@@ -51,7 +51,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <Footer />
           <ConsentBanner />
         </MotionProvider>
-        <JsonLd data={{ "@context": "https://schema.org", "@type": "WebSite", name: SITE.name, url: SITE.url, inLanguage: "de-DE" }} />
+        <JsonLd data={{ "@context": "https://schema.org", "@type": "WebSite", name: SITE.name, alternateName: ["Schilderatlas", "Brauner-Schilder-Atlas"], url: SITE.url, inLanguage: "de-DE" }} />
       </body>
     </html>
   );

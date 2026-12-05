@@ -4,7 +4,7 @@ import { join } from "node:path";
 import { alleSchilder, findeSchild } from "@/lib/data";
 import { KATEGORIE_INFO } from "@/lib/kategorien";
 
-export const alt = "Braunes Schild – Brauner-Schilder-Atlas";
+export const alt = "Braunes Schild – Schilder-Atlas";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 export const dynamic = "force-static";
@@ -42,7 +42,7 @@ export default async function OG({ params }: { params: Promise<{ autobahn: strin
           </div>
           <div style={{ display: "flex", alignItems: "center", gap: 12, color: "#3b2414", fontSize: 24 }}>
             <div style={{ width: 34, height: 34, borderRadius: 9, background: "#3b2414", border: "2px solid #fbf7f0", boxShadow: "0 0 0 2px #3b2414" }} />
-            <span style={{ fontFamily: "Fraunces" }}>Brauner-Schilder-Atlas</span>
+            <span style={{ fontFamily: "Fraunces" }}>Schilder-Atlas</span>
           </div>
         </div>
         <div style={{ display: "flex", flex: 1, background: `linear-gradient(150deg, ${a}, ${b} 70%, ${c})`, borderTopLeftRadius: 48, borderBottomLeftRadius: 48, alignItems: "center", justifyContent: "center", position: "relative" }}>

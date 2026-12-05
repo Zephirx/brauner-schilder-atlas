@@ -105,7 +105,7 @@ export function MeldeFormular({ endpoint }: { endpoint: string }) {
 
       <fieldset className="space-y-3 text-sm text-fg-2">
         <label className="flex gap-3"><input type="checkbox" name="fotoRechte" value="ja" className="mt-1 h-4 w-4 accent-[var(--gold)]" />
-          <span>Das Foto habe ich selbst aufgenommen. Ich räume dem Brauner-Schilder-Atlas ein einfaches, unbefristetes Nutzungsrecht ein (Veröffentlichung mit Namensnennung oder unter CC BY-SA 4.0). Keine Personen oder Kennzeichen erkennbar.</span></label>
+          <span>Das Foto habe ich selbst aufgenommen. Ich räume dem Schilder-Atlas ein einfaches, unbefristetes Nutzungsrecht ein (Veröffentlichung mit Namensnennung oder unter CC BY-SA 4.0). Keine Personen oder Kennzeichen erkennbar.</span></label>
         <label className="flex gap-3"><input type="checkbox" name="datenschutz" value="ja" required className="mt-1 h-4 w-4 accent-[var(--gold)]" />
           <span>Ich habe die <Link href="/datenschutz/" className="text-gold-fg">Datenschutzerklärung</Link> gelesen. *</span></label>
       </fieldset>
