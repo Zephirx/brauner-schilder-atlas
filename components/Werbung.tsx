@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { SITE } from "@/lib/site";
+import { SITE, awinLink } from "@/lib/site";
 import { useConsent } from "./Consent";
 
 declare global { interface Window { adsbygoogle?: unknown[] } }
@@ -95,6 +95,30 @@ export function UebernachtenBox({ ort, lat, lng }: { ort: string; lat: number; l
         ))}
       </ul>
       <p className="mt-3 text-[11px] leading-relaxed text-fg-3">Partnerlinks: Bei einer Buchung erhalten wir ggf. eine Provision. Für dich ändert sich der Preis nicht.</p>
+    </aside>
+  );
+}
+
+/**
+ * „Mietwagen vergleichen“ – Partnerlink zu CHECK24 über Awin, als Anzeige gekennzeichnet.
+ * Es wird nichts nachgeladen; erst beim Klick erkennt der Partner die Partnerkennung.
+ */
+export function MietwagenBox({ text = "Für den nächsten Roadtrip: Mietwagen-Angebote vieler Anbieter vergleichen.", className = "" }: { text?: string; className?: string }) {
+  const href = awinLink("check24", "https://www.check24.de/mietwagen/");
+  if (!href) return null;
+  return (
+    <aside aria-label="Anzeige: Mietwagen vergleichen" className={`rounded-2xl border border-line p-5 ${className}`}>
+      <div className="flex items-baseline justify-between gap-2">
+        <p className="serif text-lg font-semibold">Mietwagen vergleichen</p>
+        <span className="text-[10px] font-semibold uppercase tracking-[0.18em] text-fg-3">Anzeige</span>
+      </div>
+      <p className="mt-1 text-sm text-fg-2">{text}</p>
+      <a href={href} target="_blank" rel="sponsored noopener"
+        className="mt-4 flex items-center justify-between gap-3 rounded-xl bg-bg-2 px-3 py-2.5 text-sm no-underline transition hover:bg-line/60">
+        <span className="font-medium text-fg">Mietwagen-Vergleich</span>
+        <span className="text-xs font-semibold text-gold-fg">CHECK24 ↗</span>
+      </a>
+      <p className="mt-3 text-[11px] leading-relaxed text-fg-3">Partnerlink: Bei einer Buchung erhalten wir ggf. eine Provision. Für dich ändert sich der Preis nicht.</p>
     </aside>
   );
 }

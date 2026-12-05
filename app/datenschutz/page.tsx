@@ -112,9 +112,11 @@ export default function Datenschutz() {
           Ihre Entscheidung können Sie jederzeit ändern: <ConsentLink className="text-gold-fg underline" />.
         </p>
         <p>
-          Als „Anzeige“ gekennzeichnete Links zu Unterkünften können <strong>Partnerlinks</strong> (z. B. Booking.com) sein. Auf dieser
-          Website wird dafür nichts geladen; erst wenn Sie einen solchen Link anklicken, verarbeitet der Partner Daten nach seinen eigenen
-          Datenschutzbestimmungen und erkennt anhand einer Partnerkennung, dass Sie von uns kamen.
+          Als „Anzeige“ gekennzeichnete Links, etwa zu Unterkünften oder Mietwagen, sind <strong>Partnerlinks</strong>. Ein Teil davon
+          läuft über das Partnernetzwerk <strong>Awin</strong> (AWIN AG, Eichhornstraße 3, 10785 Berlin), z. B. zu CHECK24. Auf dieser
+          Website wird dafür nichts geladen; erst wenn Sie einen solchen Link anklicken, werden Sie über Awin zum Partner weitergeleitet.
+          Awin und der Partner verarbeiten dabei Daten (u. a. IP-Adresse, Zeitpunkt, Partnerkennung, ggf. Cookies) nach ihren eigenen
+          Datenschutzbestimmungen, um eine Buchung unserer Website zuordnen zu können.
         </p>
       </A>
 
