@@ -1,5 +1,5 @@
 export const SITE = {
-  name: "Brauner-Schilder-Atlas",
+  name: "Schilder-Atlas",
   kurz: "Schilder-Atlas",
   claim: "Was steht auf dem braunen Schild?",
   description:
